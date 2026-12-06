@@ -4,6 +4,7 @@
 - Regional: base Censo 2024, 2002-2050 (XLSX «Nivel regional, base de datos»).
 Las URL de los archivos se descubren cada vez en la página del INE (lib_ine)."""
 import csv
+import re
 import datetime
 import io
 
@@ -70,9 +71,18 @@ def _regional():
     rows = X.read_sheet(ine.download(url), 0)
     head = [str(h).strip().upper() for h in rows[0]]
     ic, idt, ip = head.index("CODIGO_REGION"), head.index("FECHA"), head.index("POBLACION")
+    isx = head.index("SEXO") if "SEXO" in head else None
+    # El archivo trae H, M y T (total) y puede traer dos fechas por año (1-ene y 30-jun): usar T y 30-jun si existe
+    fechas = {str(r[idt]) for r in rows[1:] if r and r[idt] is not None}
+    mid = any(re.match(r"^30/06", f) or "-06-30" in f for f in fechas)
     tot = {}
     for r in rows[1:]:
         if not r or r[ic] is None:
+            continue
+        if isx is not None and str(r[isx]).strip().upper() != "T":
+            continue
+        f = str(r[idt])
+        if mid and not (f.startswith("30/06") or "-06-30" in f):
             continue
         code = str(r[ic]).zfill(2)
         if code == "00" or code not in c.REGIONS:

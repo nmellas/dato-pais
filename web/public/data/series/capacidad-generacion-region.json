@@ -20,7 +20,7 @@
    "csv": "series/capacidad-generacion-region.csv"
   },
   "region_code_system": "CUT-2",
-  "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma nacional cercana a 37,7 GW."
+  "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma de las 16 regiones: unos 37,3 GW (se excluye una central en Argentina)."
  },
  "data": [
   {

@@ -1,0 +1,129 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Students enrolment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ENROL v2.5), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2016,22.23,01,Tarapacá
+2017,21.63,01,Tarapacá
+2018,22.74,01,Tarapacá
+2019,21.73,01,Tarapacá
+2020,19.54,01,Tarapacá
+2021,20.11,01,Tarapacá
+2022,19.09,01,Tarapacá
+2023,19.2,01,Tarapacá
+2016,26.58,02,Antofagasta
+2017,26.5,02,Antofagasta
+2018,25.32,02,Antofagasta
+2019,24.14,02,Antofagasta
+2020,21.49,02,Antofagasta
+2021,21.7,02,Antofagasta
+2022,20.84,02,Antofagasta
+2023,20.55,02,Antofagasta
+2016,18.72,03,Atacama
+2017,19.75,03,Atacama
+2018,19.86,03,Atacama
+2019,20.37,03,Atacama
+2020,18.18,03,Atacama
+2021,20.47,03,Atacama
+2022,19.47,03,Atacama
+2023,19.52,03,Atacama
+2016,26.06,04,Coquimbo
+2017,26.06,04,Coquimbo
+2018,26.0,04,Coquimbo
+2019,26.07,04,Coquimbo
+2020,23.99,04,Coquimbo
+2021,26.39,04,Coquimbo
+2022,25.52,04,Coquimbo
+2023,25.69,04,Coquimbo
+2016,32.87,05,Valparaíso
+2017,32.45,05,Valparaíso
+2018,32.47,05,Valparaíso
+2019,32.55,05,Valparaíso
+2020,31.19,05,Valparaíso
+2021,32.65,05,Valparaíso
+2022,31.67,05,Valparaíso
+2023,31.14,05,Valparaíso
+2016,16.0,06,Libertador General Bernardo O'Higgins
+2017,15.77,06,Libertador General Bernardo O'Higgins
+2018,15.55,06,Libertador General Bernardo O'Higgins
+2019,15.46,06,Libertador General Bernardo O'Higgins
+2020,14.6,06,Libertador General Bernardo O'Higgins
+2021,15.25,06,Libertador General Bernardo O'Higgins
+2022,15.08,06,Libertador General Bernardo O'Higgins
+2023,16.44,06,Libertador General Bernardo O'Higgins
+2016,25.81,07,Maule
+2017,25.45,07,Maule
+2018,26.35,07,Maule
+2019,27.11,07,Maule
+2020,26.48,07,Maule
+2021,28.01,07,Maule
+2022,27.3,07,Maule
+2023,29.92,07,Maule
+2016,33.84,08,Biobío
+2017,33.65,08,Biobío
+2018,28.63,08,Biobío
+2019,35.81,08,Biobío
+2020,34.62,08,Biobío
+2021,36.35,08,Biobío
+2022,36.1,08,Biobío
+2023,36.76,08,Biobío
+2016,28.7,09,La Araucanía
+2017,28.78,09,La Araucanía
+2018,29.06,09,La Araucanía
+2019,29.42,09,La Araucanía
+2020,28.59,09,La Araucanía
+2021,31.2,09,La Araucanía
+2022,30.53,09,La Araucanía
+2023,30.65,09,La Araucanía
+2016,24.47,10,Los Lagos
+2017,24.78,10,Los Lagos
+2018,24.96,10,Los Lagos
+2019,25.1,10,Los Lagos
+2020,24.03,10,Los Lagos
+2021,25.19,10,Los Lagos
+2022,24.84,10,Los Lagos
+2023,25.46,10,Los Lagos
+2016,13.44,11,Aysén del General Carlos Ibáñez del Campo
+2017,14.25,11,Aysén del General Carlos Ibáñez del Campo
+2018,15.29,11,Aysén del General Carlos Ibáñez del Campo
+2019,15.77,11,Aysén del General Carlos Ibáñez del Campo
+2020,15.45,11,Aysén del General Carlos Ibáñez del Campo
+2021,17.22,11,Aysén del General Carlos Ibáñez del Campo
+2022,15.58,11,Aysén del General Carlos Ibáñez del Campo
+2023,20.0,11,Aysén del General Carlos Ibáñez del Campo
+2016,21.3,12,Magallanes y de la Antártica Chilena
+2017,21.12,12,Magallanes y de la Antártica Chilena
+2018,20.94,12,Magallanes y de la Antártica Chilena
+2019,20.18,12,Magallanes y de la Antártica Chilena
+2020,18.05,12,Magallanes y de la Antártica Chilena
+2021,18.97,12,Magallanes y de la Antártica Chilena
+2022,17.64,12,Magallanes y de la Antártica Chilena
+2023,18.66,12,Magallanes y de la Antártica Chilena
+2016,31.69,13,Metropolitana de Santiago
+2017,31.07,13,Metropolitana de Santiago
+2018,30.25,13,Metropolitana de Santiago
+2019,29.45,13,Metropolitana de Santiago
+2020,27.31,13,Metropolitana de Santiago
+2021,29.3,13,Metropolitana de Santiago
+2022,29.68,13,Metropolitana de Santiago
+2023,30.77,13,Metropolitana de Santiago
+2016,28.46,14,Los Ríos
+2017,29.33,14,Los Ríos
+2018,31.03,14,Los Ríos
+2019,31.74,14,Los Ríos
+2020,31.02,14,Los Ríos
+2021,33.1,14,Los Ríos
+2022,33.3,14,Los Ríos
+2023,35.04,14,Los Ríos
+2016,29.19,15,Arica y Parinacota
+2017,29.67,15,Arica y Parinacota
+2018,30.19,15,Arica y Parinacota
+2019,29.62,15,Arica y Parinacota
+2020,27.86,15,Arica y Parinacota
+2021,29.55,15,Arica y Parinacota
+2022,28.1,15,Arica y Parinacota
+2023,28.29,15,Arica y Parinacota
+2019,24.0,16,Ñuble
+2020,23.24,16,Ñuble
+2021,24.57,16,Ñuble
+2022,23.81,16,Ñuble
+2023,24.44,16,Ñuble

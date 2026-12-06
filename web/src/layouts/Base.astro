@@ -12,7 +12,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
 <html lang="es">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>{title} · Datos Económicos de Chile</title>
+  <title>{title} · Dato País</title>
   <meta name="description" content={description} />
   <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +21,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
 <body>
   <header class="top">
     <div class="wrap bar">
-      <a class="brand" href={`${base}/`}><span class="mark" aria-hidden="true"></span><span><b>Datos Económicos</b> / Chile</span></a>
+      <a class="brand" href={`${base}/`}><span class="mark" aria-hidden="true"></span><span><b>Dato País</b> <small class="brand-sub">datos económicos de Chile</small></span></a>
       <nav>{nav.map(([href, label]) => {
         const active = href === '/' ? path === `${base}/` || path === base : path.startsWith(base + href);
         return <a href={base + href} aria-current={active ? 'page' : undefined}>{label}</a>;
@@ -44,6 +44,8 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:24px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:400 1rem var(--mono);letter-spacing:-.02em}
 .brand b{font-weight:600}
+.brand-sub{color:var(--muted,#6b7280);font-size:.78rem;margin-left:6px}
+@media (max-width:720px){.brand-sub{display:none}}
 .mark{width:10px;height:10px;background:var(--accent-2);display:inline-block}
 nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
 .qs{display:inline-flex;align-items:center;gap:7px;font:500 .82rem var(--sans);color:var(--ink-2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 8px 6px 10px;cursor:pointer;transition:.15s}

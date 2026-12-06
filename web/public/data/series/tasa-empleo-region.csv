@@ -1,0 +1,196 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2013,45.5,01,Tarapacá
+2014,45.7,01,Tarapacá
+2015,46.5,01,Tarapacá
+2016,47.4,01,Tarapacá
+2017,47.3,01,Tarapacá
+2018,45.0,01,Tarapacá
+2019,46.0,01,Tarapacá
+2020,39.5,01,Tarapacá
+2021,42.3,01,Tarapacá
+2022,46.6,01,Tarapacá
+2023,47.2,01,Tarapacá
+2024,47.5,01,Tarapacá
+2013,44.2,02,Antofagasta
+2014,44.4,02,Antofagasta
+2015,44.7,02,Antofagasta
+2016,45.4,02,Antofagasta
+2017,44.6,02,Antofagasta
+2018,46.4,02,Antofagasta
+2019,47.1,02,Antofagasta
+2020,41.7,02,Antofagasta
+2021,44.0,02,Antofagasta
+2022,46.1,02,Antofagasta
+2023,47.1,02,Antofagasta
+2024,47.7,02,Antofagasta
+2013,44.7,03,Atacama
+2014,44.8,03,Atacama
+2015,43.3,03,Atacama
+2016,43.4,03,Atacama
+2017,45.2,03,Atacama
+2018,46.4,03,Atacama
+2019,46.9,03,Atacama
+2020,40.6,03,Atacama
+2021,41.9,03,Atacama
+2022,44.7,03,Atacama
+2023,46.3,03,Atacama
+2024,47.4,03,Atacama
+2013,42.7,04,Coquimbo
+2014,44.8,04,Coquimbo
+2015,45.1,04,Coquimbo
+2016,45.2,04,Coquimbo
+2017,43.7,04,Coquimbo
+2018,44.6,04,Coquimbo
+2019,46.1,04,Coquimbo
+2020,38.3,04,Coquimbo
+2021,38.9,04,Coquimbo
+2022,41.2,04,Coquimbo
+2023,42.2,04,Coquimbo
+2024,43.0,04,Coquimbo
+2013,44.4,05,Valparaíso
+2014,45.0,05,Valparaíso
+2015,45.3,05,Valparaíso
+2016,45.2,05,Valparaíso
+2017,46.0,05,Valparaíso
+2018,45.9,05,Valparaíso
+2019,45.4,05,Valparaíso
+2020,38.7,05,Valparaíso
+2021,41.1,05,Valparaíso
+2022,43.9,05,Valparaíso
+2023,44.7,05,Valparaíso
+2024,44.6,05,Valparaíso
+2013,46.1,06,Libertador General Bernardo O'Higgins
+2014,45.6,06,Libertador General Bernardo O'Higgins
+2015,45.1,06,Libertador General Bernardo O'Higgins
+2016,45.6,06,Libertador General Bernardo O'Higgins
+2017,45.5,06,Libertador General Bernardo O'Higgins
+2018,45.1,06,Libertador General Bernardo O'Higgins
+2019,45.3,06,Libertador General Bernardo O'Higgins
+2020,39.9,06,Libertador General Bernardo O'Higgins
+2021,39.9,06,Libertador General Bernardo O'Higgins
+2022,42.5,06,Libertador General Bernardo O'Higgins
+2023,42.2,06,Libertador General Bernardo O'Higgins
+2024,43.8,06,Libertador General Bernardo O'Higgins
+2013,43.4,07,Maule
+2014,44.3,07,Maule
+2015,45.5,07,Maule
+2016,45.1,07,Maule
+2017,44.7,07,Maule
+2018,45.5,07,Maule
+2019,45.4,07,Maule
+2020,40.3,07,Maule
+2021,39.8,07,Maule
+2022,42.4,07,Maule
+2023,43.6,07,Maule
+2024,44.5,07,Maule
+2013,40.2,08,Biobío
+2014,40.1,08,Biobío
+2015,41.5,08,Biobío
+2016,41.5,08,Biobío
+2017,41.3,08,Biobío
+2018,41.9,08,Biobío
+2019,42.6,08,Biobío
+2020,37.2,08,Biobío
+2021,38.1,08,Biobío
+2022,40.8,08,Biobío
+2023,41.1,08,Biobío
+2024,42.2,08,Biobío
+2013,44.7,09,La Araucanía
+2014,45.6,09,La Araucanía
+2015,43.5,09,La Araucanía
+2016,43.7,09,La Araucanía
+2017,43.6,09,La Araucanía
+2018,43.5,09,La Araucanía
+2019,43.4,09,La Araucanía
+2020,35.3,09,La Araucanía
+2021,35.9,09,La Araucanía
+2022,39.6,09,La Araucanía
+2023,40.7,09,La Araucanía
+2024,41.3,09,La Araucanía
+2013,47.1,10,Los Lagos
+2014,46.9,10,Los Lagos
+2015,46.4,10,Los Lagos
+2016,46.0,10,Los Lagos
+2017,46.3,10,Los Lagos
+2018,45.7,10,Los Lagos
+2019,46.9,10,Los Lagos
+2020,37.1,10,Los Lagos
+2021,36.9,10,Los Lagos
+2022,37.9,10,Los Lagos
+2023,40.5,10,Los Lagos
+2024,44.9,10,Los Lagos
+2013,50.6,11,Aysén del General Carlos Ibáñez del Campo
+2014,51.7,11,Aysén del General Carlos Ibáñez del Campo
+2015,52.6,11,Aysén del General Carlos Ibáñez del Campo
+2016,53.4,11,Aysén del General Carlos Ibáñez del Campo
+2017,54.3,11,Aysén del General Carlos Ibáñez del Campo
+2018,54.3,11,Aysén del General Carlos Ibáñez del Campo
+2019,53.6,11,Aysén del General Carlos Ibáñez del Campo
+2020,50.0,11,Aysén del General Carlos Ibáñez del Campo
+2021,50.7,11,Aysén del General Carlos Ibáñez del Campo
+2022,53.6,11,Aysén del General Carlos Ibáñez del Campo
+2023,54.3,11,Aysén del General Carlos Ibáñez del Campo
+2024,54.1,11,Aysén del General Carlos Ibáñez del Campo
+2013,47.0,12,Magallanes y de la Antártica Chilena
+2014,49.0,12,Magallanes y de la Antártica Chilena
+2015,49.8,12,Magallanes y de la Antártica Chilena
+2016,50.5,12,Magallanes y de la Antártica Chilena
+2017,51.4,12,Magallanes y de la Antártica Chilena
+2018,53.5,12,Magallanes y de la Antártica Chilena
+2019,53.3,12,Magallanes y de la Antártica Chilena
+2020,45.4,12,Magallanes y de la Antártica Chilena
+2021,48.5,12,Magallanes y de la Antártica Chilena
+2022,51.3,12,Magallanes y de la Antártica Chilena
+2023,52.8,12,Magallanes y de la Antártica Chilena
+2024,52.4,12,Magallanes y de la Antártica Chilena
+2013,48.0,13,Metropolitana de Santiago
+2014,47.9,13,Metropolitana de Santiago
+2015,48.4,13,Metropolitana de Santiago
+2016,48.2,13,Metropolitana de Santiago
+2017,49.3,13,Metropolitana de Santiago
+2018,49.4,13,Metropolitana de Santiago
+2019,49.3,13,Metropolitana de Santiago
+2020,43.0,13,Metropolitana de Santiago
+2021,45.3,13,Metropolitana de Santiago
+2022,47.5,13,Metropolitana de Santiago
+2023,48.2,13,Metropolitana de Santiago
+2024,48.8,13,Metropolitana de Santiago
+2013,45.2,14,Los Ríos
+2014,45.1,14,Los Ríos
+2015,45.4,14,Los Ríos
+2016,46.7,14,Los Ríos
+2017,48.6,14,Los Ríos
+2018,47.7,14,Los Ríos
+2019,47.1,14,Los Ríos
+2020,39.1,14,Los Ríos
+2021,39.9,14,Los Ríos
+2022,42.9,14,Los Ríos
+2023,43.1,14,Los Ríos
+2024,44.4,14,Los Ríos
+2013,43.8,15,Arica y Parinacota
+2014,42.4,15,Arica y Parinacota
+2015,43.9,15,Arica y Parinacota
+2016,44.1,15,Arica y Parinacota
+2017,43.7,15,Arica y Parinacota
+2018,44.0,15,Arica y Parinacota
+2019,45.5,15,Arica y Parinacota
+2020,38.7,15,Arica y Parinacota
+2021,40.9,15,Arica y Parinacota
+2022,42.9,15,Arica y Parinacota
+2023,43.4,15,Arica y Parinacota
+2024,43.8,15,Arica y Parinacota
+2013,42.9,16,Ñuble
+2014,42.7,16,Ñuble
+2015,42.9,16,Ñuble
+2016,45.0,16,Ñuble
+2017,43.6,16,Ñuble
+2018,44.0,16,Ñuble
+2019,44.4,16,Ñuble
+2020,38.6,16,Ñuble
+2021,39.9,16,Ñuble
+2022,40.8,16,Ñuble
+2023,40.8,16,Ñuble
+2024,41.0,16,Ñuble

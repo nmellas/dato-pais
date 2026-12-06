@@ -1,0 +1,136 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Income - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_INC v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2000,6829.5,01,Tarapacá
+2003,6980.5,01,Tarapacá
+2006,5155.9,01,Tarapacá
+2009,4883.8,01,Tarapacá
+2011,6616.2,01,Tarapacá
+2012,6636.9,01,Tarapacá
+2013,8277.4,01,Tarapacá
+2015,8683.0,01,Tarapacá
+2017,8020.7,01,Tarapacá
+2000,4892.8,02,Antofagasta
+2003,4214.8,02,Antofagasta
+2006,6110.8,02,Antofagasta
+2009,6959.2,02,Antofagasta
+2011,8765.7,02,Antofagasta
+2012,8475.6,02,Antofagasta
+2013,9306.7,02,Antofagasta
+2015,8297.1,02,Antofagasta
+2017,8958.2,02,Antofagasta
+2000,2935.6,03,Atacama
+2003,3082.2,03,Atacama
+2006,5667.9,03,Atacama
+2009,5021.8,03,Atacama
+2011,5822.1,03,Atacama
+2012,6435.1,03,Atacama
+2013,7371.1,03,Atacama
+2015,7586.7,03,Atacama
+2017,7242.1,03,Atacama
+2000,3352.8,04,Coquimbo
+2003,3682.2,04,Coquimbo
+2006,4353.4,04,Coquimbo
+2009,4325.7,04,Coquimbo
+2011,4942.8,04,Coquimbo
+2012,5286.9,04,Coquimbo
+2013,6674.7,04,Coquimbo
+2015,6416.0,04,Coquimbo
+2017,6264.0,04,Coquimbo
+2000,3753.7,05,Valparaíso
+2003,3439.5,05,Valparaíso
+2006,4862.2,05,Valparaíso
+2009,5204.5,05,Valparaíso
+2011,5656.3,05,Valparaíso
+2012,6114.9,05,Valparaíso
+2013,7121.7,05,Valparaíso
+2015,7127.4,05,Valparaíso
+2017,7926.6,05,Valparaíso
+2000,3084.9,06,Libertador General Bernardo O'Higgins
+2003,3160.1,06,Libertador General Bernardo O'Higgins
+2006,4579.9,06,Libertador General Bernardo O'Higgins
+2009,4622.4,06,Libertador General Bernardo O'Higgins
+2011,5192.8,06,Libertador General Bernardo O'Higgins
+2012,5588.0,06,Libertador General Bernardo O'Higgins
+2013,6309.8,06,Libertador General Bernardo O'Higgins
+2015,6464.4,06,Libertador General Bernardo O'Higgins
+2017,6611.5,06,Libertador General Bernardo O'Higgins
+2000,3413.3,07,Maule
+2003,3069.7,07,Maule
+2006,4123.2,07,Maule
+2009,4065.3,07,Maule
+2011,4542.8,07,Maule
+2012,5014.9,07,Maule
+2013,5640.0,07,Maule
+2015,5840.4,07,Maule
+2017,6241.1,07,Maule
+2000,4603.3,08,Biobío
+2003,4140.0,08,Biobío
+2006,5550.6,08,Biobío
+2009,5525.8,08,Biobío
+2011,6507.9,08,Biobío
+2012,7078.7,08,Biobío
+2013,7225.1,08,Biobío
+2015,7719.7,08,Biobío
+2017,7045.4,08,Biobío
+2000,3010.8,09,La Araucanía
+2003,3049.7,09,La Araucanía
+2006,4144.4,09,La Araucanía
+2009,3707.4,09,La Araucanía
+2011,4837.5,09,La Araucanía
+2012,5340.3,09,La Araucanía
+2013,5853.1,09,La Araucanía
+2015,5870.1,09,La Araucanía
+2017,6682.6,09,La Araucanía
+2000,4347.8,10,Los Lagos
+2003,4974.7,10,Los Lagos
+2006,5199.0,10,Los Lagos
+2009,4592.7,10,Los Lagos
+2011,5256.0,10,Los Lagos
+2012,5773.3,10,Los Lagos
+2013,6571.1,10,Los Lagos
+2015,6347.6,10,Los Lagos
+2017,7767.3,10,Los Lagos
+2000,4000.8,11,Aysén del General Carlos Ibáñez del Campo
+2003,4587.7,11,Aysén del General Carlos Ibáñez del Campo
+2006,5279.2,11,Aysén del General Carlos Ibáñez del Campo
+2009,6497.1,11,Aysén del General Carlos Ibáñez del Campo
+2011,8193.1,11,Aysén del General Carlos Ibáñez del Campo
+2012,8424.4,11,Aysén del General Carlos Ibáñez del Campo
+2013,9271.4,11,Aysén del General Carlos Ibáñez del Campo
+2015,9292.5,11,Aysén del General Carlos Ibáñez del Campo
+2017,11657.0,11,Aysén del General Carlos Ibáñez del Campo
+2000,6376.5,12,Magallanes y de la Antártica Chilena
+2003,5036.2,12,Magallanes y de la Antártica Chilena
+2006,6657.9,12,Magallanes y de la Antártica Chilena
+2009,6077.9,12,Magallanes y de la Antártica Chilena
+2011,8131.1,12,Magallanes y de la Antártica Chilena
+2012,8488.1,12,Magallanes y de la Antártica Chilena
+2013,9191.6,12,Magallanes y de la Antártica Chilena
+2015,9042.5,12,Magallanes y de la Antártica Chilena
+2017,10732.3,12,Magallanes y de la Antártica Chilena
+2000,5410.1,13,Metropolitana de Santiago
+2003,5866.4,13,Metropolitana de Santiago
+2006,7468.9,13,Metropolitana de Santiago
+2009,7136.0,13,Metropolitana de Santiago
+2011,7605.7,13,Metropolitana de Santiago
+2012,8691.7,13,Metropolitana de Santiago
+2013,8964.5,13,Metropolitana de Santiago
+2015,8887.5,13,Metropolitana de Santiago
+2017,9866.3,13,Metropolitana de Santiago
+2006,4161.1,14,Los Ríos
+2009,3780.9,14,Los Ríos
+2011,5080.6,14,Los Ríos
+2012,5310.4,14,Los Ríos
+2013,5578.1,14,Los Ríos
+2015,6567.8,14,Los Ríos
+2017,6836.4,14,Los Ríos
+2006,4507.0,15,Arica y Parinacota
+2009,4447.4,15,Arica y Parinacota
+2011,4162.7,15,Arica y Parinacota
+2012,4721.5,15,Arica y Parinacota
+2013,4592.3,15,Arica y Parinacota
+2015,4569.0,15,Arica y Parinacota
+2017,4429.6,15,Arica y Parinacota
+2017,5418.0,16,Ñuble

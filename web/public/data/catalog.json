@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:27:25Z",
+ "generated": "2026-12-06T22:27:14Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -446,7 +446,7 @@
     "csv": "series/capacidad-ernc-region.csv"
    },
    "region_code_system": "CUT-2",
-   "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma nacional cercana a 37,7 GW."
+   "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma de las 16 regiones: unos 37,3 GW (se excluye una central en Argentina)."
   },
   {
    "id": "capacidad-generacion-region",
@@ -469,7 +469,7 @@
     "csv": "series/capacidad-generacion-region.csv"
    },
    "region_code_system": "CUT-2",
-   "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma nacional cercana a 37,7 GW."
+   "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma de las 16 regiones: unos 37,3 GW (se excluye una central en Argentina)."
   },
   {
    "id": "capitalizacion-bursatil-pib-bm",
@@ -1480,6 +1480,28 @@
    "notes": "Solo figuran las regiones con producción en el archivo fuente (Arica y Parinacota, Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso, Metropolitana y O'Higgins). La suma nacional de la serie total coincide con la producción nacional de cobre de la misma fuente (p. ej. 5.418,9 kt en 2010). La fuente no se actualiza desde 2019. Solo regiones con producción de cobre; la serie publicada termina en 2018."
   },
   {
+   "id": "consumo-electricidad-region",
+   "title": "Consumo final de electricidad",
+   "description": "Consumo final de electricidad de todos los sectores.",
+   "topic": "energia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "GWh",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ENE@DF_ENE_CONSUMPTION,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Final energy consumption - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ENE@DF_ENE_CONSUMPTION v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/consumo-electricidad-region.json",
+    "csv": "series/consumo-electricidad-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "consumo-electrico-per-capita-bm",
    "title": "Consumo de electricidad per cápita",
    "description": "Consumo de electricidad per cápita. Serie anual del Banco Mundial (indicador EG.USE.ELEC.KH.PC: Electric power consumption (kWh per capita)).",
@@ -1499,6 +1521,28 @@
     "json": "series/consumo-electrico-per-capita-bm.json",
     "csv": "series/consumo-electrico-per-capita-bm.csv"
    }
+  },
+  {
+   "id": "consumo-energia-final-region",
+   "title": "Consumo final de energía",
+   "description": "Consumo final de energía de todas las fuentes y sectores.",
+   "topic": "energia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "GWh",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ENE@DF_ENE_CONSUMPTION,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Final energy consumption - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ENE@DF_ENE_CONSUMPTION v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/consumo-energia-final-region.json",
+    "csv": "series/consumo-energia-final-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "consumo-gobierno-pib-bm",
@@ -1652,6 +1696,94 @@
    },
    "projection_from": "2026",
    "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+  },
+  {
+   "id": "densidad-poblacional-region",
+   "title": "Densidad poblacional por región",
+   "description": "Población por kilómetro cuadrado.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "habitantes por km²",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_DENSITY,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population density - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DENSITY v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/densidad-poblacional-region.json",
+    "csv": "series/densidad-poblacional-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "dependencia-yge65-region",
+   "title": "Tasa de dependencia de vejez",
+   "description": "Razón de dependencia de vejez (65 o más por cada 100 de 15-64).",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "por cada 100 personas de 15-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_DEPEND,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Dependency rates - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DEPEND v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/dependencia-yge65-region.json",
+    "csv": "series/dependencia-yge65-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "dependencia-ylt15-region",
+   "title": "Tasa de dependencia infantil",
+   "description": "Razón de dependencia infantil (menores de 15 por cada 100 de 15-64).",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "por cada 100 personas de 15-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_DEPEND,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Dependency rates - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DEPEND v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/dependencia-ylt15-region.json",
+    "csv": "series/dependencia-ylt15-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "dependencia-ylt15ge65-region",
+   "title": "Tasa de dependencia total",
+   "description": "Razón de dependencia total (menores de 15 y mayores de 64 por cada 100 de 15-64).",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "por cada 100 personas de 15-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_DEPEND,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Dependency rates - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DEPEND v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/dependencia-ylt15ge65-region.json",
+    "csv": "series/dependencia-ylt15ge65-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "desembarque-artesanal-region",
@@ -2030,6 +2162,28 @@
    }
   },
   {
+   "id": "dias-calurosos-region",
+   "title": "Días calurosos al año",
+   "description": "Número de días al año con temperatura máxima alta según definición OCDE.",
+   "topic": "medioambiente",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "días",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_CLIM@DF_AIR_TEMP,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Air temperature, hot days, tropical nights and icing days - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_CLIM@DF_AIR_TEMP v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/dias-calurosos-region.json",
+    "csv": "series/dias-calurosos-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "dipres-deuda-bruta-gc-mmclp",
    "title": "Deuda bruta del Gobierno Central (millones de pesos)",
    "description": "Stock de deuda bruta del Gobierno Central, trimestral.",
@@ -2402,6 +2556,50 @@
    "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS)."
   },
   {
+   "id": "emisiones-gei-per-capita-region",
+   "title": "Emisiones de gases de efecto invernadero per cápita",
+   "description": "Emisiones totales de gases de efecto invernadero por habitante.",
+   "topic": "medioambiente",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "toneladas de CO2e por habitante",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_CLIM@DF_GHG,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Greenhouse gas emissions - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_CLIM@DF_GHG v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/emisiones-gei-per-capita-region.json",
+    "csv": "series/emisiones-gei-per-capita-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "emisiones-gei-region",
+   "title": "Emisiones de gases de efecto invernadero",
+   "description": "Emisiones totales de gases de efecto invernadero de la región (inventario EDGAR).",
+   "topic": "medioambiente",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "toneladas de CO2 equivalente",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_CLIM@DF_GHG,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Greenhouse gas emissions - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_CLIM@DF_GHG v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/emisiones-gei-region.json",
+    "csv": "series/emisiones-gei-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "emisiones-gei-total-bm",
    "title": "Emisiones totales de gases de efecto invernadero (sin UTCUTS)",
    "description": "Emisiones totales de gases de efecto invernadero (sin UTCUTS). Serie anual del Banco Mundial (indicador EN.GHG.ALL.MT.CE.AR5: Total greenhouse gas emissions excluding LULUCF (Mt CO2e)).",
@@ -2691,6 +2889,28 @@
    }
   },
   {
+   "id": "enusc-victimizacion-violenta-comuna",
+   "title": "Hogares víctimas de delitos violentos, % (ENUSC, áreas pequeñas) por comuna",
+   "description": "Porcentaje de hogares de la comuna en que algún miembro fue víctima de un delito violento en los últimos 12 meses (robo con violencia o intimidación, robo por sorpresa, lesiones), estimado por el INE.",
+   "topic": "social",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "% de los hogares",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-experimentales/seguridad-ciudadana",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/estadisticas-experimentales-seguridad-ciudadana/cuadros-estadisticos/2024/tabulados-sae--enusc-2024-vhdv.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones comunales de victimización, ENUSC 2024 (SAE). INE, https://www.ine.gob.cl/estadisticas-experimentales/seguridad-ciudadana. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/enusc-victimizacion-violenta-comuna.json",
+    "csv": "series/enusc-victimizacion-violenta-comuna.csv"
+   },
+   "notes": "Estadística experimental del INE: estimación de áreas pequeñas (SAE) a partir de la Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC). Cubre solo las comunas urbanas del marco de la encuesta. Cada estimación tiene intervalo de confianza y tipo de estimación (directa y sintética o solo sintética) en la planilla original; las estimaciones sintéticas dependen del modelo y deben usarse con cautela. "
+  },
+  {
    "id": "esi-ingreso-medio-nacional",
    "title": "Ingreso medio mensual de la ocupación principal, nacional (ESI, 2010-2021)",
    "description": "Ingreso medio nominal mensual de la ocupación principal, total país, Encuesta Suplementaria de Ingresos.",
@@ -2780,6 +3000,28 @@
    "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
   },
   {
+   "id": "esperanza-vida-hombres-region",
+   "title": "Esperanza de vida al nacer, hombres",
+   "description": "Esperanza de vida al nacer de los hombres.",
+   "topic": "salud",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_LIFE_EXP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Life expectancy - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_LIFE_EXP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/esperanza-vida-hombres-region.json",
+    "csv": "series/esperanza-vida-hombres-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "esperanza-vida-mujeres-bm",
    "title": "Esperanza de vida al nacer, mujeres",
    "description": "Esperanza de vida al nacer, mujeres. Serie anual del Banco Mundial (indicador SP.DYN.LE00.FE.IN: Life expectancy at birth, female (years)).",
@@ -2800,6 +3042,50 @@
     "csv": "series/esperanza-vida-mujeres-bm.csv"
    },
    "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+  },
+  {
+   "id": "esperanza-vida-mujeres-region",
+   "title": "Esperanza de vida al nacer, mujeres",
+   "description": "Esperanza de vida al nacer de las mujeres.",
+   "topic": "salud",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_LIFE_EXP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Life expectancy - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_LIFE_EXP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/esperanza-vida-mujeres-region.json",
+    "csv": "series/esperanza-vida-mujeres-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "esperanza-vida-region",
+   "title": "Esperanza de vida al nacer",
+   "description": "Esperanza de vida al nacer, ambos sexos.",
+   "topic": "salud",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_LIFE_EXP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Life expectancy - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_LIFE_EXP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/esperanza-vida-region.json",
+    "csv": "series/esperanza-vida-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "exportaciones-minerales-metales-bm",
@@ -2842,6 +3128,50 @@
     "json": "series/exportaciones-pib.json",
     "csv": "series/exportaciones-pib.csv"
    }
+  },
+  {
+   "id": "exportaciones-regionales-per-capita",
+   "title": "Exportaciones regionales per cápita",
+   "description": "Exportaciones de bienes por región de origen y por habitante, dólares corrientes.",
+   "topic": "externo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ corrientes por habitante",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_TRAD,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). International trade - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_TRAD v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/exportaciones-regionales-per-capita.json",
+    "csv": "series/exportaciones-regionales-per-capita.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "exportaciones-regionales-usd",
+   "title": "Exportaciones regionales de bienes",
+   "description": "Exportaciones de bienes por región de origen, millones de dólares corrientes.",
+   "topic": "externo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de US$ corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_TRAD,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). International trade - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_TRAD v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/exportaciones-regionales-usd.json",
+    "csv": "series/exportaciones-regionales-usd.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "factor-conversion-ppa-fmi",
@@ -3498,7 +3828,7 @@
    },
    "comuna_code_system": "CUT-5",
    "projection_from": "2018",
-   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Referencia temporal según la metodología del INE para la base 2017 (población a mitad de año). Derivada: población 0-14 / población total. "
+   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Fecha de referencia de la población: ver la metodología del INE de la base 2017 (no indicada en el CSV). Derivada: población 0-14 / población total. "
   },
   {
    "id": "ine-pct-65mas-proyectada-comuna",
@@ -3522,7 +3852,7 @@
    },
    "comuna_code_system": "CUT-5",
    "projection_from": "2018",
-   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Referencia temporal según la metodología del INE para la base 2017 (población a mitad de año). Derivada: población 65+ / población total. "
+   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Fecha de referencia de la población: ver la metodología del INE de la base 2017 (no indicada en el CSV). Derivada: población 65+ / población total. "
   },
   {
    "id": "ine-poblacion-proyectada-comuna",
@@ -3546,7 +3876,7 @@
    },
    "comuna_code_system": "CUT-5",
    "projection_from": "2018",
-   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Referencia temporal según la metodología del INE para la base 2017 (población a mitad de año). "
+   "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Fecha de referencia de la población: ver la metodología del INE de la base 2017 (no indicada en el CSV). "
   },
   {
    "id": "ine-poblacion-proyectada-region-base2024",
@@ -3569,7 +3899,7 @@
     "csv": "series/ine-poblacion-proyectada-region-base2024.csv"
    },
    "projection_from": "2025",
-   "notes": "Estimaciones y proyecciones de población del INE con base en el Censo 2024 (2002-2050), suma de sexo y edad simple. Los años recientes y futuros son proyecciones. La planilla indica como fecha de referencia el 1 de enero de cada año; no es comparable en nivel con la base 2017 (que estaba sobrestimada respecto del Censo 2024). "
+   "notes": "Estimaciones y proyecciones de población del INE con base en el Censo 2024 (2002-2050), suma de sexo y edad simple. Los años recientes y futuros son proyecciones. La planilla indica como fecha de referencia el 1 de enero de cada año; no es comparable en nivel con la base 2017. "
   },
   {
    "id": "inflacion-fin-de-periodo-fmi",
@@ -3637,6 +3967,28 @@
     "json": "series/inflacion-ipc.json",
     "csv": "series/inflacion-ipc.csv"
    }
+  },
+  {
+   "id": "ingreso-disponible-hogares-region",
+   "title": "Ingreso disponible neto de los hogares per cápita",
+   "description": "Ingreso disponible neto de los hogares por habitante, en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por habitante",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_INC,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Income - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_INC v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2017",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ingreso-disponible-hogares-region.json",
+    "csv": "series/ingreso-disponible-hogares-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "ingreso-nacional-per-capita-atlas-bm",
@@ -4404,6 +4756,50 @@
    }
   },
   {
+   "id": "matricula-15-19-region",
+   "title": "Tasa de matrícula de 15 a 19 años",
+   "description": "Población de 15 a 19 años matriculada en educación formal.",
+   "topic": "educacion",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población de 15-19 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_EDU@DF_ENROL,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Students enrolment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ENROL v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/matricula-15-19-region.json",
+    "csv": "series/matricula-15-19-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "matricula-20-29-region",
+   "title": "Tasa de matrícula de 20 a 29 años",
+   "description": "Población de 20 a 29 años matriculada en educación formal.",
+   "topic": "educacion",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población de 20-29 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_EDU@DF_ENROL,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Students enrolment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ENROL v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/matricula-20-29-region.json",
+    "csv": "series/matricula-20-29-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "matricula-secundaria-bm",
    "title": "Matrícula secundaria (tasa bruta)",
    "description": "Matrícula secundaria (tasa bruta). Serie anual del Banco Mundial (indicador SE.SEC.ENRR: School enrollment, secondary (% gross)).",
@@ -4467,6 +4863,50 @@
     "json": "series/medicos-bm.json",
     "csv": "series/medicos-bm.csv"
    }
+  },
+  {
+   "id": "migracion-interna-neta-region",
+   "title": "Migración interna neta (% de la población)",
+   "description": "Entradas menos salidas de población dentro del país, como porcentaje de la población regional.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_MOBILITY,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population mobility within the country - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_MOBILITY v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/migracion-interna-neta-region.json",
+    "csv": "series/migracion-interna-neta-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "migracion-internacional-region",
+   "title": "Inmigración internacional (% de la población)",
+   "description": "Flujo anual de inmigrantes internacionales como porcentaje de la población regional.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_MIGR_FLOW,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). International migration flows - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_MIGR_FLOW v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/migracion-internacional-region.json",
+    "csv": "series/migracion-internacional-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "migracion-neta-bm",
@@ -4709,6 +5149,336 @@
     "csv": "series/natalidad-bm.csv"
    },
    "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+  },
+  {
+   "id": "nivel-educacional-0t2-region",
+   "title": "Población de 25-64 años con hasta educación básica (CINE 0-2)",
+   "description": "Porcentaje de la población de 25 a 64 años cuyo mayor nivel alcanzado es: hasta educación básica (CINE 0-2).",
+   "topic": "educacion",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población de 25-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_EDU@DF_ATTAIN,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Educational attainment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ATTAIN v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/nivel-educacional-0t2-region.json",
+    "csv": "series/nivel-educacional-0t2-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "nivel-educacional-3_4-region",
+   "title": "Población de 25-64 años con educación media (CINE 3-4)",
+   "description": "Porcentaje de la población de 25 a 64 años cuyo mayor nivel alcanzado es: educación media (CINE 3-4).",
+   "topic": "educacion",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población de 25-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_EDU@DF_ATTAIN,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Educational attainment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ATTAIN v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/nivel-educacional-3_4-region.json",
+    "csv": "series/nivel-educacional-3_4-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "nivel-educacional-5t8-region",
+   "title": "Población de 25-64 años con educación terciaria (CINE 5-8)",
+   "description": "Porcentaje de la población de 25 a 64 años cuyo mayor nivel alcanzado es: educación terciaria (CINE 5-8).",
+   "topic": "educacion",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población de 25-64 años",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_EDU@DF_ATTAIN,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Educational attainment - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_EDU@DF_ATTAIN v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2022",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/nivel-educacional-5t8-region.json",
+    "csv": "series/nivel-educacional-5t8-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-a-region",
+   "title": "Ocupados en agricultura, silvicultura y pesca por región",
+   "description": "Personas ocupadas en la actividad «agricultura, silvicultura y pesca», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-a-region.json",
+    "csv": "series/ocupados-a-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-bte-region",
+   "title": "Ocupados en industria (minería, manufactura, energía y agua) por región",
+   "description": "Personas ocupadas en la actividad «industria (minería, manufactura, energía y agua)», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-bte-region.json",
+    "csv": "series/ocupados-bte-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-c-region",
+   "title": "Ocupados en manufactura por región",
+   "description": "Personas ocupadas en la actividad «manufactura», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-c-region.json",
+    "csv": "series/ocupados-c-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-f-region",
+   "title": "Ocupados en construcción por región",
+   "description": "Personas ocupadas en la actividad «construcción», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-f-region.json",
+    "csv": "series/ocupados-f-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-gti-region",
+   "title": "Ocupados en comercio, transporte, alojamiento y comida por región",
+   "description": "Personas ocupadas en la actividad «comercio, transporte, alojamiento y comida», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-gti-region.json",
+    "csv": "series/ocupados-gti-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-j-region",
+   "title": "Ocupados en información y comunicaciones por región",
+   "description": "Personas ocupadas en la actividad «información y comunicaciones», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-j-region.json",
+    "csv": "series/ocupados-j-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-k-region",
+   "title": "Ocupados en actividades financieras y de seguros por región",
+   "description": "Personas ocupadas en la actividad «actividades financieras y de seguros», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-k-region.json",
+    "csv": "series/ocupados-k-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-l-region",
+   "title": "Ocupados en actividades inmobiliarias por región",
+   "description": "Personas ocupadas en la actividad «actividades inmobiliarias», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-l-region.json",
+    "csv": "series/ocupados-l-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-mn-region",
+   "title": "Ocupados en servicios profesionales y administrativos por región",
+   "description": "Personas ocupadas en la actividad «servicios profesionales y administrativos», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-mn-region.json",
+    "csv": "series/ocupados-mn-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-otq-region",
+   "title": "Ocupados en administración pública, defensa, educación y salud por región",
+   "description": "Personas ocupadas en la actividad «administración pública, defensa, educación y salud», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-otq-region.json",
+    "csv": "series/ocupados-otq-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-region",
+   "title": "Ocupados por región",
+   "description": "Personas ocupadas en cada región, todas las actividades. Verificar escala en unit.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-region.json",
+    "csv": "series/ocupados-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ocupados-rtu-region",
+   "title": "Ocupados en otros servicios por región",
+   "description": "Personas ocupadas en la actividad «otros servicios», por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas (miles)",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/ocupados-rtu-region.json",
+    "csv": "series/ocupados-rtu-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "participacion-50-inferior-ingreso-nacional-cepal",
@@ -5038,6 +5808,28 @@
    "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
   },
   {
+   "id": "pib-regional-corriente",
+   "title": "PIB regional a precios corrientes",
+   "description": "PIB de cada región a precios corrientes, millones de pesos chilenos.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross domestic product - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GDP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/pib-regional-corriente.json",
+    "csv": "series/pib-regional-corriente.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "pib-regional-per-capita",
    "title": "PIB regional per cápita",
    "description": "PIB por habitante de cada región, en dólares PPA a precios corrientes.",
@@ -5048,7 +5840,7 @@
    "source": "Organización para la Cooperación y el Desarrollo Económicos",
    "source_short": "OCDE",
    "source_url": "https://data-explorer.oecd.org/",
-   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16._Z.GDP._T.V.USD_PPP_PS?startPeriod=2000",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
    "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
    "citation": "OECD (2026). Gross domestic product - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GDP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
    "last_observation": "2024",
@@ -5056,6 +5848,28 @@
    "files": {
     "json": "series/pib-regional-per-capita.json",
     "csv": "series/pib-regional-per-capita.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "pib-regional-real-per-capita",
+   "title": "PIB regional real per cápita",
+   "description": "PIB regional en volumen (precios constantes de 2020) por habitante, pesos chilenos.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "pesos de 2020 por habitante",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross domestic product - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GDP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/pib-regional-real-per-capita.json",
+    "csv": "series/pib-regional-real-per-capita.csv"
    },
    "region_code_system": "CUT-2"
   },
@@ -5070,7 +5884,7 @@
    "source": "Organización para la Cooperación y el Desarrollo Económicos",
    "source_short": "OCDE",
    "source_url": "https://data-explorer.oecd.org/",
-   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16._Z.GDP._T.Q.XDC?startPeriod=2000",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
    "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
    "citation": "OECD (2026). Gross domestic product - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GDP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
    "last_observation": "2024",
@@ -5078,6 +5892,28 @@
    "files": {
     "json": "series/pib-regional-real.json",
     "csv": "series/pib-regional-real.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "pib-regional-usd-ppa",
+   "title": "PIB regional en dólares PPA",
+   "description": "PIB de cada región en millones de dólares de paridad de poder adquisitivo, a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de US$ PPA corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GDP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross domestic product - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GDP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/pib-regional-usd-ppa.json",
+    "csv": "series/pib-regional-usd-ppa.csv"
    },
    "region_code_system": "CUT-2"
   },
@@ -5193,6 +6029,28 @@
    "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
   },
   {
+   "id": "poblacion-region",
+   "title": "Población por región",
+   "description": "Población total de cada región.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "personas",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_DENSITY,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population density - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DENSITY v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/poblacion-region.json",
+    "csv": "series/poblacion-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "poblacion-total-bm",
    "title": "Población total",
    "description": "Población total. Serie anual del Banco Mundial (indicador SP.POP.TOTL: Population, total).",
@@ -5235,6 +6093,72 @@
     "csv": "series/poblacion-urbana-bm.csv"
    },
    "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+  },
+  {
+   "id": "poblacion-y15t64-region",
+   "title": "Población de 15 a 64 años (% del total)",
+   "description": "Porcentaje de la población regional de 15 a 64 años.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_POP_BROAD,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population by broad age groups - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_POP_BROAD v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/poblacion-y15t64-region.json",
+    "csv": "series/poblacion-y15t64-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "poblacion-yge65-region",
+   "title": "Población de 65 años o más (% del total)",
+   "description": "Porcentaje de la población regional de 65 años o más.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_POP_BROAD,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population by broad age groups - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_POP_BROAD v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/poblacion-yge65-region.json",
+    "csv": "series/poblacion-yge65-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "poblacion-ylt15-region",
+   "title": "Población menor de 15 años (% del total)",
+   "description": "Porcentaje de la población regional menor de 15 años.",
+   "topic": "demografia",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_DEMO@DF_POP_BROAD,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Population by broad age groups - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_POP_BROAD v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/poblacion-ylt15-region.json",
+    "csv": "series/poblacion-ylt15-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "pobreza-3-00-usd-bm",
@@ -5347,6 +6271,226 @@
    "notes": "Medida nacional de pobreza multidimensional; los cambios de metodología de la CASEN pueden afectar la comparabilidad."
   },
   {
+   "id": "precipitacion-anual-region",
+   "title": "Precipitación anual",
+   "description": "Precipitación acumulada anual.",
+   "topic": "medioambiente",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "mm",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_CLIM@DF_PRECIPITATION,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Precipitation - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_CLIM@DF_PRECIPITATION v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/precipitacion-anual-region.json",
+    "csv": "series/precipitacion-anual-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-a-region",
+   "title": "Productividad laboral regional: agricultura, silvicultura y pesca",
+   "description": "VAB por trabajador de la actividad «agricultura, silvicultura y pesca», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-a-region.json",
+    "csv": "series/productividad-a-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-bte-region",
+   "title": "Productividad laboral regional: industria (minería, manufactura, energía y agua)",
+   "description": "VAB por trabajador de la actividad «industria (minería, manufactura, energía y agua)», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-bte-region.json",
+    "csv": "series/productividad-bte-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-c-region",
+   "title": "Productividad laboral regional: manufactura",
+   "description": "VAB por trabajador de la actividad «manufactura», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-c-region.json",
+    "csv": "series/productividad-c-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-f-region",
+   "title": "Productividad laboral regional: construcción",
+   "description": "VAB por trabajador de la actividad «construcción», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-f-region.json",
+    "csv": "series/productividad-f-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-gti-region",
+   "title": "Productividad laboral regional: comercio, transporte, alojamiento y comida",
+   "description": "VAB por trabajador de la actividad «comercio, transporte, alojamiento y comida», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-gti-region.json",
+    "csv": "series/productividad-gti-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-laboral-real-region",
+   "title": "Productividad laboral regional real",
+   "description": "Valor agregado bruto en volumen (pesos de 2020) por trabajador.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "pesos de 2020 por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-laboral-real-region.json",
+    "csv": "series/productividad-laboral-real-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-laboral-region",
+   "title": "Productividad laboral regional",
+   "description": "Valor agregado bruto por trabajador, en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-laboral-region.json",
+    "csv": "series/productividad-laboral-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-mn-region",
+   "title": "Productividad laboral regional: servicios profesionales y administrativos",
+   "description": "VAB por trabajador de la actividad «servicios profesionales y administrativos», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-mn-region.json",
+    "csv": "series/productividad-mn-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "productividad-otq-region",
+   "title": "Productividad laboral regional: administración pública, defensa, educación y salud",
+   "description": "VAB por trabajador de la actividad «administración pública, defensa, educación y salud», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-otq-region.json",
+    "csv": "series/productividad-otq-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "productividad-por-ocupado-bm",
    "title": "PIB por persona ocupada (productividad laboral)",
    "description": "PIB por persona ocupada (productividad laboral). Serie anual del Banco Mundial (indicador SL.GDP.PCAP.EM.KD: GDP per person employed (constant 2021 PPP $)).",
@@ -5367,6 +6511,28 @@
     "csv": "series/productividad-por-ocupado-bm.csv"
    },
    "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+  },
+  {
+   "id": "productividad-rtu-region",
+   "title": "Productividad laboral regional: otros servicios",
+   "description": "VAB por trabajador de la actividad «otros servicios», en dólares PPA a precios corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "US$ PPA corrientes por ocupado",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_LPR,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Labour productivity by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_LPR v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/productividad-rtu-region.json",
+    "csv": "series/productividad-rtu-region.csv"
+   },
+   "region_code_system": "CUT-2"
   },
   {
    "id": "razon-ingreso-q5-q1-cepal",
@@ -6174,6 +7340,50 @@
    }
   },
   {
+   "id": "tasa-empleo-region",
+   "title": "Ocupados como porcentaje de la población",
+   "description": "Ocupados sobre población total de la región (no es la tasa de ocupación de 15-64 años).",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% de la población",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_EMP,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/tasa-empleo-region.json",
+    "csv": "series/tasa-empleo-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "temperatura-media-region",
+   "title": "Temperatura media del aire",
+   "description": "Temperatura media anual del aire a 2 m.",
+   "topic": "medioambiente",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "°C",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_CLIM@DF_AIR_TEMP,2.5/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.......?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Air temperature, hot days, tropical nights and icing days - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_CLIM@DF_AIR_TEMP v2.5), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/temperatura-media-region.json",
+    "csv": "series/temperatura-media-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "terminos-de-intercambio-bm",
    "title": "Términos de intercambio netos del comercio de bienes (2015 = 100)",
    "description": "Términos de intercambio netos del comercio de bienes (2015 = 100). Serie anual del Banco Mundial (indicador TT.PRI.MRCH.XD.WD: Net barter terms of trade index (2015 = 100)).",
@@ -6258,6 +7468,424 @@
    }
   },
   {
+   "id": "vab-a-region",
+   "title": "VAB regional de agricultura, silvicultura y pesca",
+   "description": "Valor agregado bruto de la actividad «agricultura, silvicultura y pesca» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-a-region.json",
+    "csv": "series/vab-a-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-bte-region",
+   "title": "VAB regional de industria (minería, manufactura, energía y agua)",
+   "description": "Valor agregado bruto de la actividad «industria (minería, manufactura, energía y agua)» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-bte-region.json",
+    "csv": "series/vab-bte-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-c-region",
+   "title": "VAB regional de manufactura",
+   "description": "Valor agregado bruto de la actividad «manufactura» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-c-region.json",
+    "csv": "series/vab-c-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-f-region",
+   "title": "VAB regional de construcción",
+   "description": "Valor agregado bruto de la actividad «construcción» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-f-region.json",
+    "csv": "series/vab-f-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-gti-region",
+   "title": "VAB regional de comercio, transporte, alojamiento y comida",
+   "description": "Valor agregado bruto de la actividad «comercio, transporte, alojamiento y comida» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-gti-region.json",
+    "csv": "series/vab-gti-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-l-region",
+   "title": "VAB regional de actividades inmobiliarias",
+   "description": "Valor agregado bruto de la actividad «actividades inmobiliarias» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-l-region.json",
+    "csv": "series/vab-l-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-mn-region",
+   "title": "VAB regional de servicios profesionales y administrativos",
+   "description": "Valor agregado bruto de la actividad «servicios profesionales y administrativos» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-mn-region.json",
+    "csv": "series/vab-mn-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-otq-region",
+   "title": "VAB regional de administración pública, defensa, educación y salud",
+   "description": "Valor agregado bruto de la actividad «administración pública, defensa, educación y salud» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-otq-region.json",
+    "csv": "series/vab-otq-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-a-region",
+   "title": "VAB regional: participación de agricultura, silvicultura y pesca",
+   "description": "Participación de la actividad «agricultura, silvicultura y pesca» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-a-region.json",
+    "csv": "series/vab-participacion-a-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-bte-region",
+   "title": "VAB regional: participación de industria (minería, manufactura, energía y agua)",
+   "description": "Participación de la actividad «industria (minería, manufactura, energía y agua)» en el valor agregado bruto (VAB) de la región. Nota: la OCDE no separa la minería, que está dentro de «industria».",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-bte-region.json",
+    "csv": "series/vab-participacion-bte-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-c-region",
+   "title": "VAB regional: participación de manufactura",
+   "description": "Participación de la actividad «manufactura» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-c-region.json",
+    "csv": "series/vab-participacion-c-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-f-region",
+   "title": "VAB regional: participación de construcción",
+   "description": "Participación de la actividad «construcción» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-f-region.json",
+    "csv": "series/vab-participacion-f-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-gti-region",
+   "title": "VAB regional: participación de comercio, transporte, alojamiento y comida",
+   "description": "Participación de la actividad «comercio, transporte, alojamiento y comida» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-gti-region.json",
+    "csv": "series/vab-participacion-gti-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-l-region",
+   "title": "VAB regional: participación de actividades inmobiliarias",
+   "description": "Participación de la actividad «actividades inmobiliarias» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-l-region.json",
+    "csv": "series/vab-participacion-l-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-mn-region",
+   "title": "VAB regional: participación de servicios profesionales y administrativos",
+   "description": "Participación de la actividad «servicios profesionales y administrativos» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-mn-region.json",
+    "csv": "series/vab-participacion-mn-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-otq-region",
+   "title": "VAB regional: participación de administración pública, defensa, educación y salud",
+   "description": "Participación de la actividad «administración pública, defensa, educación y salud» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-otq-region.json",
+    "csv": "series/vab-participacion-otq-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-participacion-rtu-region",
+   "title": "VAB regional: participación de otros servicios",
+   "description": "Participación de la actividad «otros servicios» en el valor agregado bruto (VAB) de la región.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "% del VAB regional",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-participacion-rtu-region.json",
+    "csv": "series/vab-participacion-rtu-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-regional-corriente",
+   "title": "VAB regional a precios corrientes",
+   "description": "Valor agregado bruto total de cada región a precios corrientes, millones de pesos chilenos.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-regional-corriente.json",
+    "csv": "series/vab-regional-corriente.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "vab-rtu-region",
+   "title": "VAB regional de otros servicios",
+   "description": "Valor agregado bruto de la actividad «otros servicios» por región, millones de pesos corrientes.",
+   "topic": "regional",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "millones de pesos corrientes",
+   "source": "Organización para la Cooperación y el Desarrollo Económicos",
+   "source_short": "OCDE",
+   "source_url": "https://data-explorer.oecd.org/",
+   "api_url": "https://sdmx.oecd.org/public/rest/data/OECD.CFE.EDS,DSD_REG_ECO@DF_GVA,2.4/A.TL2.CL01+CL02+CL03+CL04+CL05+CL06+CL07+CL08+CL09+CL10+CL11+CL12+CL13+CL14+CL15+CL16.....?startPeriod=2000",
+   "license": "Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación",
+   "citation": "OECD (2026). Gross value added by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_GVA v2.4), OECD Data Explorer. Consultado el 2026-12-06.",
+   "last_observation": "2024",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vab-rtu-region.json",
+    "csv": "series/vab-rtu-region.csv"
+   },
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "valor-agregado-agricultura-pib-bm",
    "title": "Valor agregado de agricultura, silvicultura y pesca",
    "description": "Valor agregado de agricultura, silvicultura y pesca. Serie anual del Banco Mundial (indicador NV.AGR.TOTL.ZS: Agriculture, forestry, and fishing, value added (% of GDP)).",
@@ -6319,6 +7947,121 @@
     "json": "series/valor-agregado-manufactura-pib-bm.json",
     "csv": "series/valor-agregado-manufactura-pib-bm.csv"
    }
+  },
+  {
+   "id": "vitales-defunciones-comuna",
+   "title": "Defunciones por comuna de residencia",
+   "description": "Número de defunciones generales, por comuna de residencia del fallecido.",
+   "topic": "salud",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "defunciones",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/nacimientos-matrimonios-y-defunciones/cuadros-estadisticos/2010/anuario-de-estadísticas-vitales-2010.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vitales-defunciones-comuna.json",
+    "csv": "series/vitales-defunciones-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Anuarios de estadísticas vitales del INE (cifras oficiales, elaboradas con el Registro Civil y el DEIS del Minsal), por comuna de residencia de la madre (nacimientos) o del fallecido (defunciones). En comunas pequeñas las tasas varían mucho de un año a otro por el bajo número de casos. "
+  },
+  {
+   "id": "vitales-mortalidad-general-comuna",
+   "title": "Tasa de mortalidad general por comuna (por 1.000 habitantes)",
+   "description": "Defunciones por cada 1.000 habitantes de la comuna (tasa bruta, no ajustada por edad).",
+   "topic": "salud",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "por 1.000 habitantes",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/nacimientos-matrimonios-y-defunciones/cuadros-estadisticos/2010/anuario-de-estadísticas-vitales-2010.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vitales-mortalidad-general-comuna.json",
+    "csv": "series/vitales-mortalidad-general-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Anuarios de estadísticas vitales del INE (cifras oficiales, elaboradas con el Registro Civil y el DEIS del Minsal), por comuna de residencia de la madre (nacimientos) o del fallecido (defunciones). En comunas pequeñas las tasas varían mucho de un año a otro por el bajo número de casos. Tasa calculada en este sitio: casos / población estimada por el INE (base Censo 2017, dataset ine-poblacion-proyectada-comuna) × 1.000. El INE no publica aún proyecciones comunales base 2024. Se omite en comunas con menos de 1.000 habitantes. Tasa bruta: comunas más envejecidas tienen tasas más altas sin que eso indique peor salud. "
+  },
+  {
+   "id": "vitales-mortalidad-infantil-comuna",
+   "title": "Tasa de mortalidad infantil por comuna (por 1.000 nacidos vivos)",
+   "description": "Defunciones de menores de 1 año por cada 1.000 nacidos vivos de la comuna.",
+   "topic": "salud",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "por 1.000 nacidos vivos",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/nacimientos-matrimonios-y-defunciones/cuadros-estadisticos/2010/anuario-de-estadísticas-vitales-2010.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vitales-mortalidad-infantil-comuna.json",
+    "csv": "series/vitales-mortalidad-infantil-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Anuarios de estadísticas vitales del INE (cifras oficiales, elaboradas con el Registro Civil y el DEIS del Minsal), por comuna de residencia de la madre (nacimientos) o del fallecido (defunciones). En comunas pequeñas las tasas varían mucho de un año a otro por el bajo número de casos. Calculada en este sitio: defunciones de menores de 1 año / nacidos vivos × 1.000. Se omite cuando la comuna tuvo menos de 50 nacidos vivos en el año (tasa poco informativa). "
+  },
+  {
+   "id": "vitales-nacimientos-comuna",
+   "title": "Nacidos vivos por comuna de residencia de la madre",
+   "description": "Número de nacidos vivos inscritos, por comuna de residencia de la madre.",
+   "topic": "salud",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "nacimientos",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/nacimientos-matrimonios-y-defunciones/cuadros-estadisticos/2010/anuario-de-estadísticas-vitales-2010.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vitales-nacimientos-comuna.json",
+    "csv": "series/vitales-nacimientos-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Anuarios de estadísticas vitales del INE (cifras oficiales, elaboradas con el Registro Civil y el DEIS del Minsal), por comuna de residencia de la madre (nacimientos) o del fallecido (defunciones). En comunas pequeñas las tasas varían mucho de un año a otro por el bajo número de casos. "
+  },
+  {
+   "id": "vitales-natalidad-comuna",
+   "title": "Tasa de natalidad por comuna (por 1.000 habitantes)",
+   "description": "Nacidos vivos por cada 1.000 habitantes de la comuna.",
+   "topic": "salud",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "por 1.000 habitantes",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/nacimientos-matrimonios-y-defunciones/cuadros-estadisticos/2010/anuario-de-estadísticas-vitales-2010.xlsx",
+   "license": "Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-06.",
+   "last_observation": "2023",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/vitales-natalidad-comuna.json",
+    "csv": "series/vitales-natalidad-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Anuarios de estadísticas vitales del INE (cifras oficiales, elaboradas con el Registro Civil y el DEIS del Minsal), por comuna de residencia de la madre (nacimientos) o del fallecido (defunciones). En comunas pequeñas las tasas varían mucho de un año a otro por el bajo número de casos. Tasa calculada en este sitio: casos / población estimada por el INE (base Censo 2017, dataset ine-poblacion-proyectada-comuna) × 1.000. El INE no publica aún proyecciones comunales base 2024. Se omite en comunas con menos de 1.000 habitantes. "
   },
   {
    "id": "wgi-calidad-regulatoria-bm",

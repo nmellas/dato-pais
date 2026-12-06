@@ -24,7 +24,8 @@ export function GET() {
   for (const d of datasets) {
     const hay = `${d.id} ${d.title}`.toLowerCase();
     const tags = new Set<string>([...(TOPIC_TAGS[d.topic] ?? []), ...(SOURCE_TAGS[d.source_short ?? ''] ?? []), d.source, d.unit, GEO[d.geo_level], FREQ[d.frequency] ?? '']);
-    for (const [re, ts] of RULES) if (re.test(hay)) ts.forEach((x) => tags.add(x));
+    const kw = new Set<string>();
+    for (const [re, ts] of RULES) if (re.test(hay)) ts.forEach((x) => { tags.add(x); kw.add(x); });
     if (d.geo_level === 'region') ['por región', 'regional', 'regiones', 'mapa'].forEach((x) => tags.add(x));
     if (d.geo_level === 'comuna') ['por comuna', 'comunal', 'comunas', 'municipal', 'mapa', 'Santiago'].forEach((x) => tags.add(x));
     const rows = loadSeries(d).filter((r) => r.value != null);
@@ -42,6 +43,7 @@ export function GET() {
       v: last, sp: spark, n: rows.length,
       map: d.geo_level === 'region' ? `${base}/regiones?serie=${d.id}` : d.geo_level === 'comuna' ? `${base}/comunas?serie=${d.id}` : null,
       g: norm([...tags].join(' ') + ' ' + (d.description ?? '')),
+      kw: norm([...kw].join(' | ')),
     });
   }
 

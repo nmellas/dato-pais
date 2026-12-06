@@ -1,0 +1,100 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Population mobility within the country - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_MOBILITY v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2013,-0.76,01,Tarapacá
+2014,-0.74,01,Tarapacá
+2015,-0.73,01,Tarapacá
+2016,-0.71,01,Tarapacá
+2017,-0.7,01,Tarapacá
+2024,-0.59,01,Tarapacá
+2013,-0.98,02,Antofagasta
+2014,-0.96,02,Antofagasta
+2015,-0.95,02,Antofagasta
+2016,-0.93,02,Antofagasta
+2017,-0.92,02,Antofagasta
+2024,-0.88,02,Antofagasta
+2013,-0.74,03,Atacama
+2014,-0.73,03,Atacama
+2015,-0.72,03,Atacama
+2016,-0.72,03,Atacama
+2017,-0.71,03,Atacama
+2024,-0.41,03,Atacama
+2013,0.68,04,Coquimbo
+2014,0.67,04,Coquimbo
+2015,0.66,04,Coquimbo
+2016,0.65,04,Coquimbo
+2017,0.64,04,Coquimbo
+2024,0.62,04,Coquimbo
+2013,0.45,05,Valparaíso
+2014,0.45,05,Valparaíso
+2015,0.44,05,Valparaíso
+2016,0.44,05,Valparaíso
+2017,0.43,05,Valparaíso
+2024,0.44,05,Valparaíso
+2013,0.27,06,Libertador General Bernardo O'Higgins
+2014,0.27,06,Libertador General Bernardo O'Higgins
+2015,0.26,06,Libertador General Bernardo O'Higgins
+2016,0.26,06,Libertador General Bernardo O'Higgins
+2017,0.26,06,Libertador General Bernardo O'Higgins
+2024,0.5,06,Libertador General Bernardo O'Higgins
+2013,0.33,07,Maule
+2014,0.33,07,Maule
+2015,0.32,07,Maule
+2016,0.32,07,Maule
+2017,0.31,07,Maule
+2024,0.68,07,Maule
+2013,0.03,08,Biobío
+2014,0.03,08,Biobío
+2015,0.03,08,Biobío
+2016,0.03,08,Biobío
+2017,0.03,08,Biobío
+2024,0.28,08,Biobío
+2013,0.26,09,La Araucanía
+2014,0.26,09,La Araucanía
+2015,0.26,09,La Araucanía
+2016,0.26,09,La Araucanía
+2017,0.25,09,La Araucanía
+2024,0.83,09,La Araucanía
+2013,0.13,10,Los Lagos
+2014,0.13,10,Los Lagos
+2015,0.12,10,Los Lagos
+2016,0.12,10,Los Lagos
+2017,0.12,10,Los Lagos
+2024,0.6,10,Los Lagos
+2013,-0.02,11,Aysén del General Carlos Ibáñez del Campo
+2014,-0.02,11,Aysén del General Carlos Ibáñez del Campo
+2015,-0.02,11,Aysén del General Carlos Ibáñez del Campo
+2016,-0.02,11,Aysén del General Carlos Ibáñez del Campo
+2017,-0.02,11,Aysén del General Carlos Ibáñez del Campo
+2024,0.17,11,Aysén del General Carlos Ibáñez del Campo
+2013,-0.04,12,Magallanes y de la Antártica Chilena
+2014,-0.04,12,Magallanes y de la Antártica Chilena
+2015,-0.04,12,Magallanes y de la Antártica Chilena
+2016,-0.04,12,Magallanes y de la Antártica Chilena
+2017,-0.04,12,Magallanes y de la Antártica Chilena
+2024,-0.18,12,Magallanes y de la Antártica Chilena
+2013,-0.19,13,Metropolitana de Santiago
+2014,-0.19,13,Metropolitana de Santiago
+2015,-0.19,13,Metropolitana de Santiago
+2016,-0.19,13,Metropolitana de Santiago
+2017,-0.18,13,Metropolitana de Santiago
+2024,-0.52,13,Metropolitana de Santiago
+2013,0.25,14,Los Ríos
+2014,0.25,14,Los Ríos
+2015,0.24,14,Los Ríos
+2016,0.24,14,Los Ríos
+2017,0.24,14,Los Ríos
+2024,0.85,14,Los Ríos
+2013,-0.01,15,Arica y Parinacota
+2014,-0.01,15,Arica y Parinacota
+2015,-0.01,15,Arica y Parinacota
+2016,-0.01,15,Arica y Parinacota
+2017,-0.01,15,Arica y Parinacota
+2024,-0.31,15,Arica y Parinacota
+2013,0.15,16,Ñuble
+2014,0.15,16,Ñuble
+2015,0.15,16,Ñuble
+2016,0.15,16,Ñuble
+2017,0.15,16,Ñuble
+2024,0.94,16,Ñuble

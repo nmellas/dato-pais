@@ -1,0 +1,404 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Dependency rates - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_DEPEND v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2000,7.74,01,Tarapacá
+2001,7.87,01,Tarapacá
+2002,8.72,01,Tarapacá
+2003,8.82,01,Tarapacá
+2004,8.91,01,Tarapacá
+2005,9.0,01,Tarapacá
+2006,9.07,01,Tarapacá
+2007,9.15,01,Tarapacá
+2008,9.25,01,Tarapacá
+2009,9.38,01,Tarapacá
+2010,9.53,01,Tarapacá
+2011,9.69,01,Tarapacá
+2012,9.88,01,Tarapacá
+2013,10.09,01,Tarapacá
+2014,10.31,01,Tarapacá
+2015,10.59,01,Tarapacá
+2016,10.92,01,Tarapacá
+2017,11.26,01,Tarapacá
+2018,11.48,01,Tarapacá
+2019,11.69,01,Tarapacá
+2020,11.92,01,Tarapacá
+2021,12.33,01,Tarapacá
+2022,12.81,01,Tarapacá
+2023,13.27,01,Tarapacá
+2024,13.7,01,Tarapacá
+2000,7.99,02,Antofagasta
+2001,8.11,02,Antofagasta
+2002,9.03,02,Antofagasta
+2003,9.1,02,Antofagasta
+2004,9.16,02,Antofagasta
+2005,9.23,02,Antofagasta
+2006,9.28,02,Antofagasta
+2007,9.33,02,Antofagasta
+2008,9.38,02,Antofagasta
+2009,9.45,02,Antofagasta
+2010,9.55,02,Antofagasta
+2011,9.65,02,Antofagasta
+2012,9.79,02,Antofagasta
+2013,9.93,02,Antofagasta
+2014,10.06,02,Antofagasta
+2015,10.28,02,Antofagasta
+2016,10.58,02,Antofagasta
+2017,10.88,02,Antofagasta
+2018,11.0,02,Antofagasta
+2019,11.06,02,Antofagasta
+2020,11.15,02,Antofagasta
+2021,11.44,02,Antofagasta
+2022,11.81,02,Antofagasta
+2023,12.17,02,Antofagasta
+2024,12.54,02,Antofagasta
+2000,9.59,03,Atacama
+2001,9.73,03,Atacama
+2002,10.57,03,Atacama
+2003,10.76,03,Atacama
+2004,10.95,03,Atacama
+2005,11.14,03,Atacama
+2006,11.31,03,Atacama
+2007,11.47,03,Atacama
+2008,11.64,03,Atacama
+2009,11.82,03,Atacama
+2010,12.04,03,Atacama
+2011,12.29,03,Atacama
+2012,12.58,03,Atacama
+2013,12.89,03,Atacama
+2014,13.2,03,Atacama
+2015,13.56,03,Atacama
+2016,14.02,03,Atacama
+2017,14.53,03,Atacama
+2018,15.03,03,Atacama
+2019,15.54,03,Atacama
+2020,16.1,03,Atacama
+2021,16.73,03,Atacama
+2022,17.41,03,Atacama
+2023,18.09,03,Atacama
+2024,18.77,03,Atacama
+2000,11.86,04,Coquimbo
+2001,12.04,04,Coquimbo
+2002,13.28,04,Coquimbo
+2003,13.48,04,Coquimbo
+2004,13.68,04,Coquimbo
+2005,13.86,04,Coquimbo
+2006,14.05,04,Coquimbo
+2007,14.25,04,Coquimbo
+2008,14.48,04,Coquimbo
+2009,14.72,04,Coquimbo
+2010,14.97,04,Coquimbo
+2011,15.22,04,Coquimbo
+2012,15.51,04,Coquimbo
+2013,15.84,04,Coquimbo
+2014,16.23,04,Coquimbo
+2015,16.63,04,Coquimbo
+2016,17.06,04,Coquimbo
+2017,17.5,04,Coquimbo
+2018,18.04,04,Coquimbo
+2019,18.61,04,Coquimbo
+2020,19.22,04,Coquimbo
+2021,19.91,04,Coquimbo
+2022,20.65,04,Coquimbo
+2023,21.37,04,Coquimbo
+2024,22.11,04,Coquimbo
+2000,13.45,05,Valparaíso
+2001,13.64,05,Valparaíso
+2002,14.66,05,Valparaíso
+2003,14.85,05,Valparaíso
+2004,15.03,05,Valparaíso
+2005,15.22,05,Valparaíso
+2006,15.43,05,Valparaíso
+2007,15.68,05,Valparaíso
+2008,15.96,05,Valparaíso
+2009,16.27,05,Valparaíso
+2010,16.62,05,Valparaíso
+2011,16.98,05,Valparaíso
+2012,17.36,05,Valparaíso
+2013,17.77,05,Valparaíso
+2014,18.21,05,Valparaíso
+2015,18.7,05,Valparaíso
+2016,19.25,05,Valparaíso
+2017,19.79,05,Valparaíso
+2018,20.43,05,Valparaíso
+2019,21.08,05,Valparaíso
+2020,21.76,05,Valparaíso
+2021,22.55,05,Valparaíso
+2022,23.41,05,Valparaíso
+2023,24.3,05,Valparaíso
+2024,25.21,05,Valparaíso
+2000,11.04,06,Libertador General Bernardo O'Higgins
+2001,11.2,06,Libertador General Bernardo O'Higgins
+2002,12.28,06,Libertador General Bernardo O'Higgins
+2003,12.48,06,Libertador General Bernardo O'Higgins
+2004,12.67,06,Libertador General Bernardo O'Higgins
+2005,12.87,06,Libertador General Bernardo O'Higgins
+2006,13.07,06,Libertador General Bernardo O'Higgins
+2007,13.3,06,Libertador General Bernardo O'Higgins
+2008,13.56,06,Libertador General Bernardo O'Higgins
+2009,13.85,06,Libertador General Bernardo O'Higgins
+2010,14.17,06,Libertador General Bernardo O'Higgins
+2011,14.53,06,Libertador General Bernardo O'Higgins
+2012,14.93,06,Libertador General Bernardo O'Higgins
+2013,15.37,06,Libertador General Bernardo O'Higgins
+2014,15.85,06,Libertador General Bernardo O'Higgins
+2015,16.39,06,Libertador General Bernardo O'Higgins
+2016,16.98,06,Libertador General Bernardo O'Higgins
+2017,17.59,06,Libertador General Bernardo O'Higgins
+2018,18.29,06,Libertador General Bernardo O'Higgins
+2019,19.0,06,Libertador General Bernardo O'Higgins
+2020,19.75,06,Libertador General Bernardo O'Higgins
+2021,20.58,06,Libertador General Bernardo O'Higgins
+2022,21.47,06,Libertador General Bernardo O'Higgins
+2023,22.4,06,Libertador General Bernardo O'Higgins
+2024,23.33,06,Libertador General Bernardo O'Higgins
+2000,11.41,07,Maule
+2001,11.58,07,Maule
+2002,12.54,07,Maule
+2003,12.73,07,Maule
+2004,12.93,07,Maule
+2005,13.15,07,Maule
+2006,13.36,07,Maule
+2007,13.58,07,Maule
+2008,13.84,07,Maule
+2009,14.12,07,Maule
+2010,14.44,07,Maule
+2011,14.81,07,Maule
+2012,15.22,07,Maule
+2013,15.67,07,Maule
+2014,16.14,07,Maule
+2015,16.66,07,Maule
+2016,17.31,07,Maule
+2017,17.97,07,Maule
+2018,18.73,07,Maule
+2019,19.52,07,Maule
+2020,20.36,07,Maule
+2021,21.22,07,Maule
+2022,22.09,07,Maule
+2023,22.97,07,Maule
+2024,23.88,07,Maule
+2000,10.48,08,Biobío
+2001,10.63,08,Biobío
+2002,11.4,08,Biobío
+2003,11.63,08,Biobío
+2004,11.86,08,Biobío
+2005,12.1,08,Biobío
+2006,12.34,08,Biobío
+2007,12.6,08,Biobío
+2008,12.88,08,Biobío
+2009,13.18,08,Biobío
+2010,13.52,08,Biobío
+2011,13.88,08,Biobío
+2012,14.28,08,Biobío
+2013,14.73,08,Biobío
+2014,15.15,08,Biobío
+2015,15.64,08,Biobío
+2016,16.2,08,Biobío
+2017,16.81,08,Biobío
+2018,17.5,08,Biobío
+2019,18.21,08,Biobío
+2020,18.94,08,Biobío
+2021,19.73,08,Biobío
+2022,20.55,08,Biobío
+2023,21.39,08,Biobío
+2024,22.21,08,Biobío
+2000,12.66,09,La Araucanía
+2001,12.85,09,La Araucanía
+2002,13.77,09,La Araucanía
+2003,14.0,09,La Araucanía
+2004,14.21,09,La Araucanía
+2005,14.44,09,La Araucanía
+2006,14.66,09,La Araucanía
+2007,14.9,09,La Araucanía
+2008,15.14,09,La Araucanía
+2009,15.4,09,La Araucanía
+2010,15.69,09,La Araucanía
+2011,16.01,09,La Araucanía
+2012,16.35,09,La Araucanía
+2013,16.69,09,La Araucanía
+2014,17.03,09,La Araucanía
+2015,17.44,09,La Araucanía
+2016,17.97,09,La Araucanía
+2017,18.53,09,La Araucanía
+2018,19.17,09,La Araucanía
+2019,19.8,09,La Araucanía
+2020,20.5,09,La Araucanía
+2021,21.27,09,La Araucanía
+2022,22.08,09,La Araucanía
+2023,22.89,09,La Araucanía
+2024,23.7,09,La Araucanía
+2000,11.01,10,Los Lagos
+2001,11.15,10,Los Lagos
+2002,11.9,10,Los Lagos
+2003,12.09,10,Los Lagos
+2004,12.27,10,Los Lagos
+2005,12.47,10,Los Lagos
+2006,12.65,10,Los Lagos
+2007,12.85,10,Los Lagos
+2008,13.06,10,Los Lagos
+2009,13.26,10,Los Lagos
+2010,13.47,10,Los Lagos
+2011,13.7,10,Los Lagos
+2012,13.99,10,Los Lagos
+2013,14.31,10,Los Lagos
+2014,14.64,10,Los Lagos
+2015,15.01,10,Los Lagos
+2016,15.48,10,Los Lagos
+2017,16.01,10,Los Lagos
+2018,16.58,10,Los Lagos
+2019,17.18,10,Los Lagos
+2020,17.83,10,Los Lagos
+2021,18.51,10,Los Lagos
+2022,19.22,10,Los Lagos
+2023,19.91,10,Los Lagos
+2024,20.6,10,Los Lagos
+2000,7.99,11,Aysén del General Carlos Ibáñez del Campo
+2001,8.15,11,Aysén del General Carlos Ibáñez del Campo
+2002,9.01,11,Aysén del General Carlos Ibáñez del Campo
+2003,9.25,11,Aysén del General Carlos Ibáñez del Campo
+2004,9.5,11,Aysén del General Carlos Ibáñez del Campo
+2005,9.73,11,Aysén del General Carlos Ibáñez del Campo
+2006,9.95,11,Aysén del General Carlos Ibáñez del Campo
+2007,10.18,11,Aysén del General Carlos Ibáñez del Campo
+2008,10.41,11,Aysén del General Carlos Ibáñez del Campo
+2009,10.65,11,Aysén del General Carlos Ibáñez del Campo
+2010,10.91,11,Aysén del General Carlos Ibáñez del Campo
+2011,11.2,11,Aysén del General Carlos Ibáñez del Campo
+2012,11.53,11,Aysén del General Carlos Ibáñez del Campo
+2013,11.88,11,Aysén del General Carlos Ibáñez del Campo
+2014,12.25,11,Aysén del General Carlos Ibáñez del Campo
+2015,12.68,11,Aysén del General Carlos Ibáñez del Campo
+2016,13.23,11,Aysén del General Carlos Ibáñez del Campo
+2017,13.83,11,Aysén del General Carlos Ibáñez del Campo
+2018,14.42,11,Aysén del General Carlos Ibáñez del Campo
+2019,15.01,11,Aysén del General Carlos Ibáñez del Campo
+2020,15.62,11,Aysén del General Carlos Ibáñez del Campo
+2021,16.31,11,Aysén del General Carlos Ibáñez del Campo
+2022,17.03,11,Aysén del General Carlos Ibáñez del Campo
+2023,17.73,11,Aysén del General Carlos Ibáñez del Campo
+2024,18.4,11,Aysén del General Carlos Ibáñez del Campo
+2000,10.46,12,Magallanes y de la Antártica Chilena
+2001,10.7,12,Magallanes y de la Antártica Chilena
+2002,12.0,12,Magallanes y de la Antártica Chilena
+2003,12.21,12,Magallanes y de la Antártica Chilena
+2004,12.41,12,Magallanes y de la Antártica Chilena
+2005,12.62,12,Magallanes y de la Antártica Chilena
+2006,12.81,12,Magallanes y de la Antártica Chilena
+2007,13.0,12,Magallanes y de la Antártica Chilena
+2008,13.23,12,Magallanes y de la Antártica Chilena
+2009,13.47,12,Magallanes y de la Antártica Chilena
+2010,13.75,12,Magallanes y de la Antártica Chilena
+2011,14.03,12,Magallanes y de la Antártica Chilena
+2012,14.32,12,Magallanes y de la Antártica Chilena
+2013,14.64,12,Magallanes y de la Antártica Chilena
+2014,14.95,12,Magallanes y de la Antártica Chilena
+2015,15.33,12,Magallanes y de la Antártica Chilena
+2016,15.84,12,Magallanes y de la Antártica Chilena
+2017,16.34,12,Magallanes y de la Antártica Chilena
+2018,16.82,12,Magallanes y de la Antártica Chilena
+2019,17.32,12,Magallanes y de la Antártica Chilena
+2020,17.86,12,Magallanes y de la Antártica Chilena
+2021,18.52,12,Magallanes y de la Antártica Chilena
+2022,19.24,12,Magallanes y de la Antártica Chilena
+2023,20.0,12,Magallanes y de la Antártica Chilena
+2024,20.76,12,Magallanes y de la Antártica Chilena
+2000,10.53,13,Metropolitana de Santiago
+2001,10.68,13,Metropolitana de Santiago
+2002,11.59,13,Metropolitana de Santiago
+2003,11.72,13,Metropolitana de Santiago
+2004,11.84,13,Metropolitana de Santiago
+2005,11.96,13,Metropolitana de Santiago
+2006,12.09,13,Metropolitana de Santiago
+2007,12.23,13,Metropolitana de Santiago
+2008,12.39,13,Metropolitana de Santiago
+2009,12.57,13,Metropolitana de Santiago
+2010,12.79,13,Metropolitana de Santiago
+2011,13.04,13,Metropolitana de Santiago
+2012,13.32,13,Metropolitana de Santiago
+2013,13.66,13,Metropolitana de Santiago
+2014,13.99,13,Metropolitana de Santiago
+2015,14.36,13,Metropolitana de Santiago
+2016,14.81,13,Metropolitana de Santiago
+2017,15.16,13,Metropolitana de Santiago
+2018,15.42,13,Metropolitana de Santiago
+2019,15.61,13,Metropolitana de Santiago
+2020,15.84,13,Metropolitana de Santiago
+2021,16.29,13,Metropolitana de Santiago
+2022,16.86,13,Metropolitana de Santiago
+2023,17.45,13,Metropolitana de Santiago
+2024,18.05,13,Metropolitana de Santiago
+2000,12.3,14,Los Ríos
+2001,12.53,14,Los Ríos
+2002,13.47,14,Los Ríos
+2003,13.72,14,Los Ríos
+2004,13.95,14,Los Ríos
+2005,14.16,14,Los Ríos
+2006,14.41,14,Los Ríos
+2007,14.66,14,Los Ríos
+2008,14.91,14,Los Ríos
+2009,15.16,14,Los Ríos
+2010,15.44,14,Los Ríos
+2011,15.74,14,Los Ríos
+2012,16.06,14,Los Ríos
+2013,16.41,14,Los Ríos
+2014,16.77,14,Los Ríos
+2015,17.22,14,Los Ríos
+2016,17.75,14,Los Ríos
+2017,18.32,14,Los Ríos
+2018,18.95,14,Los Ríos
+2019,19.6,14,Los Ríos
+2020,20.28,14,Los Ríos
+2021,21.01,14,Los Ríos
+2022,21.74,14,Los Ríos
+2023,22.48,14,Los Ríos
+2024,23.26,14,Los Ríos
+2000,9.68,15,Arica y Parinacota
+2001,9.85,15,Arica y Parinacota
+2002,10.53,15,Arica y Parinacota
+2003,10.79,15,Arica y Parinacota
+2004,11.07,15,Arica y Parinacota
+2005,11.33,15,Arica y Parinacota
+2006,11.59,15,Arica y Parinacota
+2007,11.88,15,Arica y Parinacota
+2008,12.21,15,Arica y Parinacota
+2009,12.59,15,Arica y Parinacota
+2010,12.98,15,Arica y Parinacota
+2011,13.35,15,Arica y Parinacota
+2012,13.71,15,Arica y Parinacota
+2013,14.1,15,Arica y Parinacota
+2014,14.48,15,Arica y Parinacota
+2015,14.91,15,Arica y Parinacota
+2016,15.43,15,Arica y Parinacota
+2017,15.92,15,Arica y Parinacota
+2018,16.3,15,Arica y Parinacota
+2019,16.64,15,Arica y Parinacota
+2020,17.0,15,Arica y Parinacota
+2021,17.48,15,Arica y Parinacota
+2022,18.02,15,Arica y Parinacota
+2023,18.52,15,Arica y Parinacota
+2024,19.02,15,Arica y Parinacota
+2000,12.62,16,Ñuble
+2001,12.8,16,Ñuble
+2002,13.71,16,Ñuble
+2003,14.01,16,Ñuble
+2004,14.33,16,Ñuble
+2005,14.65,16,Ñuble
+2006,14.95,16,Ñuble
+2007,15.28,16,Ñuble
+2008,15.62,16,Ñuble
+2009,15.98,16,Ñuble
+2010,16.37,16,Ñuble
+2011,16.79,16,Ñuble
+2012,17.24,16,Ñuble
+2013,17.76,16,Ñuble
+2014,18.32,16,Ñuble
+2015,18.93,16,Ñuble
+2016,19.58,16,Ñuble
+2017,20.24,16,Ñuble
+2018,20.99,16,Ñuble
+2019,21.77,16,Ñuble
+2020,22.6,16,Ñuble
+2021,23.51,16,Ñuble
+2022,24.52,16,Ñuble
+2023,25.56,16,Ñuble
+2024,26.62,16,Ñuble

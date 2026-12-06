@@ -1,0 +1,116 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). International migration flows - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_DEMO@DF_MIGR_FLOW v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2000,0.14,01,Tarapacá
+2005,0.39,01,Tarapacá
+2012,0.83,01,Tarapacá
+2015,1.08,01,Tarapacá
+2018,1.71,01,Tarapacá
+2021,1.53,01,Tarapacá
+2024,1.6,01,Tarapacá
+2000,0.04,02,Antofagasta
+2005,0.19,02,Antofagasta
+2012,0.78,02,Antofagasta
+2015,1.04,02,Antofagasta
+2018,1.55,02,Antofagasta
+2021,1.22,02,Antofagasta
+2024,1.24,02,Antofagasta
+2000,0.01,03,Atacama
+2005,0.05,03,Atacama
+2012,0.2,03,Atacama
+2015,0.35,03,Atacama
+2018,0.77,03,Atacama
+2021,0.73,03,Atacama
+2024,0.58,03,Atacama
+2000,0.02,04,Coquimbo
+2005,0.03,04,Coquimbo
+2012,0.09,04,Coquimbo
+2015,0.17,04,Coquimbo
+2018,0.58,04,Coquimbo
+2021,0.5,04,Coquimbo
+2024,0.38,04,Coquimbo
+2000,0.03,05,Valparaíso
+2005,0.04,05,Valparaíso
+2012,0.06,05,Valparaíso
+2015,0.14,05,Valparaíso
+2018,0.63,05,Valparaíso
+2021,0.42,05,Valparaíso
+2024,0.31,05,Valparaíso
+2000,0.01,06,Libertador General Bernardo O'Higgins
+2005,0.02,06,Libertador General Bernardo O'Higgins
+2012,0.05,06,Libertador General Bernardo O'Higgins
+2015,0.14,06,Libertador General Bernardo O'Higgins
+2018,0.63,06,Libertador General Bernardo O'Higgins
+2021,0.48,06,Libertador General Bernardo O'Higgins
+2024,0.34,06,Libertador General Bernardo O'Higgins
+2000,0.01,07,Maule
+2005,0.02,07,Maule
+2012,0.03,07,Maule
+2015,0.1,07,Maule
+2018,0.51,07,Maule
+2021,0.36,07,Maule
+2024,0.23,07,Maule
+2000,0.01,08,Biobío
+2005,0.01,08,Biobío
+2012,0.02,08,Biobío
+2015,0.06,08,Biobío
+2018,0.36,08,Biobío
+2021,0.27,08,Biobío
+2024,0.18,08,Biobío
+2000,0.03,09,La Araucanía
+2005,0.02,09,La Araucanía
+2012,0.03,09,La Araucanía
+2015,0.06,09,La Araucanía
+2018,0.21,09,La Araucanía
+2021,0.14,09,La Araucanía
+2024,0.09,09,La Araucanía
+2000,0.02,10,Los Lagos
+2005,0.03,10,Los Lagos
+2012,0.04,10,Los Lagos
+2015,0.08,10,Los Lagos
+2018,0.47,10,Los Lagos
+2021,0.37,10,Los Lagos
+2024,0.24,10,Los Lagos
+2000,0.03,11,Aysén del General Carlos Ibáñez del Campo
+2005,0.04,11,Aysén del General Carlos Ibáñez del Campo
+2012,0.06,11,Aysén del General Carlos Ibáñez del Campo
+2015,0.09,11,Aysén del General Carlos Ibáñez del Campo
+2018,0.36,11,Aysén del General Carlos Ibáñez del Campo
+2021,0.24,11,Aysén del General Carlos Ibáñez del Campo
+2024,0.21,11,Aysén del General Carlos Ibáñez del Campo
+2000,0.03,12,Magallanes y de la Antártica Chilena
+2005,0.04,12,Magallanes y de la Antártica Chilena
+2012,0.1,12,Magallanes y de la Antártica Chilena
+2015,0.22,12,Magallanes y de la Antártica Chilena
+2018,0.69,12,Magallanes y de la Antártica Chilena
+2021,0.47,12,Magallanes y de la Antártica Chilena
+2024,0.38,12,Magallanes y de la Antártica Chilena
+2000,0.05,13,Metropolitana de Santiago
+2005,0.12,13,Metropolitana de Santiago
+2012,0.22,13,Metropolitana de Santiago
+2015,0.57,13,Metropolitana de Santiago
+2018,1.46,13,Metropolitana de Santiago
+2021,0.84,13,Metropolitana de Santiago
+2024,0.61,13,Metropolitana de Santiago
+2000,0.02,14,Los Ríos
+2005,0.02,14,Los Ríos
+2012,0.02,14,Los Ríos
+2015,0.05,14,Los Ríos
+2018,0.2,14,Los Ríos
+2021,0.11,14,Los Ríos
+2024,0.09,14,Los Ríos
+2000,0.1,15,Arica y Parinacota
+2005,0.25,15,Arica y Parinacota
+2012,0.41,15,Arica y Parinacota
+2015,0.56,15,Arica y Parinacota
+2018,1.05,15,Arica y Parinacota
+2021,0.98,15,Arica y Parinacota
+2024,0.81,15,Arica y Parinacota
+2000,0.01,16,Ñuble
+2005,0.01,16,Ñuble
+2012,0.02,16,Ñuble
+2015,0.05,16,Ñuble
+2018,0.26,16,Ñuble
+2021,0.19,16,Ñuble
+2024,0.12,16,Ñuble

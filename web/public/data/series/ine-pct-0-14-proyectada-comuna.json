@@ -21,7 +21,7 @@
   },
   "comuna_code_system": "CUT-5",
   "projection_from": "2018",
-  "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Referencia temporal según la metodología del INE para la base 2017 (población a mitad de año). Derivada: población 0-14 / población total. "
+  "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Fecha de referencia de la población: ver la metodología del INE de la base 2017 (no indicada en el CSV). Derivada: población 0-14 / población total. "
  },
  "data": [
   {

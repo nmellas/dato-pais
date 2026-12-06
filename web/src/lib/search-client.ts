@@ -71,6 +71,7 @@ export function search(list: Entry[], query: string, filter?: (e: Entry) => bool
     if (e.k === 'serie') {
       if (e.geo === 'pais') total += 0.5;
       if (OFFICIAL.has(e.s ?? '')) total += 2.5;           // fuentes oficiales chilenas primero
+      if (OFFICIAL.has(e.s ?? '') && qn.length > 3 && (e as any).kw?.split(' | ').includes(qn)) total += 20; // sinónimo exacto en serie oficial ("desempleo" → desocupación INE)
       total -= Math.max(0, e.t.length - 32) * 0.04;        // títulos generales antes que subgrupos
     }
     out.push({ e, score: total, hl });

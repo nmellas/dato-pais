@@ -26,3 +26,11 @@ Marcas: VERIFICADO = se probó y respondió; NO VERIFICADO = falta comprobarlo.
 ## Pendientes
 - Deuda de hogares regional: el BCCh no la publica; revisar el Informe de Endeudamiento de la CMF.
 - Revisar la licencia de cada fuente antes de redistribuir sus datos.
+
+## Agregadas el 2026-12-06 (brechas frente a otros sitios)
+- **INE, ENUSC con estimación de áreas pequeñas** (`pipeline/sources/enusc.py`): % de hogares víctimas de delitos violentos, 136 comunas urbanas, 2024. Estadística experimental.
+- **INE, anuarios de estadísticas vitales** (`pipeline/sources/vitales.py`): nacidos vivos, defunciones, mortalidad infantil, natalidad y mortalidad general por comuna, 2010-2023.
+- **Pendientes**:
+  - CEAD (casos policiales por comuna): el portal no ofrece descarga directa estable.
+  - DEIS/Minsal (egresos hospitalarios, defunciones por causa): el certificado TLS de repositoriodeis.minsal.cl venció el 2026-12-05; reintentar cuando lo renueven.
+  - ICVU (UC): solo se publica en PDF, con niveles cualitativos y sin puntajes descargables.

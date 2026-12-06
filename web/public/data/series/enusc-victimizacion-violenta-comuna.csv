@@ -1,0 +1,140 @@
+﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://www.ine.gob.cl/estadisticas-experimentales/seguridad-ciudadana)
+# cita: Instituto Nacional de Estadísticas (INE) (2026). Estimaciones comunales de victimización, ENUSC 2024 (SAE). INE, https://www.ine.gob.cl/estadisticas-experimentales/seguridad-ciudadana. Consultado el 2026-12-06.
+# licencia: Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)
+date,value,comuna_code,comuna,region_code
+2024,10.37,01101,Iquique,01
+2024,7.6,01107,Alto Hospicio,01
+2024,6.46,01401,Pozo Almonte,01
+2024,4.6,02101,Antofagasta,02
+2024,5.02,02201,Calama,02
+2024,4.01,02301,Tocopilla,02
+2024,5.25,03101,Copiapó,03
+2024,5.5,03201,Chañaral,03
+2024,5.03,03301,Vallenar,03
+2024,6.75,04101,La Serena,04
+2024,7.23,04102,Coquimbo,04
+2024,4.6,04201,Illapel,04
+2024,5.87,04203,Los Vilos,04
+2024,5.22,04301,Ovalle,04
+2024,8.17,05101,Valparaíso,05
+2024,7.9,05103,Concón,05
+2024,8.35,05109,Viña del Mar,05
+2024,6.31,05301,Los Andes,05
+2024,6.77,05401,La Ligua,05
+2024,6.51,05501,Quillota,05
+2024,7.32,05502,Calera,05
+2024,8.0,05601,San Antonio,05
+2024,5.9,05701,San Felipe,05
+2024,6.06,05801,Quilpué,05
+2024,7.66,05802,Limache,05
+2024,8.36,05804,Villa Alemana,05
+2024,7.36,06101,Rancagua,06
+2024,5.49,06105,Doñihue,06
+2024,8.81,06106,Graneros,06
+2024,4.55,06108,Machalí,06
+2024,6.52,06110,Mostazal,06
+2024,6.0,06115,Rengo,06
+2024,5.52,06117,San Vicente,06
+2024,6.49,06201,Pichilemu,06
+2024,6.21,06301,San Fernando,06
+2024,6.13,06303,Chimbarongo,06
+2024,6.19,06310,Santa Cruz,06
+2024,5.72,07101,Talca,07
+2024,4.73,07102,Constitución,07
+2024,4.7,07105,Maule,07
+2024,3.43,07201,Cauquenes,07
+2024,5.85,07301,Curicó,07
+2024,5.29,07304,Molina,07
+2024,4.35,07401,Linares,07
+2024,4.67,07404,Parral,07
+2024,5.04,07406,San Javier,07
+2024,6.75,08101,Concepción,08
+2024,6.32,08102,Coronel,08
+2024,5.33,08103,Chiguayante,08
+2024,7.36,08106,Lota,08
+2024,5.18,08107,Penco,08
+2024,5.99,08108,San Pedro de la Paz,08
+2024,6.37,08110,Talcahuano,08
+2024,5.26,08111,Tomé,08
+2024,6.79,08112,Hualpén,08
+2024,5.97,08201,Lebu,08
+2024,5.88,08301,Los Angeles,08
+2024,6.62,09101,Temuco,09
+2024,6.78,09108,Lautaro,09
+2024,6.66,09109,Loncoche,09
+2024,6.27,09111,Nueva Imperial,09
+2024,7.15,09112,Padre Las Casas,09
+2024,7.07,09114,Pitrufquén,09
+2024,7.12,09115,Pucón,09
+2024,6.72,09119,Vilcún,09
+2024,6.57,09120,Villarrica,09
+2024,5.51,09201,Angol,09
+2024,6.78,09202,Collipulli,09
+2024,6.98,09211,Victoria,09
+2024,4.78,10101,Puerto Montt,10
+2024,4.84,10102,Calbuco,10
+2024,3.1,10109,Puerto Varas,10
+2024,3.81,10201,Castro,10
+2024,4.85,10202,Ancud,10
+2024,4.04,10208,Quellón,10
+2024,4.19,10301,Osorno,10
+2024,3.53,11101,Coyhaique,11
+2024,4.28,11201,Aysén,11
+2024,3.3,12101,Punta Arenas,12
+2024,3.49,12401,Natales,12
+2024,12.58,13101,Santiago,13
+2024,13.71,13102,Cerrillos,13
+2024,14.18,13103,Cerro Navia,13
+2024,12.69,13104,Conchalí,13
+2024,11.06,13105,El Bosque,13
+2024,13.51,13106,Estación Central,13
+2024,9.58,13107,Huechuraba,13
+2024,11.9,13108,Independencia,13
+2024,16.5,13109,La Cisterna,13
+2024,11.34,13110,La Florida,13
+2024,13.22,13111,La Granja,13
+2024,13.75,13112,La Pintana,13
+2024,6.75,13113,La Reina,13
+2024,5.7,13114,Las Condes,13
+2024,5.12,13115,Lo Barnechea,13
+2024,12.38,13116,Lo Espejo,13
+2024,11.66,13117,Lo Prado,13
+2024,9.99,13118,Macul,13
+2024,11.66,13119,Maipú,13
+2024,8.06,13120,Ñuñoa,13
+2024,11.45,13121,Pedro Aguirre Cerda,13
+2024,9.22,13122,Peñalolén,13
+2024,7.03,13123,Providencia,13
+2024,10.46,13124,Pudahuel,13
+2024,11.61,13125,Quilicura,13
+2024,17.64,13126,Quinta Normal,13
+2024,12.21,13127,Recoleta,13
+2024,13.3,13128,Renca,13
+2024,12.22,13129,San Joaquín,13
+2024,12.35,13130,San Miguel,13
+2024,11.04,13131,San Ramón,13
+2024,5.39,13132,Vitacura,13
+2024,11.65,13201,Puente Alto,13
+2024,8.17,13301,Colina,13
+2024,9.45,13302,Lampa,13
+2024,11.27,13401,San Bernardo,13
+2024,8.64,13402,Buin,13
+2024,9.62,13404,Paine,13
+2024,8.26,13501,Melipilla,13
+2024,8.29,13601,Talagante,13
+2024,10.32,13604,Padre Hurtado,13
+2024,8.12,13605,Peñaflor,13
+2024,4.47,14101,Valdivia,14
+2024,4.96,14107,Paillaco,14
+2024,4.72,14108,Panguipulli,14
+2024,4.09,14201,La Unión,14
+2024,4.43,14204,Río Bueno,14
+2024,9.11,15101,Arica,15
+2024,5.63,16101,Chillán,16
+2024,4.02,16102,Bulnes,16
+2024,4.83,16103,Chillán Viejo,16
+2024,4.53,16107,Quillón,16
+2024,4.16,16109,Yungay,16
+2024,3.56,16201,Quirihue,16
+2024,4.7,16301,San Carlos,16
+2024,5.55,16302,Coihueco,16

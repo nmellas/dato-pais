@@ -23,8 +23,8 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
     <div class="wrap">
       <div class="lead">
         <p class="kicker">{datasets.length} series · {sources.length} fuentes · actualizado {generated?.slice(0, 10)}</p>
-        <h1>Datos Económicos de Chile</h1>
-        <p class="sub">{datasets.length} series nacionales, regionales y comunales de {sources.length} instituciones. Todas se descargan y se citan desde su fuente original.</p>
+        <h1>Dato País</h1>
+        <p class="sub">Datos económicos de Chile: {datasets.length} series nacionales, regionales y comunales de {sources.length} instituciones. Todas se descargan y se citan desde su fuente original.</p>
       </div>
       <div class="hero-search"><Spotlight variant="hero" /></div>
       <div class="topics">

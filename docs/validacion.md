@@ -1,6 +1,6 @@
 # Validación de series (2026-12-06)
 
-291 series revisadas · 75 con alertas · 0 errores, 78 avisos, 6 info
+370 series revisadas · 97 con alertas · 0 errores, 98 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -33,6 +33,8 @@
 - **cobre-produccion-region**
   - AVISO: serie detenida: último dato 2018 (8 años)
   - AVISO: solo 8/16 regiones en 2018
+- **consumo-electricidad-region**
+  - AVISO: 1 saltos bruscos (ej. 01 2022→2023: 2165→3292)
 - **cosecha-acuicultura-region**
   - AVISO: 7 saltos bruscos (ej. 01 2005→2006: 40→4658)
 - **cuenta-corriente-pib-bm**
@@ -53,20 +55,32 @@
   - AVISO: 1 saltos bruscos (ej. _ 1981→1982: 10.3→19.8)
 - **deuda-neta-gobierno-general-fmi**
   - AVISO: porcentaje negativo (mín -19.3)
+- **dias-calurosos-region**
+  - AVISO: 71 saltos bruscos (ej. 01 2014→2015: 0→0.0101)
 - **dipres-gc-balance-mmclp**
   - AVISO: 1 saltos bruscos (ej. _ 2021→2022: -1.85e+07→2.959e+06)
 - **dipres-gc-gastos-totales-mmclp**
   - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 5.479e+07→7.638e+07)
 - **electricidad-renovable-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
+- **emisiones-gei-per-capita-region**
+  - AVISO: 1 saltos bruscos (ej. 12 2011→2012: 13.71→48.33)
+- **emisiones-gei-region**
+  - AVISO: 1 saltos bruscos (ej. 12 2011→2012: 2.259e+06→7.995e+06)
 - **empleo-informal-cepal**
   - AVISO: 1 saltos bruscos (ej. _ 2016→2017: 39.49→29.22)
 - **energia-renovable-consumo-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
+- **enusc-victimizacion-violenta-comuna**
+  - AVISO: solo 136 comunas en 2024
 - **esi-ingreso-medio-nacional**
   - AVISO: serie detenida: último dato 2021 (5 años)
 - **esi-ingreso-medio-regional**
   - AVISO: serie detenida: último dato 2021 (5 años)
+- **exportaciones-regionales-per-capita**
+  - AVISO: 3 saltos bruscos (ej. 16 2018→2019: 0→1677)
+- **exportaciones-regionales-usd**
+  - AVISO: 3 saltos bruscos (ej. 16 2018→2019: 0→851.9)
 - **gasto-proteccion-social-pib-cepal**
   - AVISO: 2 saltos bruscos (ej. _ 2020→2021: 8.039→13.77)
 - **gasto-social-pib-cepal**
@@ -91,6 +105,8 @@
   - AVISO: 1 saltos bruscos (ej. _ 1982→1983: 9.9→27.3)
 - **inflacion-ipc**
   - AVISO: 7 saltos bruscos (ej. _ 1971→1972: 20.05→77.8)
+- **ingreso-disponible-hogares-region**
+  - AVISO: serie detenida: último dato 2017 (9 años)
 - **inversion-extranjera-directa-pib-bm**
   - AVISO: porcentaje negativo (mín -0.172)
 - **ipc-division-10-educacion**
@@ -105,14 +121,34 @@
   - AVISO: porcentaje mayor que 100 (máx 107)
 - **matricula-terciaria-bm**
   - AVISO: porcentaje mayor que 100 (máx 110)
+- **migracion-interna-neta-region**
+  - AVISO: porcentaje negativo (mín -0.98)
 - **migracion-neta-bm**
   - AVISO: 4 saltos bruscos (ej. _ 2015→2016: 5.569e+04→1.359e+05)
 - **mortalidad-suicidio-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
 - **mujeres-parlamento-bm**
   - AVISO: 3 saltos bruscos (ej. _ 1997→1998: 7.5→10.83)
+- **nivel-educacional-3_4-region**
+  - AVISO: 1 saltos bruscos (ej. 07 2020→2022: 37.07→48.66)
+- **ocupados-a-region**
+  - AVISO: 1 saltos bruscos (ej. 12 2016→2017: 8108→0)
+- **ocupados-j-region**
+  - AVISO: 15 saltos bruscos (ej. 01 2013→2014: 0→1831)
+- **ocupados-k-region**
+  - AVISO: 7 saltos bruscos (ej. 01 2020→2021: 0→2907)
+- **ocupados-l-region**
+  - AVISO: 12 saltos bruscos (ej. 01 2013→2014: 1122→2140)
 - **poblacion-crecimiento-bm**
   - AVISO: 2 saltos bruscos (ej. _ 2019→2020: 1.599→0.8965)
+- **productividad-bte-region**
+  - AVISO: 1 saltos bruscos (ej. 11 2019→2020: 4.203e+04→7.871e+04)
+- **productividad-c-region**
+  - AVISO: 1 saltos bruscos (ej. 05 2021→2022: 3.919e+04→6.832e+04)
+- **productividad-gti-region**
+  - AVISO: 1 saltos bruscos (ej. 06 2020→2021: 2.792e+04→3.519e+04)
+- **productividad-rtu-region**
+  - AVISO: 2 saltos bruscos (ej. 07 2019→2020: 7.13e+04→1.163e+05)
 - **rentas-recursos-naturales-pib-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
 - **reservas-internacionales-bm**
@@ -149,6 +185,9 @@
   - AVISO: 4 saltos bruscos (ej. 01 2021-09→2021-10: 9764→1.472e+04)
 - **valor-agregado-manufactura-pib-bm**
   - AVISO: 1 saltos bruscos (ej. _ 1974→1975: 28.88→19.78)
+- **vitales-mortalidad-infantil-comuna**
+  - AVISO: 67 saltos bruscos (ej. 04104 2011→2012: 0→32.26)
+  - AVISO: solo 298 comunas en 2023
 - **wgi-voz-rendicion-cuentas-bm**
   - AVISO: 2 saltos bruscos (ej. _ 1998→2000: 0.622→0.8603)
 - **mineduc-establecimientos-comuna**
@@ -161,3 +200,9 @@
   - INFO: 7 saltos bruscos (ej. 03103 2012→2013: 65.65→91.37)
 - **sii-trabajadores-dependientes-comuna**
   - INFO: 9 saltos bruscos (ej. 02103 2012→2013: 432→1529)
+- **vitales-defunciones-comuna**
+  - INFO: 16 saltos bruscos (ej. 01107 2019→2020: 300→443)
+- **vitales-mortalidad-general-comuna**
+  - INFO: 3 saltos bruscos (ej. 10201 2020→2021: 6.24→9.2)
+- **vitales-nacimientos-comuna**
+  - INFO: 10 saltos bruscos (ej. 02202 2013→2014: 0→1)

@@ -1,0 +1,196 @@
+﻿# fuente: Organización para la Cooperación y el Desarrollo Económicos (https://data-explorer.oecd.org/)
+# cita: OECD (2026). Employment by main economic activity - Regions, Chile, nivel territorial TL2 (regiones). OECD Regional Statistics (DSD_REG_ECO@DF_EMP v2.4), OECD Data Explorer. Consultado el 2026-12-06.
+# licencia: Términos de la OCDE (https://www.oecd.org/en/about/terms-conditions.html), CC BY 4.0 salvo indicación
+date,value,region_code,region
+2013,6333.2097,01,Tarapacá
+2014,5213.599591,01,Tarapacá
+2015,8048.756724,01,Tarapacá
+2016,7186.665808,01,Tarapacá
+2017,7064.031437,01,Tarapacá
+2018,7409.48993,01,Tarapacá
+2019,7443.36274,01,Tarapacá
+2020,7605.647546,01,Tarapacá
+2021,8746.627825,01,Tarapacá
+2022,8866.713765,01,Tarapacá
+2023,7892.495376,01,Tarapacá
+2024,7533.5079697697,01,Tarapacá
+2013,12295.904019,02,Antofagasta
+2014,14654.040814,02,Antofagasta
+2015,14227.096474,02,Antofagasta
+2016,13708.3265,02,Antofagasta
+2017,11556.276999,02,Antofagasta
+2018,12242.524884,02,Antofagasta
+2019,14418.12015,02,Antofagasta
+2020,19989.044078,02,Antofagasta
+2021,21282.206039,02,Antofagasta
+2022,20650.62763,02,Antofagasta
+2023,21999.197928,02,Antofagasta
+2024,21822.5037802701,02,Antofagasta
+2013,4461.340469,03,Atacama
+2014,4544.746184,03,Atacama
+2015,3618.352592,03,Atacama
+2016,4087.212516,03,Atacama
+2017,4607.896606,03,Atacama
+2018,3323.0368,03,Atacama
+2019,4524.149997,03,Atacama
+2020,5618.787635,03,Atacama
+2021,5000.543531,03,Atacama
+2022,5288.067639,03,Atacama
+2023,6395.709886,03,Atacama
+2024,6853.8075775607,03,Atacama
+2013,9189.889335,04,Coquimbo
+2014,11711.312248,04,Coquimbo
+2015,13909.278596,04,Coquimbo
+2016,11669.676649,04,Coquimbo
+2017,15075.185997,04,Coquimbo
+2018,13929.511106,04,Coquimbo
+2019,13665.392191,04,Coquimbo
+2020,15932.593115,04,Coquimbo
+2021,17683.305151,04,Coquimbo
+2022,16941.852421,04,Coquimbo
+2023,17045.689347,04,Coquimbo
+2024,21163.5191427393,04,Coquimbo
+2013,32099.574408,05,Valparaíso
+2014,40140.850481,05,Valparaíso
+2015,37563.806869,05,Valparaíso
+2016,36549.970844,05,Valparaíso
+2017,42288.275105,05,Valparaíso
+2018,42629.100154,05,Valparaíso
+2019,45595.212413,05,Valparaíso
+2020,45537.678179,05,Valparaíso
+2021,44013.490827,05,Valparaíso
+2022,46881.17042,05,Valparaíso
+2023,54884.827596,05,Valparaíso
+2024,50544.5479846228,05,Valparaíso
+2013,11932.778183,06,Libertador General Bernardo O'Higgins
+2014,11659.613935,06,Libertador General Bernardo O'Higgins
+2015,10966.883913,06,Libertador General Bernardo O'Higgins
+2016,12784.69579,06,Libertador General Bernardo O'Higgins
+2017,14055.083297,06,Libertador General Bernardo O'Higgins
+2018,14289.243681,06,Libertador General Bernardo O'Higgins
+2019,12692.430381,06,Libertador General Bernardo O'Higgins
+2020,13219.829946,06,Libertador General Bernardo O'Higgins
+2021,16324.379619,06,Libertador General Bernardo O'Higgins
+2022,17729.268485,06,Libertador General Bernardo O'Higgins
+2023,19947.001641,06,Libertador General Bernardo O'Higgins
+2024,22360.8466373835,06,Libertador General Bernardo O'Higgins
+2013,13114.874826,07,Maule
+2014,13007.222393,07,Maule
+2015,16280.986334,07,Maule
+2016,15604.044884,07,Maule
+2017,14646.203702,07,Maule
+2018,16640.071626,07,Maule
+2019,17102.14049,07,Maule
+2020,16656.068096,07,Maule
+2021,17998.706028,07,Maule
+2022,22498.896696,07,Maule
+2023,18883.393824,07,Maule
+2024,19345.2988323673,07,Maule
+2013,20561.39205,08,Biobío
+2014,21938.496021,08,Biobío
+2015,23508.93813,08,Biobío
+2016,25911.559492,08,Biobío
+2017,23372.090762,08,Biobío
+2018,24354.518483,08,Biobío
+2019,27423.284275,08,Biobío
+2020,21772.878696,08,Biobío
+2021,24358.340969,08,Biobío
+2022,31122.071593,08,Biobío
+2023,32293.524793,08,Biobío
+2024,34242.2317949702,08,Biobío
+2013,13210.518949,09,La Araucanía
+2014,13720.8553,09,La Araucanía
+2015,12876.889072,09,La Araucanía
+2016,17483.507749,09,La Araucanía
+2017,17404.496242,09,La Araucanía
+2018,16099.111705,09,La Araucanía
+2019,14312.63358,09,La Araucanía
+2020,18344.686803,09,La Araucanía
+2021,18338.58077,09,La Araucanía
+2022,18917.541229,09,La Araucanía
+2023,18041.232274,09,La Araucanía
+2024,17422.9422887841,09,La Araucanía
+2013,14700.570973,10,Los Lagos
+2014,15787.005972,10,Los Lagos
+2015,14433.882414,10,Los Lagos
+2016,17817.109168,10,Los Lagos
+2017,18106.29392,10,Los Lagos
+2018,16911.915002,10,Los Lagos
+2019,17198.551666,10,Los Lagos
+2020,17095.493437,10,Los Lagos
+2021,16642.731402,10,Los Lagos
+2022,19013.853272,10,Los Lagos
+2023,17313.260317,10,Los Lagos
+2024,23314.8954882289,10,Los Lagos
+2013,1603.60676,11,Aysén del General Carlos Ibáñez del Campo
+2014,2051.867614,11,Aysén del General Carlos Ibáñez del Campo
+2015,2262.975554,11,Aysén del General Carlos Ibáñez del Campo
+2016,2398.048023,11,Aysén del General Carlos Ibáñez del Campo
+2017,2050.935479,11,Aysén del General Carlos Ibáñez del Campo
+2018,2439.745933,11,Aysén del General Carlos Ibáñez del Campo
+2019,1968.439606,11,Aysén del General Carlos Ibáñez del Campo
+2020,1889.272323,11,Aysén del General Carlos Ibáñez del Campo
+2021,2502.270327,11,Aysén del General Carlos Ibáñez del Campo
+2022,3130.262903,11,Aysén del General Carlos Ibáñez del Campo
+2023,2836.307434,11,Aysén del General Carlos Ibáñez del Campo
+2024,3302.15766208266,11,Aysén del General Carlos Ibáñez del Campo
+2013,3034.199679,12,Magallanes y de la Antártica Chilena
+2014,2687.472157,12,Magallanes y de la Antártica Chilena
+2015,3857.772347,12,Magallanes y de la Antártica Chilena
+2016,3626.189987,12,Magallanes y de la Antártica Chilena
+2017,4665.038369,12,Magallanes y de la Antártica Chilena
+2018,4332.813645,12,Magallanes y de la Antártica Chilena
+2019,4627.780516,12,Magallanes y de la Antártica Chilena
+2020,4059.257093,12,Magallanes y de la Antártica Chilena
+2021,4101.295014,12,Magallanes y de la Antártica Chilena
+2022,4074.558567,12,Magallanes y de la Antártica Chilena
+2023,5489.657284,12,Magallanes y de la Antártica Chilena
+2024,5522.49831066654,12,Magallanes y de la Antártica Chilena
+2013,273428.260532,13,Metropolitana de Santiago
+2014,297211.57873,13,Metropolitana de Santiago
+2015,268189.255114,13,Metropolitana de Santiago
+2016,308001.861966,13,Metropolitana de Santiago
+2017,305274.846466,13,Metropolitana de Santiago
+2018,327461.574976,13,Metropolitana de Santiago
+2019,335316.396225,13,Metropolitana de Santiago
+2020,340637.617447,13,Metropolitana de Santiago
+2021,345830.267025,13,Metropolitana de Santiago
+2022,371110.873293635,13,Metropolitana de Santiago
+2023,373262.107716,13,Metropolitana de Santiago
+2024,370854.749654766,13,Metropolitana de Santiago
+2013,6988.587505,14,Los Ríos
+2014,6453.374917,14,Los Ríos
+2015,6133.064929,14,Los Ríos
+2016,6609.857202,14,Los Ríos
+2017,7186.42474,14,Los Ríos
+2018,7129.158294,14,Los Ríos
+2019,6328.773205,14,Los Ríos
+2020,7664.269534,14,Los Ríos
+2021,7109.244527,14,Los Ríos
+2022,10092.913615,14,Los Ríos
+2023,10869.619375,14,Los Ríos
+2024,10782.6805530341,14,Los Ríos
+2013,3730.504868,15,Arica y Parinacota
+2014,4308.131354,15,Arica y Parinacota
+2015,4413.193503,15,Arica y Parinacota
+2016,4862.480543,15,Arica y Parinacota
+2017,4489.839409,15,Arica y Parinacota
+2018,4263.65181,15,Arica y Parinacota
+2019,4222.311409,15,Arica y Parinacota
+2020,3642.056004,15,Arica y Parinacota
+2021,4868.063957,15,Arica y Parinacota
+2022,5403.195887,15,Arica y Parinacota
+2023,3987.166631,15,Arica y Parinacota
+2024,4666.87845153755,15,Arica y Parinacota
+2013,5717.904872,16,Ñuble
+2014,6185.728404,16,Ñuble
+2015,0.0,16,Ñuble
+2016,7777.235279,16,Ñuble
+2017,7027.44008,16,Ñuble
+2018,6847.463496,16,Ñuble
+2019,6789.032607,16,Ñuble
+2020,5152.563185,16,Ñuble
+2021,6517.435583,16,Ñuble
+2022,5593.635776,16,Ñuble
+2023,7695.108307,16,Ñuble
+2024,8979.77053050693,16,Ñuble
