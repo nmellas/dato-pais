@@ -36,3 +36,5 @@ details[open]>summary::before{transform:rotate(45deg)}
 .mact{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px;padding-top:14px;border-top:2px solid var(--ink)}
 .mcite{font-size:.8rem;background:var(--card);border-left:3px solid var(--accent);padding:8px 10px;margin:10px 0 4px;color:var(--ink-2)}
 .msrc{font-size:.78rem;color:var(--ink-3)}
+
+.mapcredit{font-size:.72rem;color:var(--muted,#6b7280);margin:6px 0 0}.mapcredit a{color:inherit}

@@ -18,7 +18,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     </div>)}
   </section>
   <section class="wrap layout" id="app" data-base={base} data-series={JSON.stringify(comunal.map((d) => ({ id: d.id, json: d.files.json })))}>
-    <div class="mapcol"><svg id="map" role="img" aria-label="Mapa coroplético comunal"></svg><div id="legend"></div><div id="tip" class="tip" hidden></div></div>
+    <div class="mapcol"><svg id="map" role="img" aria-label="Mapa coroplético comunal"></svg><div id="legend"></div><div id="tip" class="tip" hidden></div><p class="mapcredit">Límites: <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a> (BCN, OCHA ROLAC), <a href="https://creativecommons.org/licenses/by/3.0/igo/" target="_blank" rel="noopener">CC BY 3.0 IGO</a>. Simplificados por Dato País.</p></div>
     <div class="side">
       <h2 id="title"></h2><p id="unit" class="muted"></p>
       <div id="card" class="card"></div>
