@@ -72,7 +72,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       hits = []; count.textContent = '';
       list.innerHTML = `<div class="spot-group">Búsquedas sugeridas</div><div class="spot-sugg">${SUGG.map((s, i) => `<button type="button" style="--d:${i * 25}ms">${s}</button>`).join('')}</div>`;
       list.querySelectorAll<HTMLButtonElement>('.spot-sugg button').forEach((b) => b.addEventListener('click', () => { input.value = b.textContent!; input.focus(); run(); }));
-      prev.innerHTML = `<div class="spot-pv-empty">${icon('search', 34)}<p>Escribe un tema, una región, una comuna o una institución.</p><p class="spot-mut">El buscador reconoce sinónimos: «paro» encuentra desempleo, «AFP» encuentra pensiones.</p></div>`;
+      prev.innerHTML = `<div class="spot-pv-empty">${icon('search', 34)}<p>Escribe un tema, una región, una comuna o una institución.</p></div>`;
     }
     function paint() {
       list.querySelectorAll<HTMLElement>('.spot-item').forEach((a) => a.classList.toggle('on', +a.dataset.i! === sel));
