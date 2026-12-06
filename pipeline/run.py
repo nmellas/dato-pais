@@ -33,6 +33,9 @@ LICENSES = {
     "FMI": ("Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución "
             "(«Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso "
             "del FMI (https://www.imf.org/en/About/copyright-and-terms)."),
+    "CEPAL": ("Datos de CEPALSTAT, Comisión Económica para América Latina y el Caribe (CEPAL), Naciones Unidas. Se reproducen con "
+              "cita de la fuente y sin fines comerciales; la CEPAL conserva la propiedad intelectual. Condiciones: "
+              "https://www.cepal.org/es/terminos-condiciones-uso-sitio-web-la-cepal-usuario (consultas: cepalstat@cepal.org)."),
     "Ministerio de Minería": ("Open Data Commons Open Database License (ODbL 1.0), según datos.gob.cl: se permite reutilizar con "
                               "atribución; las bases derivadas deben compartirse bajo la misma licencia (https://opendatacommons.org/licenses/odbl/1-0/)."),
 }

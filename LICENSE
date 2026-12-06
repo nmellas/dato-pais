@@ -1,0 +1,9 @@
+Copyright (c) 2026 Nicolás Mella. Todos los derechos reservados.
+
+El código fuente, el diseño, la marca «Dato País» y los textos de este sitio son propiedad de su autor.
+Se pueden ver y consultar públicamente, pero no se autoriza copiarlos, modificarlos, redistribuirlos ni
+usarlos para crear otros sitios u obras derivadas sin permiso escrito del autor (nmellas@fen.uchile.cl).
+
+Los datos (carpeta web/public/data) NO están cubiertos por este aviso: cada serie conserva la licencia de la
+institución que la produjo, indicada en su ficha y en la cabecera de cada CSV (por ejemplo, CC BY-SA 4.0 para
+el INE o CC BY 4.0 para el Banco Mundial). Los límites geográficos provienen de geoBoundaries (CC BY 3.0 IGO).

@@ -25,8 +25,8 @@ jobs:
       - name: Compilar
         working-directory: web
         env:
-          SITE_URL: https://nmellas.github.io
-          BASE_PATH: /dato-pais
+          SITE_URL: https://datopais.cl
+          BASE_PATH: /
         run: npm ci && npx astro build
       - uses: actions/upload-pages-artifact@v3
         with: { path: web/dist }
