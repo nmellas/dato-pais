@@ -1,0 +1,277 @@
+﻿# fuente: Servicio Nacional de Pesca y Acuicultura (SERNAPESCA) (https://datos.gob.cl/dataset/desembarques-historicos)
+# cita: Servicio Nacional de Pesca y Acuicultura (SERNAPESCA) (2026). Desembarques Históricos. Datos abiertos, datos.gob.cl. SERNAPESCA, datos.gob.cl/dataset/desembarques-historicos. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution (según datos.gob.cl)
+date,value,region_code,region
+2000,7.0,01,Tarapacá
+2001,6.0,01,Tarapacá
+2002,124.0,01,Tarapacá
+2003,25.0,01,Tarapacá
+2004,73.0,01,Tarapacá
+2005,40.0,01,Tarapacá
+2006,4658.0,01,Tarapacá
+2007,2743.0,01,Tarapacá
+2008,6034.0,01,Tarapacá
+2009,41.0,01,Tarapacá
+2010,18.0,01,Tarapacá
+2011,27.0,01,Tarapacá
+2012,29.0,01,Tarapacá
+2013,53.0,01,Tarapacá
+2014,25.0,01,Tarapacá
+2016,17.0,01,Tarapacá
+2017,71.0,01,Tarapacá
+2018,465.0,01,Tarapacá
+2019,905.0,01,Tarapacá
+2020,1321.0,01,Tarapacá
+2021,1422.0,01,Tarapacá
+2022,2128.0,01,Tarapacá
+2023,985.0,01,Tarapacá
+2000,911.0,02,Antofagasta
+2001,808.0,02,Antofagasta
+2002,529.0,02,Antofagasta
+2003,1265.0,02,Antofagasta
+2004,222.0,02,Antofagasta
+2005,799.0,02,Antofagasta
+2006,620.0,02,Antofagasta
+2007,454.0,02,Antofagasta
+2008,435.0,02,Antofagasta
+2009,292.0,02,Antofagasta
+2011,3.0,02,Antofagasta
+2012,338.0,02,Antofagasta
+2013,1405.0,02,Antofagasta
+2014,470.0,02,Antofagasta
+2015,9.0,02,Antofagasta
+2016,4.0,02,Antofagasta
+2017,524.0,02,Antofagasta
+2018,1384.0,02,Antofagasta
+2019,512.0,02,Antofagasta
+2020,770.0,02,Antofagasta
+2021,97.0,02,Antofagasta
+2022,97.0,02,Antofagasta
+2023,86.0,02,Antofagasta
+2000,7809.0,03,Atacama
+2001,8681.0,03,Atacama
+2002,4897.0,03,Atacama
+2003,7427.0,03,Atacama
+2004,10049.0,03,Atacama
+2005,7730.0,03,Atacama
+2006,6856.0,03,Atacama
+2007,6685.0,03,Atacama
+2008,6838.0,03,Atacama
+2009,7717.0,03,Atacama
+2010,2845.0,03,Atacama
+2011,6465.0,03,Atacama
+2012,3452.0,03,Atacama
+2013,3093.0,03,Atacama
+2014,2063.0,03,Atacama
+2015,774.0,03,Atacama
+2016,1436.0,03,Atacama
+2017,1838.0,03,Atacama
+2018,2690.0,03,Atacama
+2019,2434.0,03,Atacama
+2020,1106.0,03,Atacama
+2021,794.0,03,Atacama
+2022,1057.0,03,Atacama
+2023,754.0,03,Atacama
+2000,14409.0,04,Coquimbo
+2001,12996.0,04,Coquimbo
+2002,14087.0,04,Coquimbo
+2003,23717.0,04,Coquimbo
+2004,16053.0,04,Coquimbo
+2005,10696.0,04,Coquimbo
+2006,14644.0,04,Coquimbo
+2007,15667.0,04,Coquimbo
+2008,16603.0,04,Coquimbo
+2009,11556.0,04,Coquimbo
+2010,8221.0,04,Coquimbo
+2011,7439.0,04,Coquimbo
+2012,5545.0,04,Coquimbo
+2013,4742.0,04,Coquimbo
+2014,4651.0,04,Coquimbo
+2015,4038.0,04,Coquimbo
+2016,5195.0,04,Coquimbo
+2017,6595.0,04,Coquimbo
+2018,16140.0,04,Coquimbo
+2019,13042.0,04,Coquimbo
+2020,4859.0,04,Coquimbo
+2021,4857.0,04,Coquimbo
+2022,4499.0,04,Coquimbo
+2023,6906.0,04,Coquimbo
+2000,321.0,05,Valparaíso
+2001,356.0,05,Valparaíso
+2002,411.0,05,Valparaíso
+2003,451.0,05,Valparaíso
+2004,339.0,05,Valparaíso
+2005,339.0,05,Valparaíso
+2006,367.0,05,Valparaíso
+2007,430.0,05,Valparaíso
+2008,525.0,05,Valparaíso
+2009,553.0,05,Valparaíso
+2010,434.0,05,Valparaíso
+2011,382.0,05,Valparaíso
+2012,368.0,05,Valparaíso
+2013,231.0,05,Valparaíso
+2014,127.0,05,Valparaíso
+2015,134.0,05,Valparaíso
+2016,122.0,05,Valparaíso
+2017,149.0,05,Valparaíso
+2018,235.0,05,Valparaíso
+2019,192.0,05,Valparaíso
+2020,146.0,05,Valparaíso
+2021,160.0,05,Valparaíso
+2022,135.0,05,Valparaíso
+2023,68.0,05,Valparaíso
+2018,2.0,06,Libertador General Bernardo O'Higgins
+2019,2.0,06,Libertador General Bernardo O'Higgins
+2020,1.0,06,Libertador General Bernardo O'Higgins
+2021,4.0,06,Libertador General Bernardo O'Higgins
+2023,0.0,06,Libertador General Bernardo O'Higgins
+2008,3.0,07,Maule
+2012,2.0,07,Maule
+2019,113.0,07,Maule
+2020,3.0,07,Maule
+2021,101.0,07,Maule
+2022,60.0,07,Maule
+2023,147.0,07,Maule
+2000,10189.0,08,Biobío
+2001,9337.0,08,Biobío
+2002,6797.0,08,Biobío
+2003,9537.0,08,Biobío
+2004,4180.0,08,Biobío
+2005,3542.0,08,Biobío
+2006,8578.0,08,Biobío
+2007,8665.0,08,Biobío
+2008,8808.0,08,Biobío
+2009,6468.0,08,Biobío
+2010,386.0,08,Biobío
+2012,51.0,08,Biobío
+2013,65.0,08,Biobío
+2014,81.0,08,Biobío
+2015,32.0,08,Biobío
+2016,36.0,08,Biobío
+2017,82.0,08,Biobío
+2018,286.0,08,Biobío
+2019,153.0,08,Biobío
+2020,430.0,08,Biobío
+2021,399.0,08,Biobío
+2022,100.0,08,Biobío
+2023,272.0,08,Biobío
+2000,272.0,09,La Araucanía
+2001,178.0,09,La Araucanía
+2002,162.0,09,La Araucanía
+2003,116.0,09,La Araucanía
+2004,152.0,09,La Araucanía
+2005,115.0,09,La Araucanía
+2006,106.0,09,La Araucanía
+2007,108.0,09,La Araucanía
+2008,87.0,09,La Araucanía
+2009,64.0,09,La Araucanía
+2010,115.0,09,La Araucanía
+2011,222.0,09,La Araucanía
+2012,160.0,09,La Araucanía
+2013,279.0,09,La Araucanía
+2014,181.0,09,La Araucanía
+2015,156.0,09,La Araucanía
+2016,340.0,09,La Araucanía
+2017,513.0,09,La Araucanía
+2018,674.0,09,La Araucanía
+2019,529.0,09,La Araucanía
+2020,227.0,09,La Araucanía
+2021,221.0,09,La Araucanía
+2022,293.0,09,La Araucanía
+2023,299.0,09,La Araucanía
+2000,349237.0,10,Los Lagos
+2001,532061.0,10,Los Lagos
+2002,494338.0,10,Los Lagos
+2003,482592.0,10,Los Lagos
+2004,573692.0,10,Los Lagos
+2005,581283.0,10,Los Lagos
+2006,652655.0,10,Los Lagos
+2007,583377.0,10,Los Lagos
+2008,614832.0,10,Los Lagos
+2009,519679.0,10,Los Lagos
+2010,528563.0,10,Los Lagos
+2011,676258.0,10,Los Lagos
+2012,655017.0,10,Los Lagos
+2013,644638.0,10,Los Lagos
+2014,719720.0,10,Los Lagos
+2015,715850.0,10,Los Lagos
+2016,607089.0,10,Los Lagos
+2017,706549.0,10,Los Lagos
+2018,878168.0,10,Los Lagos
+2019,793952.0,10,Los Lagos
+2020,885737.0,10,Los Lagos
+2021,804123.0,10,Los Lagos
+2022,979097.0,10,Los Lagos
+2023,849226.0,10,Los Lagos
+2000,39510.0,11,Aysén del General Carlos Ibáñez del Campo
+2001,64017.0,11,Aysén del General Carlos Ibáñez del Campo
+2002,90994.0,11,Aysén del General Carlos Ibáñez del Campo
+2003,77648.0,11,Aysén del General Carlos Ibáñez del Campo
+2004,85788.0,11,Aysén del General Carlos Ibáñez del Campo
+2005,129140.0,11,Aysén del General Carlos Ibáñez del Campo
+2006,140720.0,11,Aysén del General Carlos Ibáñez del Campo
+2007,175118.0,11,Aysén del General Carlos Ibáñez del Campo
+2008,208966.0,11,Aysén del General Carlos Ibáñez del Campo
+2009,200461.0,11,Aysén del General Carlos Ibáñez del Campo
+2010,159107.0,11,Aysén del General Carlos Ibáñez del Campo
+2011,266790.0,11,Aysén del General Carlos Ibáñez del Campo
+2012,403453.0,11,Aysén del General Carlos Ibáñez del Campo
+2013,381913.0,11,Aysén del General Carlos Ibáñez del Campo
+2014,447523.0,11,Aysén del General Carlos Ibáñez del Campo
+2015,418488.0,11,Aysén del General Carlos Ibáñez del Campo
+2016,367082.0,11,Aysén del General Carlos Ibáñez del Campo
+2017,390987.0,11,Aysén del General Carlos Ibáñez del Campo
+2018,380048.0,11,Aysén del General Carlos Ibáñez del Campo
+2019,481590.0,11,Aysén del General Carlos Ibáñez del Campo
+2020,428620.0,11,Aysén del General Carlos Ibáñez del Campo
+2021,482644.0,11,Aysén del General Carlos Ibáñez del Campo
+2022,366987.0,11,Aysén del General Carlos Ibáñez del Campo
+2023,513181.0,11,Aysén del General Carlos Ibáñez del Campo
+2000,2394.0,12,Magallanes y de la Antártica Chilena
+2001,3194.0,12,Magallanes y de la Antártica Chilena
+2002,4960.0,12,Magallanes y de la Antártica Chilena
+2003,4436.0,12,Magallanes y de la Antártica Chilena
+2004,5709.0,12,Magallanes y de la Antártica Chilena
+2005,5685.0,12,Magallanes y de la Antártica Chilena
+2006,6475.0,12,Magallanes y de la Antártica Chilena
+2007,9723.0,12,Magallanes y de la Antártica Chilena
+2008,6053.0,12,Magallanes y de la Antártica Chilena
+2009,9128.0,12,Magallanes y de la Antártica Chilena
+2010,11630.0,12,Magallanes y de la Antártica Chilena
+2011,9828.0,12,Magallanes y de la Antártica Chilena
+2012,34837.0,12,Magallanes y de la Antártica Chilena
+2013,25455.0,12,Magallanes y de la Antártica Chilena
+2014,36591.0,12,Magallanes y de la Antártica Chilena
+2015,48498.0,12,Magallanes y de la Antártica Chilena
+2016,66601.0,12,Magallanes y de la Antártica Chilena
+2017,109812.0,12,Magallanes y de la Antártica Chilena
+2018,82751.0,12,Magallanes y de la Antártica Chilena
+2019,111556.0,12,Magallanes y de la Antártica Chilena
+2020,180479.0,12,Magallanes y de la Antártica Chilena
+2021,146498.0,12,Magallanes y de la Antártica Chilena
+2022,167338.0,12,Magallanes y de la Antártica Chilena
+2023,128893.0,12,Magallanes y de la Antártica Chilena
+2002,4.0,13,Metropolitana de Santiago
+2022,13.0,13,Metropolitana de Santiago
+2023,10.0,13,Metropolitana de Santiago
+2007,1215.0,14,Los Ríos
+2008,1661.0,14,Los Ríos
+2009,2054.0,14,Los Ríos
+2010,1922.0,14,Los Ríos
+2011,2163.0,14,Los Ríos
+2012,1979.0,14,Los Ríos
+2013,2264.0,14,Los Ríos
+2014,3007.0,14,Los Ríos
+2015,3968.0,14,Los Ríos
+2016,2195.0,14,Los Ríos
+2017,2619.0,14,Los Ríos
+2018,2378.0,14,Los Ríos
+2019,2478.0,14,Los Ríos
+2020,1784.0,14,Los Ríos
+2021,2194.0,14,Los Ríos
+2022,2372.0,14,Los Ríos
+2023,2123.0,14,Los Ríos
+2023,1.0,15,Arica y Parinacota
+2020,3.0,16,Ñuble
+2021,2.0,16,Ñuble
+2023,0.0,16,Ñuble

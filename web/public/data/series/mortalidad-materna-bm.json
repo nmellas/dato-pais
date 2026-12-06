@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "id": "mortalidad-materna-bm",
+  "title": "Razón de mortalidad materna (estimación modelada)",
+  "description": "Razón de mortalidad materna (estimación modelada). Serie anual del Banco Mundial (indicador SH.STA.MMRT: Maternal mortality ratio (modeled estimate, per 100,000 live births)).",
+  "topic": "salud",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "por 100.000 nacidos vivos",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SH.STA.MMRT?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.STA.MMRT?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Maternal mortality ratio (modeled estimate, per 100,000 live births), Chile. World Development Indicators, indicador SH.STA.MMRT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2023",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/mortalidad-materna-bm.json",
+   "csv": "series/mortalidad-materna-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1985",
+   "value": 73
+  },
+  {
+   "date": "1986",
+   "value": 70
+  },
+  {
+   "date": "1987",
+   "value": 67
+  },
+  {
+   "date": "1988",
+   "value": 64
+  },
+  {
+   "date": "1989",
+   "value": 62
+  },
+  {
+   "date": "1990",
+   "value": 56
+  },
+  {
+   "date": "1991",
+   "value": 54
+  },
+  {
+   "date": "1992",
+   "value": 52
+  },
+  {
+   "date": "1993",
+   "value": 49
+  },
+  {
+   "date": "1994",
+   "value": 47
+  },
+  {
+   "date": "1995",
+   "value": 44
+  },
+  {
+   "date": "1996",
+   "value": 41
+  },
+  {
+   "date": "1997",
+   "value": 39
+  },
+  {
+   "date": "1998",
+   "value": 36
+  },
+  {
+   "date": "1999",
+   "value": 35
+  },
+  {
+   "date": "2000",
+   "value": 33
+  },
+  {
+   "date": "2001",
+   "value": 32
+  },
+  {
+   "date": "2002",
+   "value": 30
+  },
+  {
+   "date": "2003",
+   "value": 29
+  },
+  {
+   "date": "2004",
+   "value": 28
+  },
+  {
+   "date": "2005",
+   "value": 27
+  },
+  {
+   "date": "2006",
+   "value": 27
+  },
+  {
+   "date": "2007",
+   "value": 26
+  },
+  {
+   "date": "2008",
+   "value": 24
+  },
+  {
+   "date": "2009",
+   "value": 24
+  },
+  {
+   "date": "2010",
+   "value": 22
+  },
+  {
+   "date": "2011",
+   "value": 20
+  },
+  {
+   "date": "2012",
+   "value": 18
+  },
+  {
+   "date": "2013",
+   "value": 17
+  },
+  {
+   "date": "2014",
+   "value": 16
+  },
+  {
+   "date": "2015",
+   "value": 14
+  },
+  {
+   "date": "2016",
+   "value": 13
+  },
+  {
+   "date": "2017",
+   "value": 12
+  },
+  {
+   "date": "2018",
+   "value": 11
+  },
+  {
+   "date": "2019",
+   "value": 11
+  },
+  {
+   "date": "2020",
+   "value": 12
+  },
+  {
+   "date": "2021",
+   "value": 14
+  },
+  {
+   "date": "2022",
+   "value": 12
+  },
+  {
+   "date": "2023",
+   "value": 10
+  }
+ ]
+}

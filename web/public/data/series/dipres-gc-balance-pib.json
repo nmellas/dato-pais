@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "id": "dipres-gc-balance-pib",
+  "title": "Balance efectivo del Gobierno Central (préstamo neto / endeudamiento neto) (% del PIB)",
+  "description": "Balance efectivo: ingresos totales menos gastos totales (positivo = superávit, negativo = déficit).",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-15494.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-45401_doc_xls_GCT3.xlsx?ts=1779999261",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, balance efectivo, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-gc-balance-pib.json",
+   "csv": "series/dipres-gc-balance-pib.csv"
+  },
+  "notes": "Serie anual del Estado de Operaciones del Gobierno Central Total (consolidado, moneda nacional más extranjera), clasificación económica según el Manual de Estadísticas de Finanzas Públicas. La cifra del año más reciente puede ser provisoria y las cifras pueden revisarse en cada actualización. El PIB usado como denominador es el de Cuentas Nacionales del Banco Central; cambios de base o revisiones del PIB modifican retroactivamente el porcentaje. Planilla: Estado De Operaciones De Gobierno: 1990-2025."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 2.3029330289117045
+  },
+  {
+   "date": "1991",
+   "value": 1.5135447173655556
+  },
+  {
+   "date": "1992",
+   "value": 2.03771703616379
+  },
+  {
+   "date": "1993",
+   "value": 1.3570480781473067
+  },
+  {
+   "date": "1994",
+   "value": 1.4422931806620427
+  },
+  {
+   "date": "1995",
+   "value": 3.003958234576513
+  },
+  {
+   "date": "1996",
+   "value": 2.115138365831066
+  },
+  {
+   "date": "1997",
+   "value": 1.9732837099206093
+  },
+  {
+   "date": "1998",
+   "value": 0.39992985263093045
+  },
+  {
+   "date": "1999",
+   "value": -2.0552634041180364
+  },
+  {
+   "date": "2000",
+   "value": -0.6326704032343817
+  },
+  {
+   "date": "2001",
+   "value": -0.5125563635269423
+  },
+  {
+   "date": "2002",
+   "value": -1.1869446760208886
+  },
+  {
+   "date": "2003",
+   "value": -0.4356892138480456
+  },
+  {
+   "date": "2004",
+   "value": 2.060658498401818
+  },
+  {
+   "date": "2005",
+   "value": 4.413370705875212
+  },
+  {
+   "date": "2006",
+   "value": 7.352779391282194
+  },
+  {
+   "date": "2007",
+   "value": 7.820782925666972
+  },
+  {
+   "date": "2008",
+   "value": 3.8853040796310045
+  },
+  {
+   "date": "2009",
+   "value": -4.365441611446986
+  },
+  {
+   "date": "2010",
+   "value": -0.45446664349412597
+  },
+  {
+   "date": "2011",
+   "value": 1.283378586717979
+  },
+  {
+   "date": "2012",
+   "value": 0.5598585482486869
+  },
+  {
+   "date": "2013",
+   "value": -0.5999158956344864
+  },
+  {
+   "date": "2014",
+   "value": -1.629554042789059
+  },
+  {
+   "date": "2015",
+   "value": -2.1501172237911583
+  },
+  {
+   "date": "2016",
+   "value": -2.723833209291485
+  },
+  {
+   "date": "2017",
+   "value": -2.7590448189182872
+  },
+  {
+   "date": "2018",
+   "value": -1.6646025048070043
+  },
+  {
+   "date": "2019",
+   "value": -2.874536685861054
+  },
+  {
+   "date": "2020",
+   "value": -7.273943449517817
+  },
+  {
+   "date": "2021",
+   "value": -7.721637241433383
+  },
+  {
+   "date": "2022",
+   "value": 1.125110845551996
+  },
+  {
+   "date": "2023",
+   "value": -2.3817045024296353
+  },
+  {
+   "date": "2024",
+   "value": -2.858444346172173
+  },
+  {
+   "date": "2025",
+   "value": -2.801804170388305
+  }
+ ]
+}

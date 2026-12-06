@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "id": "ingreso-quintil-5-bm",
+  "title": "Participación en el ingreso del 20% más rico",
+  "description": "Participación en el ingreso del 20% más rico. Serie anual del Banco Mundial (indicador SI.DST.05TH.20: Income share held by highest 20%).",
+  "topic": "desigualdad",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del ingreso",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SI.DST.05TH.20?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.DST.05TH.20?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Income share held by highest 20%, Chile. World Development Indicators, indicador SI.DST.05TH.20, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/ingreso-quintil-5-bm.json",
+   "csv": "series/ingreso-quintil-5-bm.csv"
+  },
+  "notes": "Estimaciones del Banco Mundial a partir de encuestas de hogares (CASEN). Hay observaciones solo en los años de encuesta, no todos los años; no son directamente comparables con las cifras oficiales del Ministerio de Desarrollo Social."
+ },
+ "data": [
+  {
+   "date": "1987",
+   "value": 61.4
+  },
+  {
+   "date": "1990",
+   "value": 62.5
+  },
+  {
+   "date": "1992",
+   "value": 60.1
+  },
+  {
+   "date": "1994",
+   "value": 61.5
+  },
+  {
+   "date": "1996",
+   "value": 60.1
+  },
+  {
+   "date": "1998",
+   "value": 60.7
+  },
+  {
+   "date": "2000",
+   "value": 58
+  },
+  {
+   "date": "2003",
+   "value": 56.8
+  },
+  {
+   "date": "2006",
+   "value": 53.8
+  },
+  {
+   "date": "2009",
+   "value": 53.8
+  },
+  {
+   "date": "2011",
+   "value": 53.4
+  },
+  {
+   "date": "2013",
+   "value": 53.6
+  },
+  {
+   "date": "2015",
+   "value": 52.1
+  },
+  {
+   "date": "2017",
+   "value": 52
+  },
+  {
+   "date": "2020",
+   "value": 53.3
+  },
+  {
+   "date": "2022",
+   "value": 50
+  },
+  {
+   "date": "2024",
+   "value": 49.9
+  }
+ ]
+}

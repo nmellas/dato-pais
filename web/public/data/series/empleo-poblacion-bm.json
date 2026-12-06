@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "empleo-poblacion-bm",
+  "title": "Razón empleo/población (15 años o más)",
+  "description": "Razón empleo/población (15 años o más). Serie anual del Banco Mundial (indicador SL.EMP.TOTL.SP.ZS: Employment to population ratio, 15+, total (%) (modeled ILO estimate)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población de 15+",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.EMP.TOTL.SP.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Employment to population ratio, 15+, total (%) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.TOTL.SP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/empleo-poblacion-bm.json",
+   "csv": "series/empleo-poblacion-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 50.416
+  },
+  {
+   "date": "1992",
+   "value": 51.887
+  },
+  {
+   "date": "1993",
+   "value": 52.349
+  },
+  {
+   "date": "1994",
+   "value": 51.965
+  },
+  {
+   "date": "1995",
+   "value": 53.397
+  },
+  {
+   "date": "1996",
+   "value": 52.431
+  },
+  {
+   "date": "1997",
+   "value": 52.579
+  },
+  {
+   "date": "1998",
+   "value": 52.605
+  },
+  {
+   "date": "1999",
+   "value": 50.326
+  },
+  {
+   "date": "2000",
+   "value": 50.044
+  },
+  {
+   "date": "2001",
+   "value": 49.298
+  },
+  {
+   "date": "2002",
+   "value": 48.969
+  },
+  {
+   "date": "2003",
+   "value": 49.657
+  },
+  {
+   "date": "2004",
+   "value": 49.768
+  },
+  {
+   "date": "2005",
+   "value": 50.529
+  },
+  {
+   "date": "2006",
+   "value": 51.743
+  },
+  {
+   "date": "2007",
+   "value": 52.515
+  },
+  {
+   "date": "2008",
+   "value": 53.11
+  },
+  {
+   "date": "2009",
+   "value": 51.744
+  },
+  {
+   "date": "2010",
+   "value": 55.209
+  },
+  {
+   "date": "2011",
+   "value": 57.091
+  },
+  {
+   "date": "2012",
+   "value": 57.499
+  },
+  {
+   "date": "2013",
+   "value": 57.88
+  },
+  {
+   "date": "2014",
+   "value": 57.918
+  },
+  {
+   "date": "2015",
+   "value": 58.149
+  },
+  {
+   "date": "2016",
+   "value": 58.008
+  },
+  {
+   "date": "2017",
+   "value": 58.383
+  },
+  {
+   "date": "2018",
+   "value": 58.389
+  },
+  {
+   "date": "2019",
+   "value": 58.346
+  },
+  {
+   "date": "2020",
+   "value": 50.196
+  },
+  {
+   "date": "2021",
+   "value": 52.211
+  },
+  {
+   "date": "2022",
+   "value": 55.177
+  },
+  {
+   "date": "2023",
+   "value": 55.976
+  },
+  {
+   "date": "2024",
+   "value": 56.864
+  },
+  {
+   "date": "2025",
+   "value": 56.713
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "exportaciones-pib",
+  "title": "Exportaciones de bienes y servicios",
+  "description": "Exportaciones de bienes y servicios como porcentaje del PIB.",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.EXP.GNFS.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Exports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.EXP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/exportaciones-pib.json",
+   "csv": "series/exportaciones-pib.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 12.7427185864127
+  },
+  {
+   "date": "1961",
+   "value": 11.1295189323154
+  },
+  {
+   "date": "1962",
+   "value": 11.0860645266395
+  },
+  {
+   "date": "1963",
+   "value": 12.0580300116494
+  },
+  {
+   "date": "1964",
+   "value": 12.0441503024268
+  },
+  {
+   "date": "1965",
+   "value": 13.1158083669341
+  },
+  {
+   "date": "1966",
+   "value": 14.1540048756479
+  },
+  {
+   "date": "1967",
+   "value": 13.8754979421584
+  },
+  {
+   "date": "1968",
+   "value": 13.5209343390996
+  },
+  {
+   "date": "1969",
+   "value": 15.8956424620006
+  },
+  {
+   "date": "1970",
+   "value": 14.1746033324124
+  },
+  {
+   "date": "1971",
+   "value": 10.716133229753
+  },
+  {
+   "date": "1972",
+   "value": 9.38247125248678
+  },
+  {
+   "date": "1973",
+   "value": 12.9847521804698
+  },
+  {
+   "date": "1974",
+   "value": 19.0915586902565
+  },
+  {
+   "date": "1975",
+   "value": 23.5245398375081
+  },
+  {
+   "date": "1976",
+   "value": 23.521081168837
+  },
+  {
+   "date": "1977",
+   "value": 19.30299696202
+  },
+  {
+   "date": "1978",
+   "value": 19.3577462434404
+  },
+  {
+   "date": "1979",
+   "value": 21.6869463205334
+  },
+  {
+   "date": "1980",
+   "value": 21.2684484447529
+  },
+  {
+   "date": "1981",
+   "value": 15.2466633451147
+  },
+  {
+   "date": "1982",
+   "value": 18.4422561478579
+  },
+  {
+   "date": "1983",
+   "value": 23.1190708543507
+  },
+  {
+   "date": "1984",
+   "value": 22.4552872653066
+  },
+  {
+   "date": "1985",
+   "value": 25.9350262014508
+  },
+  {
+   "date": "1986",
+   "value": 26.8922386904566
+  },
+  {
+   "date": "1987",
+   "value": 27.899127374623
+  },
+  {
+   "date": "1988",
+   "value": 32.3093535908079
+  },
+  {
+   "date": "1989",
+   "value": 33.5152629480169
+  },
+  {
+   "date": "1990",
+   "value": 32.2119449244153
+  },
+  {
+   "date": "1991",
+   "value": 30.9848794845346
+  },
+  {
+   "date": "1992",
+   "value": 28.5950704800945
+  },
+  {
+   "date": "1993",
+   "value": 25.5450555023598
+  },
+  {
+   "date": "1994",
+   "value": 27.2530179794726
+  },
+  {
+   "date": "1995",
+   "value": 28.4806033041148
+  },
+  {
+   "date": "1996",
+   "value": 25.9504471585508
+  },
+  {
+   "date": "1997",
+   "value": 25.8780061517668
+  },
+  {
+   "date": "1998",
+   "value": 25.1435824160666
+  },
+  {
+   "date": "1999",
+   "value": 28.3091122404956
+  },
+  {
+   "date": "2000",
+   "value": 30.1237545610247
+  },
+  {
+   "date": "2001",
+   "value": 31.8473112100134
+  },
+  {
+   "date": "2002",
+   "value": 32.2572216653296
+  },
+  {
+   "date": "2003",
+   "value": 35.0609735492762
+  },
+  {
+   "date": "2004",
+   "value": 39.6857497510041
+  },
+  {
+   "date": "2005",
+   "value": 40.1755713149739
+  },
+  {
+   "date": "2006",
+   "value": 43.8656741327676
+  },
+  {
+   "date": "2007",
+   "value": 45.1298514125536
+  },
+  {
+   "date": "2008",
+   "value": 41.1625609327669
+  },
+  {
+   "date": "2009",
+   "value": 37.1156346662754
+  },
+  {
+   "date": "2010",
+   "value": 37.903993986295
+  },
+  {
+   "date": "2011",
+   "value": 37.6897797617714
+  },
+  {
+   "date": "2012",
+   "value": 33.845591494963
+  },
+  {
+   "date": "2013",
+   "value": 32.0874628670083
+  },
+  {
+   "date": "2014",
+   "value": 33.0039028305543
+  },
+  {
+   "date": "2015",
+   "value": 29.1910790733686
+  },
+  {
+   "date": "2016",
+   "value": 27.9231577302995
+  },
+  {
+   "date": "2017",
+   "value": 28.3313768888156
+  },
+  {
+   "date": "2018",
+   "value": 28.5290452274717
+  },
+  {
+   "date": "2019",
+   "value": 27.8723266080413
+  },
+  {
+   "date": "2020",
+   "value": 31.3228006627665
+  },
+  {
+   "date": "2021",
+   "value": 31.974345622206
+  },
+  {
+   "date": "2022",
+   "value": 35.6216861605322
+  },
+  {
+   "date": "2023",
+   "value": 30.7750617433637
+  },
+  {
+   "date": "2024",
+   "value": 33.7320704435058
+  },
+  {
+   "date": "2025",
+   "value": 34.5635609348334
+  }
+ ]
+}

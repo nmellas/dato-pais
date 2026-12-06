@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "id": "deuda-privada-pib-fmi",
+  "title": "Deuda del sector privado",
+  "description": "Deuda privada (hogares y empresas no financieras), todos los instrumentos, como porcentaje del PIB (Global Debt Database).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/Privatedebt_all@GDD/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/Privatedebt_all/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, Privatedebt_all. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/deuda-privada-pib-fmi.json",
+   "csv": "series/deuda-privada-pib-fmi.csv"
+  },
+  "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile."
+ },
+ "data": [
+  {
+   "date": "2003",
+   "value": 180.11433
+  },
+  {
+   "date": "2004",
+   "value": 172.35313
+  },
+  {
+   "date": "2005",
+   "value": 167.00103
+  },
+  {
+   "date": "2006",
+   "value": 154.67045
+  },
+  {
+   "date": "2007",
+   "value": 154.11476
+  },
+  {
+   "date": "2008",
+   "value": 172.80608
+  },
+  {
+   "date": "2009",
+   "value": 160.55962
+  },
+  {
+   "date": "2010",
+   "value": 156.32628
+  },
+  {
+   "date": "2011",
+   "value": 166.88411
+  },
+  {
+   "date": "2012",
+   "value": 176.16135
+  },
+  {
+   "date": "2013",
+   "value": 183.17324
+  },
+  {
+   "date": "2014",
+   "value": 198.08264
+  },
+  {
+   "date": "2015",
+   "value": 208.5878
+  },
+  {
+   "date": "2016",
+   "value": 205.50194
+  },
+  {
+   "date": "2017",
+   "value": 200.75408
+  },
+  {
+   "date": "2018",
+   "value": 198.16257
+  },
+  {
+   "date": "2019",
+   "value": 218.07466
+  },
+  {
+   "date": "2020",
+   "value": 217.28917
+  },
+  {
+   "date": "2021",
+   "value": 206.83777
+  },
+  {
+   "date": "2022",
+   "value": 205.95398
+  },
+  {
+   "date": "2023",
+   "value": 199.4803
+  },
+  {
+   "date": "2024",
+   "value": 195.2602
+  }
+ ]
+}

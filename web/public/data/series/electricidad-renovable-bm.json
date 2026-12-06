@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "id": "electricidad-renovable-bm",
+  "title": "Producción de electricidad renovable",
+  "description": "Producción de electricidad renovable. Serie anual del Banco Mundial (indicador EG.ELC.RNEW.ZS: Renewable electricity output (% of total electricity output)).",
+  "topic": "energia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la electricidad",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.RNEW.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Renewable electricity output (% of total electricity output), Chile. World Development Indicators, indicador EG.ELC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2021",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/electricidad-renovable-bm.json",
+   "csv": "series/electricidad-renovable-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 53.8373612018289
+  },
+  {
+   "date": "1991",
+   "value": 70.9733981263464
+  },
+  {
+   "date": "1992",
+   "value": 82.6946295219783
+  },
+  {
+   "date": "1993",
+   "value": 81.6647919010124
+  },
+  {
+   "date": "1994",
+   "value": 74.2651422241563
+  },
+  {
+   "date": "1995",
+   "value": 72.4051807185928
+  },
+  {
+   "date": "1996",
+   "value": 60.4529333289949
+  },
+  {
+   "date": "1997",
+   "value": 62.134726852269
+  },
+  {
+   "date": "1998",
+   "value": 48.1708862541891
+  },
+  {
+   "date": "1999",
+   "value": 38.0307371711383
+  },
+  {
+   "date": "2000",
+   "value": 49.4510704126952
+  },
+  {
+   "date": "2001",
+   "value": 55.0257459265007
+  },
+  {
+   "date": "2002",
+   "value": 56.2753314556571
+  },
+  {
+   "date": "2003",
+   "value": 51.5620662410045
+  },
+  {
+   "date": "2004",
+   "value": 48.084283705671
+  },
+  {
+   "date": "2005",
+   "value": 55.0358204405152
+  },
+  {
+   "date": "2006",
+   "value": 56.3268257411424
+  },
+  {
+   "date": "2007",
+   "value": 45.0699892324258
+  },
+  {
+   "date": "2008",
+   "value": 46.5513198445665
+  },
+  {
+   "date": "2009",
+   "value": 49.7282698198347
+  },
+  {
+   "date": "2010",
+   "value": 40.7618228149717
+  },
+  {
+   "date": "2011",
+   "value": 39.7270859647254
+  },
+  {
+   "date": "2012",
+   "value": 36.7304698140528
+  },
+  {
+   "date": "2013",
+   "value": 35.9062889208239
+  },
+  {
+   "date": "2014",
+   "value": 43.1190196882111
+  },
+  {
+   "date": "2015",
+   "value": 43.6470681836264
+  },
+  {
+   "date": "2016",
+   "value": 43.4618196485744
+  },
+  {
+   "date": "2017",
+   "value": 44.1018340193598
+  },
+  {
+   "date": "2018",
+   "value": 46.3150633357218
+  },
+  {
+   "date": "2019",
+   "value": 45.3889992667755
+  },
+  {
+   "date": "2020",
+   "value": 48.783065255438
+  },
+  {
+   "date": "2021",
+   "value": 48.0821990956395
+  }
+ ]
+}

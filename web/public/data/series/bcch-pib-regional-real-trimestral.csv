@@ -1,0 +1,868 @@
+﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
+# cita: Banco Central de Chile (2026). Cuentas Nacionales Regionales, PIB regional real, encadenado (BCCh, trimestral). Base de Datos Estadísticos (BDE), si3.bcentral.cl. Consultado el 2026-12-06.
+# licencia: Información pública del Banco Central de Chile (https://www.bcentral.cl); citar la fuente
+date,value,region_code,region
+2013-Q1,826.0,01,Tarapacá
+2013-Q2,937.0,01,Tarapacá
+2013-Q3,1054.0,01,Tarapacá
+2013-Q4,1151.0,01,Tarapacá
+2014-Q1,984.0,01,Tarapacá
+2014-Q2,999.0,01,Tarapacá
+2014-Q3,957.0,01,Tarapacá
+2014-Q4,1091.0,01,Tarapacá
+2015-Q1,973.0,01,Tarapacá
+2015-Q2,1033.0,01,Tarapacá
+2015-Q3,949.0,01,Tarapacá
+2015-Q4,1075.0,01,Tarapacá
+2016-Q1,946.0,01,Tarapacá
+2016-Q2,1012.0,01,Tarapacá
+2016-Q3,980.0,01,Tarapacá
+2016-Q4,985.0,01,Tarapacá
+2017-Q1,989.0,01,Tarapacá
+2017-Q2,995.0,01,Tarapacá
+2017-Q3,1002.0,01,Tarapacá
+2017-Q4,1096.0,01,Tarapacá
+2018-Q1,1035.0,01,Tarapacá
+2018-Q2,1075.0,01,Tarapacá
+2018-Q3,1037.0,01,Tarapacá
+2018-Q4,1206.0,01,Tarapacá
+2019-Q1,1063.0,01,Tarapacá
+2019-Q2,1124.0,01,Tarapacá
+2019-Q3,1182.0,01,Tarapacá
+2019-Q4,1202.0,01,Tarapacá
+2020-Q1,1137.0,01,Tarapacá
+2020-Q2,1043.0,01,Tarapacá
+2020-Q3,1093.0,01,Tarapacá
+2020-Q4,1119.0,01,Tarapacá
+2021-Q1,1103.0,01,Tarapacá
+2021-Q2,1223.0,01,Tarapacá
+2021-Q3,1185.0,01,Tarapacá
+2021-Q4,1282.0,01,Tarapacá
+2022-Q1,1184.0,01,Tarapacá
+2022-Q2,1242.0,01,Tarapacá
+2022-Q3,1183.0,01,Tarapacá
+2022-Q4,1245.0,01,Tarapacá
+2023-Q1,1176.0,01,Tarapacá
+2023-Q2,1191.0,01,Tarapacá
+2023-Q3,1281.0,01,Tarapacá
+2023-Q4,1370.0,01,Tarapacá
+2024-Q1,1283.0,01,Tarapacá
+2024-Q2,1276.0,01,Tarapacá
+2024-Q3,1293.0,01,Tarapacá
+2024-Q4,1329.0,01,Tarapacá
+2025-Q1,1079.0,01,Tarapacá
+2025-Q2,1234.0,01,Tarapacá
+2025-Q3,1176.0,01,Tarapacá
+2025-Q4,1260.0,01,Tarapacá
+2026-Q1,1146.0,01,Tarapacá
+2026-Q2,1179.0,01,Tarapacá
+2013-Q1,3685.0,02,Antofagasta
+2013-Q2,3870.0,02,Antofagasta
+2013-Q3,3752.0,02,Antofagasta
+2013-Q4,4058.0,02,Antofagasta
+2014-Q1,3763.0,02,Antofagasta
+2014-Q2,4156.0,02,Antofagasta
+2014-Q3,3845.0,02,Antofagasta
+2014-Q4,4296.0,02,Antofagasta
+2015-Q1,4039.0,02,Antofagasta
+2015-Q2,4136.0,02,Antofagasta
+2015-Q3,3840.0,02,Antofagasta
+2015-Q4,4050.0,02,Antofagasta
+2016-Q1,3822.0,02,Antofagasta
+2016-Q2,3895.0,02,Antofagasta
+2016-Q3,3690.0,02,Antofagasta
+2016-Q4,3936.0,02,Antofagasta
+2017-Q1,3226.0,02,Antofagasta
+2017-Q2,3628.0,02,Antofagasta
+2017-Q3,3859.0,02,Antofagasta
+2017-Q4,4164.0,02,Antofagasta
+2018-Q1,3922.0,02,Antofagasta
+2018-Q2,3908.0,02,Antofagasta
+2018-Q3,3873.0,02,Antofagasta
+2018-Q4,4272.0,02,Antofagasta
+2019-Q1,3741.0,02,Antofagasta
+2019-Q2,3937.0,02,Antofagasta
+2019-Q3,4026.0,02,Antofagasta
+2019-Q4,4261.0,02,Antofagasta
+2020-Q1,3880.0,02,Antofagasta
+2020-Q2,3796.0,02,Antofagasta
+2020-Q3,3830.0,02,Antofagasta
+2020-Q4,4182.0,02,Antofagasta
+2021-Q1,3724.0,02,Antofagasta
+2021-Q2,3857.0,02,Antofagasta
+2021-Q3,3784.0,02,Antofagasta
+2021-Q4,4171.0,02,Antofagasta
+2022-Q1,3565.0,02,Antofagasta
+2022-Q2,3896.0,02,Antofagasta
+2022-Q3,3734.0,02,Antofagasta
+2022-Q4,4270.0,02,Antofagasta
+2023-Q1,3667.0,02,Antofagasta
+2023-Q2,3899.0,02,Antofagasta
+2023-Q3,4102.0,02,Antofagasta
+2023-Q4,4439.0,02,Antofagasta
+2024-Q1,4039.0,02,Antofagasta
+2024-Q2,4208.0,02,Antofagasta
+2024-Q3,4423.0,02,Antofagasta
+2024-Q4,4948.0,02,Antofagasta
+2025-Q1,4231.0,02,Antofagasta
+2025-Q2,4466.0,02,Antofagasta
+2025-Q3,4420.0,02,Antofagasta
+2025-Q4,4777.0,02,Antofagasta
+2026-Q1,4011.0,02,Antofagasta
+2026-Q2,4184.0,02,Antofagasta
+2013-Q1,883.0,03,Atacama
+2013-Q2,851.0,03,Atacama
+2013-Q3,872.0,03,Atacama
+2013-Q4,985.0,03,Atacama
+2014-Q1,938.0,03,Atacama
+2014-Q2,883.0,03,Atacama
+2014-Q3,927.0,03,Atacama
+2014-Q4,989.0,03,Atacama
+2015-Q1,935.0,03,Atacama
+2015-Q2,872.0,03,Atacama
+2015-Q3,873.0,03,Atacama
+2015-Q4,973.0,03,Atacama
+2016-Q1,982.0,03,Atacama
+2016-Q2,909.0,03,Atacama
+2016-Q3,916.0,03,Atacama
+2016-Q4,986.0,03,Atacama
+2017-Q1,959.0,03,Atacama
+2017-Q2,902.0,03,Atacama
+2017-Q3,946.0,03,Atacama
+2017-Q4,953.0,03,Atacama
+2018-Q1,922.0,03,Atacama
+2018-Q2,898.0,03,Atacama
+2018-Q3,896.0,03,Atacama
+2018-Q4,956.0,03,Atacama
+2019-Q1,857.0,03,Atacama
+2019-Q2,857.0,03,Atacama
+2019-Q3,893.0,03,Atacama
+2019-Q4,906.0,03,Atacama
+2020-Q1,896.0,03,Atacama
+2020-Q2,860.0,03,Atacama
+2020-Q3,856.0,03,Atacama
+2020-Q4,913.0,03,Atacama
+2021-Q1,941.0,03,Atacama
+2021-Q2,973.0,03,Atacama
+2021-Q3,955.0,03,Atacama
+2021-Q4,1077.0,03,Atacama
+2022-Q1,998.0,03,Atacama
+2022-Q2,986.0,03,Atacama
+2022-Q3,917.0,03,Atacama
+2022-Q4,1063.0,03,Atacama
+2023-Q1,975.0,03,Atacama
+2023-Q2,1004.0,03,Atacama
+2023-Q3,969.0,03,Atacama
+2023-Q4,1069.0,03,Atacama
+2024-Q1,1020.0,03,Atacama
+2024-Q2,967.0,03,Atacama
+2024-Q3,1019.0,03,Atacama
+2024-Q4,1135.0,03,Atacama
+2025-Q1,1136.0,03,Atacama
+2025-Q2,1145.0,03,Atacama
+2025-Q3,1148.0,03,Atacama
+2025-Q4,1344.0,03,Atacama
+2026-Q1,1260.0,03,Atacama
+2026-Q2,1241.0,03,Atacama
+2013-Q1,1414.0,04,Coquimbo
+2013-Q2,1403.0,04,Coquimbo
+2013-Q3,1337.0,04,Coquimbo
+2013-Q4,1426.0,04,Coquimbo
+2014-Q1,1356.0,04,Coquimbo
+2014-Q2,1349.0,04,Coquimbo
+2014-Q3,1282.0,04,Coquimbo
+2014-Q4,1383.0,04,Coquimbo
+2015-Q1,1329.0,04,Coquimbo
+2015-Q2,1378.0,04,Coquimbo
+2015-Q3,1287.0,04,Coquimbo
+2015-Q4,1385.0,04,Coquimbo
+2016-Q1,1390.0,04,Coquimbo
+2016-Q2,1360.0,04,Coquimbo
+2016-Q3,1301.0,04,Coquimbo
+2016-Q4,1389.0,04,Coquimbo
+2017-Q1,1423.0,04,Coquimbo
+2017-Q2,1375.0,04,Coquimbo
+2017-Q3,1320.0,04,Coquimbo
+2017-Q4,1442.0,04,Coquimbo
+2018-Q1,1473.0,04,Coquimbo
+2018-Q2,1459.0,04,Coquimbo
+2018-Q3,1414.0,04,Coquimbo
+2018-Q4,1531.0,04,Coquimbo
+2019-Q1,1485.0,04,Coquimbo
+2019-Q2,1544.0,04,Coquimbo
+2019-Q3,1463.0,04,Coquimbo
+2019-Q4,1463.0,04,Coquimbo
+2020-Q1,1511.0,04,Coquimbo
+2020-Q2,1336.0,04,Coquimbo
+2020-Q3,1322.0,04,Coquimbo
+2020-Q4,1487.0,04,Coquimbo
+2021-Q1,1489.0,04,Coquimbo
+2021-Q2,1552.0,04,Coquimbo
+2021-Q3,1516.0,04,Coquimbo
+2021-Q4,1605.0,04,Coquimbo
+2022-Q1,1477.0,04,Coquimbo
+2022-Q2,1518.0,04,Coquimbo
+2022-Q3,1485.0,04,Coquimbo
+2022-Q4,1623.0,04,Coquimbo
+2023-Q1,1519.0,04,Coquimbo
+2023-Q2,1588.0,04,Coquimbo
+2023-Q3,1551.0,04,Coquimbo
+2023-Q4,1659.0,04,Coquimbo
+2024-Q1,1586.0,04,Coquimbo
+2024-Q2,1581.0,04,Coquimbo
+2024-Q3,1558.0,04,Coquimbo
+2024-Q4,1652.0,04,Coquimbo
+2025-Q1,1630.0,04,Coquimbo
+2025-Q2,1643.0,04,Coquimbo
+2025-Q3,1575.0,04,Coquimbo
+2025-Q4,1690.0,04,Coquimbo
+2026-Q1,1618.0,04,Coquimbo
+2026-Q2,1658.0,04,Coquimbo
+2013-Q1,3397.0,05,Valparaíso
+2013-Q2,3441.0,05,Valparaíso
+2013-Q3,3278.0,05,Valparaíso
+2013-Q4,3530.0,05,Valparaíso
+2014-Q1,3339.0,05,Valparaíso
+2014-Q2,3384.0,05,Valparaíso
+2014-Q3,3228.0,05,Valparaíso
+2014-Q4,3375.0,05,Valparaíso
+2015-Q1,3317.0,05,Valparaíso
+2015-Q2,3348.0,05,Valparaíso
+2015-Q3,3222.0,05,Valparaíso
+2015-Q4,3441.0,05,Valparaíso
+2016-Q1,3445.0,05,Valparaíso
+2016-Q2,3402.0,05,Valparaíso
+2016-Q3,3372.0,05,Valparaíso
+2016-Q4,3511.0,05,Valparaíso
+2017-Q1,3484.0,05,Valparaíso
+2017-Q2,3482.0,05,Valparaíso
+2017-Q3,3391.0,05,Valparaíso
+2017-Q4,3579.0,05,Valparaíso
+2018-Q1,3477.0,05,Valparaíso
+2018-Q2,3568.0,05,Valparaíso
+2018-Q3,3366.0,05,Valparaíso
+2018-Q4,3578.0,05,Valparaíso
+2019-Q1,3475.0,05,Valparaíso
+2019-Q2,3530.0,05,Valparaíso
+2019-Q3,3446.0,05,Valparaíso
+2019-Q4,3495.0,05,Valparaíso
+2020-Q1,3452.0,05,Valparaíso
+2020-Q2,3082.0,05,Valparaíso
+2020-Q3,3083.0,05,Valparaíso
+2020-Q4,3464.0,05,Valparaíso
+2021-Q1,3361.0,05,Valparaíso
+2021-Q2,3529.0,05,Valparaíso
+2021-Q3,3595.0,05,Valparaíso
+2021-Q4,3918.0,05,Valparaíso
+2022-Q1,3720.0,05,Valparaíso
+2022-Q2,3813.0,05,Valparaíso
+2022-Q3,3725.0,05,Valparaíso
+2022-Q4,3992.0,05,Valparaíso
+2023-Q1,3726.0,05,Valparaíso
+2023-Q2,3779.0,05,Valparaíso
+2023-Q3,3730.0,05,Valparaíso
+2023-Q4,3987.0,05,Valparaíso
+2024-Q1,3808.0,05,Valparaíso
+2024-Q2,3808.0,05,Valparaíso
+2024-Q3,3827.0,05,Valparaíso
+2024-Q4,4088.0,05,Valparaíso
+2025-Q1,3914.0,05,Valparaíso
+2025-Q2,3908.0,05,Valparaíso
+2025-Q3,3905.0,05,Valparaíso
+2025-Q4,4267.0,05,Valparaíso
+2026-Q1,3903.0,05,Valparaíso
+2026-Q2,3973.0,05,Valparaíso
+2013-Q1,1971.0,06,Libertador General Bernardo O'Higgins
+2013-Q2,1721.0,06,Libertador General Bernardo O'Higgins
+2013-Q3,1500.0,06,Libertador General Bernardo O'Higgins
+2013-Q4,1708.0,06,Libertador General Bernardo O'Higgins
+2014-Q1,1983.0,06,Libertador General Bernardo O'Higgins
+2014-Q2,1713.0,06,Libertador General Bernardo O'Higgins
+2014-Q3,1561.0,06,Libertador General Bernardo O'Higgins
+2014-Q4,1805.0,06,Libertador General Bernardo O'Higgins
+2015-Q1,2206.0,06,Libertador General Bernardo O'Higgins
+2015-Q2,1856.0,06,Libertador General Bernardo O'Higgins
+2015-Q3,1599.0,06,Libertador General Bernardo O'Higgins
+2015-Q4,1802.0,06,Libertador General Bernardo O'Higgins
+2016-Q1,2363.0,06,Libertador General Bernardo O'Higgins
+2016-Q2,1800.0,06,Libertador General Bernardo O'Higgins
+2016-Q3,1598.0,06,Libertador General Bernardo O'Higgins
+2016-Q4,1855.0,06,Libertador General Bernardo O'Higgins
+2017-Q1,2231.0,06,Libertador General Bernardo O'Higgins
+2017-Q2,1791.0,06,Libertador General Bernardo O'Higgins
+2017-Q3,1568.0,06,Libertador General Bernardo O'Higgins
+2017-Q4,1919.0,06,Libertador General Bernardo O'Higgins
+2018-Q1,2311.0,06,Libertador General Bernardo O'Higgins
+2018-Q2,1935.0,06,Libertador General Bernardo O'Higgins
+2018-Q3,1680.0,06,Libertador General Bernardo O'Higgins
+2018-Q4,2013.0,06,Libertador General Bernardo O'Higgins
+2019-Q1,2259.0,06,Libertador General Bernardo O'Higgins
+2019-Q2,1932.0,06,Libertador General Bernardo O'Higgins
+2019-Q3,1649.0,06,Libertador General Bernardo O'Higgins
+2019-Q4,2051.0,06,Libertador General Bernardo O'Higgins
+2020-Q1,2180.0,06,Libertador General Bernardo O'Higgins
+2020-Q2,1659.0,06,Libertador General Bernardo O'Higgins
+2020-Q3,1615.0,06,Libertador General Bernardo O'Higgins
+2020-Q4,2142.0,06,Libertador General Bernardo O'Higgins
+2021-Q1,2264.0,06,Libertador General Bernardo O'Higgins
+2021-Q2,1931.0,06,Libertador General Bernardo O'Higgins
+2021-Q3,1774.0,06,Libertador General Bernardo O'Higgins
+2021-Q4,2348.0,06,Libertador General Bernardo O'Higgins
+2022-Q1,2242.0,06,Libertador General Bernardo O'Higgins
+2022-Q2,1943.0,06,Libertador General Bernardo O'Higgins
+2022-Q3,1794.0,06,Libertador General Bernardo O'Higgins
+2022-Q4,2355.0,06,Libertador General Bernardo O'Higgins
+2023-Q1,2233.0,06,Libertador General Bernardo O'Higgins
+2023-Q2,1934.0,06,Libertador General Bernardo O'Higgins
+2023-Q3,1788.0,06,Libertador General Bernardo O'Higgins
+2023-Q4,2266.0,06,Libertador General Bernardo O'Higgins
+2024-Q1,2339.0,06,Libertador General Bernardo O'Higgins
+2024-Q2,1939.0,06,Libertador General Bernardo O'Higgins
+2024-Q3,1827.0,06,Libertador General Bernardo O'Higgins
+2024-Q4,2624.0,06,Libertador General Bernardo O'Higgins
+2025-Q1,2433.0,06,Libertador General Bernardo O'Higgins
+2025-Q2,2049.0,06,Libertador General Bernardo O'Higgins
+2025-Q3,1758.0,06,Libertador General Bernardo O'Higgins
+2025-Q4,2424.0,06,Libertador General Bernardo O'Higgins
+2026-Q1,2272.0,06,Libertador General Bernardo O'Higgins
+2026-Q2,1963.0,06,Libertador General Bernardo O'Higgins
+2013-Q1,1589.0,07,Maule
+2013-Q2,1668.0,07,Maule
+2013-Q3,1292.0,07,Maule
+2013-Q4,1478.0,07,Maule
+2014-Q1,1575.0,07,Maule
+2014-Q2,1584.0,07,Maule
+2014-Q3,1310.0,07,Maule
+2014-Q4,1552.0,07,Maule
+2015-Q1,1685.0,07,Maule
+2015-Q2,1746.0,07,Maule
+2015-Q3,1409.0,07,Maule
+2015-Q4,1667.0,07,Maule
+2016-Q1,1834.0,07,Maule
+2016-Q2,1770.0,07,Maule
+2016-Q3,1417.0,07,Maule
+2016-Q4,1610.0,07,Maule
+2017-Q1,1795.0,07,Maule
+2017-Q2,1716.0,07,Maule
+2017-Q3,1410.0,07,Maule
+2017-Q4,1718.0,07,Maule
+2018-Q1,1889.0,07,Maule
+2018-Q2,1945.0,07,Maule
+2018-Q3,1477.0,07,Maule
+2018-Q4,1867.0,07,Maule
+2019-Q1,1919.0,07,Maule
+2019-Q2,1910.0,07,Maule
+2019-Q3,1527.0,07,Maule
+2019-Q4,1786.0,07,Maule
+2020-Q1,1864.0,07,Maule
+2020-Q2,1684.0,07,Maule
+2020-Q3,1480.0,07,Maule
+2020-Q4,2018.0,07,Maule
+2021-Q1,1955.0,07,Maule
+2021-Q2,1947.0,07,Maule
+2021-Q3,1630.0,07,Maule
+2021-Q4,2118.0,07,Maule
+2022-Q1,2033.0,07,Maule
+2022-Q2,2013.0,07,Maule
+2022-Q3,1692.0,07,Maule
+2022-Q4,2170.0,07,Maule
+2023-Q1,1984.0,07,Maule
+2023-Q2,2031.0,07,Maule
+2023-Q3,1752.0,07,Maule
+2023-Q4,2266.0,07,Maule
+2024-Q1,2103.0,07,Maule
+2024-Q2,2047.0,07,Maule
+2024-Q3,1790.0,07,Maule
+2024-Q4,2532.0,07,Maule
+2025-Q1,2251.0,07,Maule
+2025-Q2,2131.0,07,Maule
+2025-Q3,1739.0,07,Maule
+2025-Q4,2472.0,07,Maule
+2026-Q1,2179.0,07,Maule
+2026-Q2,2146.0,07,Maule
+2013-Q1,2313.0,08,Biobío
+2013-Q2,2496.0,08,Biobío
+2013-Q3,2430.0,08,Biobío
+2013-Q4,2549.0,08,Biobío
+2014-Q1,2405.0,08,Biobío
+2014-Q2,2628.0,08,Biobío
+2014-Q3,2498.0,08,Biobío
+2014-Q4,2619.0,08,Biobío
+2015-Q1,2403.0,08,Biobío
+2015-Q2,2656.0,08,Biobío
+2015-Q3,2589.0,08,Biobío
+2015-Q4,2748.0,08,Biobío
+2016-Q1,2522.0,08,Biobío
+2016-Q2,2731.0,08,Biobío
+2016-Q3,2592.0,08,Biobío
+2016-Q4,2721.0,08,Biobío
+2017-Q1,2577.0,08,Biobío
+2017-Q2,2761.0,08,Biobío
+2017-Q3,2664.0,08,Biobío
+2017-Q4,2801.0,08,Biobío
+2018-Q1,2739.0,08,Biobío
+2018-Q2,2945.0,08,Biobío
+2018-Q3,2726.0,08,Biobío
+2018-Q4,2926.0,08,Biobío
+2019-Q1,2769.0,08,Biobío
+2019-Q2,3023.0,08,Biobío
+2019-Q3,2830.0,08,Biobío
+2019-Q4,2882.0,08,Biobío
+2020-Q1,2776.0,08,Biobío
+2020-Q2,2656.0,08,Biobío
+2020-Q3,2567.0,08,Biobío
+2020-Q4,2859.0,08,Biobío
+2021-Q1,2815.0,08,Biobío
+2021-Q2,3075.0,08,Biobío
+2021-Q3,2892.0,08,Biobío
+2021-Q4,3079.0,08,Biobío
+2022-Q1,2973.0,08,Biobío
+2022-Q2,3111.0,08,Biobío
+2022-Q3,2958.0,08,Biobío
+2022-Q4,3161.0,08,Biobío
+2023-Q1,3073.0,08,Biobío
+2023-Q2,3344.0,08,Biobío
+2023-Q3,3203.0,08,Biobío
+2023-Q4,3288.0,08,Biobío
+2024-Q1,3248.0,08,Biobío
+2024-Q2,3296.0,08,Biobío
+2024-Q3,3286.0,08,Biobío
+2024-Q4,3339.0,08,Biobío
+2025-Q1,3381.0,08,Biobío
+2025-Q2,3398.0,08,Biobío
+2025-Q3,3147.0,08,Biobío
+2025-Q4,3355.0,08,Biobío
+2026-Q1,3225.0,08,Biobío
+2026-Q2,3296.0,08,Biobío
+2013-Q1,1196.0,09,La Araucanía
+2013-Q2,1086.0,09,La Araucanía
+2013-Q3,1023.0,09,La Araucanía
+2013-Q4,1102.0,09,La Araucanía
+2014-Q1,1196.0,09,La Araucanía
+2014-Q2,1107.0,09,La Araucanía
+2014-Q3,1043.0,09,La Araucanía
+2014-Q4,1129.0,09,La Araucanía
+2015-Q1,1244.0,09,La Araucanía
+2015-Q2,1157.0,09,La Araucanía
+2015-Q3,1093.0,09,La Araucanía
+2015-Q4,1182.0,09,La Araucanía
+2016-Q1,1337.0,09,La Araucanía
+2016-Q2,1210.0,09,La Araucanía
+2016-Q3,1156.0,09,La Araucanía
+2016-Q4,1247.0,09,La Araucanía
+2017-Q1,1363.0,09,La Araucanía
+2017-Q2,1233.0,09,La Araucanía
+2017-Q3,1174.0,09,La Araucanía
+2017-Q4,1273.0,09,La Araucanía
+2018-Q1,1417.0,09,La Araucanía
+2018-Q2,1298.0,09,La Araucanía
+2018-Q3,1218.0,09,La Araucanía
+2018-Q4,1314.0,09,La Araucanía
+2019-Q1,1412.0,09,La Araucanía
+2019-Q2,1335.0,09,La Araucanía
+2019-Q3,1265.0,09,La Araucanía
+2019-Q4,1315.0,09,La Araucanía
+2020-Q1,1419.0,09,La Araucanía
+2020-Q2,1146.0,09,La Araucanía
+2020-Q3,1213.0,09,La Araucanía
+2020-Q4,1306.0,09,La Araucanía
+2021-Q1,1413.0,09,La Araucanía
+2021-Q2,1389.0,09,La Araucanía
+2021-Q3,1387.0,09,La Araucanía
+2021-Q4,1531.0,09,La Araucanía
+2022-Q1,1539.0,09,La Araucanía
+2022-Q2,1499.0,09,La Araucanía
+2022-Q3,1412.0,09,La Araucanía
+2022-Q4,1513.0,09,La Araucanía
+2023-Q1,1569.0,09,La Araucanía
+2023-Q2,1502.0,09,La Araucanía
+2023-Q3,1441.0,09,La Araucanía
+2023-Q4,1559.0,09,La Araucanía
+2024-Q1,1628.0,09,La Araucanía
+2024-Q2,1528.0,09,La Araucanía
+2024-Q3,1490.0,09,La Araucanía
+2024-Q4,1605.0,09,La Araucanía
+2025-Q1,1711.0,09,La Araucanía
+2025-Q2,1578.0,09,La Araucanía
+2025-Q3,1506.0,09,La Araucanía
+2025-Q4,1617.0,09,La Araucanía
+2026-Q1,1667.0,09,La Araucanía
+2026-Q2,1589.0,09,La Araucanía
+2013-Q1,1227.0,10,Los Lagos
+2013-Q2,1258.0,10,Los Lagos
+2013-Q3,1167.0,10,Los Lagos
+2013-Q4,1336.0,10,Los Lagos
+2014-Q1,1296.0,10,Los Lagos
+2014-Q2,1355.0,10,Los Lagos
+2014-Q3,1266.0,10,Los Lagos
+2014-Q4,1420.0,10,Los Lagos
+2015-Q1,1323.0,10,Los Lagos
+2015-Q2,1364.0,10,Los Lagos
+2015-Q3,1298.0,10,Los Lagos
+2015-Q4,1425.0,10,Los Lagos
+2016-Q1,1395.0,10,Los Lagos
+2016-Q2,1373.0,10,Los Lagos
+2016-Q3,1323.0,10,Los Lagos
+2016-Q4,1500.0,10,Los Lagos
+2017-Q1,1458.0,10,Los Lagos
+2017-Q2,1532.0,10,Los Lagos
+2017-Q3,1440.0,10,Los Lagos
+2017-Q4,1594.0,10,Los Lagos
+2018-Q1,1530.0,10,Los Lagos
+2018-Q2,1649.0,10,Los Lagos
+2018-Q3,1535.0,10,Los Lagos
+2018-Q4,1702.0,10,Los Lagos
+2019-Q1,1635.0,10,Los Lagos
+2019-Q2,1659.0,10,Los Lagos
+2019-Q3,1603.0,10,Los Lagos
+2019-Q4,1664.0,10,Los Lagos
+2020-Q1,1647.0,10,Los Lagos
+2020-Q2,1499.0,10,Los Lagos
+2020-Q3,1462.0,10,Los Lagos
+2020-Q4,1623.0,10,Los Lagos
+2021-Q1,1564.0,10,Los Lagos
+2021-Q2,1684.0,10,Los Lagos
+2021-Q3,1658.0,10,Los Lagos
+2021-Q4,1823.0,10,Los Lagos
+2022-Q1,1687.0,10,Los Lagos
+2022-Q2,1781.0,10,Los Lagos
+2022-Q3,1684.0,10,Los Lagos
+2022-Q4,1812.0,10,Los Lagos
+2023-Q1,1749.0,10,Los Lagos
+2023-Q2,1777.0,10,Los Lagos
+2023-Q3,1704.0,10,Los Lagos
+2023-Q4,1825.0,10,Los Lagos
+2024-Q1,1769.0,10,Los Lagos
+2024-Q2,1791.0,10,Los Lagos
+2024-Q3,1726.0,10,Los Lagos
+2024-Q4,1881.0,10,Los Lagos
+2025-Q1,1862.0,10,Los Lagos
+2025-Q2,1892.0,10,Los Lagos
+2025-Q3,1816.0,10,Los Lagos
+2025-Q4,1976.0,10,Los Lagos
+2026-Q1,1904.0,10,Los Lagos
+2026-Q2,1913.0,10,Los Lagos
+2013-Q1,282.0,11,Aysén del General Carlos Ibáñez del Campo
+2013-Q2,272.0,11,Aysén del General Carlos Ibáñez del Campo
+2013-Q3,266.0,11,Aysén del General Carlos Ibáñez del Campo
+2013-Q4,281.0,11,Aysén del General Carlos Ibáñez del Campo
+2014-Q1,277.0,11,Aysén del General Carlos Ibáñez del Campo
+2014-Q2,290.0,11,Aysén del General Carlos Ibáñez del Campo
+2014-Q3,274.0,11,Aysén del General Carlos Ibáñez del Campo
+2014-Q4,301.0,11,Aysén del General Carlos Ibáñez del Campo
+2015-Q1,283.0,11,Aysén del General Carlos Ibáñez del Campo
+2015-Q2,267.0,11,Aysén del General Carlos Ibáñez del Campo
+2015-Q3,255.0,11,Aysén del General Carlos Ibáñez del Campo
+2015-Q4,280.0,11,Aysén del General Carlos Ibáñez del Campo
+2016-Q1,269.0,11,Aysén del General Carlos Ibáñez del Campo
+2016-Q2,262.0,11,Aysén del General Carlos Ibáñez del Campo
+2016-Q3,270.0,11,Aysén del General Carlos Ibáñez del Campo
+2016-Q4,288.0,11,Aysén del General Carlos Ibáñez del Campo
+2017-Q1,269.0,11,Aysén del General Carlos Ibáñez del Campo
+2017-Q2,298.0,11,Aysén del General Carlos Ibáñez del Campo
+2017-Q3,309.0,11,Aysén del General Carlos Ibáñez del Campo
+2017-Q4,324.0,11,Aysén del General Carlos Ibáñez del Campo
+2018-Q1,286.0,11,Aysén del General Carlos Ibáñez del Campo
+2018-Q2,307.0,11,Aysén del General Carlos Ibáñez del Campo
+2018-Q3,319.0,11,Aysén del General Carlos Ibáñez del Campo
+2018-Q4,317.0,11,Aysén del General Carlos Ibáñez del Campo
+2019-Q1,300.0,11,Aysén del General Carlos Ibáñez del Campo
+2019-Q2,311.0,11,Aysén del General Carlos Ibáñez del Campo
+2019-Q3,316.0,11,Aysén del General Carlos Ibáñez del Campo
+2019-Q4,317.0,11,Aysén del General Carlos Ibáñez del Campo
+2020-Q1,273.0,11,Aysén del General Carlos Ibáñez del Campo
+2020-Q2,264.0,11,Aysén del General Carlos Ibáñez del Campo
+2020-Q3,306.0,11,Aysén del General Carlos Ibáñez del Campo
+2020-Q4,277.0,11,Aysén del General Carlos Ibáñez del Campo
+2021-Q1,280.0,11,Aysén del General Carlos Ibáñez del Campo
+2021-Q2,297.0,11,Aysén del General Carlos Ibáñez del Campo
+2021-Q3,316.0,11,Aysén del General Carlos Ibáñez del Campo
+2021-Q4,305.0,11,Aysén del General Carlos Ibáñez del Campo
+2022-Q1,279.0,11,Aysén del General Carlos Ibáñez del Campo
+2022-Q2,304.0,11,Aysén del General Carlos Ibáñez del Campo
+2022-Q3,320.0,11,Aysén del General Carlos Ibáñez del Campo
+2022-Q4,313.0,11,Aysén del General Carlos Ibáñez del Campo
+2023-Q1,307.0,11,Aysén del General Carlos Ibáñez del Campo
+2023-Q2,343.0,11,Aysén del General Carlos Ibáñez del Campo
+2023-Q3,342.0,11,Aysén del General Carlos Ibáñez del Campo
+2023-Q4,313.0,11,Aysén del General Carlos Ibáñez del Campo
+2024-Q1,304.0,11,Aysén del General Carlos Ibáñez del Campo
+2024-Q2,326.0,11,Aysén del General Carlos Ibáñez del Campo
+2024-Q3,342.0,11,Aysén del General Carlos Ibáñez del Campo
+2024-Q4,346.0,11,Aysén del General Carlos Ibáñez del Campo
+2025-Q1,337.0,11,Aysén del General Carlos Ibáñez del Campo
+2025-Q2,363.0,11,Aysén del General Carlos Ibáñez del Campo
+2025-Q3,364.0,11,Aysén del General Carlos Ibáñez del Campo
+2025-Q4,367.0,11,Aysén del General Carlos Ibáñez del Campo
+2026-Q1,331.0,11,Aysén del General Carlos Ibáñez del Campo
+2026-Q2,347.0,11,Aysén del General Carlos Ibáñez del Campo
+2013-Q1,387.0,12,Magallanes y de la Antártica Chilena
+2013-Q2,389.0,12,Magallanes y de la Antártica Chilena
+2013-Q3,383.0,12,Magallanes y de la Antártica Chilena
+2013-Q4,436.0,12,Magallanes y de la Antártica Chilena
+2014-Q1,438.0,12,Magallanes y de la Antártica Chilena
+2014-Q2,415.0,12,Magallanes y de la Antártica Chilena
+2014-Q3,400.0,12,Magallanes y de la Antártica Chilena
+2014-Q4,437.0,12,Magallanes y de la Antártica Chilena
+2015-Q1,439.0,12,Magallanes y de la Antártica Chilena
+2015-Q2,415.0,12,Magallanes y de la Antártica Chilena
+2015-Q3,403.0,12,Magallanes y de la Antártica Chilena
+2015-Q4,469.0,12,Magallanes y de la Antártica Chilena
+2016-Q1,458.0,12,Magallanes y de la Antártica Chilena
+2016-Q2,443.0,12,Magallanes y de la Antártica Chilena
+2016-Q3,433.0,12,Magallanes y de la Antártica Chilena
+2016-Q4,484.0,12,Magallanes y de la Antártica Chilena
+2017-Q1,481.0,12,Magallanes y de la Antártica Chilena
+2017-Q2,451.0,12,Magallanes y de la Antártica Chilena
+2017-Q3,431.0,12,Magallanes y de la Antártica Chilena
+2017-Q4,498.0,12,Magallanes y de la Antártica Chilena
+2018-Q1,465.0,12,Magallanes y de la Antártica Chilena
+2018-Q2,454.0,12,Magallanes y de la Antártica Chilena
+2018-Q3,434.0,12,Magallanes y de la Antártica Chilena
+2018-Q4,488.0,12,Magallanes y de la Antártica Chilena
+2019-Q1,490.0,12,Magallanes y de la Antártica Chilena
+2019-Q2,483.0,12,Magallanes y de la Antártica Chilena
+2019-Q3,455.0,12,Magallanes y de la Antártica Chilena
+2019-Q4,503.0,12,Magallanes y de la Antártica Chilena
+2020-Q1,502.0,12,Magallanes y de la Antártica Chilena
+2020-Q2,396.0,12,Magallanes y de la Antártica Chilena
+2020-Q3,376.0,12,Magallanes y de la Antártica Chilena
+2020-Q4,411.0,12,Magallanes y de la Antártica Chilena
+2021-Q1,426.0,12,Magallanes y de la Antártica Chilena
+2021-Q2,439.0,12,Magallanes y de la Antártica Chilena
+2021-Q3,443.0,12,Magallanes y de la Antártica Chilena
+2021-Q4,499.0,12,Magallanes y de la Antártica Chilena
+2022-Q1,472.0,12,Magallanes y de la Antártica Chilena
+2022-Q2,475.0,12,Magallanes y de la Antártica Chilena
+2022-Q3,457.0,12,Magallanes y de la Antártica Chilena
+2022-Q4,503.0,12,Magallanes y de la Antártica Chilena
+2023-Q1,479.0,12,Magallanes y de la Antártica Chilena
+2023-Q2,470.0,12,Magallanes y de la Antártica Chilena
+2023-Q3,462.0,12,Magallanes y de la Antártica Chilena
+2023-Q4,518.0,12,Magallanes y de la Antártica Chilena
+2024-Q1,520.0,12,Magallanes y de la Antártica Chilena
+2024-Q2,489.0,12,Magallanes y de la Antártica Chilena
+2024-Q3,474.0,12,Magallanes y de la Antártica Chilena
+2024-Q4,554.0,12,Magallanes y de la Antártica Chilena
+2025-Q1,558.0,12,Magallanes y de la Antártica Chilena
+2025-Q2,529.0,12,Magallanes y de la Antártica Chilena
+2025-Q3,500.0,12,Magallanes y de la Antártica Chilena
+2025-Q4,539.0,12,Magallanes y de la Antártica Chilena
+2026-Q1,550.0,12,Magallanes y de la Antártica Chilena
+2026-Q2,519.0,12,Magallanes y de la Antártica Chilena
+2013-Q1,16776.0,13,Metropolitana de Santiago
+2013-Q2,17737.0,13,Metropolitana de Santiago
+2013-Q3,17052.0,13,Metropolitana de Santiago
+2013-Q4,18711.0,13,Metropolitana de Santiago
+2014-Q1,17228.0,13,Metropolitana de Santiago
+2014-Q2,17922.0,13,Metropolitana de Santiago
+2014-Q3,17346.0,13,Metropolitana de Santiago
+2014-Q4,18984.0,13,Metropolitana de Santiago
+2015-Q1,17532.0,13,Metropolitana de Santiago
+2015-Q2,18344.0,13,Metropolitana de Santiago
+2015-Q3,17911.0,13,Metropolitana de Santiago
+2015-Q4,19508.0,13,Metropolitana de Santiago
+2016-Q1,18046.0,13,Metropolitana de Santiago
+2016-Q2,18800.0,13,Metropolitana de Santiago
+2016-Q3,18302.0,13,Metropolitana de Santiago
+2016-Q4,19710.0,13,Metropolitana de Santiago
+2017-Q1,18161.0,13,Metropolitana de Santiago
+2017-Q2,18926.0,13,Metropolitana de Santiago
+2017-Q3,18532.0,13,Metropolitana de Santiago
+2017-Q4,20100.0,13,Metropolitana de Santiago
+2018-Q1,18759.0,13,Metropolitana de Santiago
+2018-Q2,19730.0,13,Metropolitana de Santiago
+2018-Q3,18937.0,13,Metropolitana de Santiago
+2018-Q4,20806.0,13,Metropolitana de Santiago
+2019-Q1,19332.0,13,Metropolitana de Santiago
+2019-Q2,20184.0,13,Metropolitana de Santiago
+2019-Q3,19466.0,13,Metropolitana de Santiago
+2019-Q4,19989.0,13,Metropolitana de Santiago
+2020-Q1,19041.0,13,Metropolitana de Santiago
+2020-Q2,16381.0,13,Metropolitana de Santiago
+2020-Q3,17053.0,13,Metropolitana de Santiago
+2020-Q4,19756.0,13,Metropolitana de Santiago
+2021-Q1,19150.0,13,Metropolitana de Santiago
+2021-Q2,19850.0,13,Metropolitana de Santiago
+2021-Q3,20657.0,13,Metropolitana de Santiago
+2021-Q4,22370.0,13,Metropolitana de Santiago
+2022-Q1,20568.0,13,Metropolitana de Santiago
+2022-Q2,21217.0,13,Metropolitana de Santiago
+2022-Q3,20795.0,13,Metropolitana de Santiago
+2022-Q4,21616.0,13,Metropolitana de Santiago
+2023-Q1,20823.0,13,Metropolitana de Santiago
+2023-Q2,21185.0,13,Metropolitana de Santiago
+2023-Q3,20589.0,13,Metropolitana de Santiago
+2023-Q4,22047.0,13,Metropolitana de Santiago
+2024-Q1,21057.0,13,Metropolitana de Santiago
+2024-Q2,21267.0,13,Metropolitana de Santiago
+2024-Q3,21005.0,13,Metropolitana de Santiago
+2024-Q4,22671.0,13,Metropolitana de Santiago
+2025-Q1,21571.0,13,Metropolitana de Santiago
+2025-Q2,21832.0,13,Metropolitana de Santiago
+2025-Q3,21711.0,13,Metropolitana de Santiago
+2025-Q4,23336.0,13,Metropolitana de Santiago
+2026-Q1,21834.0,13,Metropolitana de Santiago
+2026-Q2,22186.0,13,Metropolitana de Santiago
+2013-Q1,533.0,14,Los Ríos
+2013-Q2,530.0,14,Los Ríos
+2013-Q3,505.0,14,Los Ríos
+2013-Q4,542.0,14,Los Ríos
+2014-Q1,550.0,14,Los Ríos
+2014-Q2,547.0,14,Los Ríos
+2014-Q3,521.0,14,Los Ríos
+2014-Q4,574.0,14,Los Ríos
+2015-Q1,575.0,14,Los Ríos
+2015-Q2,566.0,14,Los Ríos
+2015-Q3,542.0,14,Los Ríos
+2015-Q4,589.0,14,Los Ríos
+2016-Q1,593.0,14,Los Ríos
+2016-Q2,589.0,14,Los Ríos
+2016-Q3,557.0,14,Los Ríos
+2016-Q4,608.0,14,Los Ríos
+2017-Q1,599.0,14,Los Ríos
+2017-Q2,591.0,14,Los Ríos
+2017-Q3,569.0,14,Los Ríos
+2017-Q4,626.0,14,Los Ríos
+2018-Q1,634.0,14,Los Ríos
+2018-Q2,627.0,14,Los Ríos
+2018-Q3,587.0,14,Los Ríos
+2018-Q4,652.0,14,Los Ríos
+2019-Q1,642.0,14,Los Ríos
+2019-Q2,635.0,14,Los Ríos
+2019-Q3,603.0,14,Los Ríos
+2019-Q4,626.0,14,Los Ríos
+2020-Q1,636.0,14,Los Ríos
+2020-Q2,558.0,14,Los Ríos
+2020-Q3,568.0,14,Los Ríos
+2020-Q4,642.0,14,Los Ríos
+2021-Q1,631.0,14,Los Ríos
+2021-Q2,649.0,14,Los Ríos
+2021-Q3,630.0,14,Los Ríos
+2021-Q4,729.0,14,Los Ríos
+2022-Q1,680.0,14,Los Ríos
+2022-Q2,678.0,14,Los Ríos
+2022-Q3,630.0,14,Los Ríos
+2022-Q4,721.0,14,Los Ríos
+2023-Q1,667.0,14,Los Ríos
+2023-Q2,659.0,14,Los Ríos
+2023-Q3,645.0,14,Los Ríos
+2023-Q4,730.0,14,Los Ríos
+2024-Q1,711.0,14,Los Ríos
+2024-Q2,687.0,14,Los Ríos
+2024-Q3,666.0,14,Los Ríos
+2024-Q4,758.0,14,Los Ríos
+2025-Q1,723.0,14,Los Ríos
+2025-Q2,725.0,14,Los Ríos
+2025-Q3,683.0,14,Los Ríos
+2025-Q4,765.0,14,Los Ríos
+2026-Q1,741.0,14,Los Ríos
+2026-Q2,737.0,14,Los Ríos
+2013-Q1,285.0,15,Arica y Parinacota
+2013-Q2,317.0,15,Arica y Parinacota
+2013-Q3,344.0,15,Arica y Parinacota
+2013-Q4,334.0,15,Arica y Parinacota
+2014-Q1,293.0,15,Arica y Parinacota
+2014-Q2,340.0,15,Arica y Parinacota
+2014-Q3,329.0,15,Arica y Parinacota
+2014-Q4,344.0,15,Arica y Parinacota
+2015-Q1,297.0,15,Arica y Parinacota
+2015-Q2,329.0,15,Arica y Parinacota
+2015-Q3,354.0,15,Arica y Parinacota
+2015-Q4,358.0,15,Arica y Parinacota
+2016-Q1,303.0,15,Arica y Parinacota
+2016-Q2,328.0,15,Arica y Parinacota
+2016-Q3,361.0,15,Arica y Parinacota
+2016-Q4,361.0,15,Arica y Parinacota
+2017-Q1,319.0,15,Arica y Parinacota
+2017-Q2,353.0,15,Arica y Parinacota
+2017-Q3,369.0,15,Arica y Parinacota
+2017-Q4,368.0,15,Arica y Parinacota
+2018-Q1,331.0,15,Arica y Parinacota
+2018-Q2,347.0,15,Arica y Parinacota
+2018-Q3,361.0,15,Arica y Parinacota
+2018-Q4,393.0,15,Arica y Parinacota
+2019-Q1,314.0,15,Arica y Parinacota
+2019-Q2,357.0,15,Arica y Parinacota
+2019-Q3,366.0,15,Arica y Parinacota
+2019-Q4,382.0,15,Arica y Parinacota
+2020-Q1,324.0,15,Arica y Parinacota
+2020-Q2,305.0,15,Arica y Parinacota
+2020-Q3,313.0,15,Arica y Parinacota
+2020-Q4,386.0,15,Arica y Parinacota
+2021-Q1,332.0,15,Arica y Parinacota
+2021-Q2,385.0,15,Arica y Parinacota
+2021-Q3,392.0,15,Arica y Parinacota
+2021-Q4,443.0,15,Arica y Parinacota
+2022-Q1,370.0,15,Arica y Parinacota
+2022-Q2,426.0,15,Arica y Parinacota
+2022-Q3,428.0,15,Arica y Parinacota
+2022-Q4,440.0,15,Arica y Parinacota
+2023-Q1,372.0,15,Arica y Parinacota
+2023-Q2,406.0,15,Arica y Parinacota
+2023-Q3,431.0,15,Arica y Parinacota
+2023-Q4,475.0,15,Arica y Parinacota
+2024-Q1,402.0,15,Arica y Parinacota
+2024-Q2,435.0,15,Arica y Parinacota
+2024-Q3,450.0,15,Arica y Parinacota
+2024-Q4,477.0,15,Arica y Parinacota
+2025-Q1,417.0,15,Arica y Parinacota
+2025-Q2,461.0,15,Arica y Parinacota
+2025-Q3,483.0,15,Arica y Parinacota
+2025-Q4,496.0,15,Arica y Parinacota
+2026-Q1,411.0,15,Arica y Parinacota
+2026-Q2,439.0,15,Arica y Parinacota
+2013-Q1,602.0,16,Ñuble
+2013-Q2,628.0,16,Ñuble
+2013-Q3,544.0,16,Ñuble
+2013-Q4,572.0,16,Ñuble
+2014-Q1,607.0,16,Ñuble
+2014-Q2,621.0,16,Ñuble
+2014-Q3,551.0,16,Ñuble
+2014-Q4,597.0,16,Ñuble
+2015-Q1,630.0,16,Ñuble
+2015-Q2,653.0,16,Ñuble
+2015-Q3,579.0,16,Ñuble
+2015-Q4,632.0,16,Ñuble
+2016-Q1,701.0,16,Ñuble
+2016-Q2,663.0,16,Ñuble
+2016-Q3,611.0,16,Ñuble
+2016-Q4,660.0,16,Ñuble
+2017-Q1,673.0,16,Ñuble
+2017-Q2,658.0,16,Ñuble
+2017-Q3,610.0,16,Ñuble
+2017-Q4,659.0,16,Ñuble
+2018-Q1,737.0,16,Ñuble
+2018-Q2,716.0,16,Ñuble
+2018-Q3,635.0,16,Ñuble
+2018-Q4,697.0,16,Ñuble
+2019-Q1,724.0,16,Ñuble
+2019-Q2,725.0,16,Ñuble
+2019-Q3,652.0,16,Ñuble
+2019-Q4,692.0,16,Ñuble
+2020-Q1,739.0,16,Ñuble
+2020-Q2,624.0,16,Ñuble
+2020-Q3,621.0,16,Ñuble
+2020-Q4,714.0,16,Ñuble
+2021-Q1,741.0,16,Ñuble
+2021-Q2,752.0,16,Ñuble
+2021-Q3,711.0,16,Ñuble
+2021-Q4,814.0,16,Ñuble
+2022-Q1,810.0,16,Ñuble
+2022-Q2,790.0,16,Ñuble
+2022-Q3,727.0,16,Ñuble
+2022-Q4,796.0,16,Ñuble
+2023-Q1,778.0,16,Ñuble
+2023-Q2,760.0,16,Ñuble
+2023-Q3,713.0,16,Ñuble
+2023-Q4,801.0,16,Ñuble
+2024-Q1,826.0,16,Ñuble
+2024-Q2,782.0,16,Ñuble
+2024-Q3,732.0,16,Ñuble
+2024-Q4,848.0,16,Ñuble
+2025-Q1,862.0,16,Ñuble
+2025-Q2,815.0,16,Ñuble
+2025-Q3,741.0,16,Ñuble
+2025-Q4,851.0,16,Ñuble
+2026-Q1,837.0,16,Ñuble
+2026-Q2,824.0,16,Ñuble

@@ -1,0 +1,116 @@
+﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
+# cita: Banco Central de Chile (2026). Cuentas Nacionales Regionales, PIB regional per cápita (BCCh, US$ corrientes). Base de Datos Estadísticos (BDE), si3.bcentral.cl. Consultado el 2026-12-06.
+# licencia: Información pública del Banco Central de Chile (https://www.bcentral.cl); citar la fuente
+date,value,region_code,region
+2018,19162.0,01,Tarapacá
+2019,18065.0,01,Tarapacá
+2020,17731.0,01,Tarapacá
+2021,23887.0,01,Tarapacá
+2022,21169.0,01,Tarapacá
+2023,23244.0,01,Tarapacá
+2024,24808.0,01,Tarapacá
+2018,38708.0,02,Antofagasta
+2019,34237.0,02,Antofagasta
+2020,36681.0,02,Antofagasta
+2021,49190.0,02,Antofagasta
+2022,50068.0,02,Antofagasta
+2023,47192.0,02,Antofagasta
+2024,49062.0,02,Antofagasta
+2018,18705.0,03,Atacama
+2019,17278.0,03,Atacama
+2020,19022.0,03,Atacama
+2021,26432.0,03,Atacama
+2022,21666.0,03,Atacama
+2023,23356.0,03,Atacama
+2024,24803.0,03,Atacama
+2018,11368.0,04,Coquimbo
+2019,10724.0,04,Coquimbo
+2020,10220.0,04,Coquimbo
+2021,12645.0,04,Coquimbo
+2022,11016.0,04,Coquimbo
+2023,12519.0,04,Coquimbo
+2024,12468.0,04,Coquimbo
+2018,11436.0,05,Valparaíso
+2019,10579.0,05,Valparaíso
+2020,9504.0,05,Valparaíso
+2021,11205.0,05,Valparaíso
+2022,10892.0,05,Valparaíso
+2023,12327.0,05,Valparaíso
+2024,11792.0,05,Valparaíso
+2018,12815.0,06,Libertador General Bernardo O'Higgins
+2019,11919.0,06,Libertador General Bernardo O'Higgins
+2020,11594.0,06,Libertador General Bernardo O'Higgins
+2021,14320.0,06,Libertador General Bernardo O'Higgins
+2022,12590.0,06,Libertador General Bernardo O'Higgins
+2023,14022.0,06,Libertador General Bernardo O'Higgins
+2024,14678.0,06,Libertador General Bernardo O'Higgins
+2018,10150.0,07,Maule
+2019,9476.0,07,Maule
+2020,8900.0,07,Maule
+2021,9969.0,07,Maule
+2022,9324.0,07,Maule
+2023,10899.0,07,Maule
+2024,10979.0,07,Maule
+2018,10760.0,08,Biobío
+2019,10069.0,08,Biobío
+2020,9010.0,08,Biobío
+2021,10560.0,08,Biobío
+2022,10394.0,08,Biobío
+2023,12186.0,08,Biobío
+2024,11836.0,08,Biobío
+2018,8173.0,09,La Araucanía
+2019,7752.0,09,La Araucanía
+2020,7036.0,09,La Araucanía
+2021,8306.0,09,La Araucanía
+2022,7928.0,09,La Araucanía
+2023,9196.0,09,La Araucanía
+2024,8875.0,09,La Araucanía
+2018,11431.0,10,Los Lagos
+2019,11030.0,10,Los Lagos
+2020,9526.0,10,Los Lagos
+2021,10969.0,10,Los Lagos
+2022,10983.0,10,Los Lagos
+2023,12065.0,10,Los Lagos
+2024,11277.0,10,Los Lagos
+2018,18089.0,11,Aysén del General Carlos Ibáñez del Campo
+2019,17931.0,11,Aysén del General Carlos Ibáñez del Campo
+2020,13371.0,11,Aysén del General Carlos Ibáñez del Campo
+2021,15360.0,11,Aysén del General Carlos Ibáñez del Campo
+2022,15810.0,11,Aysén del General Carlos Ibáñez del Campo
+2023,17098.0,11,Aysén del General Carlos Ibáñez del Campo
+2024,15754.0,11,Aysén del General Carlos Ibáñez del Campo
+2018,16588.0,12,Magallanes y de la Antártica Chilena
+2019,16094.0,12,Magallanes y de la Antártica Chilena
+2020,12172.0,12,Magallanes y de la Antártica Chilena
+2021,14412.0,12,Magallanes y de la Antártica Chilena
+2022,15074.0,12,Magallanes y de la Antártica Chilena
+2023,16505.0,12,Magallanes y de la Antártica Chilena
+2024,16142.0,12,Magallanes y de la Antártica Chilena
+2018,15858.0,13,Metropolitana de Santiago
+2019,14536.0,13,Metropolitana de Santiago
+2020,12184.0,13,Metropolitana de Santiago
+2021,14529.0,13,Metropolitana de Santiago
+2022,13763.0,13,Metropolitana de Santiago
+2023,15677.0,13,Metropolitana de Santiago
+2024,14931.0,13,Metropolitana de Santiago
+2018,9730.0,14,Los Ríos
+2019,9016.0,14,Los Ríos
+2020,8205.0,14,Los Ríos
+2021,9568.0,14,Los Ríos
+2022,9157.0,14,Los Ríos
+2023,10463.0,14,Los Ríos
+2024,10343.0,14,Los Ríos
+2018,9249.0,15,Arica y Parinacota
+2019,8499.0,15,Arica y Parinacota
+2020,7471.0,15,Arica y Parinacota
+2021,9102.0,15,Arica y Parinacota
+2022,8985.0,15,Arica y Parinacota
+2023,10459.0,15,Arica y Parinacota
+2024,9855.0,15,Arica y Parinacota
+2018,8594.0,16,Ñuble
+2019,7941.0,16,Ñuble
+2020,7307.0,16,Ñuble
+2021,8764.0,16,Ñuble
+2022,8457.0,16,Ñuble
+2023,9213.0,16,Ñuble
+2024,8964.0,16,Ñuble

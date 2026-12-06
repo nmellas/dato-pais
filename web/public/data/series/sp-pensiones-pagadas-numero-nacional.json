@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "id": "sp-pensiones-pagadas-numero-nacional",
+  "title": "Número de pensiones pagadas en el mes (todos los tipos), total país",
+  "description": "Número de pensiones pagadas en el mes (todos los tipos), total país.",
+  "topic": "pensiones",
+  "geo_level": "pais",
+  "frequency": "M",
+  "unit": "pensiones",
+  "source": "Superintendencia de Pensiones",
+  "source_short": "SP",
+  "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sci&menuN1=pensypape&menuN2=penspag",
+  "api_url": "https://www.spensiones.cl/apps/loadEstadisticas/siSP.php?id=%2Finf_estadistica%2Fafipen%2Fmensual%2F2026%2F10%2Fm59.xls&menu=sci&menuN1=pensypape&menuN2=penspag&orden=450&ext=.xls",
+  "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
+  "citation": "Superintendencia de Pensiones (2026). Total de pensiones pagadas, total país. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "last_observation": "2026-10",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/sp-pensiones-pagadas-numero-nacional.json",
+   "csv": "series/sp-pensiones-pagadas-numero-nacional.csv"
+  },
+  "notes": "Pensiones pagadas por el sistema de AFP y compañías de seguros en el mes (cuadro 45 del Centro de Estadísticas, 'según región y tipo de pensión'), mensual desde enero de 2018 (serie de archivos mensuales; la SP puede corregir cifras). Monto promedio en UF del mes, no en pesos: cambia con la UF y con la composición de pensiones. Región según la planilla de la SP (ver su definición en el cuadro 45). Región XVI (Ñuble) solo desde que existe en la planilla. Corresponde a pensiones del sistema de capitalización individual; no se verificó que incluya beneficios solidarios (Pilar Solidario, PGU), por lo que no debe leerse como el ingreso total de los pensionados."
+ },
+ "data": [
+  {
+   "date": "2018-01",
+   "value": 684878.0
+  },
+  {
+   "date": "2018-02",
+   "value": 689344.0
+  },
+  {
+   "date": "2018-03",
+   "value": 689883.0
+  },
+  {
+   "date": "2018-04",
+   "value": 697447.0
+  },
+  {
+   "date": "2018-05",
+   "value": 701206.0
+  },
+  {
+   "date": "2018-06",
+   "value": 705873.0
+  },
+  {
+   "date": "2018-07",
+   "value": 708063.0
+  },
+  {
+   "date": "2018-08",
+   "value": 711056.0
+  },
+  {
+   "date": "2018-09",
+   "value": 717088.0
+  },
+  {
+   "date": "2018-10",
+   "value": 723909.0
+  },
+  {
+   "date": "2018-11",
+   "value": 730917.0
+  },
+  {
+   "date": "2018-12",
+   "value": 728937.0
+  },
+  {
+   "date": "2019-01",
+   "value": 742314.0
+  },
+  {
+   "date": "2019-02",
+   "value": 746179.0
+  },
+  {
+   "date": "2019-03",
+   "value": 751263.0
+  },
+  {
+   "date": "2019-04",
+   "value": 761834.0
+  },
+  {
+   "date": "2019-05",
+   "value": 762456.0
+  },
+  {
+   "date": "2019-06",
+   "value": 769079.0
+  },
+  {
+   "date": "2019-07",
+   "value": 773038.0
+  },
+  {
+   "date": "2019-08",
+   "value": 776594.0
+  },
+  {
+   "date": "2019-09",
+   "value": 783646.0
+  },
+  {
+   "date": "2019-10",
+   "value": 789965.0
+  },
+  {
+   "date": "2019-11",
+   "value": 795072.0
+  },
+  {
+   "date": "2019-12",
+   "value": 801813.0
+  },
+  {
+   "date": "2020-01",
+   "value": 807931.0
+  },
+  {
+   "date": "2020-02",
+   "value": 815208.0
+  },
+  {
+   "date": "2020-03",
+   "value": 817837.0
+  },
+  {
+   "date": "2020-04",
+   "value": 818579.0
+  },
+  {
+   "date": "2020-05",
+   "value": 818571.0
+  },
+  {
+   "date": "2020-06",
+   "value": 815075.0
+  },
+  {
+   "date": "2020-07",
+   "value": 814575.0
+  },
+  {
+   "date": "2020-08",
+   "value": 796201.0
+  },
+  {
+   "date": "2020-09",
+   "value": 789469.0
+  },
+  {
+   "date": "2020-10",
+   "value": 791085.0
+  },
+  {
+   "date": "2020-11",
+   "value": 795486.0
+  },
+  {
+   "date": "2020-12",
+   "value": 789614.0
+  },
+  {
+   "date": "2021-01",
+   "value": 770790.0
+  },
+  {
+   "date": "2021-02",
+   "value": 770344.0
+  },
+  {
+   "date": "2021-03",
+   "value": 769477.0
+  },
+  {
+   "date": "2021-04",
+   "value": 769196.0
+  },
+  {
+   "date": "2021-05",
+   "value": 747396.0
+  },
+  {
+   "date": "2021-06",
+   "value": 739974.0
+  },
+  {
+   "date": "2021-07",
+   "value": 732829.0
+  },
+  {
+   "date": "2021-08",
+   "value": 729268.0
+  },
+  {
+   "date": "2021-09",
+   "value": 730944.0
+  },
+  {
+   "date": "2021-10",
+   "value": 729793.0
+  },
+  {
+   "date": "2021-11",
+   "value": 731258.0
+  },
+  {
+   "date": "2021-12",
+   "value": 733766.0
+  },
+  {
+   "date": "2022-01",
+   "value": 743069.0
+  },
+  {
+   "date": "2022-02",
+   "value": 748968.0
+  },
+  {
+   "date": "2022-03",
+   "value": 749593.0
+  },
+  {
+   "date": "2022-04",
+   "value": 756379.0
+  },
+  {
+   "date": "2022-05",
+   "value": 778139.0
+  },
+  {
+   "date": "2022-06",
+   "value": 783566.0
+  },
+  {
+   "date": "2022-07",
+   "value": 795295.0
+  },
+  {
+   "date": "2022-08",
+   "value": 799761.0
+  },
+  {
+   "date": "2022-09",
+   "value": 811338.0
+  },
+  {
+   "date": "2022-10",
+   "value": 820044.0
+  },
+  {
+   "date": "2022-11",
+   "value": 830461.0
+  },
+  {
+   "date": "2022-12",
+   "value": 838331.0
+  },
+  {
+   "date": "2023-01",
+   "value": 848771.0
+  },
+  {
+   "date": "2023-02",
+   "value": 855959.0
+  },
+  {
+   "date": "2023-03",
+   "value": 862985.0
+  },
+  {
+   "date": "2023-04",
+   "value": 871555.0
+  },
+  {
+   "date": "2023-05",
+   "value": 878599.0
+  },
+  {
+   "date": "2023-06",
+   "value": 884653.0
+  },
+  {
+   "date": "2023-07",
+   "value": 898438.0
+  },
+  {
+   "date": "2023-08",
+   "value": 903329.0
+  },
+  {
+   "date": "2023-09",
+   "value": 911440.0
+  },
+  {
+   "date": "2023-10",
+   "value": 918196.0
+  },
+  {
+   "date": "2023-11",
+   "value": 927825.0
+  },
+  {
+   "date": "2023-12",
+   "value": 936309.0
+  },
+  {
+   "date": "2024-01",
+   "value": 947301.0
+  },
+  {
+   "date": "2024-02",
+   "value": 957229.0
+  },
+  {
+   "date": "2024-03",
+   "value": 960681.0
+  },
+  {
+   "date": "2024-04",
+   "value": 974505.0
+  },
+  {
+   "date": "2024-05",
+   "value": 983655.0
+  },
+  {
+   "date": "2024-06",
+   "value": 990511.0
+  },
+  {
+   "date": "2024-07",
+   "value": 1000092.0
+  },
+  {
+   "date": "2024-08",
+   "value": 1004448.0
+  },
+  {
+   "date": "2024-09",
+   "value": 1013677.0
+  },
+  {
+   "date": "2024-10",
+   "value": 1024376.0
+  },
+  {
+   "date": "2024-11",
+   "value": 1030697.0
+  },
+  {
+   "date": "2024-12",
+   "value": 1039492.0
+  },
+  {
+   "date": "2025-01",
+   "value": 1050805.0
+  },
+  {
+   "date": "2025-02",
+   "value": 1059659.0
+  },
+  {
+   "date": "2025-03",
+   "value": 1067146.0
+  },
+  {
+   "date": "2025-04",
+   "value": 1077359.0
+  },
+  {
+   "date": "2025-05",
+   "value": 1084635.0
+  },
+  {
+   "date": "2025-06",
+   "value": 1094639.0
+  },
+  {
+   "date": "2025-07",
+   "value": 1102722.0
+  },
+  {
+   "date": "2025-08",
+   "value": 1102872.0
+  },
+  {
+   "date": "2025-09",
+   "value": 1109748.0
+  },
+  {
+   "date": "2025-10",
+   "value": 1123226.0
+  },
+  {
+   "date": "2025-11",
+   "value": 1131133.0
+  },
+  {
+   "date": "2025-12",
+   "value": 1140427.0
+  },
+  {
+   "date": "2026-01",
+   "value": 1151386.0
+  },
+  {
+   "date": "2026-02",
+   "value": 1165131.0
+  },
+  {
+   "date": "2026-03",
+   "value": 1164858.0
+  },
+  {
+   "date": "2026-04",
+   "value": 1177223.0
+  },
+  {
+   "date": "2026-05",
+   "value": 1184706.0
+  },
+  {
+   "date": "2026-06",
+   "value": 1193989.0
+  },
+  {
+   "date": "2026-07",
+   "value": 1200603.0
+  },
+  {
+   "date": "2026-08",
+   "value": 1199003.0
+  },
+  {
+   "date": "2026-09",
+   "value": 1210012.0
+  },
+  {
+   "date": "2026-10",
+   "value": 1217270.0
+  }
+ ]
+}

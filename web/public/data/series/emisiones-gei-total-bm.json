@@ -1,0 +1,246 @@
+{
+ "meta": {
+  "id": "emisiones-gei-total-bm",
+  "title": "Emisiones totales de gases de efecto invernadero (sin UTCUTS)",
+  "description": "Emisiones totales de gases de efecto invernadero (sin UTCUTS). Serie anual del Banco Mundial (indicador EN.GHG.ALL.MT.CE.AR5: Total greenhouse gas emissions excluding LULUCF (Mt CO2e)).",
+  "topic": "medioambiente",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "Mt CO2e",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EN.GHG.ALL.MT.CE.AR5?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.GHG.ALL.MT.CE.AR5?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Total greenhouse gas emissions excluding LULUCF (Mt CO2e), Chile. World Development Indicators, indicador EN.GHG.ALL.MT.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/emisiones-gei-total-bm.json",
+   "csv": "series/emisiones-gei-total-bm.csv"
+  },
+  "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS)."
+ },
+ "data": [
+  {
+   "date": "1970",
+   "value": 48.9079
+  },
+  {
+   "date": "1971",
+   "value": 50.9399
+  },
+  {
+   "date": "1972",
+   "value": 53.4955
+  },
+  {
+   "date": "1973",
+   "value": 52.5667
+  },
+  {
+   "date": "1974",
+   "value": 50.8646
+  },
+  {
+   "date": "1975",
+   "value": 47.6249
+  },
+  {
+   "date": "1976",
+   "value": 47.6529
+  },
+  {
+   "date": "1977",
+   "value": 45.5108
+  },
+  {
+   "date": "1978",
+   "value": 46.0652
+  },
+  {
+   "date": "1979",
+   "value": 48.7863
+  },
+  {
+   "date": "1980",
+   "value": 51.354
+  },
+  {
+   "date": "1981",
+   "value": 50.7792
+  },
+  {
+   "date": "1982",
+   "value": 47.0444
+  },
+  {
+   "date": "1983",
+   "value": 46.9052
+  },
+  {
+   "date": "1984",
+   "value": 47.9125
+  },
+  {
+   "date": "1985",
+   "value": 45.7504
+  },
+  {
+   "date": "1986",
+   "value": 45.506
+  },
+  {
+   "date": "1987",
+   "value": 46.0016
+  },
+  {
+   "date": "1988",
+   "value": 49.9262
+  },
+  {
+   "date": "1989",
+   "value": 55.2322
+  },
+  {
+   "date": "1990",
+   "value": 54.7825
+  },
+  {
+   "date": "1991",
+   "value": 53.3344
+  },
+  {
+   "date": "1992",
+   "value": 55.1697
+  },
+  {
+   "date": "1993",
+   "value": 57.6661
+  },
+  {
+   "date": "1994",
+   "value": 61.4163
+  },
+  {
+   "date": "1995",
+   "value": 66.5223
+  },
+  {
+   "date": "1996",
+   "value": 73.6565
+  },
+  {
+   "date": "1997",
+   "value": 80.3586
+  },
+  {
+   "date": "1998",
+   "value": 80.9401
+  },
+  {
+   "date": "1999",
+   "value": 84.374
+  },
+  {
+   "date": "2000",
+   "value": 80.9636
+  },
+  {
+   "date": "2001",
+   "value": 79.2379
+  },
+  {
+   "date": "2002",
+   "value": 79.7961
+  },
+  {
+   "date": "2003",
+   "value": 81.9608
+  },
+  {
+   "date": "2004",
+   "value": 87.4346
+  },
+  {
+   "date": "2005",
+   "value": 88.0872
+  },
+  {
+   "date": "2006",
+   "value": 89.4558
+  },
+  {
+   "date": "2007",
+   "value": 98.2183
+  },
+  {
+   "date": "2008",
+   "value": 102.6001
+  },
+  {
+   "date": "2009",
+   "value": 98.9627
+  },
+  {
+   "date": "2010",
+   "value": 101.6041
+  },
+  {
+   "date": "2011",
+   "value": 112.2079
+  },
+  {
+   "date": "2012",
+   "value": 116.2296
+  },
+  {
+   "date": "2013",
+   "value": 118.7258
+  },
+  {
+   "date": "2014",
+   "value": 110.9509
+  },
+  {
+   "date": "2015",
+   "value": 116.6424
+  },
+  {
+   "date": "2016",
+   "value": 121.9211
+  },
+  {
+   "date": "2017",
+   "value": 124.5992
+  },
+  {
+   "date": "2018",
+   "value": 126.7867
+  },
+  {
+   "date": "2019",
+   "value": 133.2977
+  },
+  {
+   "date": "2020",
+   "value": 126.1561
+  },
+  {
+   "date": "2021",
+   "value": 127.2099
+  },
+  {
+   "date": "2022",
+   "value": 129.5282
+  },
+  {
+   "date": "2023",
+   "value": 116.8374
+  },
+  {
+   "date": "2024",
+   "value": 118.1209
+  }
+ ]
+}

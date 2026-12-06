@@ -1,0 +1,157 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+const regional = loadCatalog().datasets.filter((d) => d.geo_level === 'region');
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Regiones" description="Mapa interactivo de indicadores económicos por región de Chile.">
+  <section class="wrap" style="padding-top:48px">
+    <p class="eyebrow">Mapa regional</p>
+    <h1>Chile, región por región</h1>
+    {regional.length === 0 ? <p class="muted">Aún no hay series regionales cargadas.</p> : (
+    <div class="controls">
+      <label>Indicador <select id="serie">{regional.map((d) => <option value={d.id}>{d.title}</option>)}</select></label>
+      <label class="yr">Período <input id="year" type="range" min="0" max="0" step="1" /><output id="yearOut" class="num"></output></label>
+      <div class="seg" role="radiogroup" aria-label="Modo de color">
+        <button type="button" data-mode="region" aria-pressed="true">Color por región</button>
+        <button type="button" data-mode="valor" aria-pressed="false">Color por valor</button>
+      </div>
+      <button id="play" class="btn" aria-label="Reproducir la evolución en el tiempo">▶ Animar</button>
+    </div>)}
+  </section>
+  <section class="wrap layout" id="app" data-base={base} data-series={JSON.stringify(regional.map((d) => ({ id: d.id, json: d.files.json })))}>
+    <div class="mapcol"><svg id="map" role="img" aria-label="Mapa coroplético de Chile por región"></svg><div id="legend"></div><div id="tip" class="tip" hidden></div></div>
+    <div class="side">
+      <div class="meta"><h2 id="title"></h2><p id="unit" class="muted"></p></div>
+      <div id="rank"></div>
+      <div id="detail" class="detail"></div>
+      <div id="src"></div>
+    </div>
+  </section>
+</Base>
+<script>
+  import * as d3 from 'd3';
+  import { feature } from 'topojson-client';
+  import * as Plot from '@observablehq/plot';
+  import { renderActions } from '../lib/mapActions';
+  import { regionColor } from '../lib/regionColors';
+  const app = document.getElementById('app')!;
+  const base = app.dataset.base!;
+  const series = JSON.parse(app.dataset.series!) as { id: string; json: string }[];
+  const serieSel = document.getElementById('serie') as HTMLSelectElement | null;
+  const yearIn = document.getElementById('year') as HTMLInputElement;
+  const yearOut = document.getElementById('yearOut')!;
+  const tip = document.getElementById('tip')!;
+  type Row = { date: string; value: number | null; region_code: string; region: string };
+  let geo: any, rows: Row[] = [], meta: any, dates: string[] = [], selected: string | null = null, mode: 'region' | 'valor' = 'region';
+  document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.mode as any; document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render(); }));
+  const fmt = (v: number | null | undefined) => (v == null ? '—' : v.toLocaleString('es-CL', { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 1 }));
+
+  async function init() {
+    if (!serieSel) return;
+    const topo = await (await fetch(`${base}/data/geo/regiones.topo.json`)).json();
+    geo = feature(topo, topo.objects.regiones);
+    const want = new URLSearchParams(location.search).get('serie');
+    if (want && series.some((s) => s.id === want)) serieSel.value = want;
+    const r0 = new URLSearchParams(location.search).get('region'); if (r0) selected = r0;
+    serieSel.addEventListener('change', () => { history.replaceState(null, '', `?serie=${serieSel.value}`); load(); });
+    yearIn.addEventListener('input', render);
+    await load();
+  }
+  async function load() {
+    const s = series.find((x) => x.id === serieSel!.value)!;
+    const j = await (await fetch(`${base}/data/${s.json}`)).json();
+    meta = j.meta;
+    const short = new Map(geo.features.map((f: any) => [f.properties.cut, f.properties.nombre]));
+    rows = (j.data as Row[]).map((r) => ({ ...r, region: ((short.get(r.region_code) as string) ?? r.region).replace(' de Santiago', '') }));
+    dates = [...new Set(rows.filter((r) => r.value != null).map((r) => r.date))].sort();
+    yearIn.max = String(dates.length - 1); yearIn.value = String(dates.length - 1);
+    document.getElementById('title')!.textContent = meta.title;
+    document.getElementById('unit')!.textContent = meta.unit;
+    renderActions(document.getElementById('src')!, meta, base);
+    render();
+  }
+  function render() {
+    const date = dates[+yearIn.value]; yearOut.textContent = date ?? '';
+    const cur = new Map(rows.filter((r) => r.date === date).map((r) => [r.region_code, r]));
+    const vals = rows.filter((r) => r.value != null).map((r) => r.value!);
+    const scale = d3.scaleSequential(d3.interpolatePlasma).domain(d3.extent(vals) as [number, number]);
+    const color = (v: number, cut?: string) => (mode === 'region' ? regionColor(cut) : scale(v));
+    // Mapa: Chile es largo y angosto → SVG alto
+    const svg = d3.select('#map');
+    const W = 260, H = 900;
+    svg.attr('viewBox', `0 0 ${W} ${H}`);
+    const proj = d3.geoTransverseMercator().rotate([71, 0]).fitSize([W, H], geo);
+    const path = d3.geoPath(proj);
+    svg.selectAll('path').data(geo.features, (f: any) => f.properties.cut).join('path')
+      .attr('d', path as any)
+      .attr('fill', (f: any) => { const r = cur.get(f.properties.cut); return r?.value != null ? color(r.value, f.properties.cut) : '#e5e5e5'; })
+      .attr('fill-opacity', (f: any) => (selected && f.properties.cut !== selected ? 0.35 : 1))
+      .attr('stroke', (f: any) => (f.properties.cut === selected ? '#111316' : '#fff'))
+      .attr('stroke-width', (f: any) => (f.properties.cut === selected ? 2 : 0.7))
+      .style('cursor', 'pointer')
+      .on('mousemove', (ev: MouseEvent, f: any) => {
+        const r = cur.get(f.properties.cut);
+        tip.hidden = false; tip.innerHTML = `<strong>${f.properties.nombre}</strong><br>${fmt(r?.value)} <span>${meta.unit}</span>`;
+        const box = (document.querySelector('.mapcol') as HTMLElement).getBoundingClientRect();
+        tip.style.left = ev.clientX - box.left + 14 + 'px'; tip.style.top = ev.clientY - box.top + 'px';
+      })
+      .on('mouseleave', () => (tip.hidden = true))
+      .on('click', (_: any, f: any) => { selected = selected === f.properties.cut ? null : f.properties.cut; render(); });
+    svg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
+    // Leyenda
+    const lg = document.getElementById('legend')!;
+    if (mode === 'valor') lg.replaceChildren(Plot.legend({ color: { type: 'sequential', scheme: 'plasma', domain: scale.domain() }, width: 240, label: meta.unit, tickFormat: (d: number) => d.toLocaleString('es-CL') }));
+    else lg.innerHTML = '<p class="small muted">Cada región tiene su propio color, igual en el mapa, el ranking y los gráficos. El valor está en el ranking y en el tooltip.</p>';
+    // Ranking
+    const ranked = [...cur.values()].filter((r) => r.value != null).sort((a, b) => b.value! - a.value!);
+    const rank = document.getElementById('rank')!;
+    rank.replaceChildren(Plot.plot({
+      width: rank.clientWidth || 520, height: 22 * ranked.length + 30, marginLeft: 150, marginRight: 56,
+      x: { label: null, grid: true, axis: 'top' }, y: { label: null, domain: ranked.map((r) => r.region) },
+      style: { background: 'transparent', fontSize: '12px' },
+      marks: [
+        Plot.barX(ranked, { y: 'region', x: 'value', fill: (r) => color(r.value!, r.region_code), fillOpacity: (r) => (selected && r.region_code !== selected ? 0.35 : 1) }),
+        Plot.text(ranked, { y: 'region', x: 'value', text: (r) => fmt(r.value), dx: 4, textAnchor: 'start', fill: '#464b53', fontFamily: 'IBM Plex Mono' }),
+        Plot.ruleX([0]),
+      ],
+    }));
+    rank.querySelectorAll('[aria-label="bar"] rect').forEach((el, i) => { (el as SVGElement).style.cursor = 'pointer'; el.addEventListener('click', () => { selected = selected === ranked[i].region_code ? null : ranked[i].region_code; render(); }); });
+    // Detalle de región seleccionada
+    const det = document.getElementById('detail')!;
+    if (!selected) { det.innerHTML = '<p class="small muted">Haz clic en una región del mapa o del ranking para ver su evolución.</p>'; return; }
+    const hist = rows.filter((r) => r.region_code === selected && r.value != null);
+    const nat = d3.mean(rows.filter((r) => r.date === date && r.value != null), (r) => r.value!);
+    det.replaceChildren();
+    const h = document.createElement('h3'); h.textContent = hist[0]?.region ?? ''; det.append(h);
+    det.append(Plot.plot({ width: det.clientWidth || 520, height: 200, marginLeft: 48, x: { label: null }, y: { label: null, grid: true }, style: { background: 'transparent' },
+      marks: [Plot.lineY(rows.filter((r) => r.value != null), { x: (r) => r.date, y: 'value', z: 'region', stroke: '#d5d8d2', strokeWidth: 0.8 }), Plot.lineY(hist, { x: (r) => r.date, y: 'value', stroke: regionColor(selected), strokeWidth: 2.4 }), Plot.dot(hist, { x: (r) => r.date, y: 'value', fill: regionColor(selected), r: 2.5, tip: true })] }));
+    const p = document.createElement('p'); p.className = 'small muted'; p.textContent = `Promedio simple entre regiones en ${date}: ${fmt(nat)} ${meta.unit}`; det.append(p);
+  }
+  // Animación
+  const play = document.getElementById('play');
+  let timer: number | undefined;
+  play?.addEventListener('click', () => {
+    if (timer) { clearInterval(timer); timer = undefined; play.textContent = '▶ Animar'; return; }
+    play.textContent = '❚❚ Pausa'; yearIn.value = '0'; render();
+    timer = setInterval(() => { if (+yearIn.value >= dates.length - 1) { clearInterval(timer); timer = undefined; play.textContent = '▶ Animar'; return; } yearIn.value = String(+yearIn.value + 1); render(); }, 700) as unknown as number;
+  });
+  init();
+</script>
+<style>
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:3px;overflow:hidden}
+.seg button{font:500 .8rem var(--sans);background:transparent;border:0;padding:.5em .8em;cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.controls{display:flex;gap:20px;flex-wrap:wrap;align-items:end;margin:20px 0 28px;padding-bottom:20px;border-bottom:1px solid var(--ink)}
+.controls label{display:flex;flex-direction:column;gap:4px;font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.controls select{min-width:280px;font:400 .95rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}
+.yr{min-width:260px} .yr output{font-size:1.4rem;color:var(--ink);letter-spacing:0}
+input[type=range]{accent-color:var(--accent);padding:0;border:0;background:none}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:56px}
+.mapcol{position:relative} #map{width:100%;height:auto;max-height:86vh;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);padding:6px 9px;font-size:.8rem;border-radius:2px;white-space:nowrap;z-index:5}
+.side .meta{border-bottom:1px solid var(--rule);margin-bottom:12px}
+.detail{margin-top:24px;border-top:1px solid var(--ink);padding-top:14px}
+.small{font-size:.8rem}
+@media (max-width:760px){.layout{grid-template-columns:1fr}#map{max-height:70vh}}
+</style>

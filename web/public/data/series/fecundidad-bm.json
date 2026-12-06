@@ -1,0 +1,286 @@
+{
+ "meta": {
+  "id": "fecundidad-bm",
+  "title": "Tasa global de fecundidad",
+  "description": "Tasa global de fecundidad. Serie anual del Banco Mundial (indicador SP.DYN.TFRT.IN: Fertility rate, total (births per woman)).",
+  "topic": "demografia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "hijos por mujer",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.TFRT.IN?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Fertility rate, total (births per woman), Chile. World Development Indicators, indicador SP.DYN.TFRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/fecundidad-bm.json",
+   "csv": "series/fecundidad-bm.csv"
+  },
+  "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 4.697
+  },
+  {
+   "date": "1961",
+   "value": 4.655
+  },
+  {
+   "date": "1962",
+   "value": 4.602
+  },
+  {
+   "date": "1963",
+   "value": 4.536
+  },
+  {
+   "date": "1964",
+   "value": 4.457
+  },
+  {
+   "date": "1965",
+   "value": 4.364
+  },
+  {
+   "date": "1966",
+   "value": 4.259
+  },
+  {
+   "date": "1967",
+   "value": 4.144
+  },
+  {
+   "date": "1968",
+   "value": 4.025
+  },
+  {
+   "date": "1969",
+   "value": 3.902
+  },
+  {
+   "date": "1970",
+   "value": 3.778
+  },
+  {
+   "date": "1971",
+   "value": 3.654
+  },
+  {
+   "date": "1972",
+   "value": 3.53
+  },
+  {
+   "date": "1973",
+   "value": 3.409
+  },
+  {
+   "date": "1974",
+   "value": 3.293
+  },
+  {
+   "date": "1975",
+   "value": 3.182
+  },
+  {
+   "date": "1976",
+   "value": 3.078
+  },
+  {
+   "date": "1977",
+   "value": 2.981
+  },
+  {
+   "date": "1978",
+   "value": 2.892
+  },
+  {
+   "date": "1979",
+   "value": 2.812
+  },
+  {
+   "date": "1980",
+   "value": 2.744
+  },
+  {
+   "date": "1981",
+   "value": 2.689
+  },
+  {
+   "date": "1982",
+   "value": 2.648
+  },
+  {
+   "date": "1983",
+   "value": 2.619
+  },
+  {
+   "date": "1984",
+   "value": 2.601
+  },
+  {
+   "date": "1985",
+   "value": 2.592
+  },
+  {
+   "date": "1986",
+   "value": 2.589
+  },
+  {
+   "date": "1987",
+   "value": 2.59
+  },
+  {
+   "date": "1988",
+   "value": 2.591
+  },
+  {
+   "date": "1989",
+   "value": 2.589
+  },
+  {
+   "date": "1990",
+   "value": 2.579
+  },
+  {
+   "date": "1991",
+   "value": 2.558
+  },
+  {
+   "date": "1992",
+   "value": 2.478
+  },
+  {
+   "date": "1993",
+   "value": 2.43
+  },
+  {
+   "date": "1994",
+   "value": 2.377
+  },
+  {
+   "date": "1995",
+   "value": 2.353
+  },
+  {
+   "date": "1996",
+   "value": 2.284
+  },
+  {
+   "date": "1997",
+   "value": 2.202
+  },
+  {
+   "date": "1998",
+   "value": 2.149
+  },
+  {
+   "date": "1999",
+   "value": 2.074
+  },
+  {
+   "date": "2000",
+   "value": 2.046
+  },
+  {
+   "date": "2001",
+   "value": 2.007
+  },
+  {
+   "date": "2002",
+   "value": 1.934
+  },
+  {
+   "date": "2003",
+   "value": 1.885
+  },
+  {
+   "date": "2004",
+   "value": 1.844
+  },
+  {
+   "date": "2005",
+   "value": 1.825
+  },
+  {
+   "date": "2006",
+   "value": 1.798
+  },
+  {
+   "date": "2007",
+   "value": 1.826
+  },
+  {
+   "date": "2008",
+   "value": 1.85
+  },
+  {
+   "date": "2009",
+   "value": 1.855
+  },
+  {
+   "date": "2010",
+   "value": 1.844
+  },
+  {
+   "date": "2011",
+   "value": 1.823
+  },
+  {
+   "date": "2012",
+   "value": 1.798
+  },
+  {
+   "date": "2013",
+   "value": 1.786
+  },
+  {
+   "date": "2014",
+   "value": 1.774
+  },
+  {
+   "date": "2015",
+   "value": 1.737
+  },
+  {
+   "date": "2016",
+   "value": 1.686
+  },
+  {
+   "date": "2017",
+   "value": 1.563
+  },
+  {
+   "date": "2018",
+   "value": 1.543
+  },
+  {
+   "date": "2019",
+   "value": 1.43
+  },
+  {
+   "date": "2020",
+   "value": 1.307
+  },
+  {
+   "date": "2021",
+   "value": 1.176
+  },
+  {
+   "date": "2022",
+   "value": 1.255
+  },
+  {
+   "date": "2023",
+   "value": 1.167
+  },
+  {
+   "date": "2024",
+   "value": 1.14
+  }
+ ]
+}

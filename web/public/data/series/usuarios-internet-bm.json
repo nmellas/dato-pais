@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "id": "usuarios-internet-bm",
+  "title": "Personas que usan internet",
+  "description": "Personas que usan internet. Serie anual del Banco Mundial (indicador IT.NET.USER.ZS: Individuals using the Internet (% of population)).",
+  "topic": "vivienda",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Individuals using the Internet (% of population), Chile. World Development Indicators, indicador IT.NET.USER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/usuarios-internet-bm.json",
+   "csv": "series/usuarios-internet-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 0
+  },
+  {
+   "date": "1992",
+   "value": 0.0365
+  },
+  {
+   "date": "1993",
+   "value": 0.0718
+  },
+  {
+   "date": "1994",
+   "value": 0.141
+  },
+  {
+   "date": "1995",
+   "value": 0.347
+  },
+  {
+   "date": "1996",
+   "value": 0.683
+  },
+  {
+   "date": "1997",
+   "value": 1.06
+  },
+  {
+   "date": "1998",
+   "value": 1.66
+  },
+  {
+   "date": "1999",
+   "value": 4.1
+  },
+  {
+   "date": "2000",
+   "value": 16.6
+  },
+  {
+   "date": "2001",
+   "value": 19.1
+  },
+  {
+   "date": "2002",
+   "value": 22.1
+  },
+  {
+   "date": "2003",
+   "value": 25.4737788864723
+  },
+  {
+   "date": "2004",
+   "value": 28.1779101232438
+  },
+  {
+   "date": "2005",
+   "value": 31.1753006
+  },
+  {
+   "date": "2006",
+   "value": 34.4977511736017
+  },
+  {
+   "date": "2007",
+   "value": 35.90000153
+  },
+  {
+   "date": "2008",
+   "value": 37.29999924
+  },
+  {
+   "date": "2009",
+   "value": 41.56
+  },
+  {
+   "date": "2010",
+   "value": 45
+  },
+  {
+   "date": "2011",
+   "value": 52.2496072877744
+  },
+  {
+   "date": "2012",
+   "value": 55.04999924
+  },
+  {
+   "date": "2013",
+   "value": 58
+  },
+  {
+   "date": "2014",
+   "value": 61.11000061
+  },
+  {
+   "date": "2015",
+   "value": 76.6295919508796
+  },
+  {
+   "date": "2016",
+   "value": 83.5585860244169
+  },
+  {
+   "date": "2017",
+   "value": 82.3274869338464
+  },
+  {
+   "date": "2018",
+   "value": 84.90000153
+  },
+  {
+   "date": "2019",
+   "value": 85.01760101
+  },
+  {
+   "date": "2020",
+   "value": 87.45929718
+  },
+  {
+   "date": "2021",
+   "value": 90.23280334
+  },
+  {
+   "date": "2022",
+   "value": 92.31819916
+  },
+  {
+   "date": "2023",
+   "value": 94.45742345
+  },
+  {
+   "date": "2024",
+   "value": 95.590243
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "id": "ingresos-tributarios-gobierno-central-pib-bm",
+  "title": "Ingresos tributarios del gobierno central",
+  "description": "Ingresos tributarios del gobierno central. Serie anual del Banco Mundial (indicador GC.TAX.TOTL.GD.ZS: Tax revenue (% of GDP)).",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Tax revenue (% of GDP), Chile. World Development Indicators, indicador GC.TAX.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/ingresos-tributarios-gobierno-central-pib-bm.json",
+   "csv": "series/ingresos-tributarios-gobierno-central-pib-bm.csv"
+  },
+  "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+ },
+ "data": [
+  {
+   "date": "1972",
+   "value": 15.9224229894982
+  },
+  {
+   "date": "1973",
+   "value": 17.0051881634313
+  },
+  {
+   "date": "1974",
+   "value": 15.9688988775224
+  },
+  {
+   "date": "1975",
+   "value": 20.0985522076665
+  },
+  {
+   "date": "1976",
+   "value": 18.0745799385956
+  },
+  {
+   "date": "1977",
+   "value": 18.3521918042929
+  },
+  {
+   "date": "1978",
+   "value": 18.2460516351824
+  },
+  {
+   "date": "1979",
+   "value": 17.5877044630684
+  },
+  {
+   "date": "1980",
+   "value": 18.6925787568221
+  },
+  {
+   "date": "1981",
+   "value": 19.7371408422216
+  },
+  {
+   "date": "1982",
+   "value": 19.5721637532703
+  },
+  {
+   "date": "1983",
+   "value": 18.5989682489998
+  },
+  {
+   "date": "1984",
+   "value": 19.7245477999565
+  },
+  {
+   "date": "1985",
+   "value": 17.9129369664579
+  },
+  {
+   "date": "1986",
+   "value": 17.6978797236696
+  },
+  {
+   "date": "1987",
+   "value": 16.5445349918325
+  },
+  {
+   "date": "1988",
+   "value": 14.3013857925166
+  },
+  {
+   "date": "1989",
+   "value": 13.8639366518689
+  },
+  {
+   "date": "1990",
+   "value": 13.1916391519859
+  },
+  {
+   "date": "1991",
+   "value": 15.0741621731857
+  },
+  {
+   "date": "1992",
+   "value": 15.5435493385271
+  },
+  {
+   "date": "1993",
+   "value": 16.1030196183924
+  },
+  {
+   "date": "1994",
+   "value": 15.5051415719314
+  },
+  {
+   "date": "1995",
+   "value": 15.0239221881507
+  },
+  {
+   "date": "1996",
+   "value": 16.0605426587527
+  },
+  {
+   "date": "1997",
+   "value": 15.7811009565986
+  },
+  {
+   "date": "1998",
+   "value": 15.771289644969
+  },
+  {
+   "date": "1999",
+   "value": 15.0949570823752
+  },
+  {
+   "date": "2000",
+   "value": 16.0724036282154
+  },
+  {
+   "date": "2001",
+   "value": 15.9131257668038
+  },
+  {
+   "date": "2002",
+   "value": 16.0730676241399
+  },
+  {
+   "date": "2003",
+   "value": 15.7688272670367
+  },
+  {
+   "date": "2004",
+   "value": 16.4239450549758
+  },
+  {
+   "date": "2005",
+   "value": 18.1208899058922
+  },
+  {
+   "date": "2006",
+   "value": 19.6120173267628
+  },
+  {
+   "date": "2007",
+   "value": 20.3790285412133
+  },
+  {
+   "date": "2008",
+   "value": 18.7092655630745
+  },
+  {
+   "date": "2009",
+   "value": 14.6058605652765
+  },
+  {
+   "date": "2010",
+   "value": 17.4710062673519
+  },
+  {
+   "date": "2011",
+   "value": 18.9360959983723
+  },
+  {
+   "date": "2012",
+   "value": 18.9910595532311
+  },
+  {
+   "date": "2013",
+   "value": 17.4587728968776
+  },
+  {
+   "date": "2014",
+   "value": 17.0445012148873
+  },
+  {
+   "date": "2015",
+   "value": 17.5460829269259
+  },
+  {
+   "date": "2016",
+   "value": 17.4689644143561
+  },
+  {
+   "date": "2017",
+   "value": 17.5057946834574
+  },
+  {
+   "date": "2018",
+   "value": 18.3955244984111
+  },
+  {
+   "date": "2019",
+   "value": 17.7173642631894
+  },
+  {
+   "date": "2020",
+   "value": 16.1922461585547
+  },
+  {
+   "date": "2021",
+   "value": 19.6648734895169
+  },
+  {
+   "date": "2022",
+   "value": 21.345490267732
+  },
+  {
+   "date": "2023",
+   "value": 17.7043787454348
+  },
+  {
+   "date": "2024",
+   "value": 18.2645857950519
+  }
+ ]
+}

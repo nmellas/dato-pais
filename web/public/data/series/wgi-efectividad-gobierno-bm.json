@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "id": "wgi-efectividad-gobierno-bm",
+  "title": "Efectividad del gobierno (WGI)",
+  "description": "Efectividad del gobierno (WGI). Serie anual del Banco Mundial (indicador GOV_WGI_GE.EST: Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)).",
+  "topic": "gobernanza",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "índice (-2,5 a +2,5)",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/GOV_WGI_GE.EST?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_GE.EST?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Government Effectiveness - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_GE.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/wgi-efectividad-gobierno-bm.json",
+   "csv": "series/wgi-efectividad-gobierno-bm.csv"
+  },
+  "notes": "Worldwide Governance Indicators: indicadores de percepción agregados; el puntaje va de aproximadamente -2,5 (débil) a +2,5 (fuerte)."
+ },
+ "data": [
+  {
+   "date": "1996",
+   "value": 1.0134214
+  },
+  {
+   "date": "1998",
+   "value": 0.9237448
+  },
+  {
+   "date": "2000",
+   "value": 0.9578534
+  },
+  {
+   "date": "2002",
+   "value": 1.0982633
+  },
+  {
+   "date": "2003",
+   "value": 1.1483204
+  },
+  {
+   "date": "2004",
+   "value": 1.1428491
+  },
+  {
+   "date": "2005",
+   "value": 1.2953117
+  },
+  {
+   "date": "2006",
+   "value": 1.2736093
+  },
+  {
+   "date": "2007",
+   "value": 1.2808682
+  },
+  {
+   "date": "2008",
+   "value": 1.2664846
+  },
+  {
+   "date": "2009",
+   "value": 1.333997
+  },
+  {
+   "date": "2010",
+   "value": 1.2083876
+  },
+  {
+   "date": "2011",
+   "value": 1.2731834
+  },
+  {
+   "date": "2012",
+   "value": 1.3079018
+  },
+  {
+   "date": "2013",
+   "value": 1.2777127
+  },
+  {
+   "date": "2014",
+   "value": 1.1779137
+  },
+  {
+   "date": "2015",
+   "value": 1.1198481
+  },
+  {
+   "date": "2016",
+   "value": 1.0533135
+  },
+  {
+   "date": "2017",
+   "value": 1.0363271
+  },
+  {
+   "date": "2018",
+   "value": 1.0985906
+  },
+  {
+   "date": "2019",
+   "value": 1.1067349
+  },
+  {
+   "date": "2020",
+   "value": 0.9318715
+  },
+  {
+   "date": "2021",
+   "value": 0.9124462
+  },
+  {
+   "date": "2022",
+   "value": 0.9289252
+  },
+  {
+   "date": "2023",
+   "value": 1.0056495
+  },
+  {
+   "date": "2024",
+   "value": 1.0140437
+  },
+  {
+   "date": "2025",
+   "value": 1.0424726
+  }
+ ]
+}

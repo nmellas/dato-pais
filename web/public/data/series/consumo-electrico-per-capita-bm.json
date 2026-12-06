@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "id": "consumo-electrico-per-capita-bm",
+  "title": "Consumo de electricidad per cápita",
+  "description": "Consumo de electricidad per cápita. Serie anual del Banco Mundial (indicador EG.USE.ELEC.KH.PC: Electric power consumption (kWh per capita)).",
+  "topic": "energia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "kWh por habitante",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Electric power consumption (kWh per capita), Chile. World Development Indicators, indicador EG.USE.ELEC.KH.PC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/consumo-electrico-per-capita-bm.json",
+   "csv": "series/consumo-electrico-per-capita-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 1222.65273596178
+  },
+  {
+   "date": "1991",
+   "value": 1297.8599583341
+  },
+  {
+   "date": "1992",
+   "value": 1439.79899423655
+  },
+  {
+   "date": "1993",
+   "value": 1497.84332685022
+  },
+  {
+   "date": "1994",
+   "value": 1572.05906348699
+  },
+  {
+   "date": "1995",
+   "value": 1727.77185371541
+  },
+  {
+   "date": "1996",
+   "value": 1907.3511783525
+  },
+  {
+   "date": "1997",
+   "value": 2049.0966174704
+  },
+  {
+   "date": "1998",
+   "value": 2155.36972695103
+  },
+  {
+   "date": "1999",
+   "value": 2368.51352276698
+  },
+  {
+   "date": "2000",
+   "value": 2473.29094112445
+  },
+  {
+   "date": "2001",
+   "value": 2600.57336690757
+  },
+  {
+   "date": "2002",
+   "value": 2698.02007513593
+  },
+  {
+   "date": "2003",
+   "value": 2866.12859905726
+  },
+  {
+   "date": "2004",
+   "value": 3031.81712206627
+  },
+  {
+   "date": "2005",
+   "value": 3064.20455400398
+  },
+  {
+   "date": "2006",
+   "value": 3192.22106226258
+  },
+  {
+   "date": "2007",
+   "value": 3311.14367617564
+  },
+  {
+   "date": "2008",
+   "value": 3312.37245373653
+  },
+  {
+   "date": "2009",
+   "value": 3272.59731503103
+  },
+  {
+   "date": "2010",
+   "value": 3284.06240585785
+  },
+  {
+   "date": "2011",
+   "value": 3559.16637198089
+  },
+  {
+   "date": "2012",
+   "value": 3781.69701341717
+  },
+  {
+   "date": "2013",
+   "value": 3854.52461541541
+  },
+  {
+   "date": "2014",
+   "value": 3716.31635234613
+  },
+  {
+   "date": "2015",
+   "value": 3973.20977136881
+  },
+  {
+   "date": "2016",
+   "value": 4185.58466008595
+  },
+  {
+   "date": "2017",
+   "value": 4053.47998595604
+  },
+  {
+   "date": "2018",
+   "value": 4172.29678141718
+  },
+  {
+   "date": "2019",
+   "value": 4218.62068793083
+  },
+  {
+   "date": "2020",
+   "value": 4166.72173286725
+  },
+  {
+   "date": "2021",
+   "value": 4306.7208858565
+  },
+  {
+   "date": "2022",
+   "value": 4405.86310995387
+  },
+  {
+   "date": "2023",
+   "value": 4323.24702862606
+  },
+  {
+   "date": "2024",
+   "value": 4392.96766959759
+  },
+  {
+   "date": "2025",
+   "value": 4347.80178632131
+  }
+ ]
+}

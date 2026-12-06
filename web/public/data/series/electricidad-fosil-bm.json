@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "id": "electricidad-fosil-bm",
+  "title": "Electricidad de petróleo, gas y carbón",
+  "description": "Electricidad de petróleo, gas y carbón. Serie anual del Banco Mundial (indicador EG.ELC.FOSL.ZS: Electricity production from oil, gas and coal sources (% of total)).",
+  "topic": "energia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la electricidad",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EG.ELC.FOSL.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.FOSL.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Electricity production from oil, gas and coal sources (% of total), Chile. World Development Indicators, indicador EG.ELC.FOSL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/electricidad-fosil-bm.json",
+   "csv": "series/electricidad-fosil-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 46.1626387981711
+  },
+  {
+   "date": "1991",
+   "value": 29.0266018736536
+  },
+  {
+   "date": "1992",
+   "value": 17.3053704780217
+  },
+  {
+   "date": "1993",
+   "value": 18.3352080989876
+  },
+  {
+   "date": "1994",
+   "value": 25.7348577758437
+  },
+  {
+   "date": "1995",
+   "value": 27.5948192814072
+  },
+  {
+   "date": "1996",
+   "value": 39.5470666710051
+  },
+  {
+   "date": "1997",
+   "value": 37.865273147731
+  },
+  {
+   "date": "1998",
+   "value": 51.8291137458109
+  },
+  {
+   "date": "1999",
+   "value": 61.9692628288617
+  },
+  {
+   "date": "2000",
+   "value": 51.4521682718699
+  },
+  {
+   "date": "2001",
+   "value": 45.7384025769439
+  },
+  {
+   "date": "2002",
+   "value": 44.5490142199629
+  },
+  {
+   "date": "2003",
+   "value": 49.8430459757842
+  },
+  {
+   "date": "2004",
+   "value": 53.0991251366974
+  },
+  {
+   "date": "2005",
+   "value": 46.1169118207454
+  },
+  {
+   "date": "2006",
+   "value": 44.7451193058568
+  },
+  {
+   "date": "2007",
+   "value": 55.8444000068366
+  },
+  {
+   "date": "2008",
+   "value": 54.2509714591987
+  },
+  {
+   "date": "2009",
+   "value": 51.0128124897072
+  },
+  {
+   "date": "2010",
+   "value": 59.6121388622299
+  },
+  {
+   "date": "2011",
+   "value": 60.403573113387
+  },
+  {
+   "date": "2012",
+   "value": 63.5546443778584
+  },
+  {
+   "date": "2013",
+   "value": 64.1086703620064
+  },
+  {
+   "date": "2014",
+   "value": 56.6944157844897
+  },
+  {
+   "date": "2015",
+   "value": 56.4112764208237
+  },
+  {
+   "date": "2016",
+   "value": 56.7423803161318
+  },
+  {
+   "date": "2017",
+   "value": 56.0980829022066
+  },
+  {
+   "date": "2018",
+   "value": 53.7558143771481
+  },
+  {
+   "date": "2019",
+   "value": 53.4177724165661
+  },
+  {
+   "date": "2020",
+   "value": 51.3042753562797
+  },
+  {
+   "date": "2021",
+   "value": 51.1577177395533
+  },
+  {
+   "date": "2022",
+   "value": 44.4787474502453
+  },
+  {
+   "date": "2023",
+   "value": 36.4213043430128
+  },
+  {
+   "date": "2024",
+   "value": 31.6432584269663
+  },
+  {
+   "date": "2025",
+   "value": 31.8026804526794
+  }
+ ]
+}

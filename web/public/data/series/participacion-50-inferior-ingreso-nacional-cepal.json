@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "participacion-50-inferior-ingreso-nacional-cepal",
+  "title": "Participación del 50% más pobre en el ingreso nacional",
+  "description": "Participación de los percentiles 1 a 50 en el ingreso nacional (World Inequality Database, vía CEPALSTAT).",
+  "topic": "desigualdad",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del ingreso nacional",
+  "source": "Comisión Económica para América Latina y el Caribe",
+  "source_short": "CEPAL",
+  "source_url": "https://statistics.cepal.org/portal/cepalstat/",
+  "api_url": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/4665/data?lang=es&format=json",
+  "license": "Términos de uso de CEPALSTAT; revisar antes de redistribuir",
+  "citation": "CEPAL (2026). CEPALSTAT, indicador 4665: Participación del 1% superior y el 50% inferior en la distribución del ingreso nacional, Chile. Comisión Económica para América Latina y el Caribe, base de datos CEPALSTAT. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/participacion-50-inferior-ingreso-nacional-cepal.json",
+   "csv": "series/participacion-50-inferior-ingreso-nacional-cepal.csv"
+  },
+  "notes": "Cifras de la World Inequality Database integradas en CEPALSTAT."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 7.52
+  },
+  {
+   "date": "1991",
+   "value": 7.52
+  },
+  {
+   "date": "1992",
+   "value": 7.52
+  },
+  {
+   "date": "1993",
+   "value": 7.52
+  },
+  {
+   "date": "1994",
+   "value": 7.52
+  },
+  {
+   "date": "1995",
+   "value": 7.52
+  },
+  {
+   "date": "1996",
+   "value": 7.52
+  },
+  {
+   "date": "1997",
+   "value": 7.52
+  },
+  {
+   "date": "1998",
+   "value": 7.52
+  },
+  {
+   "date": "1999",
+   "value": 7.52
+  },
+  {
+   "date": "2000",
+   "value": 7.52
+  },
+  {
+   "date": "2001",
+   "value": 7.78
+  },
+  {
+   "date": "2002",
+   "value": 8.03
+  },
+  {
+   "date": "2003",
+   "value": 8.28
+  },
+  {
+   "date": "2004",
+   "value": 7.92
+  },
+  {
+   "date": "2005",
+   "value": 7.56
+  },
+  {
+   "date": "2006",
+   "value": 7.2
+  },
+  {
+   "date": "2007",
+   "value": 7.19
+  },
+  {
+   "date": "2008",
+   "value": 7.18
+  },
+  {
+   "date": "2009",
+   "value": 7.17
+  },
+  {
+   "date": "2010",
+   "value": 6.83
+  },
+  {
+   "date": "2011",
+   "value": 6.49
+  },
+  {
+   "date": "2012",
+   "value": 6.82
+  },
+  {
+   "date": "2013",
+   "value": 7.15
+  },
+  {
+   "date": "2014",
+   "value": 7.27
+  },
+  {
+   "date": "2015",
+   "value": 7.4
+  },
+  {
+   "date": "2016",
+   "value": 7.7
+  },
+  {
+   "date": "2017",
+   "value": 8.0
+  },
+  {
+   "date": "2018",
+   "value": 7.59
+  },
+  {
+   "date": "2019",
+   "value": 7.18
+  },
+  {
+   "date": "2020",
+   "value": 6.77
+  },
+  {
+   "date": "2021",
+   "value": 7.48
+  },
+  {
+   "date": "2022",
+   "value": 8.18
+  },
+  {
+   "date": "2023",
+   "value": 8.18
+  },
+  {
+   "date": "2024",
+   "value": 8.18
+  }
+ ]
+}

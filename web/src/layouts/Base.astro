@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import '../styles/spotlight.css';
+import Spotlight from '../components/Spotlight.astro';
+interface Props { title: string; description?: string }
+const { title, description = 'Datos económicos de Chile de fuentes oficiales, con mapas, descargas y citas.' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const path = Astro.url.pathname;
+const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/fuentes', 'Fuentes y método'] ];
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title} · Datos Económicos de Chile</title>
+  <meta name="description" content={description} />
+  <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href={`${base}/`}><span class="mark" aria-hidden="true"></span><span><b>Datos Económicos</b> / Chile</span></a>
+      <nav>{nav.map(([href, label]) => {
+        const active = href === '/' ? path === `${base}/` || path === base : path.startsWith(base + href);
+        return <a href={base + href} aria-current={active ? 'page' : undefined}>{label}</a>;
+      })}</nav>
+      <button class="qs" type="button" data-open-search aria-label="Abrir buscador"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Buscar<kbd>⌘K</kbd></button>
+    </div>
+  </header>
+  <main><slot /></main>
+  <dialog id="spot-dialog" class="spot-dialog" aria-label="Buscador"><Spotlight variant="modal" /></dialog>
+  <footer class="foot">
+    <div class="wrap">
+      <p>Datos de fuentes oficiales: cada serie enlaza a su fuente original e incluye cómo citarla. Este sitio no altera las cifras; solo las reúne, las documenta y las visualiza.</p>
+      <p class="credit">Desarrollado por Nicolás Mella · <a href="mailto:nmellas@fen.uchile.cl">nmellas@fen.uchile.cl</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+<style>
+.top{border-bottom:1px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:400 1rem var(--mono);letter-spacing:-.02em}
+.brand b{font-weight:600}
+.mark{width:10px;height:10px;background:var(--accent-2);display:inline-block}
+nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
+.qs{display:inline-flex;align-items:center;gap:7px;font:500 .82rem var(--sans);color:var(--ink-2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 8px 6px 10px;cursor:pointer;transition:.15s}
+.qs:hover{border-color:var(--ink);color:var(--ink)}
+.qs kbd{font:500 .68rem var(--mono);color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;padding:0 5px}
+.credit{font-size:.75rem;color:var(--ink-3)} .credit a{color:var(--ink-3)}
+nav a{color:var(--ink-2);text-decoration:none;font-size:.9rem;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:var(--accent-2)}
+.foot{border-top:1px solid var(--rule);margin-top:96px;padding:36px 0 56px;font-size:.85rem;color:var(--ink-2)}
+.foot p{max-width:62ch}
+@media (max-width:720px){.bar{height:auto;flex-direction:column;align-items:flex-start;padding:12px 24px;gap:8px} nav{gap:14px}}
+</style>

@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "id": "universitaria-completa-poblacion-bm",
+  "title": "Población con al menos licenciatura o equivalente (25 años o más)",
+  "description": "Población con al menos licenciatura o equivalente (25 años o más). Serie anual del Banco Mundial (indicador SE.TER.CUAT.BA.ZS: Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)).",
+  "topic": "educacion",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población de 25+",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SE.TER.CUAT.BA.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.TER.CUAT.BA.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.TER.CUAT.BA.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/universitaria-completa-poblacion-bm.json",
+   "csv": "series/universitaria-completa-poblacion-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010",
+   "value": 12.951148798926
+  },
+  {
+   "date": "2011",
+   "value": 10.364580154419
+  },
+  {
+   "date": "2012",
+   "value": 14.042525992784
+  },
+  {
+   "date": "2013",
+   "value": 11.7153797149658
+  },
+  {
+   "date": "2014",
+   "value": 15.2283789799715
+  },
+  {
+   "date": "2015",
+   "value": 13.1031398773193
+  },
+  {
+   "date": "2016",
+   "value": 15.7262938444243
+  },
+  {
+   "date": "2017",
+   "value": 14.6437301635742
+  },
+  {
+   "date": "2018",
+   "value": 17.8410684297064
+  },
+  {
+   "date": "2019",
+   "value": 18.5991363585684
+  },
+  {
+   "date": "2020",
+   "value": 19.1731123093964
+  },
+  {
+   "date": "2021",
+   "value": 19.6066035468373
+  },
+  {
+   "date": "2022",
+   "value": 20.2839308500317
+  },
+  {
+   "date": "2023",
+   "value": 21.5449905281817
+  },
+  {
+   "date": "2024",
+   "value": 22.2672369170038
+  }
+ ]
+}

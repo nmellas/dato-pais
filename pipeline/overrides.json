@@ -1,0 +1,22 @@
+{
+  "_doc": "Correcciones editoriales aplicadas después de cada corrida (run.py). 'title' reemplaza el título; 'note' se agrega a meta.notes. No cambia cifras.",
+  "pib-per-capita-ppa": {"title": "PIB per cápita, PPA (Banco Mundial)"},
+  "pib-per-capita-ppa-fmi": {"title": "PIB per cápita, PPA (FMI, con proyecciones)"},
+  "cuenta-corriente-pib-bm": {"title": "Saldo de la cuenta corriente, % del PIB (Banco Mundial)"},
+  "cuenta-corriente-usd-fmi": {"title": "Saldo de la cuenta corriente, US$ (FMI)"},
+  "empleo-informal-cepal": {"note": "Quiebre metodológico: la caída entre 2016 y 2017 coincide con la nueva medición de informalidad del INE (ENE, desde 2017). Los niveles anteriores y posteriores no son directamente comparables."},
+  "sinim-gasto-educacion-municipal": {"note": "La caída en muchas comunas desde 2018, y sobre todo en 2024-2025, refleja el traspaso de la educación pública municipal a los Servicios Locales de Educación Pública (Ley 21.040), no un recorte del gasto. Un valor 0 indica que el municipio ya no administra educación. El año 2025 tiene cobertura incompleta."},
+  "sinim-gasto-salud-municipal": {"note": "El año más reciente puede tener cobertura incompleta (municipios que aún no informan)."},
+  "sii-ventas-comuna": {"note": "Cambios bruscos en una comuna suelen reflejar traslados de casa matriz de grandes empresas, no cambios en la actividad local. El total nacional es estable."},
+  "sii-ventas-por-empresa-comuna": {"note": "Cambios bruscos en una comuna suelen reflejar traslados de casa matriz de grandes empresas."},
+  "sii-ventas-por-trabajador-comuna": {"note": "Cambios bruscos en una comuna suelen reflejar traslados de casa matriz de grandes empresas."},
+  "cmf-mora-menor90-vivienda-regional": {"note": "Se observan quiebres de nivel en 2008-04, 2008-07 y 2009-01 en todas las regiones, compatibles con cambios de definición o de cobertura de la CMF. Usar con cautela antes de 2009."},
+  "cmf-mora90-vivienda-regional": {"note": "Posibles quiebres de definición en 2008-2009; usar con cautela antes de 2009."},
+  "cmf-mora90-consumo-regional": {"note": "Posibles quiebres de definición en 2008-2009; usar con cautela antes de 2009."},
+  "cmf-mora90-comercial-regional": {"note": "Posibles quiebres de definición en 2008-2009; usar con cautela antes de 2009."},
+  "cobre-produccion-region": {"note": "Solo regiones con producción de cobre; la serie publicada termina en 2018."},
+  "cobre-concentrados-region": {"note": "Solo regiones con producción; la serie publicada termina en 2018."},
+  "cobre-catodos-sxew-region": {"note": "Solo regiones con producción; la serie publicada termina en 2018."},
+  "matricula-secundaria-bm": {"note": "Tasa bruta: puede superar 100% porque incluye a estudiantes fuera del rango de edad oficial."},
+  "matricula-terciaria-bm": {"note": "Tasa bruta: puede superar 100% porque incluye a estudiantes fuera del rango de edad oficial."}
+}

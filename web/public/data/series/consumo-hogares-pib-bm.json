@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "consumo-hogares-pib-bm",
+  "title": "Consumo final de los hogares",
+  "description": "Consumo final de los hogares. Serie anual del Banco Mundial (indicador NE.CON.PRVT.ZS: Households and NPISHs final consumption expenditure (% of GDP)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.CON.PRVT.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Households and NPISHs final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.PRVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/consumo-hogares-pib-bm.json",
+   "csv": "series/consumo-hogares-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 76.7062783785776
+  },
+  {
+   "date": "1961",
+   "value": 76.5473157794092
+  },
+  {
+   "date": "1962",
+   "value": 76.0781247808228
+  },
+  {
+   "date": "1963",
+   "value": 76.5025939512318
+  },
+  {
+   "date": "1964",
+   "value": 75.9202969185667
+  },
+  {
+   "date": "1965",
+   "value": 72.6331644730797
+  },
+  {
+   "date": "1966",
+   "value": 70.3603164995034
+  },
+  {
+   "date": "1967",
+   "value": 70.4826476318467
+  },
+  {
+   "date": "1968",
+   "value": 70.8441999480973
+  },
+  {
+   "date": "1969",
+   "value": 70.5987891126498
+  },
+  {
+   "date": "1970",
+   "value": 69.2259032586463
+  },
+  {
+   "date": "1971",
+   "value": 70.4645764331167
+  },
+  {
+   "date": "1972",
+   "value": 73.84848681727
+  },
+  {
+   "date": "1973",
+   "value": 78.8648267235819
+  },
+  {
+   "date": "1974",
+   "value": 61.015247614557
+  },
+  {
+   "date": "1975",
+   "value": 71.3983009657885
+  },
+  {
+   "date": "1976",
+   "value": 67.6985061362259
+  },
+  {
+   "date": "1977",
+   "value": 71.2370638533684
+  },
+  {
+   "date": "1978",
+   "value": 69.4473093494604
+  },
+  {
+   "date": "1979",
+   "value": 69.3349561947536
+  },
+  {
+   "date": "1980",
+   "value": 69.3772704960006
+  },
+  {
+   "date": "1981",
+   "value": 73.7686552640267
+  },
+  {
+   "date": "1982",
+   "value": 74.4805019826114
+  },
+  {
+   "date": "1983",
+   "value": 70.7237572615896
+  },
+  {
+   "date": "1984",
+   "value": 68.6643928361215
+  },
+  {
+   "date": "1985",
+   "value": 66.7756622775152
+  },
+  {
+   "date": "1986",
+   "value": 64.449968340885
+  },
+  {
+   "date": "1987",
+   "value": 63.0003671291179
+  },
+  {
+   "date": "1988",
+   "value": 59.6064211644356
+  },
+  {
+   "date": "1989",
+   "value": 59.8025392215547
+  },
+  {
+   "date": "1990",
+   "value": 61.3250326487165
+  },
+  {
+   "date": "1991",
+   "value": 62.6710030431767
+  },
+  {
+   "date": "1992",
+   "value": 64.3277406138896
+  },
+  {
+   "date": "1993",
+   "value": 65.0524082968927
+  },
+  {
+   "date": "1994",
+   "value": 64.1415847367404
+  },
+  {
+   "date": "1995",
+   "value": 62.238911487042
+  },
+  {
+   "date": "1996",
+   "value": 60.8344046657229
+  },
+  {
+   "date": "1997",
+   "value": 61.0463797607574
+  },
+  {
+   "date": "1998",
+   "value": 63.1227430833845
+  },
+  {
+   "date": "1999",
+   "value": 62.8747021110889
+  },
+  {
+   "date": "2000",
+   "value": 62.1227322394088
+  },
+  {
+   "date": "2001",
+   "value": 61.715829855553
+  },
+  {
+   "date": "2002",
+   "value": 61.1124316166913
+  },
+  {
+   "date": "2003",
+   "value": 59.9941465108371
+  },
+  {
+   "date": "2004",
+   "value": 57.8444230952211
+  },
+  {
+   "date": "2005",
+   "value": 57.4900575211836
+  },
+  {
+   "date": "2006",
+   "value": 53.4968527983256
+  },
+  {
+   "date": "2007",
+   "value": 53.8233421791667
+  },
+  {
+   "date": "2008",
+   "value": 58.1896336490063
+  },
+  {
+   "date": "2009",
+   "value": 56.6662262007832
+  },
+  {
+   "date": "2010",
+   "value": 56.5880466613561
+  },
+  {
+   "date": "2011",
+   "value": 58.1445945816729
+  },
+  {
+   "date": "2012",
+   "value": 59.3476815527044
+  },
+  {
+   "date": "2013",
+   "value": 60.6858177363787
+  },
+  {
+   "date": "2014",
+   "value": 61.2424028056896
+  },
+  {
+   "date": "2015",
+   "value": 61.7753957582201
+  },
+  {
+   "date": "2016",
+   "value": 62.1600865056803
+  },
+  {
+   "date": "2017",
+   "value": 62.0780218076317
+  },
+  {
+   "date": "2018",
+   "value": 62.0594089183996
+  },
+  {
+   "date": "2019",
+   "value": 61.6642725064421
+  },
+  {
+   "date": "2020",
+   "value": 58.4233587788949
+  },
+  {
+   "date": "2021",
+   "value": 62.0126037508062
+  },
+  {
+   "date": "2022",
+   "value": 63.4918267258295
+  },
+  {
+   "date": "2023",
+   "value": 60.4853093381066
+  },
+  {
+   "date": "2024",
+   "value": 58.2847155512525
+  },
+  {
+   "date": "2025",
+   "value": 56.7442288894416
+  }
+ ]
+}

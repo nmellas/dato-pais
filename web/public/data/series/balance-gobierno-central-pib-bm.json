@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "id": "balance-gobierno-central-pib-bm",
+  "title": "Préstamo neto (+) o endeudamiento neto (-) del gobierno central",
+  "description": "Préstamo neto (+) o endeudamiento neto (-) del gobierno central. Serie anual del Banco Mundial (indicador GC.NLD.TOTL.GD.ZS: Net lending (+) / net borrowing (-) (% of GDP)).",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/GC.NLD.TOTL.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.NLD.TOTL.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Net lending (+) / net borrowing (-) (% of GDP), Chile. World Development Indicators, indicador GC.NLD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/balance-gobierno-central-pib-bm.json",
+   "csv": "series/balance-gobierno-central-pib-bm.csv"
+  },
+  "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+ },
+ "data": [
+  {
+   "date": "1972",
+   "value": -11.9418172421237
+  },
+  {
+   "date": "1973",
+   "value": -5.66839605447711
+  },
+  {
+   "date": "1974",
+   "value": -4.37364746327047
+  },
+  {
+   "date": "1975",
+   "value": 0.782044832983131
+  },
+  {
+   "date": "1976",
+   "value": 1.66696689727684
+  },
+  {
+   "date": "1977",
+   "value": -0.191948114953604
+  },
+  {
+   "date": "1978",
+   "value": 0.459190048553812
+  },
+  {
+   "date": "1979",
+   "value": 5.05367453113759
+  },
+  {
+   "date": "1980",
+   "value": 5.70943061105958
+  },
+  {
+   "date": "1981",
+   "value": 3.23680363664351
+  },
+  {
+   "date": "1982",
+   "value": -3.72093199157151
+  },
+  {
+   "date": "1983",
+   "value": -4.00263680403331
+  },
+  {
+   "date": "1984",
+   "value": -3.55320123146259
+  },
+  {
+   "date": "1985",
+   "value": -1.87344785440953
+  },
+  {
+   "date": "1986",
+   "value": -1.30555251238717
+  },
+  {
+   "date": "1987",
+   "value": 0.519259249219754
+  },
+  {
+   "date": "1988",
+   "value": -0.571225805360363
+  },
+  {
+   "date": "1989",
+   "value": 0.489530995826941
+  },
+  {
+   "date": "1990",
+   "value": 0.322630947798966
+  },
+  {
+   "date": "1991",
+   "value": 1.18891402434511
+  },
+  {
+   "date": "1992",
+   "value": 2.00871139995541
+  },
+  {
+   "date": "1993",
+   "value": 1.63456079384142
+  },
+  {
+   "date": "1994",
+   "value": 1.41193098883851
+  },
+  {
+   "date": "1995",
+   "value": 2.08466052977018
+  },
+  {
+   "date": "1996",
+   "value": 1.98664180002043
+  },
+  {
+   "date": "1997",
+   "value": 1.84613535533896
+  },
+  {
+   "date": "1998",
+   "value": 0.400433275660356
+  },
+  {
+   "date": "1999",
+   "value": -1.29388169259378
+  },
+  {
+   "date": "2000",
+   "value": -0.63266566558493
+  },
+  {
+   "date": "2001",
+   "value": -0.512562970138886
+  },
+  {
+   "date": "2002",
+   "value": -1.18693435162141
+  },
+  {
+   "date": "2003",
+   "value": -0.43569299475668
+  },
+  {
+   "date": "2004",
+   "value": 2.06064525156146
+  },
+  {
+   "date": "2005",
+   "value": 4.41228406590638
+  },
+  {
+   "date": "2006",
+   "value": 7.33657876746517
+  },
+  {
+   "date": "2007",
+   "value": 8.37523724038668
+  },
+  {
+   "date": "2008",
+   "value": 4.51065606515382
+  },
+  {
+   "date": "2009",
+   "value": -4.24188446241115
+  },
+  {
+   "date": "2010",
+   "value": -0.424929387598192
+  },
+  {
+   "date": "2011",
+   "value": 1.29024479364727
+  },
+  {
+   "date": "2012",
+   "value": 0.541407106942835
+  },
+  {
+   "date": "2013",
+   "value": -0.605378261875088
+  },
+  {
+   "date": "2014",
+   "value": -1.56083895943885
+  },
+  {
+   "date": "2015",
+   "value": -2.14568328960442
+  },
+  {
+   "date": "2016",
+   "value": -2.73388798624091
+  },
+  {
+   "date": "2017",
+   "value": -2.55814767454965
+  },
+  {
+   "date": "2018",
+   "value": -1.7258596181872
+  },
+  {
+   "date": "2019",
+   "value": -2.8449559926577
+  },
+  {
+   "date": "2020",
+   "value": -7.21729775248538
+  },
+  {
+   "date": "2021",
+   "value": -7.71866947301322
+  },
+  {
+   "date": "2022",
+   "value": 1.13247874993044
+  },
+  {
+   "date": "2023",
+   "value": -2.38872164006642
+  },
+  {
+   "date": "2024",
+   "value": -2.78695493021126
+  }
+ ]
+}

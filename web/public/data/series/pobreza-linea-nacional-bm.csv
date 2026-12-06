@@ -1,0 +1,20 @@
+﻿# fuente: Banco Mundial (https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CL)
+# cita: World Bank (2026). Poverty headcount ratio at national poverty lines (% of population), Chile. World Development Indicators, indicador SI.POV.NAHC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+date,value
+1987,45.1
+1990,38.6
+1992,32.8
+1994,27.7
+1996,23.2
+1998,21.6
+2000,36
+2003,35.4
+2006,28.7
+2009,24.8
+2011,21.7
+2013,13.9
+2015,11.2
+2017,8.5
+2020,10.7
+2022,6.5

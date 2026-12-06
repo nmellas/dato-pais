@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "id": "participacion-laboral-mujeres-cepal",
+  "title": "Tasa de participación en la fuerza de trabajo, mujeres",
+  "description": "Tasa de participación laboral anual media de las mujeres.",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% (tasa anual media)",
+  "source": "Comisión Económica para América Latina y el Caribe",
+  "source_short": "CEPAL",
+  "source_url": "https://statistics.cepal.org/portal/cepalstat/",
+  "api_url": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2470/data?lang=es&format=json",
+  "license": "Términos de uso de CEPALSTAT; revisar antes de redistribuir",
+  "citation": "CEPAL (2026). CEPALSTAT, indicador 2470: Tasa de participación en la fuerza de trabajo, por  sexo, Chile. Comisión Económica para América Latina y el Caribe, base de datos CEPALSTAT. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/participacion-laboral-mujeres-cepal.json",
+   "csv": "series/participacion-laboral-mujeres-cepal.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010",
+   "value": 46.7995002561216
+  },
+  {
+   "date": "2011",
+   "value": 48.8434112408514
+  },
+  {
+   "date": "2012",
+   "value": 49.0979324826769
+  },
+  {
+   "date": "2013",
+   "value": 49.5647355663532
+  },
+  {
+   "date": "2014",
+   "value": 50.2322191240298
+  },
+  {
+   "date": "2015",
+   "value": 50.2588182383782
+  },
+  {
+   "date": "2016",
+   "value": 50.696404957247
+  },
+  {
+   "date": "2017",
+   "value": 51.6415741498047
+  },
+  {
+   "date": "2018",
+   "value": 52.3000502744354
+  },
+  {
+   "date": "2019",
+   "value": 52.5381898163631
+  },
+  {
+   "date": "2020",
+   "value": 45.306491744335
+  },
+  {
+   "date": "2021",
+   "value": 46.3698229703031
+  },
+  {
+   "date": "2022",
+   "value": 49.8175
+  },
+  {
+   "date": "2023",
+   "value": 51.744337354372
+  },
+  {
+   "date": "2024",
+   "value": 52.5620103904002
+  },
+  {
+   "date": "2025",
+   "value": 52.9281553290941
+  }
+ ]
+}

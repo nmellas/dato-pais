@@ -1,0 +1,229 @@
+{
+ "meta": {
+  "id": "ahorro-bruto-pib-bm",
+  "title": "Ahorro bruto",
+  "description": "Ahorro bruto. Serie anual del Banco Mundial (indicador NY.GNS.ICTR.ZS: Gross savings (% of GDP)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GNS.ICTR.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Gross savings (% of GDP), Chile. World Development Indicators, indicador NY.GNS.ICTR.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/ahorro-bruto-pib-bm.json",
+   "csv": "series/ahorro-bruto-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1975",
+   "value": 9.81485083656659
+  },
+  {
+   "date": "1976",
+   "value": 15.9254935102652
+  },
+  {
+   "date": "1977",
+   "value": 12.6173240630936
+  },
+  {
+   "date": "1978",
+   "value": 14.0644597597675
+  },
+  {
+   "date": "1979",
+   "value": 14.0901881655882
+  },
+  {
+   "date": "1980",
+   "value": 15.645012028529
+  },
+  {
+   "date": "1981",
+   "value": 9.64265562608715
+  },
+  {
+   "date": "1982",
+   "value": 2.92244597240621
+  },
+  {
+   "date": "1983",
+   "value": 7.10965709177104
+  },
+  {
+   "date": "1984",
+   "value": 8.44229747143688
+  },
+  {
+   "date": "1985",
+   "value": 10.3348110690643
+  },
+  {
+   "date": "1986",
+   "value": 13.5107811453806
+  },
+  {
+   "date": "1987",
+   "value": 19.1512186220786
+  },
+  {
+   "date": "1988",
+   "value": 23.2152038793943
+  },
+  {
+   "date": "1989",
+   "value": 24.2894795957918
+  },
+  {
+   "date": "1990",
+   "value": 24.3290776390403
+  },
+  {
+   "date": "1991",
+   "value": 23.4480570467047
+  },
+  {
+   "date": "1992",
+   "value": 22.8071945542299
+  },
+  {
+   "date": "1993",
+   "value": 22.2682123147593
+  },
+  {
+   "date": "1994",
+   "value": 22.1204981483329
+  },
+  {
+   "date": "1995",
+   "value": 24.6205748249686
+  },
+  {
+   "date": "1996",
+   "value": 25.3183250176561
+  },
+  {
+   "date": "1997",
+   "value": 25.0763604901302
+  },
+  {
+   "date": "1998",
+   "value": 23.394979013313
+  },
+  {
+   "date": "1999",
+   "value": 22.4833163552083
+  },
+  {
+   "date": "2000",
+   "value": 22.5017238796311
+  },
+  {
+   "date": "2001",
+   "value": 22.9540058130082
+  },
+  {
+   "date": "2002",
+   "value": 23.1216893179353
+  },
+  {
+   "date": "2003",
+   "value": 23.5378279968254
+  },
+  {
+   "date": "2004",
+   "value": 24.4277327681936
+  },
+  {
+   "date": "2005",
+   "value": 25.1302098186106
+  },
+  {
+   "date": "2006",
+   "value": 27.6498812574935
+  },
+  {
+   "date": "2007",
+   "value": 27.4342310839715
+  },
+  {
+   "date": "2008",
+   "value": 24.1492079294954
+  },
+  {
+   "date": "2009",
+   "value": 24.2769384382053
+  },
+  {
+   "date": "2010",
+   "value": 25.6276932578206
+  },
+  {
+   "date": "2011",
+   "value": 21.6861213065377
+  },
+  {
+   "date": "2012",
+   "value": 23.4686626230969
+  },
+  {
+   "date": "2013",
+   "value": 22.6663184541001
+  },
+  {
+   "date": "2014",
+   "value": 21.6794787310798
+  },
+  {
+   "date": "2015",
+   "value": 22.7338612948598
+  },
+  {
+   "date": "2016",
+   "value": 21.0878070381514
+  },
+  {
+   "date": "2017",
+   "value": 19.8421253926699
+  },
+  {
+   "date": "2018",
+   "value": 19.603708780321
+  },
+  {
+   "date": "2019",
+   "value": 19.6831488302629
+  },
+  {
+   "date": "2020",
+   "value": 19.0916016250211
+  },
+  {
+   "date": "2021",
+   "value": 16.6899038524225
+  },
+  {
+   "date": "2022",
+   "value": 16.8318722707056
+  },
+  {
+   "date": "2023",
+   "value": 20.1458143576453
+  },
+  {
+   "date": "2024",
+   "value": 21.9478492548433
+  },
+  {
+   "date": "2025",
+   "value": 22.8146737618207
+  }
+ ]
+}

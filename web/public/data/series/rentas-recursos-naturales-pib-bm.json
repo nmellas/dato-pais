@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "id": "rentas-recursos-naturales-pib-bm",
+  "title": "Rentas totales de recursos naturales",
+  "description": "Rentas totales de recursos naturales. Serie anual del Banco Mundial (indicador NY.GDP.TOTL.RT.ZS: Total natural resources rents (% of GDP)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.TOTL.RT.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Total natural resources rents (% of GDP), Chile. World Development Indicators, indicador NY.GDP.TOTL.RT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2021",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/rentas-recursos-naturales-pib-bm.json",
+   "csv": "series/rentas-recursos-naturales-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1970",
+   "value": 10.1337971525781
+  },
+  {
+   "date": "1971",
+   "value": 6.60493057257233
+  },
+  {
+   "date": "1972",
+   "value": 5.79741785753672
+  },
+  {
+   "date": "1973",
+   "value": 7.36475733501654
+  },
+  {
+   "date": "1974",
+   "value": 11.1469005022528
+  },
+  {
+   "date": "1975",
+   "value": 13.2400638141578
+  },
+  {
+   "date": "1976",
+   "value": 12.8977687651848
+  },
+  {
+   "date": "1977",
+   "value": 8.77587881957493
+  },
+  {
+   "date": "1978",
+   "value": 7.54057954192026
+  },
+  {
+   "date": "1979",
+   "value": 9.48990916461053
+  },
+  {
+   "date": "1980",
+   "value": 8.71519847548594
+  },
+  {
+   "date": "1981",
+   "value": 5.56381496748019
+  },
+  {
+   "date": "1982",
+   "value": 6.62939973489201
+  },
+  {
+   "date": "1983",
+   "value": 9.16236173269569
+  },
+  {
+   "date": "1984",
+   "value": 8.09788641648206
+  },
+  {
+   "date": "1985",
+   "value": 9.03292014450356
+  },
+  {
+   "date": "1986",
+   "value": 7.08457413109978
+  },
+  {
+   "date": "1987",
+   "value": 8.58218696306459
+  },
+  {
+   "date": "1988",
+   "value": 11.8720794878324
+  },
+  {
+   "date": "1989",
+   "value": 12.8332145779434
+  },
+  {
+   "date": "1990",
+   "value": 11.1674175940099
+  },
+  {
+   "date": "1991",
+   "value": 5.94722567017809
+  },
+  {
+   "date": "1992",
+   "value": 4.63171552198061
+  },
+  {
+   "date": "1993",
+   "value": 3.35411622206962
+  },
+  {
+   "date": "1994",
+   "value": 4.8849330643983
+  },
+  {
+   "date": "1995",
+   "value": 6.55630977481336
+  },
+  {
+   "date": "1996",
+   "value": 4.95869610912803
+  },
+  {
+   "date": "1997",
+   "value": 4.60520277817387
+  },
+  {
+   "date": "1998",
+   "value": 2.51172777125851
+  },
+  {
+   "date": "1999",
+   "value": 3.6694603049762
+  },
+  {
+   "date": "2000",
+   "value": 4.87094937341686
+  },
+  {
+   "date": "2001",
+   "value": 3.94016087143578
+  },
+  {
+   "date": "2002",
+   "value": 3.69658229472728
+  },
+  {
+   "date": "2003",
+   "value": 5.01162090891452
+  },
+  {
+   "date": "2004",
+   "value": 9.56665341226193
+  },
+  {
+   "date": "2005",
+   "value": 9.79630843278012
+  },
+  {
+   "date": "2006",
+   "value": 17.3488493708667
+  },
+  {
+   "date": "2007",
+   "value": 17.1517567156625
+  },
+  {
+   "date": "2008",
+   "value": 13.8254393455321
+  },
+  {
+   "date": "2009",
+   "value": 8.79204050030603
+  },
+  {
+   "date": "2010",
+   "value": 11.9881628362203
+  },
+  {
+   "date": "2011",
+   "value": 12.1645185437385
+  },
+  {
+   "date": "2012",
+   "value": 9.05442637303188
+  },
+  {
+   "date": "2013",
+   "value": 7.66232423505302
+  },
+  {
+   "date": "2014",
+   "value": 6.87780503013052
+  },
+  {
+   "date": "2015",
+   "value": 4.04461870413776
+  },
+  {
+   "date": "2016",
+   "value": 3.20569572328577
+  },
+  {
+   "date": "2017",
+   "value": 5.30261792520974
+  },
+  {
+   "date": "2018",
+   "value": 5.83707726201581
+  },
+  {
+   "date": "2019",
+   "value": 2.56889266052365
+  },
+  {
+   "date": "2020",
+   "value": 5.48716936741024
+  },
+  {
+   "date": "2021",
+   "value": 16.9044168802743
+  }
+ ]
+}

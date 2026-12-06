@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "id": "desocupacion-mujeres-cepal",
+  "title": "Tasa de desocupación, mujeres",
+  "description": "Tasa de desocupación anual media de las mujeres.",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% (tasa anual media)",
+  "source": "Comisión Económica para América Latina y el Caribe",
+  "source_short": "CEPAL",
+  "source_url": "https://statistics.cepal.org/portal/cepalstat/",
+  "api_url": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/127/data?lang=es&format=json",
+  "license": "Términos de uso de CEPALSTAT; revisar antes de redistribuir",
+  "citation": "CEPAL (2026). CEPALSTAT, indicador 127: Tasa de desocupación por sexo, Chile. Comisión Económica para América Latina y el Caribe, base de datos CEPALSTAT. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/desocupacion-mujeres-cepal.json",
+   "csv": "series/desocupacion-mujeres-cepal.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010",
+   "value": 9.85909925956856
+  },
+  {
+   "date": "2011",
+   "value": 8.8709312566484
+  },
+  {
+   "date": "2012",
+   "value": 8.06883283642565
+  },
+  {
+   "date": "2013",
+   "value": 7.05005602155852
+  },
+  {
+   "date": "2014",
+   "value": 7.06919673055934
+  },
+  {
+   "date": "2015",
+   "value": 7.02008314653033
+  },
+  {
+   "date": "2016",
+   "value": 7.22367960518748
+  },
+  {
+   "date": "2017",
+   "value": 7.54310411395225
+  },
+  {
+   "date": "2018",
+   "value": 8.2521667393303
+  },
+  {
+   "date": "2019",
+   "value": 7.95836602301681
+  },
+  {
+   "date": "2020",
+   "value": 11.0063020935274
+  },
+  {
+   "date": "2021",
+   "value": 9.18616669687079
+  },
+  {
+   "date": "2022",
+   "value": 8.4875
+  },
+  {
+   "date": "2023",
+   "value": 9.08891499260158
+  },
+  {
+   "date": "2024",
+   "value": 9.28208741210141
+  },
+  {
+   "date": "2025",
+   "value": 9.23665841832659
+  }
+ ]
+}

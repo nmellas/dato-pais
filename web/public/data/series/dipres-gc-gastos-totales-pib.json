@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "id": "dipres-gc-gastos-totales-pib",
+  "title": "Gastos totales del Gobierno Central (% del PIB)",
+  "description": "Gastos totales (gastos corrientes más adquisición neta de activos no financieros) del Gobierno Central Total.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-15494.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-45401_doc_xls_GCT3.xlsx?ts=1779999261",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, gastos totales, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-gc-gastos-totales-pib.json",
+   "csv": "series/dipres-gc-gastos-totales-pib.csv"
+  },
+  "notes": "Serie anual del Estado de Operaciones del Gobierno Central Total (consolidado, moneda nacional más extranjera), clasificación económica según el Manual de Estadísticas de Finanzas Públicas. La cifra del año más reciente puede ser provisoria y las cifras pueden revisarse en cada actualización. El PIB usado como denominador es el de Cuentas Nacionales del Banco Central; cambios de base o revisiones del PIB modifican retroactivamente el porcentaje. Planilla: Estado De Operaciones De Gobierno: 1990-2025."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 19.522677492426723
+  },
+  {
+   "date": "1991",
+   "value": 19.957078297188282
+  },
+  {
+   "date": "1992",
+   "value": 19.447585930991465
+  },
+  {
+   "date": "1993",
+   "value": 19.602771016737883
+  },
+  {
+   "date": "1994",
+   "value": 19.115483329484505
+  },
+  {
+   "date": "1995",
+   "value": 18.044476179173014
+  },
+  {
+   "date": "1996",
+   "value": 18.926493018505216
+  },
+  {
+   "date": "1997",
+   "value": 18.94309910119354
+  },
+  {
+   "date": "1998",
+   "value": 20.060233935804785
+  },
+  {
+   "date": "1999",
+   "value": 21.757253106886562
+  },
+  {
+   "date": "2000",
+   "value": 20.996216317916346
+  },
+  {
+   "date": "2001",
+   "value": 21.37446604544755
+  },
+  {
+   "date": "2002",
+   "value": 21.380798435895475
+  },
+  {
+   "date": "2003",
+   "value": 20.425426353531535
+  },
+  {
+   "date": "2004",
+   "value": 19.216423551402993
+  },
+  {
+   "date": "2005",
+   "value": 18.624613255514813
+  },
+  {
+   "date": "2006",
+   "value": 17.24856280628511
+  },
+  {
+   "date": "2007",
+   "value": 17.81197937901173
+  },
+  {
+   "date": "2008",
+   "value": 20.334266826255295
+  },
+  {
+   "date": "2009",
+   "value": 23.472128673895696
+  },
+  {
+   "date": "2010",
+   "value": 22.035918937646137
+  },
+  {
+   "date": "2011",
+   "value": 21.3997346614608
+  },
+  {
+   "date": "2012",
+   "value": 21.575562534492303
+  },
+  {
+   "date": "2013",
+   "value": 21.633136993086495
+  },
+  {
+   "date": "2014",
+   "value": 22.315065409781212
+  },
+  {
+   "date": "2015",
+   "value": 23.326622755300892
+  },
+  {
+   "date": "2016",
+   "value": 23.60836053751717
+  },
+  {
+   "date": "2017",
+   "value": 23.78126491774821
+  },
+  {
+   "date": "2018",
+   "value": 23.852360424423047
+  },
+  {
+   "date": "2019",
+   "value": 24.62442401751845
+  },
+  {
+   "date": "2020",
+   "value": 27.218711264415095
+  },
+  {
+   "date": "2021",
+   "value": 31.88386859839513
+  },
+  {
+   "date": "2022",
+   "value": 24.9818552377154
+  },
+  {
+   "date": "2023",
+   "value": 25.317044314058492
+  },
+  {
+   "date": "2024",
+   "value": 24.722440991329464
+  },
+  {
+   "date": "2025",
+   "value": 24.39623198150584
+  }
+ ]
+}

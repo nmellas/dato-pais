@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "id": "dipres-gc-ingresos-tributarios-mmclp",
+  "title": "Ingresos tributarios netos del Gobierno Central (millones de pesos)",
+  "description": "Ingresos tributarios netos del Gobierno Central Total.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "millones de pesos de cada año",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-15494.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-45401_doc_xls_GCT1.xlsx?ts=1779999167",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, ingresos tributarios netos, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-gc-ingresos-tributarios-mmclp.json",
+   "csv": "series/dipres-gc-ingresos-tributarios-mmclp.csv"
+  },
+  "notes": "Serie anual del Estado de Operaciones del Gobierno Central Total (consolidado, moneda nacional más extranjera), clasificación económica según el Manual de Estadísticas de Finanzas Públicas. La cifra del año más reciente puede ser provisoria y las cifras pueden revisarse en cada actualización. Los montos están en pesos corrientes de cada año (no reales). Planilla: Estado De Operaciones De Gobierno: 1990-2025."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 1343548.0
+  },
+  {
+   "date": "1991",
+   "value": 2016897.0
+  },
+  {
+   "date": "1992",
+   "value": 2631315.0
+  },
+  {
+   "date": "1993",
+   "value": 3263032.0
+  },
+  {
+   "date": "1994",
+   "value": 3754270.0
+  },
+  {
+   "date": "1995",
+   "value": 4404511.0
+  },
+  {
+   "date": "1996",
+   "value": 5203887.0
+  },
+  {
+   "date": "1997",
+   "value": 5673200.0
+  },
+  {
+   "date": "1998",
+   "value": 6006676.0
+  },
+  {
+   "date": "1999",
+   "value": 5834817.0
+  },
+  {
+   "date": "2000",
+   "value": 6686173.0
+  },
+  {
+   "date": "2001",
+   "value": 7208410.0
+  },
+  {
+   "date": "2002",
+   "value": 7708999.0
+  },
+  {
+   "date": "2003",
+   "value": 8117320.0
+  },
+  {
+   "date": "2004",
+   "value": 9111790.0
+  },
+  {
+   "date": "2005",
+   "value": 11184791.0
+  },
+  {
+   "date": "2006",
+   "value": 13220515.0
+  },
+  {
+   "date": "2007",
+   "value": 16165759.0
+  },
+  {
+   "date": "2008",
+   "value": 16473295.0
+  },
+  {
+   "date": "2009",
+   "value": 13346556.0
+  },
+  {
+   "date": "2010",
+   "value": 17577713.7
+  },
+  {
+   "date": "2011",
+   "value": 21101202.0
+  },
+  {
+   "date": "2012",
+   "value": 22770030.0
+  },
+  {
+   "date": "2013",
+   "value": 22981746.886300005
+  },
+  {
+   "date": "2014",
+   "value": 24493293.954138
+  },
+  {
+   "date": "2015",
+   "value": 27705143.321872998
+  },
+  {
+   "date": "2016",
+   "value": 29107924.36845
+  },
+  {
+   "date": "2017",
+   "value": 30877922.404786002
+  },
+  {
+   "date": "2018",
+   "value": 34438326.616293
+  },
+  {
+   "date": "2019",
+   "value": 34730219.366253
+  },
+  {
+   "date": "2020",
+   "value": 32364601.405082
+  },
+  {
+   "date": "2021",
+   "value": 45782929.609409004
+  },
+  {
+   "date": "2022",
+   "value": 55923999.705012
+  },
+  {
+   "date": "2023",
+   "value": 50248654.677032
+  },
+  {
+   "date": "2024",
+   "value": 55774398.19591801
+  },
+  {
+   "date": "2025",
+   "value": 60644083.50166099
+  }
+ ]
+}

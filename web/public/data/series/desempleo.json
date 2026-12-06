@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "desempleo",
+  "title": "Desempleo total",
+  "description": "Desempleo total como porcentaje de la fuerza laboral (estimación modelada OIT).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la fuerza laboral",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Unemployment, total (% of total labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/desempleo.json",
+   "csv": "series/desempleo.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 5.23
+  },
+  {
+   "date": "1992",
+   "value": 4.35
+  },
+  {
+   "date": "1993",
+   "value": 4.49
+  },
+  {
+   "date": "1994",
+   "value": 5.87
+  },
+  {
+   "date": "1995",
+   "value": 4.7
+  },
+  {
+   "date": "1996",
+   "value": 7.414
+  },
+  {
+   "date": "1997",
+   "value": 7.136
+  },
+  {
+   "date": "1998",
+   "value": 7.307
+  },
+  {
+   "date": "1999",
+   "value": 11.158
+  },
+  {
+   "date": "2000",
+   "value": 10.491
+  },
+  {
+   "date": "2001",
+   "value": 10.39
+  },
+  {
+   "date": "2002",
+   "value": 10.168
+  },
+  {
+   "date": "2003",
+   "value": 9.765
+  },
+  {
+   "date": "2004",
+   "value": 10.162
+  },
+  {
+   "date": "2005",
+   "value": 9.34
+  },
+  {
+   "date": "2006",
+   "value": 9.024
+  },
+  {
+   "date": "2007",
+   "value": 8.427
+  },
+  {
+   "date": "2008",
+   "value": 9.285
+  },
+  {
+   "date": "2009",
+   "value": 11.313
+  },
+  {
+   "date": "2010",
+   "value": 8.547
+  },
+  {
+   "date": "2011",
+   "value": 7.492
+  },
+  {
+   "date": "2012",
+   "value": 6.79
+  },
+  {
+   "date": "2013",
+   "value": 6.361
+  },
+  {
+   "date": "2014",
+   "value": 6.761
+  },
+  {
+   "date": "2015",
+   "value": 6.605
+  },
+  {
+   "date": "2016",
+   "value": 6.926
+  },
+  {
+   "date": "2017",
+   "value": 7.257
+  },
+  {
+   "date": "2018",
+   "value": 7.623
+  },
+  {
+   "date": "2019",
+   "value": 7.493
+  },
+  {
+   "date": "2020",
+   "value": 10.934
+  },
+  {
+   "date": "2021",
+   "value": 9.281
+  },
+  {
+   "date": "2022",
+   "value": 8.249
+  },
+  {
+   "date": "2023",
+   "value": 9.013
+  },
+  {
+   "date": "2024",
+   "value": 8.718
+  },
+  {
+   "date": "2025",
+   "value": 8.974
+  }
+ ]
+}

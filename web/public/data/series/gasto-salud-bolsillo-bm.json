@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "id": "gasto-salud-bolsillo-bm",
+  "title": "Gasto de bolsillo en salud",
+  "description": "Gasto de bolsillo en salud. Serie anual del Banco Mundial (indicador SH.XPD.OOPC.CH.ZS: Out-of-pocket expenditure (% of current health expenditure)).",
+  "topic": "salud",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del gasto corriente en salud",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.XPD.OOPC.CH.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Out-of-pocket expenditure (% of current health expenditure), Chile. World Development Indicators, indicador SH.XPD.OOPC.CH.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/gasto-salud-bolsillo-bm.json",
+   "csv": "series/gasto-salud-bolsillo-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2000",
+   "value": 42.81496429
+  },
+  {
+   "date": "2001",
+   "value": 42.61517334
+  },
+  {
+   "date": "2002",
+   "value": 42.48400497
+  },
+  {
+   "date": "2003",
+   "value": 42.76384735
+  },
+  {
+   "date": "2004",
+   "value": 41.84412003
+  },
+  {
+   "date": "2005",
+   "value": 42.47086716
+  },
+  {
+   "date": "2006",
+   "value": 40.74998093
+  },
+  {
+   "date": "2007",
+   "value": 39.18727112
+  },
+  {
+   "date": "2008",
+   "value": 37.43042755
+  },
+  {
+   "date": "2009",
+   "value": 34.58893585
+  },
+  {
+   "date": "2010",
+   "value": 34.46762848
+  },
+  {
+   "date": "2011",
+   "value": 34.49925995
+  },
+  {
+   "date": "2012",
+   "value": 33.40764236
+  },
+  {
+   "date": "2013",
+   "value": 33.63830948
+  },
+  {
+   "date": "2014",
+   "value": 34.26873016
+  },
+  {
+   "date": "2015",
+   "value": 34.50925446
+  },
+  {
+   "date": "2016",
+   "value": 34.75082779
+  },
+  {
+   "date": "2017",
+   "value": 33.30509567
+  },
+  {
+   "date": "2018",
+   "value": 32.69705963
+  },
+  {
+   "date": "2019",
+   "value": 32.34170532
+  },
+  {
+   "date": "2020",
+   "value": 29.04245186
+  },
+  {
+   "date": "2021",
+   "value": 32.63452148
+  },
+  {
+   "date": "2022",
+   "value": 35.5993309
+  },
+  {
+   "date": "2023",
+   "value": 34.59329987
+  },
+  {
+   "date": "2024",
+   "value": 39.14786911
+  }
+ ]
+}

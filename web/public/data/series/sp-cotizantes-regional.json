@@ -1,0 +1,3501 @@
+{
+ "meta": {
+  "id": "sp-cotizantes-regional",
+  "title": "Cotizantes del sistema de AFP por región (diciembre de cada año)",
+  "description": "Número de cotizantes en el mes de diciembre, por región.",
+  "topic": "pensiones",
+  "geo_level": "region",
+  "frequency": "A",
+  "unit": "personas",
+  "source": "Superintendencia de Pensiones",
+  "source_short": "SP",
+  "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sest&menuN1=sistpens&menuN2=cotiz",
+  "api_url": "https://www.spensiones.cl/inf_estadistica/series_afp/cotizantes/cotizantes_region.xls",
+  "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
+  "citation": "Superintendencia de Pensiones (2026). Cotizantes por región, series AFP. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/sp-cotizantes-regional.json",
+   "csv": "series/sp-cotizantes-regional.csv"
+  },
+  "notes": "Número de afiliados que cotizaron en diciembre de cada año (por remuneraciones devengadas el mes anterior), sistema de AFP. Cifras a diciembre. Las regiones XIV (Los Ríos), XV (Arica y Parinacota) y XVI (Ñuble) existen solo desde 2007 y 2018; antes sus afiliados figuran en las regiones de origen (X, I y VIII), por lo que esas regiones no son comparables en el tiempo. La categoría 'Sin información' se excluye. La región corresponde a la que registra la AFP, no necesariamente al lugar de trabajo. ",
+  "region_code_system": "CUT-2"
+ },
+ "data": [
+  {
+   "date": "1985",
+   "value": 39924.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1986",
+   "value": 44913.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1987",
+   "value": 49585.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1988",
+   "value": 51035.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1989",
+   "value": 54426.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1990",
+   "value": 53536.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1991",
+   "value": 56440.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1992",
+   "value": 60143.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1993",
+   "value": 60853.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1994",
+   "value": 61497.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1995",
+   "value": 63673.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1996",
+   "value": 62542.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1997",
+   "value": 71424.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1998",
+   "value": 68855.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1999",
+   "value": 68396.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2000",
+   "value": 69447.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2001",
+   "value": 72829.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2002",
+   "value": 75562.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2003",
+   "value": 79013.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2004",
+   "value": 83220.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2005",
+   "value": 90546.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2006",
+   "value": 93749.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2007",
+   "value": 60109.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2008",
+   "value": 63763.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2009",
+   "value": 65883.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2010",
+   "value": 70764.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2011",
+   "value": 78006.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2012",
+   "value": 81935.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2013",
+   "value": 87496.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2014",
+   "value": 90019.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2015",
+   "value": 91194.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2016",
+   "value": 90702.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2017",
+   "value": 91956.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2018",
+   "value": 93744.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2019",
+   "value": 98034.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2020",
+   "value": 94656.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2021",
+   "value": 105264.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2022",
+   "value": 108632.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2023",
+   "value": 108494.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2024",
+   "value": 110058.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2025",
+   "value": 113317.0,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "1985",
+   "value": 46633.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1986",
+   "value": 53236.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1987",
+   "value": 58190.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1988",
+   "value": 61551.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1989",
+   "value": 68163.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1990",
+   "value": 68948.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1991",
+   "value": 69873.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1992",
+   "value": 74422.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1993",
+   "value": 76593.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1994",
+   "value": 76158.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1995",
+   "value": 80207.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1996",
+   "value": 81042.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1997",
+   "value": 89014.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1998",
+   "value": 89328.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1999",
+   "value": 87003.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2000",
+   "value": 90167.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2001",
+   "value": 95722.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2002",
+   "value": 98357.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2003",
+   "value": 101153.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2004",
+   "value": 108043.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2005",
+   "value": 116896.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2006",
+   "value": 120881.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2007",
+   "value": 137009.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2008",
+   "value": 138957.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2009",
+   "value": 145227.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2010",
+   "value": 155100.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2011",
+   "value": 161388.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2012",
+   "value": 170364.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2013",
+   "value": 182172.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2014",
+   "value": 190517.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2015",
+   "value": 189304.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2016",
+   "value": 191196.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2017",
+   "value": 192998.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2018",
+   "value": 200717.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2019",
+   "value": 203681.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2020",
+   "value": 205650.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2021",
+   "value": 224395.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2022",
+   "value": 231120.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2023",
+   "value": 231407.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2024",
+   "value": 233008.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2025",
+   "value": 241298.0,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "1985",
+   "value": 23541.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1986",
+   "value": 26316.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1987",
+   "value": 29483.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1988",
+   "value": 31265.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1989",
+   "value": 33247.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1990",
+   "value": 35250.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1991",
+   "value": 36687.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1992",
+   "value": 38586.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1993",
+   "value": 39625.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1994",
+   "value": 41420.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1995",
+   "value": 42005.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1996",
+   "value": 42300.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1997",
+   "value": 44953.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1998",
+   "value": 43957.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1999",
+   "value": 45128.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2000",
+   "value": 47801.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2001",
+   "value": 49282.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2002",
+   "value": 49498.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2003",
+   "value": 50929.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2004",
+   "value": 55445.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2005",
+   "value": 58777.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2006",
+   "value": 62671.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2007",
+   "value": 67786.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2008",
+   "value": 69369.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2009",
+   "value": 71340.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2010",
+   "value": 75755.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2011",
+   "value": 78635.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2012",
+   "value": 82285.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2013",
+   "value": 85545.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2014",
+   "value": 88134.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2015",
+   "value": 87409.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2016",
+   "value": 87346.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2017",
+   "value": 89844.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2018",
+   "value": 91421.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2019",
+   "value": 91369.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2020",
+   "value": 92361.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2021",
+   "value": 98805.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2022",
+   "value": 99750.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2023",
+   "value": 97362.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2024",
+   "value": 99766.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2025",
+   "value": 101877.0,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "1985",
+   "value": 33486.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1986",
+   "value": 38928.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1987",
+   "value": 44654.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1988",
+   "value": 49094.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1989",
+   "value": 53597.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1990",
+   "value": 55866.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1991",
+   "value": 60521.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1992",
+   "value": 65997.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1993",
+   "value": 69500.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1994",
+   "value": 72614.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1995",
+   "value": 74924.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1996",
+   "value": 77377.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1997",
+   "value": 78453.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1998",
+   "value": 77330.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1999",
+   "value": 83021.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2000",
+   "value": 84116.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2001",
+   "value": 87118.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2002",
+   "value": 87391.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2003",
+   "value": 92593.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2004",
+   "value": 101823.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2005",
+   "value": 111701.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2006",
+   "value": 113820.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2007",
+   "value": 128476.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2008",
+   "value": 131337.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2009",
+   "value": 135395.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2010",
+   "value": 146581.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2011",
+   "value": 157125.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2012",
+   "value": 166880.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2013",
+   "value": 175263.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2014",
+   "value": 181783.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2015",
+   "value": 185772.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2016",
+   "value": 188002.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2017",
+   "value": 195708.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2018",
+   "value": 200585.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2019",
+   "value": 201638.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2020",
+   "value": 202393.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2021",
+   "value": 221250.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2022",
+   "value": 222701.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2023",
+   "value": 217595.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2024",
+   "value": 226224.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2025",
+   "value": 230128.0,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "1985",
+   "value": 133249.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1986",
+   "value": 147716.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1987",
+   "value": 166140.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1988",
+   "value": 174411.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1989",
+   "value": 187324.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1990",
+   "value": 187933.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1991",
+   "value": 201888.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1992",
+   "value": 220747.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1993",
+   "value": 228614.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1994",
+   "value": 238211.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1995",
+   "value": 241691.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1996",
+   "value": 241623.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1997",
+   "value": 258777.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1998",
+   "value": 251678.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1999",
+   "value": 262805.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2000",
+   "value": 261930.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2001",
+   "value": 272345.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2002",
+   "value": 269693.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2003",
+   "value": 277012.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2004",
+   "value": 292228.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2005",
+   "value": 319879.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2006",
+   "value": 322501.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2007",
+   "value": 358684.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2008",
+   "value": 371221.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2009",
+   "value": 386272.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2010",
+   "value": 404669.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2011",
+   "value": 421275.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2012",
+   "value": 436537.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2013",
+   "value": 458622.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2014",
+   "value": 471722.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2015",
+   "value": 484294.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2016",
+   "value": 490803.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2017",
+   "value": 498783.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2018",
+   "value": 511448.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2019",
+   "value": 516488.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2020",
+   "value": 501361.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2021",
+   "value": 548471.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2022",
+   "value": 546390.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2023",
+   "value": 531979.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2024",
+   "value": 533152.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2025",
+   "value": 538683.0,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "1985",
+   "value": 63689.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1986",
+   "value": 70579.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1987",
+   "value": 79791.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1988",
+   "value": 85224.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1989",
+   "value": 93190.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1990",
+   "value": 95168.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1991",
+   "value": 103788.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1992",
+   "value": 112555.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1993",
+   "value": 114371.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1994",
+   "value": 114331.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1995",
+   "value": 117058.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1996",
+   "value": 118545.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1997",
+   "value": 121120.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1998",
+   "value": 124570.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1999",
+   "value": 126634.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2000",
+   "value": 132351.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2001",
+   "value": 135890.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2002",
+   "value": 140045.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2003",
+   "value": 146837.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2004",
+   "value": 162752.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2005",
+   "value": 176665.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2006",
+   "value": 180514.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2007",
+   "value": 198799.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2008",
+   "value": 207594.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2009",
+   "value": 208324.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2010",
+   "value": 220430.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2011",
+   "value": 227149.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2012",
+   "value": 230059.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2013",
+   "value": 242487.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2014",
+   "value": 256612.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2015",
+   "value": 258875.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2016",
+   "value": 268937.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2017",
+   "value": 276887.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2018",
+   "value": 283577.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2019",
+   "value": 291144.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2020",
+   "value": 290064.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2021",
+   "value": 304527.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2022",
+   "value": 320142.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2023",
+   "value": 305081.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2024",
+   "value": 328076.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2025",
+   "value": 333620.0,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "1985",
+   "value": 63242.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1986",
+   "value": 70590.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1987",
+   "value": 80415.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1988",
+   "value": 85539.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1989",
+   "value": 92323.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1990",
+   "value": 94671.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1991",
+   "value": 101577.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1992",
+   "value": 111410.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1993",
+   "value": 111314.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1994",
+   "value": 117547.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1995",
+   "value": 119720.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1996",
+   "value": 125756.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1997",
+   "value": 129575.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1998",
+   "value": 130340.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1999",
+   "value": 134188.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2000",
+   "value": 139087.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2001",
+   "value": 143867.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2002",
+   "value": 143215.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2003",
+   "value": 151119.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2004",
+   "value": 156281.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2005",
+   "value": 176683.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2006",
+   "value": 183928.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2007",
+   "value": 200972.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2008",
+   "value": 210552.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2009",
+   "value": 210362.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2010",
+   "value": 225047.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2011",
+   "value": 237355.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2012",
+   "value": 245905.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2013",
+   "value": 256401.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2014",
+   "value": 269186.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2015",
+   "value": 273596.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2016",
+   "value": 287003.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2017",
+   "value": 292118.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2018",
+   "value": 306088.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2019",
+   "value": 310858.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2020",
+   "value": 311002.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2021",
+   "value": 325411.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2022",
+   "value": 326184.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2023",
+   "value": 309779.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2024",
+   "value": 329692.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2025",
+   "value": 334444.0,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "1985",
+   "value": 143381.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1986",
+   "value": 163056.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1987",
+   "value": 183622.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1988",
+   "value": 199930.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1989",
+   "value": 217894.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1990",
+   "value": 222067.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1991",
+   "value": 231188.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1992",
+   "value": 245404.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1993",
+   "value": 259601.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1994",
+   "value": 267180.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1995",
+   "value": 272695.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1996",
+   "value": 276653.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1997",
+   "value": 284380.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1998",
+   "value": 276785.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1999",
+   "value": 292035.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2000",
+   "value": 290902.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2001",
+   "value": 301873.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2002",
+   "value": 303120.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2003",
+   "value": 315889.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2004",
+   "value": 328825.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2005",
+   "value": 363821.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2006",
+   "value": 371712.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2007",
+   "value": 398779.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2008",
+   "value": 413932.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2009",
+   "value": 422834.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2010",
+   "value": 455127.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2011",
+   "value": 464154.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2012",
+   "value": 485038.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2013",
+   "value": 504908.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2014",
+   "value": 517718.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2015",
+   "value": 527613.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2016",
+   "value": 539691.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2017",
+   "value": 547140.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2018",
+   "value": 442499.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2019",
+   "value": 450315.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2020",
+   "value": 447971.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2021",
+   "value": 485318.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2022",
+   "value": 483334.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2023",
+   "value": 467956.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2024",
+   "value": 473583.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2025",
+   "value": 475087.0,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "1985",
+   "value": 47095.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1986",
+   "value": 53727.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1987",
+   "value": 58566.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1988",
+   "value": 62991.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1989",
+   "value": 68922.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1990",
+   "value": 71163.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1991",
+   "value": 77286.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1992",
+   "value": 86067.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1993",
+   "value": 89693.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1994",
+   "value": 91582.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1995",
+   "value": 95242.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1996",
+   "value": 95060.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1997",
+   "value": 98220.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1998",
+   "value": 98028.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1999",
+   "value": 103975.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2000",
+   "value": 108550.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2001",
+   "value": 108848.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2002",
+   "value": 110473.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2003",
+   "value": 113851.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2004",
+   "value": 121097.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2005",
+   "value": 133784.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2006",
+   "value": 137101.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2007",
+   "value": 151480.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2008",
+   "value": 156497.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2009",
+   "value": 160899.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2010",
+   "value": 171090.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2011",
+   "value": 181046.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2012",
+   "value": 190570.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2013",
+   "value": 202398.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2014",
+   "value": 210244.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2015",
+   "value": 217332.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2016",
+   "value": 222233.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2017",
+   "value": 226521.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2018",
+   "value": 232507.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2019",
+   "value": 233826.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2020",
+   "value": 229010.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2021",
+   "value": 248570.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2022",
+   "value": 247718.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2023",
+   "value": 239784.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2024",
+   "value": 245194.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2025",
+   "value": 246892.0,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "1985",
+   "value": 71825.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1986",
+   "value": 81473.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1987",
+   "value": 92691.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1988",
+   "value": 100857.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1989",
+   "value": 109627.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1990",
+   "value": 111212.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1991",
+   "value": 120764.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1992",
+   "value": 130114.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1993",
+   "value": 135049.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1994",
+   "value": 138826.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1995",
+   "value": 142763.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1996",
+   "value": 144407.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1997",
+   "value": 148325.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1998",
+   "value": 148168.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1999",
+   "value": 153875.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2000",
+   "value": 160191.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2001",
+   "value": 167465.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2002",
+   "value": 168036.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2003",
+   "value": 176299.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2004",
+   "value": 188778.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2005",
+   "value": 205770.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2006",
+   "value": 217730.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2007",
+   "value": 170142.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2008",
+   "value": 170807.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2009",
+   "value": 165461.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2010",
+   "value": 180899.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2011",
+   "value": 190519.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2012",
+   "value": 201723.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2013",
+   "value": 213369.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2014",
+   "value": 222297.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2015",
+   "value": 224849.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2016",
+   "value": 227401.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2017",
+   "value": 236565.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2018",
+   "value": 244740.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2019",
+   "value": 250816.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2020",
+   "value": 254684.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2021",
+   "value": 266281.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2022",
+   "value": 265499.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2023",
+   "value": 261724.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2024",
+   "value": 265631.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2025",
+   "value": 268001.0,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "1985",
+   "value": 7073.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1986",
+   "value": 8409.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1987",
+   "value": 9129.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1988",
+   "value": 9676.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1989",
+   "value": 9933.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1990",
+   "value": 10326.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1991",
+   "value": 11158.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1992",
+   "value": 11620.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1993",
+   "value": 12078.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1994",
+   "value": 12755.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1995",
+   "value": 13112.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1996",
+   "value": 13801.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1997",
+   "value": 14437.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1998",
+   "value": 14485.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1999",
+   "value": 15762.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2000",
+   "value": 15888.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2001",
+   "value": 16691.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2002",
+   "value": 16641.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2003",
+   "value": 17024.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2004",
+   "value": 18816.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2005",
+   "value": 20272.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2006",
+   "value": 21867.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2007",
+   "value": 22234.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2008",
+   "value": 22917.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2009",
+   "value": 22976.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2010",
+   "value": 23434.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2011",
+   "value": 25809.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2012",
+   "value": 26324.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2013",
+   "value": 27325.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2014",
+   "value": 28281.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2015",
+   "value": 29009.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2016",
+   "value": 29129.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2017",
+   "value": 29312.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2018",
+   "value": 29334.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2019",
+   "value": 29911.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2020",
+   "value": 30674.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2021",
+   "value": 32213.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2022",
+   "value": 31358.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2023",
+   "value": 31255.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2024",
+   "value": 33004.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2025",
+   "value": 33805.0,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "1985",
+   "value": 20629.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1986",
+   "value": 23304.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1987",
+   "value": 25683.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1988",
+   "value": 25442.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1989",
+   "value": 26104.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1990",
+   "value": 26454.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1991",
+   "value": 28233.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1992",
+   "value": 29334.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1993",
+   "value": 30287.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1994",
+   "value": 30895.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1995",
+   "value": 31667.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1996",
+   "value": 31826.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1997",
+   "value": 32643.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1998",
+   "value": 32884.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1999",
+   "value": 33459.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2000",
+   "value": 33693.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2001",
+   "value": 35234.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2002",
+   "value": 35027.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2003",
+   "value": 36031.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2004",
+   "value": 37616.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2005",
+   "value": 39324.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2006",
+   "value": 40689.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2007",
+   "value": 42963.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2008",
+   "value": 46058.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2009",
+   "value": 45922.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2010",
+   "value": 47593.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2011",
+   "value": 49419.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2012",
+   "value": 51426.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2013",
+   "value": 53158.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2014",
+   "value": 53974.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2015",
+   "value": 53649.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2016",
+   "value": 54770.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2017",
+   "value": 56240.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2018",
+   "value": 58350.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2019",
+   "value": 59850.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2020",
+   "value": 55037.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2021",
+   "value": 60184.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2022",
+   "value": 60734.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2023",
+   "value": 59899.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2024",
+   "value": 62119.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2025",
+   "value": 63120.0,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "1985",
+   "value": 626830.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1986",
+   "value": 710357.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1987",
+   "value": 797581.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1988",
+   "value": 835288.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1989",
+   "value": 902824.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1990",
+   "value": 928676.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1991",
+   "value": 1018170.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1992",
+   "value": 1107724.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1993",
+   "value": 1138411.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1994",
+   "value": 1166821.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1995",
+   "value": 1192679.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1996",
+   "value": 1233602.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1997",
+   "value": 1289488.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1998",
+   "value": 1262796.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "1999",
+   "value": 1283893.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2000",
+   "value": 1312443.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2001",
+   "value": 1347501.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2002",
+   "value": 1359450.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2003",
+   "value": 1422137.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2004",
+   "value": 1374604.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2005",
+   "value": 1500989.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2006",
+   "value": 1605487.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2007",
+   "value": 1806729.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2008",
+   "value": 1849106.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2009",
+   "value": 1898495.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2010",
+   "value": 2068472.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2011",
+   "value": 2186987.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2012",
+   "value": 2320706.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2013",
+   "value": 2211783.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2014",
+   "value": 2272084.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2015",
+   "value": 2331902.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2016",
+   "value": 2377863.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2017",
+   "value": 2435604.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2018",
+   "value": 2531014.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2019",
+   "value": 2551438.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2020",
+   "value": 2465087.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2021",
+   "value": 2652048.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2022",
+   "value": 2670191.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2023",
+   "value": 2602958.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2024",
+   "value": 2626092.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2025",
+   "value": 2678039.0,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2007",
+   "value": 66900.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2008",
+   "value": 66666.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2009",
+   "value": 69858.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2010",
+   "value": 73096.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2011",
+   "value": 75267.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2012",
+   "value": 78099.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2013",
+   "value": 83837.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2014",
+   "value": 86948.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2015",
+   "value": 89822.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2016",
+   "value": 92628.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2017",
+   "value": 94779.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2018",
+   "value": 97544.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2019",
+   "value": 98160.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2020",
+   "value": 97756.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2021",
+   "value": 104880.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2022",
+   "value": 103830.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2023",
+   "value": 100313.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2024",
+   "value": 102312.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2025",
+   "value": 103506.0,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2007",
+   "value": 42508.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2008",
+   "value": 42671.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2009",
+   "value": 45136.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2010",
+   "value": 48778.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2011",
+   "value": 51499.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2012",
+   "value": 54624.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2013",
+   "value": 57499.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2014",
+   "value": 58848.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2015",
+   "value": 59539.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2016",
+   "value": 59048.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2017",
+   "value": 59893.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2018",
+   "value": 62526.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2019",
+   "value": 63501.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2020",
+   "value": 62365.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2021",
+   "value": 68911.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2022",
+   "value": 68660.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2023",
+   "value": 66923.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2024",
+   "value": 66458.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2025",
+   "value": 67106.0,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2018",
+   "value": 121592.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2019",
+   "value": 122751.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2020",
+   "value": 122154.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2021",
+   "value": 132381.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2022",
+   "value": 130841.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2023",
+   "value": 124151.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2024",
+   "value": 128514.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2025",
+   "value": 131591.0,
+   "region_code": "16",
+   "region": "Ñuble"
+  }
+ ]
+}

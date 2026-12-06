@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "id": "superficie-forestal-bm",
+  "title": "Superficie forestal",
+  "description": "Superficie forestal. Serie anual del Banco Mundial (indicador AG.LND.FRST.ZS: Forest area (% of land area)).",
+  "topic": "medioambiente",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la superficie terrestre",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/AG.LND.FRST.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Forest area (% of land area), Chile. World Development Indicators, indicador AG.LND.FRST.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/superficie-forestal-bm.json",
+   "csv": "series/superficie-forestal-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 22.609585061571
+  },
+  {
+   "date": "1991",
+   "value": 22.692110090756
+  },
+  {
+   "date": "1992",
+   "value": 22.7746485692613
+  },
+  {
+   "date": "1993",
+   "value": 22.8571735984463
+  },
+  {
+   "date": "1994",
+   "value": 22.9397120769516
+  },
+  {
+   "date": "1995",
+   "value": 23.0222371061367
+  },
+  {
+   "date": "1996",
+   "value": 23.1047621353217
+  },
+  {
+   "date": "1997",
+   "value": 23.187300613827
+  },
+  {
+   "date": "1998",
+   "value": 23.269825643012
+  },
+  {
+   "date": "1999",
+   "value": 23.3523641215173
+  },
+  {
+   "date": "2000",
+   "value": 23.4348891507023
+  },
+  {
+   "date": "2001",
+   "value": 23.5174141798873
+  },
+  {
+   "date": "2002",
+   "value": 23.5999526583926
+  },
+  {
+   "date": "2003",
+   "value": 23.6824776875777
+  },
+  {
+   "date": "2004",
+   "value": 23.7650027167627
+  },
+  {
+   "date": "2005",
+   "value": 23.847541195268
+  },
+  {
+   "date": "2006",
+   "value": 23.930066224453
+  },
+  {
+   "date": "2007",
+   "value": 24.012591253638
+  },
+  {
+   "date": "2008",
+   "value": 24.0951162828231
+  },
+  {
+   "date": "2009",
+   "value": 24.1776547613284
+  },
+  {
+   "date": "2010",
+   "value": 24.2601797905134
+  },
+  {
+   "date": "2011",
+   "value": 24.308288009124
+  },
+  {
+   "date": "2012",
+   "value": 24.3564096770549
+  },
+  {
+   "date": "2013",
+   "value": 24.4045178956656
+  },
+  {
+   "date": "2014",
+   "value": 24.5136060860519
+  },
+  {
+   "date": "2015",
+   "value": 24.561834250437
+  },
+  {
+   "date": "2016",
+   "value": 24.5335630378986
+  },
+  {
+   "date": "2017",
+   "value": 24.5252643587357
+  },
+  {
+   "date": "2018",
+   "value": 24.5169791514547
+  },
+  {
+   "date": "2019",
+   "value": 24.4907055650298
+  },
+  {
+   "date": "2020",
+   "value": 24.4824264342012
+  },
+  {
+   "date": "2021",
+   "value": 24.4716270054915
+  },
+  {
+   "date": "2022",
+   "value": 24.4665310782307
+  },
+  {
+   "date": "2023",
+   "value": 24.4627032849597
+  },
+  {
+   "date": "2024",
+   "value": 24.4824758091963
+  }
+ ]
+}

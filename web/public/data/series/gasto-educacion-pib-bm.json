@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "id": "gasto-educacion-pib-bm",
+  "title": "Gasto público en educación",
+  "description": "Gasto público en educación. Serie anual del Banco Mundial (indicador SE.XPD.TOTL.GD.ZS: Government expenditure on education, total (% of GDP)).",
+  "topic": "educacion",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Government expenditure on education, total (% of GDP), Chile. World Development Indicators, indicador SE.XPD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2022",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/gasto-educacion-pib-bm.json",
+   "csv": "series/gasto-educacion-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1974",
+   "value": 3.66648006439209
+  },
+  {
+   "date": "1975",
+   "value": 3.50703001022339
+  },
+  {
+   "date": "1978",
+   "value": 2.99899005889893
+  },
+  {
+   "date": "1979",
+   "value": 3.41297006607056
+  },
+  {
+   "date": "1980",
+   "value": 4.14156007766724
+  },
+  {
+   "date": "1981",
+   "value": 4.82065010070801
+  },
+  {
+   "date": "1987",
+   "value": 2.7789900302887
+  },
+  {
+   "date": "1990",
+   "value": 2.23059010505676
+  },
+  {
+   "date": "1993",
+   "value": 2.35279989242554
+  },
+  {
+   "date": "1994",
+   "value": 2.49258995056152
+  },
+  {
+   "date": "1995",
+   "value": 2.55165004730225
+  },
+  {
+   "date": "1996",
+   "value": 2.77720999717712
+  },
+  {
+   "date": "1997",
+   "value": 2.98516988754273
+  },
+  {
+   "date": "1998",
+   "value": 3.32312989234924
+  },
+  {
+   "date": "1999",
+   "value": 3.7083899974823
+  },
+  {
+   "date": "2000",
+   "value": 3.75707006454468
+  },
+  {
+   "date": "2002",
+   "value": 4.04881000518799
+  },
+  {
+   "date": "2003",
+   "value": 3.91868996620178
+  },
+  {
+   "date": "2004",
+   "value": 3.54307007789612
+  },
+  {
+   "date": "2005",
+   "value": 3.28016996383667
+  },
+  {
+   "date": "2006",
+   "value": 3.04014992713928
+  },
+  {
+   "date": "2007",
+   "value": 3.2331600189209
+  },
+  {
+   "date": "2008",
+   "value": 3.79189991950989
+  },
+  {
+   "date": "2009",
+   "value": 4.25475978851318
+  },
+  {
+   "date": "2010",
+   "value": 4.18953990936279
+  },
+  {
+   "date": "2011",
+   "value": 4.06173992156982
+  },
+  {
+   "date": "2013",
+   "value": 4.54814004898071
+  },
+  {
+   "date": "2014",
+   "value": 4.75168991088867
+  },
+  {
+   "date": "2015",
+   "value": 4.90390014648438
+  },
+  {
+   "date": "2016",
+   "value": 5.36645984649658
+  },
+  {
+   "date": "2017",
+   "value": 5.43278980255127
+  },
+  {
+   "date": "2018",
+   "value": 5.473060131073
+  },
+  {
+   "date": "2019",
+   "value": 5.62629985809326
+  },
+  {
+   "date": "2020",
+   "value": 5.62992000579834
+  },
+  {
+   "date": "2021",
+   "value": 5.00225019454956
+  },
+  {
+   "date": "2022",
+   "value": 4.91201019287109
+  }
+ ]
+}

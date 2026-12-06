@@ -1,0 +1,143 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadCatalog, TOPICS, GEO, FREQ } from '../../lib/catalog';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const count = (f: (d: (typeof datasets)[0]) => string) => Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[f(d)] = (a[f(d)] ?? 0) + 1), a), {})).sort((a, b) => b[1] - a[1]);
+const topics = count((d) => d.topic), levels = count((d) => d.geo_level), sources = count((d) => d.source_short ?? d.source), freqs = count((d) => d.frequency);
+---
+<Base title="Catálogo de datos">
+  <section class="wrap cat" id="cat" data-base={base}>
+    <header class="cat-head">
+      <p class="eyebrow">Catálogo</p>
+      <h1>{datasets.length} series para investigar</h1>
+      <div class="cat-search spot-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" class="spot-input" type="search" autocomplete="off" placeholder="Buscar con tus palabras: paro juvenil, AFP, municipios pobres, cobre…" aria-label="Buscar series" />
+      </div>
+    </header>
+    <div class="cat-body">
+      <aside class="filters" aria-label="Filtros">
+        <div class="fhead"><strong>Filtros</strong><button id="reset" type="button">Limpiar</button></div>
+        <fieldset><legend>Tema</legend>{topics.map(([k, n]) => <label><input type="checkbox" name="p" value={k} /> {TOPICS[k] ?? k}<span>{n}</span></label>)}</fieldset>
+        <fieldset><legend>Nivel geográfico</legend>{levels.map(([k, n]) => <label><input type="checkbox" name="geo" value={k} /> {GEO[k]}<span>{n}</span></label>)}</fieldset>
+        <fieldset><legend>Fuente</legend>{sources.map(([k, n]) => <label><input type="checkbox" name="s" value={k} /> {k}<span>{n}</span></label>)}</fieldset>
+        <fieldset><legend>Frecuencia</legend>{freqs.map(([k, n]) => <label><input type="checkbox" name="f" value={k} /> {FREQ[k] ?? k}<span>{n}</span></label>)}</fieldset>
+        <fieldset><legend>Último dato</legend>
+          <select id="recent"><option value="">Cualquiera</option><option value="2026">2026 o después</option><option value="2025">2025 o después</option><option value="2023">2023 o después</option><option value="2020">2020 o después</option></select>
+        </fieldset>
+        <label class="tog"><input type="checkbox" id="mapOnly" /> Solo series con mapa</label>
+      </aside>
+      <div class="results">
+        <div class="rbar"><span id="nres" class="muted"></span><label>Ordenar <select id="sort"><option value="rel">Relevancia</option><option value="az">A–Z</option><option value="new">Dato más reciente</option><option value="obs">Más observaciones</option></select></label></div>
+        <div id="active" class="active"></div>
+        <ol id="list" class="rlist"></ol>
+        <button id="more" class="btn" hidden>Mostrar más</button>
+      </div>
+    </div>
+  </section>
+</Base>
+<script>
+  import { loadIndex, search, highlight, esc, sparkPath, fmtNum, type Entry, type Hit } from '../../lib/search-client';
+  import { icon, iconColor } from '../../lib/icons';
+  const root = document.getElementById('cat')!, base = root.dataset.base!;
+  const q = document.getElementById('q') as HTMLInputElement, list = document.getElementById('list')!, nres = document.getElementById('nres')!;
+  const sortSel = document.getElementById('sort') as HTMLSelectElement, recent = document.getElementById('recent') as HTMLSelectElement, mapOnly = document.getElementById('mapOnly') as HTMLInputElement;
+  const more = document.getElementById('more') as HTMLButtonElement, active = document.getElementById('active')!;
+  const GEO: Record<string, string> = { pais: 'Nacional', region: 'Regional', comuna: 'Comunal' };
+  const FREQ: Record<string, string> = { A: 'Anual', Q: 'Trimestral', M: 'Mensual', D: 'Diaria' };
+  let idx: Entry[] = [], shown = 40, timer: number | undefined;
+  const checked = (name: string) => [...document.querySelectorAll<HTMLInputElement>(`input[name=${name}]:checked`)].map((i) => i.value);
+  const field: Record<string, keyof Entry> = { p: 'p', geo: 'geo', s: 's', f: 'f' };
+
+  function filterFn() {
+    const sel = Object.fromEntries(Object.keys(field).map((k) => [k, checked(k)]));
+    return (e: Entry) => e.k === 'serie'
+      && Object.entries(sel).every(([k, v]) => !v.length || v.includes(String(e[field[k]])))
+      && (!recent.value || (e.lo ?? '') >= recent.value)
+      && (!mapOnly.checked || !!e.map);
+  }
+  function render() {
+    let hits: Hit[] = search(idx, q.value, filterFn(), 1000);
+    const s = sortSel.value;
+    if (s === 'az' || (s === 'rel' && !q.value.trim())) hits.sort((a, b) => a.e.t.localeCompare(b.e.t, 'es'));
+    if (s === 'new') hits.sort((a, b) => (b.e.lo ?? '').localeCompare(a.e.lo ?? ''));
+    if (s === 'obs') hits.sort((a, b) => (b.e.n ?? 0) - (a.e.n ?? 0));
+    nres.textContent = `${hits.length} ${hits.length === 1 ? 'serie' : 'series'}`;
+    list.innerHTML = hits.slice(0, shown).map((h, i) => {
+      const e = h.e, c = iconColor(e.ic), d = sparkPath(e.sp ?? [], 90, 26);
+      return `<li class="ritem" style="--c:${c};--d:${Math.min(i, 20) * 15}ms">
+        <span class="spot-ic">${icon(e.ic)}</span>
+        <a class="rmain" href="${e.u}"><span class="rt">${highlight(e.t, h.hl)}</span>
+          <span class="rs">${esc(e.pl ?? '')} · ${GEO[e.geo!] ?? ''} · ${FREQ[e.f!] ?? ''} · ${esc(e.s ?? '')} · ${esc(e.un ?? '')}</span></a>
+        <span class="rsp">${d ? `<svg viewBox="0 0 90 26"><path d="${d}" fill="none" stroke="${c}" stroke-width="1.6"/></svg>` : e.map ? `<a href="${e.map}" class="rmap">${icon('map', 15)} Mapa</a>` : ''}</span>
+        <span class="rlo"><b>${e.v != null ? fmtNum(e.v) : ''}</b>${esc(e.lo ?? '')}</span>
+        <a class="rdl" href="${base}/data/series/${e.id}.csv" download title="Descargar CSV">CSV</a></li>`;
+    }).join('') || `<li class="rnone">${icon('search', 28)}<p>Ninguna serie coincide. Prueba con otras palabras o quita filtros.</p></li>`;
+    more.hidden = hits.length <= shown;
+    const chips = [...document.querySelectorAll<HTMLInputElement>('.filters input[type=checkbox]:checked')].map((i) => `<button data-n="${i.name || i.id}" data-v="${i.value}">${esc(i.parentElement!.childNodes[1].textContent!.trim())} ×</button>`);
+    if (recent.value) chips.push(`<button data-n="recent">Desde ${recent.value} ×</button>`);
+    active.innerHTML = chips.join('');
+    active.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.n === 'recent') recent.value = ''; else if (b.dataset.n === 'mapOnly') mapOnly.checked = false;
+      else (document.querySelector(`input[name=${b.dataset.n}][value="${b.dataset.v}"]`) as HTMLInputElement).checked = false;
+      sync();
+    }));
+    const p = new URLSearchParams();
+    if (q.value) p.set('q', q.value);
+    for (const k of Object.keys(field)) checked(k).forEach((v) => p.append(k === 'p' ? 'tema' : k === 'geo' ? 'nivel' : k, v));
+    if (recent.value) p.set('desde', recent.value); if (mapOnly.checked) p.set('mapa', '1');
+    history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+  }
+  const sync = () => { shown = 40; render(); };
+  (async () => {
+    idx = await loadIndex(base);
+    const sp = new URLSearchParams(location.search);
+    q.value = sp.get('q') ?? '';
+    const map: Record<string, string> = { tema: 'p', nivel: 'geo', s: 's', f: 'f' };
+    for (const [pk, name] of Object.entries(map)) sp.getAll(pk).forEach((v) => { const el = document.querySelector<HTMLInputElement>(`input[name=${name}][value="${v}"]`); if (el) el.checked = true; });
+    recent.value = sp.get('desde') ?? ''; mapOnly.checked = sp.get('mapa') === '1';
+    render();
+  })();
+  q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(sync, 80) as unknown as number; });
+  document.querySelectorAll('.filters input, .filters select, #sort').forEach((el) => el.addEventListener('change', sync));
+  more.addEventListener('click', () => { shown += 60; render(); });
+  document.getElementById('reset')!.addEventListener('click', () => { document.querySelectorAll<HTMLInputElement>('.filters input').forEach((i) => (i.checked = false)); recent.value = ''; q.value = ''; sync(); });
+</script>
+<style>
+.cat{padding-top:44px}
+.cat-head h1{margin-bottom:20px}
+.cat-search{max-width:880px;background:#fff;border:1px solid var(--rule);box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.cat-search svg{color:var(--ink-3)} .cat-search:focus-within{border-color:var(--accent);box-shadow:0 8px 30px rgba(29,78,216,.15)}
+.cat-body{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;margin-top:32px}
+.filters{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;padding-right:6px}
+.fhead{display:flex;justify-content:space-between;align-items:center;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.fhead button{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;font-size:.8rem}
+fieldset{border:0;padding:0;margin:16px 0 0}
+legend{font:600 .7rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
+fieldset label,.tog{display:flex;align-items:center;gap:8px;font-size:.86rem;padding:3px 0;cursor:pointer}
+fieldset label span{margin-left:auto;font:400 .72rem var(--mono);color:var(--ink-3)}
+input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px;margin:0}
+.tog{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule)}
+.rbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:2px solid var(--ink);font-size:.86rem}
+.rbar label{display:flex;gap:8px;align-items:center}
+.active{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.active :global(button){font:500 .76rem var(--sans);background:var(--ink);color:#fff;border:0;border-radius:20px;padding:4px 10px;cursor:pointer}
+.rlist{list-style:none;margin:0;padding:0}
+.rlist :global(.ritem){display:grid;grid-template-columns:32px minmax(0,1fr) 90px 92px 44px;gap:14px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--rule);opacity:0;animation:itemIn .3s ease forwards;animation-delay:var(--d)}
+.rlist :global(.ritem:hover){background:var(--card)}
+.rlist :global(.rmain){display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--ink)}
+.rlist :global(.rt){font-weight:500} .rlist :global(.rmain:hover .rt){text-decoration:underline}
+.rlist :global(.rt mark){background:color-mix(in srgb,var(--c) 18%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.rlist :global(.rs){font-size:.76rem;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rlist :global(.rsp svg){width:90px;height:26px;display:block}
+.rlist :global(.rmap){display:inline-flex;gap:4px;align-items:center;font-size:.78rem;text-decoration:none}
+.rlist :global(.rlo){display:flex;flex-direction:column;text-align:right;font:400 .74rem var(--mono);color:var(--ink-3)}
+.rlist :global(.rlo b){font-weight:500;color:var(--ink);font-size:.86rem}
+.rlist :global(.rdl){font:500 .7rem var(--mono);text-decoration:none;border:1px solid var(--rule);border-radius:5px;padding:3px 6px;text-align:center;color:var(--ink-2)}
+.rlist :global(.rdl:hover){border-color:var(--ink);color:var(--ink)}
+.rlist :global(.rnone){text-align:center;color:var(--ink-3);padding:40px}
+#more{margin:20px auto;display:block}
+@keyframes itemIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.cat-body{grid-template-columns:1fr}.filters{position:static;max-height:none}.rlist :global(.ritem){grid-template-columns:32px minmax(0,1fr) 44px}.rlist :global(.rsp),.rlist :global(.rlo){display:none}}
+</style>

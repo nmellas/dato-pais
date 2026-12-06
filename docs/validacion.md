@@ -1,0 +1,163 @@
+# Validación de series (2026-12-06)
+
+291 series revisadas · 75 con alertas · 0 errores, 78 avisos, 6 info
+
+- **areas-protegidas-bm**
+  - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
+- **balance-ajustado-ciclo-fmi**
+  - AVISO: 2 saltos bruscos (ej. _ 2020→2021: -1.847→-9.86)
+- **balance-gobierno-central-pib-bm**
+  - AVISO: porcentaje negativo (mín -11.9)
+- **balance-gobierno-general-fmi**
+  - AVISO: porcentaje negativo (mín -7.5)
+- **balance-primario-ajustado-ciclo-fmi**
+  - AVISO: 1 saltos bruscos (ej. _ 2021→2022: -9.223→0.9311)
+- **cmf-mora-menor90-comercial-regional**
+  - AVISO: 10 saltos bruscos (ej. 06 2016-05→2016-06: 1.655→5.737)
+- **cmf-mora-menor90-consumo-regional**
+  - AVISO: 7 saltos bruscos (ej. 01 2008-03→2008-04: 1.817→1.265)
+- **cmf-mora-menor90-vivienda-regional**
+  - AVISO: 68 saltos bruscos (ej. 01 2008-03→2008-04: 0.26→0.1358)
+- **cmf-mora90-comercial-regional**
+  - AVISO: 41 saltos bruscos (ej. 01 2008-12→2009-01: 1.735→2.638)
+- **cmf-mora90-consumo-regional**
+  - AVISO: 39 saltos bruscos (ej. 01 2008-12→2009-01: 0.9612→2.088)
+- **cmf-mora90-vivienda-regional**
+  - AVISO: 15 saltos bruscos (ej. 04 2008-12→2009-01: 0.9517→1.353)
+- **cobre-catodos-sxew-region**
+  - AVISO: serie detenida: último dato 2018 (8 años)
+  - AVISO: solo 8/16 regiones en 2018
+- **cobre-concentrados-region**
+  - AVISO: serie detenida: último dato 2018 (8 años)
+  - AVISO: solo 8/16 regiones en 2018
+- **cobre-produccion-region**
+  - AVISO: serie detenida: último dato 2018 (8 años)
+  - AVISO: solo 8/16 regiones en 2018
+- **cosecha-acuicultura-region**
+  - AVISO: 7 saltos bruscos (ej. 01 2005→2006: 40→4658)
+- **cuenta-corriente-pib-bm**
+  - AVISO: porcentaje negativo (mín -13.5)
+- **cuenta-corriente-pib-fmi**
+  - AVISO: porcentaje negativo (mín -13.8)
+- **cuenta-corriente-usd-fmi**
+  - AVISO: 4 saltos bruscos (ej. _ 2007→2008: 8.721→-7.532)
+- **desembarque-artesanal-region**
+  - AVISO: 2 saltos bruscos (ej. 09 2002→2003: 1026→8881)
+  - AVISO: solo 15/16 regiones en 2023
+- **desembarque-industrial-region**
+  - AVISO: 8 saltos bruscos (ej. 05 2000→2001: 5.125e+04→2.013e+04)
+  - AVISO: solo 8/16 regiones en 2023
+- **desembarque-pesquero-region**
+  - AVISO: 2 saltos bruscos (ej. 09 2002→2003: 1188→8997)
+- **desempleo-fmi**
+  - AVISO: 1 saltos bruscos (ej. _ 1981→1982: 10.3→19.8)
+- **deuda-neta-gobierno-general-fmi**
+  - AVISO: porcentaje negativo (mín -19.3)
+- **dipres-gc-balance-mmclp**
+  - AVISO: 1 saltos bruscos (ej. _ 2021→2022: -1.85e+07→2.959e+06)
+- **dipres-gc-gastos-totales-mmclp**
+  - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 5.479e+07→7.638e+07)
+- **electricidad-renovable-bm**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **empleo-informal-cepal**
+  - AVISO: 1 saltos bruscos (ej. _ 2016→2017: 39.49→29.22)
+- **energia-renovable-consumo-bm**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **esi-ingreso-medio-nacional**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **esi-ingreso-medio-regional**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **gasto-proteccion-social-pib-cepal**
+  - AVISO: 2 saltos bruscos (ej. _ 2020→2021: 8.039→13.77)
+- **gasto-social-pib-cepal**
+  - AVISO: 1 saltos bruscos (ej. _ 2021→2022: 24.94→17.9)
+- **hacienda-deuda-bruta-gc-mmclp**
+  - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 6.517e+07→8.726e+07)
+- **hacienda-deuda-neta-gc-mmclp**
+  - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 2.678e+07→4.843e+07)
+- **hacienda-deuda-neta-gc-pib**
+  - AVISO: porcentaje negativo (mín -19.3)
+- **ine-pct-0-14-proyectada-comuna**
+  - AVISO: serie detenida: último dato 2017 (9 años)
+- **ine-pct-65mas-proyectada-comuna**
+  - AVISO: serie detenida: último dato 2017 (9 años)
+  - INFO: 2 saltos bruscos (ej. 12202 2004→2005: 0→4.84)
+- **ine-poblacion-proyectada-comuna**
+  - AVISO: serie detenida: último dato 2017 (9 años)
+- **inflacion-fin-de-periodo-fmi**
+  - AVISO: porcentaje negativo (mín -1.5)
+  - AVISO: 1 saltos bruscos (ej. _ 1980→1981: 31.2→11.2)
+- **inflacion-fmi**
+  - AVISO: 1 saltos bruscos (ej. _ 1982→1983: 9.9→27.3)
+- **inflacion-ipc**
+  - AVISO: 7 saltos bruscos (ej. _ 1971→1972: 20.05→77.8)
+- **inversion-extranjera-directa-pib-bm**
+  - AVISO: porcentaje negativo (mín -0.172)
+- **ipc-division-10-educacion**
+  - AVISO: 3 saltos bruscos (ej. _ 2022-02→2022-03: 3→6.8)
+- **ipc-division-12-seguros-servicios-financieros**
+  - AVISO: 1 saltos bruscos (ej. _ 2021-09→2021-10: 27.9→6.6)
+- **ir-real-variacion-12m**
+  - AVISO: índice con valores ≤ 0 (mín -2.85)
+- **material-particulado-pm25-bm**
+  - AVISO: 1 saltos bruscos (ej. _ 2021→2022: 22.06→29.17)
+- **matricula-secundaria-bm**
+  - AVISO: porcentaje mayor que 100 (máx 107)
+- **matricula-terciaria-bm**
+  - AVISO: porcentaje mayor que 100 (máx 110)
+- **migracion-neta-bm**
+  - AVISO: 4 saltos bruscos (ej. _ 2015→2016: 5.569e+04→1.359e+05)
+- **mortalidad-suicidio-bm**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **mujeres-parlamento-bm**
+  - AVISO: 3 saltos bruscos (ej. _ 1997→1998: 7.5→10.83)
+- **poblacion-crecimiento-bm**
+  - AVISO: 2 saltos bruscos (ej. _ 2019→2020: 1.599→0.8965)
+- **rentas-recursos-naturales-pib-bm**
+  - AVISO: serie detenida: último dato 2021 (5 años)
+- **reservas-internacionales-bm**
+  - AVISO: 2 saltos bruscos (ej. _ 2010→2011: 2.783e+10→4.194e+10)
+- **sii-ventas-comuna**
+  - AVISO: 101 saltos bruscos (ej. 01101 2024→2025: 2.76e+08→5.649e+08)
+- **sii-ventas-por-empresa-comuna**
+  - AVISO: 101 saltos bruscos (ej. 01101 2024→2025: 1.554e+04→3.096e+04)
+- **sii-ventas-por-trabajador-comuna**
+  - AVISO: 77 saltos bruscos (ej. 01101 2024→2025: 3294→6468)
+- **sinim-dependencia-fcm**
+  - AVISO: 23 saltos bruscos (ej. 01101 2004→2005: 18.73→8.69)
+- **sinim-gasto-educacion-municipal**
+  - AVISO: 64 saltos bruscos (ej. 01101 2023→2024: 4.991e+07→1.415e+06)
+  - AVISO: solo 248 comunas en 2025
+- **sinim-gasto-salud-municipal**
+  - AVISO: 40 saltos bruscos (ej. 01401 2024→2025: 7.311e+06→4.733e+06)
+  - AVISO: solo 316 comunas en 2025
+- **sinim-ingresos-municipales**
+  - AVISO: 44 saltos bruscos (ej. 02203 2022→2023: 1.25e+07→2.698e+07)
+- **sinim-ingresos-municipales-per-capita**
+  - AVISO: 41 saltos bruscos (ej. 01405 2013→2014: 166.5→642.6)
+- **sinim-ingresos-propios-permanentes-per-capita**
+  - AVISO: 73 saltos bruscos (ej. 02103 2018→2019: 1494→2976)
+- **sinim-participacion-fcm-ingreso-total**
+  - AVISO: 20 saltos bruscos (ej. 01101 2003→2004: 12.15→18.53)
+- **sinim-participacion-ipp-ingreso-total**
+  - AVISO: 24 saltos bruscos (ej. 02201 2004→2005: 52.73→84.28)
+- **sp-afiliados-nacional**
+  - AVISO: 4 saltos bruscos (ej. _ 1981-05→1981-06: 5.017e+05→7.592e+05)
+- **sp-afiliados-regional**
+  - AVISO: 1 saltos bruscos (ej. 01 2006→2007: 2.114e+05→1.288e+05)
+- **sp-pensiones-pagadas-numero-regional**
+  - AVISO: 4 saltos bruscos (ej. 01 2021-09→2021-10: 9764→1.472e+04)
+- **valor-agregado-manufactura-pib-bm**
+  - AVISO: 1 saltos bruscos (ej. _ 1974→1975: 28.88→19.78)
+- **wgi-voz-rendicion-cuentas-bm**
+  - AVISO: 2 saltos bruscos (ej. _ 1998→2000: 0.622→0.8603)
+- **mineduc-establecimientos-comuna**
+  - INFO: 8 saltos bruscos (ej. 05403 2012→2013: 3→4)
+- **mineduc-matricula-publica-comuna**
+  - INFO: 5 saltos bruscos (ej. 07101 2010→2011: 2.599e+04→4.195e+04)
+- **mineduc-matricula-total-comuna**
+  - INFO: 3 saltos bruscos (ej. 07101 2010→2011: 5.511e+04→8.559e+04)
+- **mineduc-pct-matricula-publica-comuna**
+  - INFO: 7 saltos bruscos (ej. 03103 2012→2013: 65.65→91.37)
+- **sii-trabajadores-dependientes-comuna**
+  - INFO: 9 saltos bruscos (ej. 02103 2012→2013: 432→1529)

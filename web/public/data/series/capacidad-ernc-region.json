@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "id": "capacidad-ernc-region",
+  "title": "Capacidad instalada ERNC por región",
+  "description": "Potencia neta (MW) de unidades clasificadas como energías renovables no convencionales (solar, eólica, minihidro, biomasa, geotérmica), por región. Serie derivada.",
+  "topic": "energia",
+  "geo_level": "region",
+  "frequency": "A",
+  "unit": "MW",
+  "source": "Comisión Nacional de Energía",
+  "source_short": "CNE",
+  "source_url": "https://datos.gob.cl/dataset/capacidad-instalada",
+  "api_url": "https://datos.gob.cl/dataset/b850bca4-b6c8-4a58-a15a-676324a1da37/resource/379f068d-5539-47c0-bc36-2b8ba522a77f/download/capacidad-instalada-de-gx.csv",
+  "license": "Creative Commons Attribution (según datos.gob.cl)",
+  "citation": "Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-06.",
+  "last_observation": "2026",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/capacidad-ernc-region.json",
+   "csv": "series/capacidad-ernc-region.csv"
+  },
+  "region_code_system": "CUT-2",
+  "notes": "Foto de las centrales en operación según el listado de la CNE actualizado en 2026; un único año por región. Potencia neta (MW). Suma nacional cercana a 37,7 GW."
+ },
+ "data": [
+  {
+   "date": "2026",
+   "value": 427.567,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
+   "date": "2026",
+   "value": 6369.654,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2026",
+   "value": 4027.891,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
+   "date": "2026",
+   "value": 1397.363,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2026",
+   "value": 658.973,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
+   "date": "2026",
+   "value": 810.415,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2026",
+   "value": 918.354,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
+   "date": "2026",
+   "value": 1181.163,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
+   "date": "2026",
+   "value": 1072.882,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2026",
+   "value": 483.764,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
+   "date": "2026",
+   "value": 28.8,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2026",
+   "value": 11.61,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
+   "date": "2026",
+   "value": 1091.147,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2026",
+   "value": 135.936,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
+   "date": "2026",
+   "value": 156.199,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
+   "date": "2026",
+   "value": 347.701,
+   "region_code": "16",
+   "region": "Ñuble"
+  }
+ ]
+}

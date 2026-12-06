@@ -1,0 +1,246 @@
+{
+ "meta": {
+  "id": "emisiones-co2-per-capita-bm",
+  "title": "Emisiones de CO2 per cápita (sin UTCUTS)",
+  "description": "Emisiones de CO2 per cápita (sin UTCUTS). Serie anual del Banco Mundial (indicador EN.GHG.CO2.PC.CE.AR5: Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita)).",
+  "topic": "medioambiente",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "t CO2e por habitante",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita), Chile. World Development Indicators, indicador EN.GHG.CO2.PC.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/emisiones-co2-per-capita-bm.json",
+   "csv": "series/emisiones-co2-per-capita-bm.csv"
+  },
+  "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS)."
+ },
+ "data": [
+  {
+   "date": "1970",
+   "value": 2.93147705148749
+  },
+  {
+   "date": "1971",
+   "value": 3.12771580289961
+  },
+  {
+   "date": "1972",
+   "value": 3.2088681332225
+  },
+  {
+   "date": "1973",
+   "value": 3.14937716880705
+  },
+  {
+   "date": "1974",
+   "value": 2.92547452520827
+  },
+  {
+   "date": "1975",
+   "value": 2.61804296822985
+  },
+  {
+   "date": "1976",
+   "value": 2.63604339851513
+  },
+  {
+   "date": "1977",
+   "value": 2.42298432268392
+  },
+  {
+   "date": "1978",
+   "value": 2.44969544053606
+  },
+  {
+   "date": "1979",
+   "value": 2.55740433742139
+  },
+  {
+   "date": "1980",
+   "value": 2.50719682323142
+  },
+  {
+   "date": "1981",
+   "value": 2.25773087917106
+  },
+  {
+   "date": "1982",
+   "value": 1.88729081179462
+  },
+  {
+   "date": "1983",
+   "value": 1.90153314389042
+  },
+  {
+   "date": "1984",
+   "value": 1.97426500071717
+  },
+  {
+   "date": "1985",
+   "value": 1.87680401417508
+  },
+  {
+   "date": "1986",
+   "value": 1.86961321683507
+  },
+  {
+   "date": "1987",
+   "value": 1.85860212741836
+  },
+  {
+   "date": "1988",
+   "value": 2.17572717068079
+  },
+  {
+   "date": "1989",
+   "value": 2.5710319443693
+  },
+  {
+   "date": "1990",
+   "value": 2.47233496085785
+  },
+  {
+   "date": "1991",
+   "value": 2.32699878814193
+  },
+  {
+   "date": "1992",
+   "value": 2.36772067308928
+  },
+  {
+   "date": "1993",
+   "value": 2.47523165764165
+  },
+  {
+   "date": "1994",
+   "value": 2.66402752227957
+  },
+  {
+   "date": "1995",
+   "value": 2.87658869826571
+  },
+  {
+   "date": "1996",
+   "value": 3.25049209158163
+  },
+  {
+   "date": "1997",
+   "value": 3.64026387124832
+  },
+  {
+   "date": "1998",
+   "value": 3.62656193409233
+  },
+  {
+   "date": "1999",
+   "value": 3.74659751387024
+  },
+  {
+   "date": "2000",
+   "value": 3.47382404191017
+  },
+  {
+   "date": "2001",
+   "value": 3.29401921683893
+  },
+  {
+   "date": "2002",
+   "value": 3.29162863363271
+  },
+  {
+   "date": "2003",
+   "value": 3.37761857406592
+  },
+  {
+   "date": "2004",
+   "value": 3.61395788630139
+  },
+  {
+   "date": "2005",
+   "value": 3.6175914799259
+  },
+  {
+   "date": "2006",
+   "value": 3.65616252034094
+  },
+  {
+   "date": "2007",
+   "value": 4.06392771027535
+  },
+  {
+   "date": "2008",
+   "value": 4.23564646521513
+  },
+  {
+   "date": "2009",
+   "value": 4.01098641712794
+  },
+  {
+   "date": "2010",
+   "value": 4.2093619030369
+  },
+  {
+   "date": "2011",
+   "value": 4.55717718537356
+  },
+  {
+   "date": "2012",
+   "value": 4.64341271955513
+  },
+  {
+   "date": "2013",
+   "value": 4.82901967693119
+  },
+  {
+   "date": "2014",
+   "value": 4.4057176939683
+  },
+  {
+   "date": "2015",
+   "value": 4.67539634716479
+  },
+  {
+   "date": "2016",
+   "value": 4.86474105721938
+  },
+  {
+   "date": "2017",
+   "value": 4.83609776199712
+  },
+  {
+   "date": "2018",
+   "value": 4.75406192633103
+  },
+  {
+   "date": "2019",
+   "value": 4.96139546396702
+  },
+  {
+   "date": "2020",
+   "value": 4.51770681212954
+  },
+  {
+   "date": "2021",
+   "value": 4.57991726498939
+  },
+  {
+   "date": "2022",
+   "value": 4.62474983424569
+  },
+  {
+   "date": "2023",
+   "value": 3.91719041336885
+  },
+  {
+   "date": "2024",
+   "value": 3.93744000373189
+  }
+ ]
+}

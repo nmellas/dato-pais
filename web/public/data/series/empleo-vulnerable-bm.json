@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "empleo-vulnerable-bm",
+  "title": "Empleo vulnerable",
+  "description": "Empleo vulnerable. Serie anual del Banco Mundial (indicador SL.EMP.VULN.ZS: Vulnerable employment, total (% of total employment) (modeled ILO estimate)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del empleo total",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.EMP.VULN.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.EMP.VULN.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Vulnerable employment, total (% of total employment) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.VULN.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/empleo-vulnerable-bm.json",
+   "csv": "series/empleo-vulnerable-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 23.5905992067017
+  },
+  {
+   "date": "1992",
+   "value": 23.1897518159105
+  },
+  {
+   "date": "1993",
+   "value": 22.9092667519167
+  },
+  {
+   "date": "1994",
+   "value": 22.6362119614534
+  },
+  {
+   "date": "1995",
+   "value": 22.3883412869365
+  },
+  {
+   "date": "1996",
+   "value": 22.2255430807655
+  },
+  {
+   "date": "1997",
+   "value": 22.0295144847792
+  },
+  {
+   "date": "1998",
+   "value": 21.9031822878644
+  },
+  {
+   "date": "1999",
+   "value": 21.8456182404067
+  },
+  {
+   "date": "2000",
+   "value": 21.7595433210313
+  },
+  {
+   "date": "2001",
+   "value": 21.6490768553765
+  },
+  {
+   "date": "2002",
+   "value": 21.5686560496095
+  },
+  {
+   "date": "2003",
+   "value": 21.4646255257433
+  },
+  {
+   "date": "2004",
+   "value": 21.2191814264433
+  },
+  {
+   "date": "2005",
+   "value": 20.9831423537935
+  },
+  {
+   "date": "2006",
+   "value": 20.6557737731495
+  },
+  {
+   "date": "2007",
+   "value": 20.4238694012793
+  },
+  {
+   "date": "2008",
+   "value": 20.2827253700611
+  },
+  {
+   "date": "2009",
+   "value": 20.1151139848596
+  },
+  {
+   "date": "2010",
+   "value": 19.9468654027448
+  },
+  {
+   "date": "2011",
+   "value": 19.9359022365088
+  },
+  {
+   "date": "2012",
+   "value": 19.1568100362915
+  },
+  {
+   "date": "2013",
+   "value": 19.1954319216634
+  },
+  {
+   "date": "2014",
+   "value": 19.9398426850485
+  },
+  {
+   "date": "2015",
+   "value": 19.8407454018785
+  },
+  {
+   "date": "2016",
+   "value": 20.6669999520745
+  },
+  {
+   "date": "2017",
+   "value": 21.1846815872184
+  },
+  {
+   "date": "2018",
+   "value": 20.9748274850116
+  },
+  {
+   "date": "2019",
+   "value": 20.8479397366575
+  },
+  {
+   "date": "2020",
+   "value": 21.745295695875
+  },
+  {
+   "date": "2021",
+   "value": 21.8411063330398
+  },
+  {
+   "date": "2022",
+   "value": 21.3956019718851
+  },
+  {
+   "date": "2023",
+   "value": 21.4932685385367
+  },
+  {
+   "date": "2024",
+   "value": 21.0556071151613
+  },
+  {
+   "date": "2025",
+   "value": 20.9258881377996
+  }
+ ]
+}

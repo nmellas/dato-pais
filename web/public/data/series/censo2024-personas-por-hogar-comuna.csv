@@ -1,0 +1,349 @@
+﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://censo2024.ine.gob.cl/estadisticas/)
+# cita: Instituto Nacional de Estadísticas (INE) (2025). Censo de Población y Vivienda 2024, resultados por comuna (planillas D1, D2, D4, D6, V1, V3, P1, P2, P7). INE, https://censo2024.ine.gob.cl/estadisticas/. Consultado el 2026-12-06.
+# licencia: Información pública del INE, Censo 2024 (https://censo2024.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)
+date,value,comuna_code,comuna,region_code
+2024,2.8,01101,Iquique,01
+2024,3.3,01107,Alto Hospicio,01
+2024,2.9,01401,Pozo Almonte,01
+2024,2.7,01402,Camiña,01
+2024,2.8,01403,Colchane,01
+2024,2.8,01404,Huara,01
+2024,2.9,01405,Pica,01
+2024,3.0,02101,Antofagasta,02
+2024,3.0,02102,Mejillones,02
+2024,3.0,02103,Sierra Gorda,02
+2024,2.9,02104,Taltal,02
+2024,2.9,02201,Calama,02
+2024,2.5,02202,Ollagüe,02
+2024,2.5,02203,San Pedro de Atacama,02
+2024,2.8,02301,Tocopilla,02
+2024,2.9,02302,María Elena,02
+2024,2.9,03101,Copiapó,03
+2024,2.7,03102,Caldera,03
+2024,3.1,03103,Tierra Amarilla,03
+2024,2.8,03201,Chañaral,03
+2024,2.7,03202,Diego de Almagro,03
+2024,2.9,03301,Vallenar,03
+2024,2.5,03302,Alto del Carmen,03
+2024,2.8,03303,Freirina,03
+2024,2.7,03304,Huasco,03
+2024,2.9,04101,La Serena,04
+2024,2.9,04102,Coquimbo,04
+2024,2.8,04103,Andacollo,04
+2024,2.7,04104,La Higuera,04
+2024,2.5,04105,Paiguano,04
+2024,2.9,04106,Vicuña,04
+2024,2.7,04201,Illapel,04
+2024,2.6,04202,Canela,04
+2024,2.7,04203,Los Vilos,04
+2024,2.8,04204,Salamanca,04
+2024,2.8,04301,Ovalle,04
+2024,2.5,04302,Combarbalá,04
+2024,2.7,04303,Monte Patria,04
+2024,2.7,04304,Punitaqui,04
+2024,2.3,04305,Río Hurtado,04
+2024,2.6,05101,Valparaíso,05
+2024,2.8,05102,Casablanca,05
+2024,2.6,05103,Concón,05
+2024,2.4,05104,Juan Fernández,05
+2024,2.6,05105,Puchuncaví,05
+2024,2.7,05107,Quintero,05
+2024,2.5,05109,Viña del Mar,05
+2024,2.3,05201,Isla de Pascua,05
+2024,2.7,05301,Los Andes,05
+2024,2.9,05302,Calle Larga,05
+2024,2.9,05303,Rinconada,05
+2024,2.8,05304,San Esteban,05
+2024,2.7,05401,La Ligua,05
+2024,2.9,05402,Cabildo,05
+2024,2.8,05403,Papudo,05
+2024,2.7,05404,Petorca,05
+2024,2.8,05405,Zapallar,05
+2024,2.8,05501,Quillota,05
+2024,2.9,05502,Calera,05
+2024,2.9,05503,Hijuelas,05
+2024,2.9,05504,La Cruz,05
+2024,2.9,05506,Nogales,05
+2024,2.7,05601,San Antonio,05
+2024,2.5,05602,Algarrobo,05
+2024,2.6,05603,Cartagena,05
+2024,2.5,05604,El Quisco,05
+2024,2.4,05605,El Tabo,05
+2024,2.8,05606,Santo Domingo,05
+2024,2.7,05701,San Felipe,05
+2024,2.8,05702,Catemu,05
+2024,2.9,05703,Llaillay,05
+2024,3.0,05704,Panquehue,05
+2024,2.8,05705,Putaendo,05
+2024,2.8,05706,Santa María,05
+2024,2.7,05801,Quilpué,05
+2024,2.8,05802,Limache,05
+2024,2.7,05803,Olmué,05
+2024,2.8,05804,Villa Alemana,05
+2024,2.8,06101,Rancagua,06
+2024,3.0,06102,Codegua,06
+2024,2.8,06103,Coinco,06
+2024,2.8,06104,Coltauco,06
+2024,2.8,06105,Doñihue,06
+2024,3.0,06106,Graneros,06
+2024,2.8,06107,Las Cabras,06
+2024,3.0,06108,Machalí,06
+2024,2.8,06109,Malloa,06
+2024,3.0,06110,Mostazal,06
+2024,2.9,06111,Olivar,06
+2024,2.9,06112,Peumo,06
+2024,2.8,06113,Pichidegua,06
+2024,2.8,06114,Quinta de Tilcoco,06
+2024,2.8,06115,Rengo,06
+2024,3.0,06116,Requínoa,06
+2024,2.8,06117,San Vicente,06
+2024,2.6,06201,Pichilemu,06
+2024,2.5,06202,La Estrella,06
+2024,2.6,06203,Litueche,06
+2024,2.6,06204,Marchihue,06
+2024,2.4,06205,Navidad,06
+2024,2.5,06206,Paredones,06
+2024,2.8,06301,San Fernando,06
+2024,2.8,06302,Chépica,06
+2024,2.8,06303,Chimbarongo,06
+2024,2.7,06304,Lolol,06
+2024,2.9,06305,Nancagua,06
+2024,2.9,06306,Palmilla,06
+2024,2.8,06307,Peralillo,06
+2024,2.9,06308,Placilla,06
+2024,2.6,06309,Pumanque,06
+2024,2.7,06310,Santa Cruz,06
+2024,2.7,07101,Talca,07
+2024,2.7,07102,Constitución,07
+2024,2.5,07103,Curepto,07
+2024,2.7,07104,Empedrado,07
+2024,3.0,07105,Maule,07
+2024,2.8,07106,Pelarco,07
+2024,2.7,07107,Pencahue,07
+2024,2.8,07108,Río Claro,07
+2024,2.8,07109,San Clemente,07
+2024,2.9,07110,San Rafael,07
+2024,2.6,07201,Cauquenes,07
+2024,2.7,07202,Chanco,07
+2024,2.5,07203,Pelluhue,07
+2024,2.8,07301,Curicó,07
+2024,2.6,07302,Hualañé,07
+2024,2.6,07303,Licantén,07
+2024,2.8,07304,Molina,07
+2024,2.8,07305,Rauco,07
+2024,2.8,07306,Romeral,07
+2024,2.9,07307,Sagrada Familia,07
+2024,2.8,07308,Teno,07
+2024,2.5,07309,Vichuquén,07
+2024,2.7,07401,Linares,07
+2024,2.7,07402,Colbún,07
+2024,2.8,07403,Longaví,07
+2024,2.6,07404,Parral,07
+2024,2.7,07405,Retiro,07
+2024,2.7,07406,San Javier,07
+2024,2.7,07407,Villa Alegre,07
+2024,2.8,07408,Yerbas Buenas,07
+2024,2.5,08101,Concepción,08
+2024,2.9,08102,Coronel,08
+2024,2.9,08103,Chiguayante,08
+2024,2.6,08104,Florida,08
+2024,2.9,08105,Hualqui,08
+2024,2.9,08106,Lota,08
+2024,2.9,08107,Penco,08
+2024,2.9,08108,San Pedro de la Paz,08
+2024,2.7,08109,Santa Juana,08
+2024,2.9,08110,Talcahuano,08
+2024,2.7,08111,Tomé,08
+2024,2.9,08112,Hualpén,08
+2024,2.9,08201,Lebu,08
+2024,2.8,08202,Arauco,08
+2024,2.8,08203,Cañete,08
+2024,2.6,08204,Contulmo,08
+2024,2.8,08205,Curanilahue,08
+2024,2.7,08206,Los Alamos,08
+2024,2.8,08207,Tirúa,08
+2024,2.8,08301,Los Angeles,08
+2024,2.5,08302,Antuco,08
+2024,2.7,08303,Cabrero,08
+2024,2.8,08304,Laja,08
+2024,2.8,08305,Mulchén,08
+2024,2.8,08306,Nacimiento,08
+2024,2.9,08307,Negrete,08
+2024,2.5,08308,Quilaco,08
+2024,2.7,08309,Quilleco,08
+2024,2.7,08310,San Rosendo,08
+2024,2.7,08311,Santa Bárbara,08
+2024,2.5,08312,Tucapel,08
+2024,2.6,08313,Yumbel,08
+2024,3.0,08314,Alto Biobío,08
+2024,2.6,09101,Temuco,09
+2024,2.7,09102,Carahue,09
+2024,2.6,09103,Cunco,09
+2024,2.7,09104,Curarrehue,09
+2024,2.7,09105,Freire,09
+2024,2.8,09106,Galvarino,09
+2024,2.5,09107,Gorbea,09
+2024,2.8,09108,Lautaro,09
+2024,2.6,09109,Loncoche,09
+2024,2.6,09110,Melipeuco,09
+2024,2.8,09111,Nueva Imperial,09
+2024,2.9,09112,Padre Las Casas,09
+2024,2.7,09113,Perquenco,09
+2024,2.6,09114,Pitrufquén,09
+2024,2.6,09115,Pucón,09
+2024,2.6,09116,Saavedra,09
+2024,2.6,09117,Teodoro Schmidt,09
+2024,2.6,09118,Toltén,09
+2024,2.8,09119,Vilcún,09
+2024,2.7,09120,Villarrica,09
+2024,2.9,09121,Cholchol,09
+2024,2.7,09201,Angol,09
+2024,2.8,09202,Collipulli,09
+2024,2.6,09203,Curacautín,09
+2024,2.8,09204,Ercilla,09
+2024,2.7,09205,Lonquimay,09
+2024,2.7,09206,Los Sauces,09
+2024,2.7,09207,Lumaco,09
+2024,2.7,09208,Purén,09
+2024,2.8,09209,Renaico,09
+2024,2.6,09210,Traiguén,09
+2024,2.7,09211,Victoria,09
+2024,2.7,10101,Puerto Montt,10
+2024,2.7,10102,Calbuco,10
+2024,2.2,10103,Cochamó,10
+2024,2.5,10104,Fresia,10
+2024,2.8,10105,Frutillar,10
+2024,2.6,10106,Los Muermos,10
+2024,2.9,10107,Llanquihue,10
+2024,2.5,10108,Maullín,10
+2024,2.8,10109,Puerto Varas,10
+2024,2.6,10201,Castro,10
+2024,2.6,10202,Ancud,10
+2024,2.5,10203,Chonchi,10
+2024,2.6,10204,Curaco de Vélez,10
+2024,2.7,10205,Dalcahue,10
+2024,2.6,10206,Puqueldón,10
+2024,2.5,10207,Queilén,10
+2024,2.6,10208,Quellón,10
+2024,2.5,10209,Quemchi,10
+2024,2.5,10210,Quinchao,10
+2024,2.6,10301,Osorno,10
+2024,2.6,10302,Puerto Octay,10
+2024,2.7,10303,Purranque,10
+2024,2.7,10304,Puyehue,10
+2024,2.6,10305,Río Negro,10
+2024,2.3,10306,San Juan de la Costa,10
+2024,2.6,10307,San Pablo,10
+2024,2.4,10401,Chaitén,10
+2024,2.3,10402,Futaleufú,10
+2024,2.6,10403,Hualaihué,10
+2024,2.2,10404,Palena,10
+2024,2.5,11101,Coyhaique,11
+2024,2.0,11102,Lago Verde,11
+2024,2.5,11201,Aysén,11
+2024,2.4,11202,Cisnes,11
+2024,2.6,11203,Guaitecas,11
+2024,2.3,11301,Cochrane,11
+2024,2.2,11302,O'Higgins,11
+2024,2.2,11303,Tortel,11
+2024,2.3,11401,Chile Chico,11
+2024,2.2,11402,Río Ibáñez,11
+2024,2.6,12101,Punta Arenas,12
+2024,1.9,12102,Laguna Blanca,12
+2024,1.6,12103,Río Verde,12
+2024,2.0,12104,San Gregorio,12
+2024,2.8,12201,Cabo de Hornos,12
+2024,2.4,12301,Porvenir,12
+2024,2.4,12302,Primavera,12
+2024,2.4,12303,Timaukel,12
+2024,2.5,12401,Natales,12
+2024,2.0,12402,Torres del Paine,12
+2024,2.1,13101,Santiago,13
+2024,3.0,13102,Cerrillos,13
+2024,3.0,13103,Cerro Navia,13
+2024,3.0,13104,Conchalí,13
+2024,3.1,13105,El Bosque,13
+2024,2.7,13106,Estación Central,13
+2024,3.2,13107,Huechuraba,13
+2024,2.6,13108,Independencia,13
+2024,2.7,13109,La Cisterna,13
+2024,2.8,13110,La Florida,13
+2024,3.0,13111,La Granja,13
+2024,3.2,13112,La Pintana,13
+2024,2.9,13113,La Reina,13
+2024,2.5,13114,Las Condes,13
+2024,3.5,13115,Lo Barnechea,13
+2024,3.2,13116,Lo Espejo,13
+2024,2.9,13117,Lo Prado,13
+2024,2.6,13118,Macul,13
+2024,3.0,13119,Maipú,13
+2024,2.2,13120,Ñuñoa,13
+2024,3.0,13121,Pedro Aguirre Cerda,13
+2024,3.1,13122,Peñalolén,13
+2024,2.0,13123,Providencia,13
+2024,3.1,13124,Pudahuel,13
+2024,3.2,13125,Quilicura,13
+2024,2.8,13126,Quinta Normal,13
+2024,2.8,13127,Recoleta,13
+2024,3.1,13128,Renca,13
+2024,2.8,13129,San Joaquín,13
+2024,2.5,13130,San Miguel,13
+2024,3.0,13131,San Ramón,13
+2024,2.8,13132,Vitacura,13
+2024,3.1,13201,Puente Alto,13
+2024,3.2,13202,Pirque,13
+2024,2.7,13203,San José de Maipo,13
+2024,3.3,13301,Colina,13
+2024,3.2,13302,Lampa,13
+2024,3.0,13303,Tiltil,13
+2024,3.1,13401,San Bernardo,13
+2024,3.1,13402,Buin,13
+2024,3.2,13403,Calera de Tango,13
+2024,3.0,13404,Paine,13
+2024,2.9,13501,Melipilla,13
+2024,2.8,13502,Alhué,13
+2024,2.9,13503,Curacaví,13
+2024,2.9,13504,María Pinto,13
+2024,2.8,13505,San Pedro,13
+2024,3.1,13601,Talagante,13
+2024,3.1,13602,El Monte,13
+2024,3.0,13603,Isla de Maipo,13
+2024,3.1,13604,Padre Hurtado,13
+2024,3.1,13605,Peñaflor,13
+2024,2.6,14101,Valdivia,14
+2024,2.6,14102,Corral,14
+2024,2.6,14103,Lanco,14
+2024,2.7,14104,Los Lagos,14
+2024,2.7,14105,Máfil,14
+2024,2.8,14106,Mariquina,14
+2024,2.7,14107,Paillaco,14
+2024,2.6,14108,Panguipulli,14
+2024,2.7,14201,La Unión,14
+2024,2.7,14202,Futrono,14
+2024,2.6,14203,Lago Ranco,14
+2024,2.6,14204,Río Bueno,14
+2024,3.0,15101,Arica,15
+2024,2.0,15102,Camarones,15
+2024,2.2,15201,Putre,15
+2024,2.2,15202,General Lagos,15
+2024,2.7,16101,Chillán,16
+2024,2.7,16102,Bulnes,16
+2024,2.8,16103,Chillán Viejo,16
+2024,2.6,16104,El Carmen,16
+2024,2.7,16105,Pemuco,16
+2024,2.6,16106,Pinto,16
+2024,2.5,16107,Quillón,16
+2024,2.6,16108,San Ignacio,16
+2024,2.5,16109,Yungay,16
+2024,2.5,16201,Quirihue,16
+2024,2.4,16202,Cobquecura,16
+2024,2.8,16203,Coelemu,16
+2024,2.5,16204,Ninhue,16
+2024,2.5,16205,Portezuelo,16
+2024,2.5,16206,Ranquil,16
+2024,2.6,16207,Treguaco,16
+2024,2.7,16301,San Carlos,16
+2024,2.8,16302,Coihueco,16
+2024,2.6,16303,Ñiquén,16
+2024,2.6,16304,San Fabián,16
+2024,2.8,16305,San Nicolás,16

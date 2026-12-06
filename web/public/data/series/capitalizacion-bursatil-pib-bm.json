@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "id": "capitalizacion-bursatil-pib-bm",
+  "title": "Capitalización bursátil de empresas nacionales listadas",
+  "description": "Capitalización bursátil de empresas nacionales listadas. Serie anual del Banco Mundial (indicador CM.MKT.LCAP.GD.ZS: Market capitalization of listed domestic companies (% of GDP)).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/CM.MKT.LCAP.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/CM.MKT.LCAP.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Market capitalization of listed domestic companies (% of GDP), Chile. World Development Indicators, indicador CM.MKT.LCAP.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/capitalizacion-bursatil-pib-bm.json",
+   "csv": "series/capitalizacion-bursatil-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 73.5984422737361
+  },
+  {
+   "date": "1992",
+   "value": 69.3114856393898
+  },
+  {
+   "date": "1993",
+   "value": 89.7836204837558
+  },
+  {
+   "date": "1994",
+   "value": 118.475618686772
+  },
+  {
+   "date": "1995",
+   "value": 98.7907063754034
+  },
+  {
+   "date": "1996",
+   "value": 83.9499349782408
+  },
+  {
+   "date": "1997",
+   "value": 84.0272810524338
+  },
+  {
+   "date": "1998",
+   "value": 63.2591331000174
+  },
+  {
+   "date": "1999",
+   "value": 90.27349355975
+  },
+  {
+   "date": "2000",
+   "value": 77.1010495231613
+  },
+  {
+   "date": "2001",
+   "value": 78.6726159885907
+  },
+  {
+   "date": "2002",
+   "value": 70.9139351910661
+  },
+  {
+   "date": "2003",
+   "value": 113.116736816338
+  },
+  {
+   "date": "2004",
+   "value": 118.014743014624
+  },
+  {
+   "date": "2005",
+   "value": 111.610698793356
+  },
+  {
+   "date": "2006",
+   "value": 113.374149313385
+  },
+  {
+   "date": "2007",
+   "value": 123.432605845767
+  },
+  {
+   "date": "2008",
+   "value": 73.2695500853533
+  },
+  {
+   "date": "2009",
+   "value": 134.320182725477
+  },
+  {
+   "date": "2010",
+   "value": 157.473842785354
+  },
+  {
+   "date": "2011",
+   "value": 107.521009039438
+  },
+  {
+   "date": "2012",
+   "value": 117.339397145815
+  },
+  {
+   "date": "2013",
+   "value": 95.5857394651442
+  },
+  {
+   "date": "2014",
+   "value": 89.8615314195602
+  },
+  {
+   "date": "2015",
+   "value": 78.5117428875939
+  },
+  {
+   "date": "2016",
+   "value": 85.2152277842727
+  },
+  {
+   "date": "2017",
+   "value": 106.706932574631
+  },
+  {
+   "date": "2018",
+   "value": 85.4879920737696
+  },
+  {
+   "date": "2019",
+   "value": 73.2251063120251
+  },
+  {
+   "date": "2020",
+   "value": 72.6275974675748
+  },
+  {
+   "date": "2021",
+   "value": 82.2569178589088
+  },
+  {
+   "date": "2022",
+   "value": 94.7301979613995
+  },
+  {
+   "date": "2023",
+   "value": 85.7791349161611
+  },
+  {
+   "date": "2024",
+   "value": 79.575413269641
+  },
+  {
+   "date": "2025",
+   "value": 136.197165596414
+  }
+ ]
+}

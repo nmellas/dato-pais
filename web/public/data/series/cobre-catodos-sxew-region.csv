@@ -1,0 +1,76 @@
+﻿# fuente: Ministerio de Minería de Chile (https://datos.gob.cl/dataset/produccion-de-cobre-por-region-historico)
+# cita: Ministerio de Minería de Chile (2020). Producción de cobre por región (Histórico). Datos abiertos, datos.gob.cl. Ministerio de Minería, datos.gob.cl/dataset/produccion-de-cobre-por-region-historico. Consultado el 2026-12-06.
+# licencia: Open Data Commons Open Database License (ODbL) (según datos.gob.cl)
+date,value,region_code,region
+2010,229.713,01,Tarapacá
+2011,209.089,01,Tarapacá
+2012,185.847,01,Tarapacá
+2013,172.611,01,Tarapacá
+2014,162.627,01,Tarapacá
+2015,145.436,01,Tarapacá
+2016,113.665,01,Tarapacá
+2017,89.596,01,Tarapacá
+2018,91.734,01,Tarapacá
+2010,1658.314,02,Antofagasta
+2011,1611.808,02,Antofagasta
+2012,1639.027,02,Antofagasta
+2013,1561.92,02,Antofagasta
+2014,1491.607,02,Antofagasta
+2015,1454.89,02,Antofagasta
+2016,1361.803,02,Antofagasta
+2017,1321.002,02,Antofagasta
+2018,1315.882,02,Antofagasta
+2010,119.922,03,Atacama
+2011,119.2,03,Atacama
+2012,118.146,03,Atacama
+2013,116.089,03,Atacama
+2014,115.76,03,Atacama
+2015,104.548,03,Atacama
+2016,116.443,03,Atacama
+2017,110.653,03,Atacama
+2018,106.517,03,Atacama
+2010,14.772,04,Coquimbo
+2011,19.665,04,Coquimbo
+2012,22.746,04,Coquimbo
+2013,20.551,04,Coquimbo
+2014,15.456,04,Coquimbo
+2015,12.645,04,Coquimbo
+2016,10.927,04,Coquimbo
+2017,11.069,04,Coquimbo
+2018,11.057,04,Coquimbo
+2010,21.268,05,Valparaíso
+2011,25.077,05,Valparaíso
+2012,21.014,05,Valparaíso
+2013,22.704,05,Valparaíso
+2014,18.515,05,Valparaíso
+2015,18.64,05,Valparaíso
+2016,18.366,05,Valparaíso
+2017,14.07,05,Valparaíso
+2018,10.235,05,Valparaíso
+2010,1.99,06,Libertador General Bernardo O'Higgins
+2011,1.585,06,Libertador General Bernardo O'Higgins
+2012,1.244,06,Libertador General Bernardo O'Higgins
+2013,1.3,06,Libertador General Bernardo O'Higgins
+2014,1.779,06,Libertador General Bernardo O'Higgins
+2015,1.676,06,Libertador General Bernardo O'Higgins
+2016,1.1,06,Libertador General Bernardo O'Higgins
+2017,1.218,06,Libertador General Bernardo O'Higgins
+2018,0.887,06,Libertador General Bernardo O'Higgins
+2010,42.569,13,Metropolitana de Santiago
+2011,38.376,13,Metropolitana de Santiago
+2012,40.741,13,Metropolitana de Santiago
+2013,37.755,13,Metropolitana de Santiago
+2014,36.218,13,Metropolitana de Santiago
+2015,35.021,13,Metropolitana de Santiago
+2016,36.024,13,Metropolitana de Santiago
+2017,38.314,13,Metropolitana de Santiago
+2018,38.988,13,Metropolitana de Santiago
+2010,0.0,15,Arica y Parinacota
+2011,0.0,15,Arica y Parinacota
+2012,0.0,15,Arica y Parinacota
+2013,0.0,15,Arica y Parinacota
+2014,2.038,15,Arica y Parinacota
+2015,5.536,15,Arica y Parinacota
+2016,1.947,15,Arica y Parinacota
+2017,0.311,15,Arica y Parinacota
+2018,0.0,15,Arica y Parinacota

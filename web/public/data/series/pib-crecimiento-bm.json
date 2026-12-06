@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "id": "pib-crecimiento-bm",
+  "title": "Crecimiento anual del PIB real",
+  "description": "Crecimiento anual del PIB real. Serie anual del Banco Mundial (indicador NY.GDP.MKTP.KD.ZG: GDP growth (annual %)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% anual",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). GDP growth (annual %), Chile. World Development Indicators, indicador NY.GDP.MKTP.KD.ZG, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/pib-crecimiento-bm.json",
+   "csv": "series/pib-crecimiento-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1961",
+   "value": 5.51961070344885
+  },
+  {
+   "date": "1962",
+   "value": 3.93078479110629
+  },
+  {
+   "date": "1963",
+   "value": 5.68667190016438
+  },
+  {
+   "date": "1964",
+   "value": 2.46113427734542
+  },
+  {
+   "date": "1965",
+   "value": 0.670838636062939
+  },
+  {
+   "date": "1966",
+   "value": 11.4634218589357
+  },
+  {
+   "date": "1967",
+   "value": 3.58811073177469
+  },
+  {
+   "date": "1968",
+   "value": 3.57371701447551
+  },
+  {
+   "date": "1969",
+   "value": 4.10317976748962
+  },
+  {
+   "date": "1970",
+   "value": 1.69447257971353
+  },
+  {
+   "date": "1971",
+   "value": 9.57107393842624
+  },
+  {
+   "date": "1972",
+   "value": -0.712365918422577
+  },
+  {
+   "date": "1973",
+   "value": -5.03775611682208
+  },
+  {
+   "date": "1974",
+   "value": 1.2495800122858
+  },
+  {
+   "date": "1975",
+   "value": -12.2737621533613
+  },
+  {
+   "date": "1976",
+   "value": 3.60469484521828
+  },
+  {
+   "date": "1977",
+   "value": 11.1491944807539
+  },
+  {
+   "date": "1978",
+   "value": 8.02682491365691
+  },
+  {
+   "date": "1979",
+   "value": 8.43582175738598
+  },
+  {
+   "date": "1980",
+   "value": 8.17228334347537
+  },
+  {
+   "date": "1981",
+   "value": 6.71863895635887
+  },
+  {
+   "date": "1982",
+   "value": -11.5020620535762
+  },
+  {
+   "date": "1983",
+   "value": -4.9352297090374
+  },
+  {
+   "date": "1984",
+   "value": 3.98371018713553
+  },
+  {
+   "date": "1985",
+   "value": 3.55239860775048
+  },
+  {
+   "date": "1986",
+   "value": 5.40556438635799
+  },
+  {
+   "date": "1987",
+   "value": 6.73884253090458
+  },
+  {
+   "date": "1988",
+   "value": 7.35081069623416
+  },
+  {
+   "date": "1989",
+   "value": 10.3583568690228
+  },
+  {
+   "date": "1990",
+   "value": 3.59872304691744
+  },
+  {
+   "date": "1991",
+   "value": 7.75620189312957
+  },
+  {
+   "date": "1992",
+   "value": 11.5019314370192
+  },
+  {
+   "date": "1993",
+   "value": 6.6855844008042
+  },
+  {
+   "date": "1994",
+   "value": 5.07680374667352
+  },
+  {
+   "date": "1995",
+   "value": 9.25542757753573
+  },
+  {
+   "date": "1996",
+   "value": 7.1148626270751
+  },
+  {
+   "date": "1997",
+   "value": 7.3917392684331
+  },
+  {
+   "date": "1998",
+   "value": 4.18088662700669
+  },
+  {
+   "date": "1999",
+   "value": -0.2736313981937
+  },
+  {
+   "date": "2000",
+   "value": 4.9716214882971
+  },
+  {
+   "date": "2001",
+   "value": 3.15403492459967
+  },
+  {
+   "date": "2002",
+   "value": 3.20279913520113
+  },
+  {
+   "date": "2003",
+   "value": 4.72324526861041
+  },
+  {
+   "date": "2004",
+   "value": 6.67425416822923
+  },
+  {
+   "date": "2005",
+   "value": 5.83704571917758
+  },
+  {
+   "date": "2006",
+   "value": 6.04999082563968
+  },
+  {
+   "date": "2007",
+   "value": 5.16823098528431
+  },
+  {
+   "date": "2008",
+   "value": 3.78939280635238
+  },
+  {
+   "date": "2009",
+   "value": -1.11803723642878
+  },
+  {
+   "date": "2010",
+   "value": 5.85165102224047
+  },
+  {
+   "date": "2011",
+   "value": 6.22389678509138
+  },
+  {
+   "date": "2012",
+   "value": 6.15534001855494
+  },
+  {
+   "date": "2013",
+   "value": 3.30850824710085
+  },
+  {
+   "date": "2014",
+   "value": 1.79264947139259
+  },
+  {
+   "date": "2015",
+   "value": 2.15194249981184
+  },
+  {
+   "date": "2016",
+   "value": 1.753038749071
+  },
+  {
+   "date": "2017",
+   "value": 1.35769537343957
+  },
+  {
+   "date": "2018",
+   "value": 3.99002947789977
+  },
+  {
+   "date": "2019",
+   "value": 0.644223402631923
+  },
+  {
+   "date": "2020",
+   "value": -6.1396969411886
+  },
+  {
+   "date": "2021",
+   "value": 11.3374032409913
+  },
+  {
+   "date": "2022",
+   "value": 2.06391864254198
+  },
+  {
+   "date": "2023",
+   "value": 0.677024831595858
+  },
+  {
+   "date": "2024",
+   "value": 2.80512637106611
+  },
+  {
+   "date": "2025",
+   "value": 2.45925474781374
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
+# cita: Banco Central de Chile (2026). Cuentas Nacionales Regionales, Exportaciones de bienes y servicios por región (BCCh, volumen encadenado). Base de Datos Estadísticos (BDE), si3.bcentral.cl. Consultado el 2026-12-06.
+# licencia: Información pública del Banco Central de Chile (https://www.bcentral.cl); citar la fuente
+date,value,region_code,region
+2013,2464.0,01,Tarapacá
+2014,2698.0,01,Tarapacá
+2015,2410.0,01,Tarapacá
+2016,2227.0,01,Tarapacá
+2017,2141.0,01,Tarapacá
+2018,2608.0,01,Tarapacá
+2019,2361.0,01,Tarapacá
+2020,2441.0,01,Tarapacá
+2021,2557.0,01,Tarapacá
+2022,2365.0,01,Tarapacá
+2023,2596.0,01,Tarapacá
+2024,2969.0,01,Tarapacá
+2025,2717.0,01,Tarapacá
+2013,14713.0,02,Antofagasta
+2014,15251.0,02,Antofagasta
+2015,15372.0,02,Antofagasta
+2016,15387.0,02,Antofagasta
+2017,14501.0,02,Antofagasta
+2018,15509.0,02,Antofagasta
+2019,15553.0,02,Antofagasta
+2020,15858.0,02,Antofagasta
+2021,15233.0,02,Antofagasta
+2022,16225.0,02,Antofagasta
+2023,15230.0,02,Antofagasta
+2024,15392.0,02,Antofagasta
+2025,15520.0,02,Antofagasta
+2013,3036.0,03,Atacama
+2014,2997.0,03,Atacama
+2015,2748.0,03,Atacama
+2016,2746.0,03,Atacama
+2017,3109.0,03,Atacama
+2018,2757.0,03,Atacama
+2019,2526.0,03,Atacama
+2020,2948.0,03,Atacama
+2021,2828.0,03,Atacama
+2022,2468.0,03,Atacama
+2023,3134.0,03,Atacama
+2024,3488.0,03,Atacama
+2025,4443.0,03,Atacama
+2013,2987.0,04,Coquimbo
+2014,2535.0,04,Coquimbo
+2015,2421.0,04,Coquimbo
+2016,2521.0,04,Coquimbo
+2017,2371.0,04,Coquimbo
+2018,2419.0,04,Coquimbo
+2019,2468.0,04,Coquimbo
+2020,2598.0,04,Coquimbo
+2021,2415.0,04,Coquimbo
+2022,1768.0,04,Coquimbo
+2023,1982.0,04,Coquimbo
+2024,2333.0,04,Coquimbo
+2025,2225.0,04,Coquimbo
+2013,4206.0,05,Valparaíso
+2014,3552.0,05,Valparaíso
+2015,3270.0,05,Valparaíso
+2016,3199.0,05,Valparaíso
+2017,3475.0,05,Valparaíso
+2018,3253.0,05,Valparaíso
+2019,3005.0,05,Valparaíso
+2020,2768.0,05,Valparaíso
+2021,2630.0,05,Valparaíso
+2022,2707.0,05,Valparaíso
+2023,2747.0,05,Valparaíso
+2024,2802.0,05,Valparaíso
+2025,2854.0,05,Valparaíso
+2013,4018.0,06,Libertador General Bernardo O'Higgins
+2014,3975.0,06,Libertador General Bernardo O'Higgins
+2015,4119.0,06,Libertador General Bernardo O'Higgins
+2016,4375.0,06,Libertador General Bernardo O'Higgins
+2017,3972.0,06,Libertador General Bernardo O'Higgins
+2018,4197.0,06,Libertador General Bernardo O'Higgins
+2019,3993.0,06,Libertador General Bernardo O'Higgins
+2020,4204.0,06,Libertador General Bernardo O'Higgins
+2021,4330.0,06,Libertador General Bernardo O'Higgins
+2022,4224.0,06,Libertador General Bernardo O'Higgins
+2023,3852.0,06,Libertador General Bernardo O'Higgins
+2024,4093.0,06,Libertador General Bernardo O'Higgins
+2025,4246.0,06,Libertador General Bernardo O'Higgins
+2013,1954.0,07,Maule
+2014,2045.0,07,Maule
+2015,2020.0,07,Maule
+2016,2232.0,07,Maule
+2017,2142.0,07,Maule
+2018,2353.0,07,Maule
+2019,2431.0,07,Maule
+2020,2496.0,07,Maule
+2021,2598.0,07,Maule
+2022,2672.0,07,Maule
+2023,2415.0,07,Maule
+2024,2904.0,07,Maule
+2025,3470.0,07,Maule
+2013,2969.0,08,Biobío
+2014,3132.0,08,Biobío
+2015,2811.0,08,Biobío
+2016,3092.0,08,Biobío
+2017,3004.0,08,Biobío
+2018,3527.0,08,Biobío
+2019,3326.0,08,Biobío
+2020,3191.0,08,Biobío
+2021,3298.0,08,Biobío
+2022,3430.0,08,Biobío
+2023,3643.0,08,Biobío
+2024,3665.0,08,Biobío
+2025,3436.0,08,Biobío
+2013,527.0,09,La Araucanía
+2014,529.0,09,La Araucanía
+2015,533.0,09,La Araucanía
+2016,532.0,09,La Araucanía
+2017,546.0,09,La Araucanía
+2018,587.0,09,La Araucanía
+2019,561.0,09,La Araucanía
+2020,610.0,09,La Araucanía
+2021,627.0,09,La Araucanía
+2022,654.0,09,La Araucanía
+2023,598.0,09,La Araucanía
+2024,693.0,09,La Araucanía
+2025,813.0,09,La Araucanía
+2013,3203.0,10,Los Lagos
+2014,3352.0,10,Los Lagos
+2015,3466.0,10,Los Lagos
+2016,3184.0,10,Los Lagos
+2017,3194.0,10,Los Lagos
+2018,3621.0,10,Los Lagos
+2019,3681.0,10,Los Lagos
+2020,3930.0,10,Los Lagos
+2021,3749.0,10,Los Lagos
+2022,3949.0,10,Los Lagos
+2023,4036.0,10,Los Lagos
+2024,4298.0,10,Los Lagos
+2025,4495.0,10,Los Lagos
+2013,294.0,11,Aysén del General Carlos Ibáñez del Campo
+2014,319.0,11,Aysén del General Carlos Ibáñez del Campo
+2015,346.0,11,Aysén del General Carlos Ibáñez del Campo
+2016,312.0,11,Aysén del General Carlos Ibáñez del Campo
+2017,257.0,11,Aysén del General Carlos Ibáñez del Campo
+2018,269.0,11,Aysén del General Carlos Ibáñez del Campo
+2019,276.0,11,Aysén del General Carlos Ibáñez del Campo
+2020,290.0,11,Aysén del General Carlos Ibáñez del Campo
+2021,320.0,11,Aysén del General Carlos Ibáñez del Campo
+2022,236.0,11,Aysén del General Carlos Ibáñez del Campo
+2023,321.0,11,Aysén del General Carlos Ibáñez del Campo
+2024,299.0,11,Aysén del General Carlos Ibáñez del Campo
+2025,377.0,11,Aysén del General Carlos Ibáñez del Campo
+2013,526.0,12,Magallanes y de la Antártica Chilena
+2014,645.0,12,Magallanes y de la Antártica Chilena
+2015,494.0,12,Magallanes y de la Antártica Chilena
+2016,582.0,12,Magallanes y de la Antártica Chilena
+2017,698.0,12,Magallanes y de la Antártica Chilena
+2018,705.0,12,Magallanes y de la Antártica Chilena
+2019,741.0,12,Magallanes y de la Antártica Chilena
+2020,625.0,12,Magallanes y de la Antártica Chilena
+2021,613.0,12,Magallanes y de la Antártica Chilena
+2022,795.0,12,Magallanes y de la Antártica Chilena
+2023,791.0,12,Magallanes y de la Antártica Chilena
+2024,823.0,12,Magallanes y de la Antártica Chilena
+2025,976.0,12,Magallanes y de la Antártica Chilena
+2013,8867.0,13,Metropolitana de Santiago
+2014,9111.0,13,Metropolitana de Santiago
+2015,9142.0,13,Metropolitana de Santiago
+2016,8944.0,13,Metropolitana de Santiago
+2017,9406.0,13,Metropolitana de Santiago
+2018,9499.0,13,Metropolitana de Santiago
+2019,9212.0,13,Metropolitana de Santiago
+2020,8041.0,13,Metropolitana de Santiago
+2021,7856.0,13,Metropolitana de Santiago
+2022,8130.0,13,Metropolitana de Santiago
+2023,8788.0,13,Metropolitana de Santiago
+2024,10064.0,13,Metropolitana de Santiago
+2025,10796.0,13,Metropolitana de Santiago
+2013,395.0,14,Los Ríos
+2014,501.0,14,Los Ríos
+2015,523.0,14,Los Ríos
+2016,445.0,14,Los Ríos
+2017,421.0,14,Los Ríos
+2018,491.0,14,Los Ríos
+2019,473.0,14,Los Ríos
+2020,372.0,14,Los Ríos
+2021,344.0,14,Los Ríos
+2022,308.0,14,Los Ríos
+2023,281.0,14,Los Ríos
+2024,410.0,14,Los Ríos
+2025,461.0,14,Los Ríos
+2013,166.0,15,Arica y Parinacota
+2014,158.0,15,Arica y Parinacota
+2015,157.0,15,Arica y Parinacota
+2016,174.0,15,Arica y Parinacota
+2017,159.0,15,Arica y Parinacota
+2018,140.0,15,Arica y Parinacota
+2019,147.0,15,Arica y Parinacota
+2020,185.0,15,Arica y Parinacota
+2021,186.0,15,Arica y Parinacota
+2022,177.0,15,Arica y Parinacota
+2023,169.0,15,Arica y Parinacota
+2024,227.0,15,Arica y Parinacota
+2025,224.0,15,Arica y Parinacota
+2013,1037.0,16,Ñuble
+2014,1016.0,16,Ñuble
+2015,990.0,16,Ñuble
+2016,1085.0,16,Ñuble
+2017,984.0,16,Ñuble
+2018,1120.0,16,Ñuble
+2019,1062.0,16,Ñuble
+2020,1017.0,16,Ñuble
+2021,1105.0,16,Ñuble
+2022,992.0,16,Ñuble
+2023,897.0,16,Ñuble
+2024,985.0,16,Ñuble
+2025,1218.0,16,Ñuble

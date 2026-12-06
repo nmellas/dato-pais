@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "id": "migracion-neta-bm",
+  "title": "Migración neta",
+  "description": "Migración neta. Serie anual del Banco Mundial (indicador SM.POP.NETM: Net migration).",
+  "topic": "demografia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "personas (acumulado de 5 años)",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SM.POP.NETM?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SM.POP.NETM?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Net migration, Chile. World Development Indicators, indicador SM.POP.NETM, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/migracion-neta-bm.json",
+   "csv": "series/migracion-neta-bm.csv"
+  },
+  "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": -27184
+  },
+  {
+   "date": "1961",
+   "value": -27159
+  },
+  {
+   "date": "1962",
+   "value": -28023
+  },
+  {
+   "date": "1963",
+   "value": -29082
+  },
+  {
+   "date": "1964",
+   "value": -31261
+  },
+  {
+   "date": "1965",
+   "value": -33988
+  },
+  {
+   "date": "1966",
+   "value": -36446
+  },
+  {
+   "date": "1967",
+   "value": -38159
+  },
+  {
+   "date": "1968",
+   "value": -38224
+  },
+  {
+   "date": "1969",
+   "value": -36976
+  },
+  {
+   "date": "1970",
+   "value": -36079
+  },
+  {
+   "date": "1971",
+   "value": -34147
+  },
+  {
+   "date": "1972",
+   "value": -32584
+  },
+  {
+   "date": "1973",
+   "value": -31878
+  },
+  {
+   "date": "1974",
+   "value": -31211
+  },
+  {
+   "date": "1975",
+   "value": -30524
+  },
+  {
+   "date": "1976",
+   "value": -29967
+  },
+  {
+   "date": "1977",
+   "value": -29651
+  },
+  {
+   "date": "1978",
+   "value": -29644
+  },
+  {
+   "date": "1979",
+   "value": -29873
+  },
+  {
+   "date": "1980",
+   "value": -28060
+  },
+  {
+   "date": "1981",
+   "value": -28096
+  },
+  {
+   "date": "1982",
+   "value": -26646
+  },
+  {
+   "date": "1983",
+   "value": -23386
+  },
+  {
+   "date": "1984",
+   "value": -21188
+  },
+  {
+   "date": "1985",
+   "value": -18047
+  },
+  {
+   "date": "1986",
+   "value": -17148
+  },
+  {
+   "date": "1987",
+   "value": -11958
+  },
+  {
+   "date": "1988",
+   "value": -9131
+  },
+  {
+   "date": "1989",
+   "value": -6186
+  },
+  {
+   "date": "1990",
+   "value": -1274
+  },
+  {
+   "date": "1991",
+   "value": -2207
+  },
+  {
+   "date": "1992",
+   "value": 0
+  },
+  {
+   "date": "1993",
+   "value": 1164
+  },
+  {
+   "date": "1994",
+   "value": 1930
+  },
+  {
+   "date": "1995",
+   "value": 2454
+  },
+  {
+   "date": "1996",
+   "value": 2942
+  },
+  {
+   "date": "1997",
+   "value": 3504
+  },
+  {
+   "date": "1998",
+   "value": 10984
+  },
+  {
+   "date": "1999",
+   "value": 8226
+  },
+  {
+   "date": "2000",
+   "value": 7067
+  },
+  {
+   "date": "2001",
+   "value": 6346
+  },
+  {
+   "date": "2002",
+   "value": 7824
+  },
+  {
+   "date": "2003",
+   "value": 9225
+  },
+  {
+   "date": "2004",
+   "value": 11495
+  },
+  {
+   "date": "2005",
+   "value": 14289
+  },
+  {
+   "date": "2006",
+   "value": 17285
+  },
+  {
+   "date": "2007",
+   "value": 20170
+  },
+  {
+   "date": "2008",
+   "value": 22488
+  },
+  {
+   "date": "2009",
+   "value": 24324
+  },
+  {
+   "date": "2010",
+   "value": 26048
+  },
+  {
+   "date": "2011",
+   "value": 28086
+  },
+  {
+   "date": "2012",
+   "value": 30870
+  },
+  {
+   "date": "2013",
+   "value": 36529
+  },
+  {
+   "date": "2014",
+   "value": 52702
+  },
+  {
+   "date": "2015",
+   "value": 55689
+  },
+  {
+   "date": "2016",
+   "value": 135864
+  },
+  {
+   "date": "2017",
+   "value": 220621
+  },
+  {
+   "date": "2018",
+   "value": 237807
+  },
+  {
+   "date": "2019",
+   "value": 181339
+  },
+  {
+   "date": "2020",
+   "value": 26042
+  },
+  {
+   "date": "2021",
+   "value": 65480
+  },
+  {
+   "date": "2022",
+   "value": 59374
+  },
+  {
+   "date": "2023",
+   "value": 62679
+  },
+  {
+   "date": "2024",
+   "value": 58316
+  },
+  {
+   "date": "2025",
+   "value": 51712
+  }
+ ]
+}

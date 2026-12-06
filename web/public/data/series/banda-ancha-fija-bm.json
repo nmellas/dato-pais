@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "id": "banda-ancha-fija-bm",
+  "title": "Suscripciones de banda ancha fija",
+  "description": "Suscripciones de banda ancha fija. Serie anual del Banco Mundial (indicador IT.NET.BBND.P2: Fixed broadband subscriptions (per 100 people)).",
+  "topic": "vivienda",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "por 100 habitantes",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.BBND.P2?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Fixed broadband subscriptions (per 100 people), Chile. World Development Indicators, indicador IT.NET.BBND.P2, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/banda-ancha-fija-bm.json",
+   "csv": "series/banda-ancha-fija-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2000",
+   "value": 0.0495367699252466
+  },
+  {
+   "date": "2001",
+   "value": 0.425424906858004
+  },
+  {
+   "date": "2002",
+   "value": 1.18839003211328
+  },
+  {
+   "date": "2003",
+   "value": 2.1980620979345
+  },
+  {
+   "date": "2004",
+   "value": 2.95838310994246
+  },
+  {
+   "date": "2005",
+   "value": 4.33404869770695
+  },
+  {
+   "date": "2006",
+   "value": 6.12777303799489
+  },
+  {
+   "date": "2007",
+   "value": 7.81155668439604
+  },
+  {
+   "date": "2008",
+   "value": 8.47543807264427
+  },
+  {
+   "date": "2009",
+   "value": 9.72781991672884
+  },
+  {
+   "date": "2010",
+   "value": 10.4144501306757
+  },
+  {
+   "date": "2011",
+   "value": 11.5909712274496
+  },
+  {
+   "date": "2012",
+   "value": 12.3655190651996
+  },
+  {
+   "date": "2013",
+   "value": 12.9765829219485
+  },
+  {
+   "date": "2014",
+   "value": 13.9369112350151
+  },
+  {
+   "date": "2015",
+   "value": 15.0681266925704
+  },
+  {
+   "date": "2016",
+   "value": 15.9005028734256
+  },
+  {
+   "date": "2017",
+   "value": 16.5009633130641
+  },
+  {
+   "date": "2018",
+   "value": 17.2066645597348
+  },
+  {
+   "date": "2019",
+   "value": 17.8649532986793
+  },
+  {
+   "date": "2020",
+   "value": 19.4305872645094
+  },
+  {
+   "date": "2021",
+   "value": 22.0140443723879
+  },
+  {
+   "date": "2022",
+   "value": 22.7901897178525
+  },
+  {
+   "date": "2023",
+   "value": 22.9954165646133
+  },
+  {
+   "date": "2024",
+   "value": 23.731405742065
+  }
+ ]
+}

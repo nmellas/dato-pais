@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "id": "tipo-de-cambio-real-efectivo-bm",
+  "title": "Tipo de cambio real efectivo (2010 = 100)",
+  "description": "Tipo de cambio real efectivo (2010 = 100). Serie anual del Banco Mundial (indicador PX.REX.REER: Real effective exchange rate index (2010 = 100)).",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "índice (2010 = 100)",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/PX.REX.REER?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/PX.REX.REER?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Real effective exchange rate index (2010 = 100), Chile. World Development Indicators, indicador PX.REX.REER, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/tipo-de-cambio-real-efectivo-bm.json",
+   "csv": "series/tipo-de-cambio-real-efectivo-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1980",
+   "value": 163.959551967858
+  },
+  {
+   "date": "1981",
+   "value": 194.367754114073
+  },
+  {
+   "date": "1982",
+   "value": 175.295661011015
+  },
+  {
+   "date": "1983",
+   "value": 143.562725980123
+  },
+  {
+   "date": "1984",
+   "value": 142.39148535591
+  },
+  {
+   "date": "1985",
+   "value": 120.477800453177
+  },
+  {
+   "date": "1986",
+   "value": 101.410399814149
+  },
+  {
+   "date": "1987",
+   "value": 93.136229744531
+  },
+  {
+   "date": "1988",
+   "value": 87.48399027647
+  },
+  {
+   "date": "1989",
+   "value": 89.8715808535664
+  },
+  {
+   "date": "1990",
+   "value": 86.1957105841281
+  },
+  {
+   "date": "1991",
+   "value": 88.2687817519607
+  },
+  {
+   "date": "1992",
+   "value": 93.2839836120731
+  },
+  {
+   "date": "1993",
+   "value": 95.1180588790585
+  },
+  {
+   "date": "1994",
+   "value": 98.4385456135115
+  },
+  {
+   "date": "1995",
+   "value": 104.383106323688
+  },
+  {
+   "date": "1996",
+   "value": 106.918761859323
+  },
+  {
+   "date": "1997",
+   "value": 114.74863127551
+  },
+  {
+   "date": "1998",
+   "value": 112.706960682915
+  },
+  {
+   "date": "1999",
+   "value": 107.342875191121
+  },
+  {
+   "date": "2000",
+   "value": 106.483023557155
+  },
+  {
+   "date": "2001",
+   "value": 95.9238009609789
+  },
+  {
+   "date": "2002",
+   "value": 91.654425736652
+  },
+  {
+   "date": "2003",
+   "value": 86.2074316885334
+  },
+  {
+   "date": "2004",
+   "value": 91.0318568106385
+  },
+  {
+   "date": "2005",
+   "value": 96.3172084828974
+  },
+  {
+   "date": "2006",
+   "value": 100.133252861801
+  },
+  {
+   "date": "2007",
+   "value": 97.5084058115047
+  },
+  {
+   "date": "2008",
+   "value": 98.2630967966285
+  },
+  {
+   "date": "2009",
+   "value": 95.1363544321351
+  },
+  {
+   "date": "2010",
+   "value": 100
+  },
+  {
+   "date": "2011",
+   "value": 100.703990808644
+  },
+  {
+   "date": "2012",
+   "value": 102.890588703552
+  },
+  {
+   "date": "2013",
+   "value": 101.353276422917
+  },
+  {
+   "date": "2014",
+   "value": 91.8721011206972
+  },
+  {
+   "date": "2015",
+   "value": 90.9854179026281
+  },
+  {
+   "date": "2016",
+   "value": 92.6201676283826
+  },
+  {
+   "date": "2017",
+   "value": 95.7670112671482
+  },
+  {
+   "date": "2018",
+   "value": 97.0386947345187
+  },
+  {
+   "date": "2019",
+   "value": 92.1400976281101
+  },
+  {
+   "date": "2020",
+   "value": 84.6580956191166
+  },
+  {
+   "date": "2021",
+   "value": 87.5300029281697
+  },
+  {
+   "date": "2022",
+   "value": 84.4065733735881
+  },
+  {
+   "date": "2023",
+   "value": 91.8379677099935
+  },
+  {
+   "date": "2024",
+   "value": 84.0800545787235
+  },
+  {
+   "date": "2025",
+   "value": 84.5565760209984
+  }
+ ]
+}

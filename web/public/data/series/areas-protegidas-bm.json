@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "id": "areas-protegidas-bm",
+  "title": "Áreas protegidas terrestres y marinas",
+  "description": "Áreas protegidas terrestres y marinas. Serie anual del Banco Mundial (indicador ER.PTD.TOTL.ZS: Terrestrial and marine protected areas (% of total territorial area)).",
+  "topic": "medioambiente",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del territorio",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/ER.PTD.TOTL.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Terrestrial and marine protected areas (% of total territorial area), Chile. World Development Indicators, indicador ER.PTD.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/areas-protegidas-bm.json",
+   "csv": "series/areas-protegidas-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2013",
+   "value": 6.8
+  },
+  {
+   "date": "2014",
+   "value": 6.8
+  },
+  {
+   "date": "2015",
+   "value": 6.8
+  },
+  {
+   "date": "2016",
+   "value": 13.6
+  },
+  {
+   "date": "2017",
+   "value": 13.9
+  },
+  {
+   "date": "2018",
+   "value": 27
+  },
+  {
+   "date": "2019",
+   "value": 37.6
+  },
+  {
+   "date": "2020",
+   "value": 37.8
+  },
+  {
+   "date": "2021",
+   "value": 37.8
+  },
+  {
+   "date": "2022",
+   "value": 37.9
+  },
+  {
+   "date": "2023",
+   "value": 37.9
+  },
+  {
+   "date": "2024",
+   "value": 37.9
+  },
+  {
+   "date": "2025",
+   "value": 37.9
+  }
+ ]
+}

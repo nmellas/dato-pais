@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "id": "acceso-electricidad-bm",
+  "title": "Acceso a electricidad",
+  "description": "Acceso a electricidad. Serie anual del Banco Mundial (indicador EG.ELC.ACCS.ZS: Access to electricity (% of population)).",
+  "topic": "energia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.ACCS.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Access to electricity (% of population), Chile. World Development Indicators, indicador EG.ELC.ACCS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/acceso-electricidad-bm.json",
+   "csv": "series/acceso-electricidad-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 92.257427
+  },
+  {
+   "date": "1991",
+   "value": 94.781623840332
+  },
+  {
+   "date": "1992",
+   "value": 94.560057
+  },
+  {
+   "date": "1993",
+   "value": 95.2737274169922
+  },
+  {
+   "date": "1994",
+   "value": 95.5180740356445
+  },
+  {
+   "date": "1995",
+   "value": 95.760383605957
+  },
+  {
+   "date": "1996",
+   "value": 95.617315
+  },
+  {
+   "date": "1997",
+   "value": 96.2361679077148
+  },
+  {
+   "date": "1998",
+   "value": 97.241124
+  },
+  {
+   "date": "1999",
+   "value": 96.6955490112305
+  },
+  {
+   "date": "2000",
+   "value": 97.9
+  },
+  {
+   "date": "2001",
+   "value": 97.1
+  },
+  {
+   "date": "2002",
+   "value": 97.3
+  },
+  {
+   "date": "2003",
+   "value": 98.8
+  },
+  {
+   "date": "2004",
+   "value": 97.5
+  },
+  {
+   "date": "2005",
+   "value": 97.7
+  },
+  {
+   "date": "2006",
+   "value": 99.4
+  },
+  {
+   "date": "2007",
+   "value": 98
+  },
+  {
+   "date": "2008",
+   "value": 98.2
+  },
+  {
+   "date": "2009",
+   "value": 99.6
+  },
+  {
+   "date": "2010",
+   "value": 99.5
+  },
+  {
+   "date": "2011",
+   "value": 99.6
+  },
+  {
+   "date": "2012",
+   "value": 100
+  },
+  {
+   "date": "2013",
+   "value": 99.6
+  },
+  {
+   "date": "2014",
+   "value": 100
+  },
+  {
+   "date": "2015",
+   "value": 99.7
+  },
+  {
+   "date": "2016",
+   "value": 100
+  },
+  {
+   "date": "2017",
+   "value": 99.7
+  },
+  {
+   "date": "2018",
+   "value": 100
+  },
+  {
+   "date": "2019",
+   "value": 100
+  },
+  {
+   "date": "2020",
+   "value": 100
+  },
+  {
+   "date": "2021",
+   "value": 100
+  },
+  {
+   "date": "2022",
+   "value": 100
+  },
+  {
+   "date": "2023",
+   "value": 100
+  },
+  {
+   "date": "2024",
+   "value": 99
+  }
+ ]
+}

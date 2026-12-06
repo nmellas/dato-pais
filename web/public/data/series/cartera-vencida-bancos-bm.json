@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "id": "cartera-vencida-bancos-bm",
+  "title": "Préstamos bancarios morosos sobre cartera total",
+  "description": "Préstamos bancarios morosos sobre cartera total. Serie anual del Banco Mundial (indicador FB.AST.NPER.ZS: Bank nonperforming loans to total gross loans (%)).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "%",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/FB.AST.NPER.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FB.AST.NPER.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Bank nonperforming loans to total gross loans (%), Chile. World Development Indicators, indicador FB.AST.NPER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/cartera-vencida-bancos-bm.json",
+   "csv": "series/cartera-vencida-bancos-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2001",
+   "value": 1.61915877786992
+  },
+  {
+   "date": "2002",
+   "value": 1.82299683787379
+  },
+  {
+   "date": "2003",
+   "value": 1.63483787843427
+  },
+  {
+   "date": "2004",
+   "value": 1.20249750508306
+  },
+  {
+   "date": "2005",
+   "value": 0.905289363028411
+  },
+  {
+   "date": "2006",
+   "value": 0.748131241077717
+  },
+  {
+   "date": "2007",
+   "value": 0.750701584683205
+  },
+  {
+   "date": "2008",
+   "value": 0.963982159718426
+  },
+  {
+   "date": "2009",
+   "value": 2.87804131970691
+  },
+  {
+   "date": "2010",
+   "value": 2.64236372125984
+  },
+  {
+   "date": "2011",
+   "value": 2.29689810626242
+  },
+  {
+   "date": "2012",
+   "value": 2.06521444417698
+  },
+  {
+   "date": "2013",
+   "value": 1.95980657852684
+  },
+  {
+   "date": "2014",
+   "value": 1.92055529368575
+  },
+  {
+   "date": "2015",
+   "value": 1.71974445235598
+  },
+  {
+   "date": "2016",
+   "value": 1.83263616219253
+  },
+  {
+   "date": "2017",
+   "value": 1.91636250925282
+  },
+  {
+   "date": "2018",
+   "value": 1.8720146209385
+  },
+  {
+   "date": "2019",
+   "value": 2.05504919265993
+  },
+  {
+   "date": "2020",
+   "value": 1.55298924761218
+  },
+  {
+   "date": "2021",
+   "value": 1.22877234927757
+  },
+  {
+   "date": "2022",
+   "value": 1.66548621052272
+  },
+  {
+   "date": "2023",
+   "value": 2.10437903634883
+  },
+  {
+   "date": "2024",
+   "value": 2.34248545083061
+  },
+  {
+   "date": "2025",
+   "value": 2.39990391503787
+  }
+ ]
+}

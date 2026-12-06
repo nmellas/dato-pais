@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "id": "dipres-gc-gastos-totales-trimestral",
+  "title": "Gastos totales del Gobierno Central (trimestral, millones de pesos)",
+  "description": "Gastos totales (gastos corrientes más adquisición neta de activos no financieros) del Gobierno Central Total. Frecuencia trimestral.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "Q",
+  "unit": "millones de pesos de cada período",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w3-propertyvalue-25270.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-429191_version_Excel.xlsx",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones Trimestrales del Gobierno Central, gastos totales. Estadísticas de las Finanzas Públicas, Estadísticas Trimestrales, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2026-Q2",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-gc-gastos-totales-trimestral.json",
+   "csv": "series/dipres-gc-gastos-totales-trimestral.csv"
+  },
+  "notes": "Serie trimestral 'Serie_Trim_GC' (Estado De Operaciones: 2017 - 2T 2026 Gobierno Central Total1 Tipo De Cambio Promedio Mensual), pesos corrientes de cada trimestre, Gobierno Central Total. Las cifras del año en curso son provisorias según la propia planilla; las trimestrales no suman exactamente el anual hasta que DIPRES publica el cierre anual. Solo desde 2017 (no hay serie trimestral más larga en este archivo). Estacionalidad alta (ingresos tributarios concentrados en el segundo trimestre)."
+ },
+ "data": [
+  {
+   "date": "2017-Q1",
+   "value": 9698378.310274
+  },
+  {
+   "date": "2017-Q2",
+   "value": 9998182.12844
+  },
+  {
+   "date": "2017-Q3",
+   "value": 10788004.362808
+  },
+  {
+   "date": "2017-Q4",
+   "value": 12158789.007821001
+  },
+  {
+   "date": "2018-Q1",
+   "value": 10483456.310988002
+  },
+  {
+   "date": "2018-Q2",
+   "value": 10792691.508297
+  },
+  {
+   "date": "2018-Q3",
+   "value": 10773650.208579002
+  },
+  {
+   "date": "2018-Q4",
+   "value": 13134889.316289
+  },
+  {
+   "date": "2019-Q1",
+   "value": 11098041.234287998
+  },
+  {
+   "date": "2019-Q2",
+   "value": 11204825.542281998
+  },
+  {
+   "date": "2019-Q3",
+   "value": 11897205.549974993
+  },
+  {
+   "date": "2019-Q4",
+   "value": 13952533.249005001
+  },
+  {
+   "date": "2020-Q1",
+   "value": 11816042.444672
+  },
+  {
+   "date": "2020-Q2",
+   "value": 12179211.788665004
+  },
+  {
+   "date": "2020-Q3",
+   "value": 15658194.676507004
+  },
+  {
+   "date": "2020-Q4",
+   "value": 15139588.066223986
+  },
+  {
+   "date": "2021-Q1",
+   "value": 13678633.985477006
+  },
+  {
+   "date": "2021-Q2",
+   "value": 17850996.32143801
+  },
+  {
+   "date": "2021-Q3",
+   "value": 22160851.347834
+  },
+  {
+   "date": "2021-Q4",
+   "value": 22689324.96103101
+  },
+  {
+   "date": "2022-Q1",
+   "value": 14226739.762449997
+  },
+  {
+   "date": "2022-Q2",
+   "value": 14892075.323174002
+  },
+  {
+   "date": "2022-Q3",
+   "value": 17997213.030534007
+  },
+  {
+   "date": "2022-Q4",
+   "value": 18574820.080201
+  },
+  {
+   "date": "2023-Q1",
+   "value": 16752236.446377989
+  },
+  {
+   "date": "2023-Q2",
+   "value": 17556863.428397007
+  },
+  {
+   "date": "2023-Q3",
+   "value": 17549290.10036501
+  },
+  {
+   "date": "2023-Q4",
+   "value": 19560142.915588003
+  },
+  {
+   "date": "2024-Q1",
+   "value": 18642496.404941007
+  },
+  {
+   "date": "2024-Q2",
+   "value": 19129652.157829013
+  },
+  {
+   "date": "2024-Q3",
+   "value": 18970824.387875002
+  },
+  {
+   "date": "2024-Q4",
+   "value": 20064995.886482995
+  },
+  {
+   "date": "2025-Q1",
+   "value": 20227132.978736002
+  },
+  {
+   "date": "2025-Q2",
+   "value": 20429395.508914012
+  },
+  {
+   "date": "2025-Q3",
+   "value": 20501210.554429997
+  },
+  {
+   "date": "2025-Q4",
+   "value": 21784011.802667
+  },
+  {
+   "date": "2026-Q1",
+   "value": 20911836.332369998
+  },
+  {
+   "date": "2026-Q2",
+   "value": 21527182.238552008
+  }
+ ]
+}

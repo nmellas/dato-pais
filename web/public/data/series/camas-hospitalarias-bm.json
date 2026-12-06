@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "id": "camas-hospitalarias-bm",
+  "title": "Camas hospitalarias",
+  "description": "Camas hospitalarias. Serie anual del Banco Mundial (indicador SH.MED.BEDS.ZS: Hospital beds (per 1,000 people)).",
+  "topic": "salud",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "por 1.000 habitantes",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SH.MED.BEDS.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.MED.BEDS.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Hospital beds (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.BEDS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2023",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/camas-hospitalarias-bm.json",
+   "csv": "series/camas-hospitalarias-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 3.6742901802063
+  },
+  {
+   "date": "1970",
+   "value": 3.77640008926392
+  },
+  {
+   "date": "1980",
+   "value": 3.40639996528625
+  },
+  {
+   "date": "1989",
+   "value": 3.17670011520386
+  },
+  {
+   "date": "1990",
+   "value": 3.1586000919
+  },
+  {
+   "date": "1993",
+   "value": 3.0999999046
+  },
+  {
+   "date": "1996",
+   "value": 2.6700000763
+  },
+  {
+   "date": "2000",
+   "value": 2.7
+  },
+  {
+   "date": "2001",
+   "value": 2.59
+  },
+  {
+   "date": "2002",
+   "value": 2.52
+  },
+  {
+   "date": "2003",
+   "value": 2.48
+  },
+  {
+   "date": "2004",
+   "value": 2.38
+  },
+  {
+   "date": "2005",
+   "value": 2.29
+  },
+  {
+   "date": "2006",
+   "value": 2.31
+  },
+  {
+   "date": "2007",
+   "value": 2.27
+  },
+  {
+   "date": "2008",
+   "value": 2.26
+  },
+  {
+   "date": "2009",
+   "value": 2.25
+  },
+  {
+   "date": "2010",
+   "value": 2.03
+  },
+  {
+   "date": "2011",
+   "value": 2.21
+  },
+  {
+   "date": "2012",
+   "value": 2.16
+  },
+  {
+   "date": "2013",
+   "value": 2.16
+  },
+  {
+   "date": "2014",
+   "value": 2.11
+  },
+  {
+   "date": "2015",
+   "value": 2.13
+  },
+  {
+   "date": "2016",
+   "value": 2.11
+  },
+  {
+   "date": "2017",
+   "value": 2.09
+  },
+  {
+   "date": "2018",
+   "value": 2.05
+  },
+  {
+   "date": "2019",
+   "value": 2.02
+  },
+  {
+   "date": "2020",
+   "value": 2.02
+  },
+  {
+   "date": "2021",
+   "value": 1.98
+  },
+  {
+   "date": "2022",
+   "value": 1.95
+  },
+  {
+   "date": "2023",
+   "value": 1.94
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "id": "deuda-hogares-pib-fmi",
+  "title": "Deuda de los hogares",
+  "description": "Deuda de los hogares, todos los instrumentos, como porcentaje del PIB (Global Debt Database).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/HH_ALL@GDD/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/HH_ALL/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, HH_ALL. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/deuda-hogares-pib-fmi.json",
+   "csv": "series/deuda-hogares-pib-fmi.csv"
+  },
+  "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile."
+ },
+ "data": [
+  {
+   "date": "2003",
+   "value": 25.405201
+  },
+  {
+   "date": "2004",
+   "value": 27.211297
+  },
+  {
+   "date": "2005",
+   "value": 28.682802
+  },
+  {
+   "date": "2006",
+   "value": 28.863271
+  },
+  {
+   "date": "2007",
+   "value": 32.302593
+  },
+  {
+   "date": "2008",
+   "value": 36.059029
+  },
+  {
+   "date": "2009",
+   "value": 36.909892
+  },
+  {
+   "date": "2010",
+   "value": 35.407269
+  },
+  {
+   "date": "2011",
+   "value": 36.443296
+  },
+  {
+   "date": "2012",
+   "value": 37.529971
+  },
+  {
+   "date": "2013",
+   "value": 39.499526
+  },
+  {
+   "date": "2014",
+   "value": 41.614981
+  },
+  {
+   "date": "2015",
+   "value": 43.675787
+  },
+  {
+   "date": "2016",
+   "value": 44.944664
+  },
+  {
+   "date": "2017",
+   "value": 46.427233
+  },
+  {
+   "date": "2018",
+   "value": 48.63731
+  },
+  {
+   "date": "2019",
+   "value": 51.16341
+  },
+  {
+   "date": "2020",
+   "value": 50.709377
+  },
+  {
+   "date": "2021",
+   "value": 47.382897
+  },
+  {
+   "date": "2022",
+   "value": 49.155288
+  },
+  {
+   "date": "2023",
+   "value": 48.795548
+  },
+  {
+   "date": "2024",
+   "value": 47.155694
+  }
+ ]
+}

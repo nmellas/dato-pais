@@ -1,0 +1,286 @@
+{
+ "meta": {
+  "id": "esperanza-vida-mujeres-bm",
+  "title": "Esperanza de vida al nacer, mujeres",
+  "description": "Esperanza de vida al nacer, mujeres. Serie anual del Banco Mundial (indicador SP.DYN.LE00.FE.IN: Life expectancy at birth, female (years)).",
+  "topic": "salud",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "años",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.LE00.FE.IN?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Life expectancy at birth, female (years), Chile. World Development Indicators, indicador SP.DYN.LE00.FE.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/esperanza-vida-mujeres-bm.json",
+   "csv": "series/esperanza-vida-mujeres-bm.csv"
+  },
+  "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 59.776
+  },
+  {
+   "date": "1961",
+   "value": 59.964
+  },
+  {
+   "date": "1962",
+   "value": 60.502
+  },
+  {
+   "date": "1963",
+   "value": 61.151
+  },
+  {
+   "date": "1964",
+   "value": 61.615
+  },
+  {
+   "date": "1965",
+   "value": 62.328
+  },
+  {
+   "date": "1966",
+   "value": 63.218
+  },
+  {
+   "date": "1967",
+   "value": 63.947
+  },
+  {
+   "date": "1968",
+   "value": 64.62
+  },
+  {
+   "date": "1969",
+   "value": 65.297
+  },
+  {
+   "date": "1970",
+   "value": 65.678
+  },
+  {
+   "date": "1971",
+   "value": 66.231
+  },
+  {
+   "date": "1972",
+   "value": 66.931
+  },
+  {
+   "date": "1973",
+   "value": 67.684
+  },
+  {
+   "date": "1974",
+   "value": 68.249
+  },
+  {
+   "date": "1975",
+   "value": 69.207
+  },
+  {
+   "date": "1976",
+   "value": 69.867
+  },
+  {
+   "date": "1977",
+   "value": 70.615
+  },
+  {
+   "date": "1978",
+   "value": 71.176
+  },
+  {
+   "date": "1979",
+   "value": 71.994
+  },
+  {
+   "date": "1980",
+   "value": 72.659
+  },
+  {
+   "date": "1981",
+   "value": 73.036
+  },
+  {
+   "date": "1982",
+   "value": 73.63
+  },
+  {
+   "date": "1983",
+   "value": 74.155
+  },
+  {
+   "date": "1984",
+   "value": 74.651
+  },
+  {
+   "date": "1985",
+   "value": 74.891
+  },
+  {
+   "date": "1986",
+   "value": 75.211
+  },
+  {
+   "date": "1987",
+   "value": 75.552
+  },
+  {
+   "date": "1988",
+   "value": 75.948
+  },
+  {
+   "date": "1989",
+   "value": 76.265
+  },
+  {
+   "date": "1990",
+   "value": 76.837
+  },
+  {
+   "date": "1991",
+   "value": 77.253
+  },
+  {
+   "date": "1992",
+   "value": 77.526
+  },
+  {
+   "date": "1993",
+   "value": 77.807
+  },
+  {
+   "date": "1994",
+   "value": 78.095
+  },
+  {
+   "date": "1995",
+   "value": 78.432
+  },
+  {
+   "date": "1996",
+   "value": 78.626
+  },
+  {
+   "date": "1997",
+   "value": 78.908
+  },
+  {
+   "date": "1998",
+   "value": 79.365
+  },
+  {
+   "date": "1999",
+   "value": 79.776
+  },
+  {
+   "date": "2000",
+   "value": 80.149
+  },
+  {
+   "date": "2001",
+   "value": 80.567
+  },
+  {
+   "date": "2002",
+   "value": 80.905
+  },
+  {
+   "date": "2003",
+   "value": 80.758
+  },
+  {
+   "date": "2004",
+   "value": 81.103
+  },
+  {
+   "date": "2005",
+   "value": 81.262
+  },
+  {
+   "date": "2006",
+   "value": 81.205
+  },
+  {
+   "date": "2007",
+   "value": 81.252
+  },
+  {
+   "date": "2008",
+   "value": 81.292
+  },
+  {
+   "date": "2009",
+   "value": 81.299
+  },
+  {
+   "date": "2010",
+   "value": 81.536
+  },
+  {
+   "date": "2011",
+   "value": 81.543
+  },
+  {
+   "date": "2012",
+   "value": 81.508
+  },
+  {
+   "date": "2013",
+   "value": 81.763
+  },
+  {
+   "date": "2014",
+   "value": 81.983
+  },
+  {
+   "date": "2015",
+   "value": 82.297
+  },
+  {
+   "date": "2016",
+   "value": 82.549
+  },
+  {
+   "date": "2017",
+   "value": 82.783
+  },
+  {
+   "date": "2018",
+   "value": 82.776
+  },
+  {
+   "date": "2019",
+   "value": 82.549
+  },
+  {
+   "date": "2020",
+   "value": 82.031
+  },
+  {
+   "date": "2021",
+   "value": 81.486
+  },
+  {
+   "date": "2022",
+   "value": 81.566
+  },
+  {
+   "date": "2023",
+   "value": 83.084
+  },
+  {
+   "date": "2024",
+   "value": 83.228
+  }
+ ]
+}

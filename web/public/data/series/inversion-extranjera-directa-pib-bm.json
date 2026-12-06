@@ -1,0 +1,249 @@
+{
+ "meta": {
+  "id": "inversion-extranjera-directa-pib-bm",
+  "title": "Inversión extranjera directa, entradas netas",
+  "description": "Inversión extranjera directa, entradas netas. Serie anual del Banco Mundial (indicador BX.KLT.DINV.WD.GD.ZS: Foreign direct investment, net inflows (% of GDP)).",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Foreign direct investment, net inflows (% of GDP), Chile. World Development Indicators, indicador BX.KLT.DINV.WD.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/inversion-extranjera-directa-pib-bm.json",
+   "csv": "series/inversion-extranjera-directa-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1970",
+   "value": 0.133138875850402
+  },
+  {
+   "date": "1971",
+   "value": -0.172457561500421
+  },
+  {
+   "date": "1972",
+   "value": -0.00912295128212038
+  },
+  {
+   "date": "1973",
+   "value": -0.0278465294862536
+  },
+  {
+   "date": "1974",
+   "value": 0.013928826885466
+  },
+  {
+   "date": "1975",
+   "value": 0.640027707107087
+  },
+  {
+   "date": "1976",
+   "value": -0.00950256081245577
+  },
+  {
+   "date": "1977",
+   "value": 0.147133921210878
+  },
+  {
+   "date": "1978",
+   "value": 1.1054722151693
+  },
+  {
+   "date": "1979",
+   "value": 1.09665017908399
+  },
+  {
+   "date": "1980",
+   "value": 0.719918641257922
+  },
+  {
+   "date": "1981",
+   "value": 1.08867678271885
+  },
+  {
+   "date": "1982",
+   "value": 2.03447660923205
+  },
+  {
+   "date": "1983",
+   "value": 0.654397007350464
+  },
+  {
+   "date": "1984",
+   "value": 0.390496027028549
+  },
+  {
+   "date": "1985",
+   "value": 0.804636788479208
+  },
+  {
+   "date": "1986",
+   "value": 1.6434159267914
+  },
+  {
+   "date": "1987",
+   "value": 3.93930874874498
+  },
+  {
+   "date": "1988",
+   "value": 3.69782322143286
+  },
+  {
+   "date": "1989",
+   "value": 4.26386915339627
+  },
+  {
+   "date": "1990",
+   "value": 1.97794818425857
+  },
+  {
+   "date": "1991",
+   "value": 2.1518436890016
+  },
+  {
+   "date": "1992",
+   "value": 2.01143578120064
+  },
+  {
+   "date": "1993",
+   "value": 2.07129503152446
+  },
+  {
+   "date": "1994",
+   "value": 4.49543455707598
+  },
+  {
+   "date": "1995",
+   "value": 4.00566641535027
+  },
+  {
+   "date": "1996",
+   "value": 6.1267050997206
+  },
+  {
+   "date": "1997",
+   "value": 6.14802074641292
+  },
+  {
+   "date": "1998",
+   "value": 5.64436806174344
+  },
+  {
+   "date": "1999",
+   "value": 11.5919139537542
+  },
+  {
+   "date": "2000",
+   "value": 6.20376708218785
+  },
+  {
+   "date": "2001",
+   "value": 5.8676609577396
+  },
+  {
+   "date": "2002",
+   "value": 3.62905823074114
+  },
+  {
+   "date": "2003",
+   "value": 4.556949756395
+  },
+  {
+   "date": "2004",
+   "value": 5.01507138064187
+  },
+  {
+   "date": "2005",
+   "value": 4.89870698303569
+  },
+  {
+   "date": "2006",
+   "value": 3.0910197191962
+  },
+  {
+   "date": "2007",
+   "value": 6.11348994449279
+  },
+  {
+   "date": "2008",
+   "value": 10.4571112913238
+  },
+  {
+   "date": "2009",
+   "value": 7.42256247898025
+  },
+  {
+   "date": "2010",
+   "value": 6.84144686828522
+  },
+  {
+   "date": "2011",
+   "value": 10.4897738058645
+  },
+  {
+   "date": "2012",
+   "value": 11.9097449981544
+  },
+  {
+   "date": "2013",
+   "value": 7.61396398974862
+  },
+  {
+   "date": "2014",
+   "value": 9.83500371419039
+  },
+  {
+   "date": "2015",
+   "value": 7.32780348711267
+  },
+  {
+   "date": "2016",
+   "value": 4.55707488153847
+  },
+  {
+   "date": "2017",
+   "value": 1.89647029836548
+  },
+  {
+   "date": "2018",
+   "value": 2.68461345207245
+  },
+  {
+   "date": "2019",
+   "value": 4.87915172452024
+  },
+  {
+   "date": "2020",
+   "value": 4.50500989019161
+  },
+  {
+   "date": "2021",
+   "value": 4.81031437211446
+  },
+  {
+   "date": "2022",
+   "value": 6.2344860828365
+  },
+  {
+   "date": "2023",
+   "value": 5.72340675956374
+  },
+  {
+   "date": "2024",
+   "value": 3.97989457086765
+  },
+  {
+   "date": "2025",
+   "value": 4.06114644888118
+  }
+ ]
+}

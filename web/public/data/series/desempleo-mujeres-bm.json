@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "desempleo-mujeres-bm",
+  "title": "Desempleo femenino",
+  "description": "Desempleo femenino. Serie anual del Banco Mundial (indicador SL.UEM.TOTL.FE.ZS: Unemployment, female (% of female labor force) (modeled ILO estimate)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la fuerza laboral femenina",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.TOTL.FE.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Unemployment, female (% of female labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/desempleo-mujeres-bm.json",
+   "csv": "series/desempleo-mujeres-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 5.7
+  },
+  {
+   "date": "1992",
+   "value": 5.34
+  },
+  {
+   "date": "1993",
+   "value": 5.115
+  },
+  {
+   "date": "1994",
+   "value": 6.79
+  },
+  {
+   "date": "1995",
+   "value": 5.246
+  },
+  {
+   "date": "1996",
+   "value": 10.006
+  },
+  {
+   "date": "1997",
+   "value": 9.598
+  },
+  {
+   "date": "1998",
+   "value": 9.348
+  },
+  {
+   "date": "1999",
+   "value": 13.108
+  },
+  {
+   "date": "2000",
+   "value": 12.487
+  },
+  {
+   "date": "2001",
+   "value": 11.936
+  },
+  {
+   "date": "2002",
+   "value": 11.812
+  },
+  {
+   "date": "2003",
+   "value": 12.037
+  },
+  {
+   "date": "2004",
+   "value": 13.023
+  },
+  {
+   "date": "2005",
+   "value": 12.289
+  },
+  {
+   "date": "2006",
+   "value": 11.766
+  },
+  {
+   "date": "2007",
+   "value": 10.893
+  },
+  {
+   "date": "2008",
+   "value": 12.145
+  },
+  {
+   "date": "2009",
+   "value": 13.429
+  },
+  {
+   "date": "2010",
+   "value": 10.137
+  },
+  {
+   "date": "2011",
+   "value": 9.049
+  },
+  {
+   "date": "2012",
+   "value": 8.309
+  },
+  {
+   "date": "2013",
+   "value": 7.351
+  },
+  {
+   "date": "2014",
+   "value": 7.303
+  },
+  {
+   "date": "2015",
+   "value": 7.314
+  },
+  {
+   "date": "2016",
+   "value": 7.464
+  },
+  {
+   "date": "2017",
+   "value": 7.803
+  },
+  {
+   "date": "2018",
+   "value": 8.539
+  },
+  {
+   "date": "2019",
+   "value": 8.226
+  },
+  {
+   "date": "2020",
+   "value": 11.15
+  },
+  {
+   "date": "2021",
+   "value": 9.561
+  },
+  {
+   "date": "2022",
+   "value": 8.814
+  },
+  {
+   "date": "2023",
+   "value": 9.359
+  },
+  {
+   "date": "2024",
+   "value": 9.506
+  },
+  {
+   "date": "2025",
+   "value": 9.621
+  }
+ ]
+}

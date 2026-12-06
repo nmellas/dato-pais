@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "id": "pobreza-cepal",
+  "title": "Pobreza según CEPAL (cifras nacionales, total nacional)",
+  "description": "Población en situación de pobreza según la línea de pobreza de la CEPAL, total nacional.",
+  "topic": "desigualdad",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población",
+  "source": "Comisión Económica para América Latina y el Caribe",
+  "source_short": "CEPAL",
+  "source_url": "https://statistics.cepal.org/portal/cepalstat/",
+  "api_url": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/3347/data?lang=es&format=json",
+  "license": "Términos de uso de CEPALSTAT; revisar antes de redistribuir",
+  "citation": "CEPAL (2026). CEPALSTAT, indicador 3347: Población en situación de pobreza extrema y pobreza, por área (cifras nacionales), Chile. Comisión Económica para América Latina y el Caribe, base de datos CEPALSTAT. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/pobreza-cepal.json",
+   "csv": "series/pobreza-cepal.csv"
+  },
+  "notes": "Para Chile son las cifras nacionales (CASEN) con la serie de la CEPAL; la CEPAL usa su propia línea de pobreza y publica años de encuesta (no todos los años)."
+ },
+ "data": [
+  {
+   "date": "2009",
+   "value": 37.7
+  },
+  {
+   "date": "2011",
+   "value": 35.4
+  },
+  {
+   "date": "2013",
+   "value": 27.6
+  },
+  {
+   "date": "2015",
+   "value": 24.5
+  },
+  {
+   "date": "2017",
+   "value": 22.5
+  },
+  {
+   "date": "2020",
+   "value": 28.3
+  },
+  {
+   "date": "2022",
+   "value": 20.5
+  },
+  {
+   "date": "2024",
+   "value": 17.3
+  }
+ ]
+}

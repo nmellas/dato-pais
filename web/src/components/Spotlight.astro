@@ -1,0 +1,120 @@
+---
+interface Props { variant?: 'hero' | 'modal'; placeholder?: string }
+const { variant = 'hero', placeholder = 'Busca cualquier dato: inflación, pobreza en La Pintana, deuda pública…' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<div class={`spot spot-${variant}`} data-base={base} data-variant={variant}>
+  <div class="spot-box">
+    <svg class="spot-glass" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input class="spot-input" type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder={placeholder} aria-label="Buscar en el sitio" />
+    <span class="spot-count" aria-live="polite"></span>
+    <kbd class="spot-kbd">{variant === 'modal' ? 'esc' : '⌘K'}</kbd>
+  </div>
+  <div class="spot-panel" hidden>
+    <div class="spot-list" role="listbox"></div>
+    <div class="spot-preview" aria-live="polite"></div>
+    <div class="spot-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navegar</span><span><kbd>↵</kbd> abrir</span><span><kbd>⌘</kbd><kbd>↵</kbd> ver en mapa</span><span><kbd>esc</kbd> cerrar</span></div>
+  </div>
+</div>
+<script>
+  import { loadIndex, search, highlight, esc, sparkPath, fmtNum, type Hit } from '../lib/search-client';
+  import { icon, iconColor } from '../lib/icons';
+  const GROUP: Record<string, string> = { serie: 'Series de datos', region: 'Regiones', comuna: 'Comunas', pagina: 'Secciones' };
+  const GEO: Record<string, string> = { pais: 'Nacional', region: 'Regional', comuna: 'Comunal' };
+  const SUGG = ['inflación', 'desempleo por región', 'pobreza comunal', 'deuda pública', 'Puente Alto', 'salarios reales', 'exportaciones', 'AFP', 'Gini', 'empresas por comuna'];
+
+  function setup(root: HTMLElement) {
+    const base = root.dataset.base!, modal = root.dataset.variant === 'modal';
+    const input = root.querySelector<HTMLInputElement>('.spot-input')!;
+    const panel = root.querySelector<HTMLElement>('.spot-panel')!;
+    const list = root.querySelector<HTMLElement>('.spot-list')!;
+    const prev = root.querySelector<HTMLElement>('.spot-preview')!;
+    const count = root.querySelector<HTMLElement>('.spot-count')!;
+    let hits: Hit[] = [], sel = 0, timer: number | undefined;
+
+    const open = () => { panel.hidden = false; input.setAttribute('aria-expanded', 'true'); root.classList.add('is-open'); };
+    const close = () => { if (modal) return; panel.hidden = true; input.setAttribute('aria-expanded', 'false'); root.classList.remove('is-open'); };
+
+    async function run() {
+      const idx = await loadIndex(base);
+      const q = input.value.trim();
+      open();
+      if (!q) { renderEmpty(); return; }
+      hits = search(idx, q, undefined, 40);
+      // Limitar por grupo para que se vean varias categorías, como en Spotlight
+      const cap: Record<string, number> = { serie: 8, comuna: 4, region: 3, pagina: 2 };
+      const used: Record<string, number> = {};
+      hits = hits.filter((h) => (used[h.e.k] = (used[h.e.k] ?? 0) + 1) <= cap[h.e.k]);
+      const order = ['pagina', 'region', 'comuna', 'serie'];
+      const top = hits[0]?.e.k;
+      const groups = [...new Set([top, ...order].filter(Boolean))] as string[];
+      hits = groups.flatMap((g) => hits.filter((h) => h.e.k === g));
+      sel = 0;
+      count.textContent = hits.length ? `${hits.length} resultados` : '';
+      if (!hits.length) { list.innerHTML = `<div class="spot-empty">${icon('search', 28)}<p>Sin resultados para «${esc(q)}».</p><p class="spot-mut">Prueba con otra palabra o revisa el <a href="${base}/datos">catálogo</a>.</p></div>`; prev.innerHTML = ''; return; }
+      let html = '', i = 0, lastG = '';
+      for (const h of hits) {
+        if (h.e.k !== lastG) { html += `<div class="spot-group">${GROUP[h.e.k]}</div>`; lastG = h.e.k; }
+        const e = h.e, c = iconColor(e.ic);
+        const sub = e.k === 'serie' ? `${GEO[e.geo!] ?? ''} · ${esc(e.s ?? '')} · ${esc(e.lo ?? '')}` : esc(e.sub ?? '');
+        html += `<a class="spot-item" role="option" href="${e.u}" data-i="${i}" style="--c:${c};--d:${i * 22}ms">
+          <span class="spot-ic">${icon(e.ic)}</span>
+          <span class="spot-tx"><span class="spot-t">${highlight(e.t, h.hl)}</span><span class="spot-s">${sub}</span></span>
+          ${e.k === 'serie' && e.v != null ? `<span class="spot-v">${fmtNum(e.v)}</span>` : ''}
+          <span class="spot-go">↵</span></a>`;
+        i++;
+      }
+      list.innerHTML = html;
+      list.querySelectorAll<HTMLElement>('.spot-item').forEach((a) => a.addEventListener('mousemove', () => { if (+a.dataset.i! !== sel) { sel = +a.dataset.i!; paint(); } }));
+      paint();
+    }
+    function renderEmpty() {
+      hits = []; count.textContent = '';
+      list.innerHTML = `<div class="spot-group">Búsquedas sugeridas</div><div class="spot-sugg">${SUGG.map((s, i) => `<button type="button" style="--d:${i * 25}ms">${s}</button>`).join('')}</div>`;
+      list.querySelectorAll<HTMLButtonElement>('.spot-sugg button').forEach((b) => b.addEventListener('click', () => { input.value = b.textContent!; input.focus(); run(); }));
+      prev.innerHTML = `<div class="spot-pv-empty">${icon('search', 34)}<p>Escribe un tema, una región, una comuna o una institución.</p><p class="spot-mut">El buscador reconoce sinónimos: «paro» encuentra desempleo, «AFP» encuentra pensiones.</p></div>`;
+    }
+    function paint() {
+      list.querySelectorAll<HTMLElement>('.spot-item').forEach((a) => a.classList.toggle('on', +a.dataset.i! === sel));
+      list.querySelector<HTMLElement>('.spot-item.on')?.scrollIntoView({ block: 'nearest' });
+      const e = hits[sel]?.e; if (!e) return;
+      const c = iconColor(e.ic);
+      let body = '';
+      if (e.k === 'serie') {
+        const d = sparkPath(e.sp ?? [], 240, 64);
+        body = `<span class="spot-chip">${esc(e.pl ?? '')}</span><span class="spot-chip">${GEO[e.geo!]}</span>
+          ${e.v != null ? `<p class="spot-big">${fmtNum(e.v)}<small>${esc(e.un ?? '')}</small></p><p class="spot-mut">Último dato: ${esc(e.lo ?? '')}</p>` : `<p class="spot-mut">${esc(e.un ?? '')} · ${e.n?.toLocaleString('es-CL')} observaciones · hasta ${esc(e.lo ?? '')}</p>`}
+          ${d ? `<svg class="spot-spark" viewBox="0 0 240 64"><path d="${d}" fill="none" stroke="${c}" stroke-width="2"/></svg>` : ''}
+          <p class="spot-mut">Fuente: ${esc(e.s ?? '')}</p>
+          <div class="spot-acts"><a href="${e.u}" class="spot-btn pri">Abrir serie</a>${e.map ? `<a href="${e.map}" class="spot-btn">Ver en mapa</a>` : ''}</div>`;
+      } else body = `<p class="spot-mut">${esc(e.sub ?? '')}</p><div class="spot-acts"><a href="${e.u}" class="spot-btn pri">${e.k === 'pagina' ? 'Ir a la sección' : 'Ver en el mapa'}</a></div>`;
+      prev.innerHTML = `<div class="spot-pv" style="--c:${c}"><span class="spot-pv-ic">${icon(e.ic, 26)}</span><h3>${esc(e.t)}</h3>${body}</div>`;
+    }
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 60) as unknown as number; });
+    input.addEventListener('focus', () => { run(); });
+    input.addEventListener('keydown', (ev) => {
+      const n = hits.length;
+      if (ev.key === 'ArrowDown' && n) { sel = (sel + 1) % n; paint(); ev.preventDefault(); }
+      else if (ev.key === 'ArrowUp' && n) { sel = (sel - 1 + n) % n; paint(); ev.preventDefault(); }
+      else if (ev.key === 'Enter' && n) { const e = hits[sel].e; location.href = (ev.metaKey || ev.ctrlKey) && e.map ? e.map : e.u; }
+      else if (ev.key === 'Escape') { if (modal) (root.closest('dialog') as HTMLDialogElement)?.close(); else { input.blur(); close(); } }
+    });
+    if (!modal) document.addEventListener('click', (ev) => { if (!root.contains(ev.target as Node)) close(); });
+    loadIndex(base); // precarga
+  }
+  document.querySelectorAll<HTMLElement>('.spot').forEach(setup);
+
+  // Atajo global ⌘K / Ctrl+K y "/" abren el buscador modal
+  const dlg = document.getElementById('spot-dialog') as HTMLDialogElement | null;
+  const openModal = () => { if (!dlg) return; dlg.showModal(); const i = dlg.querySelector<HTMLInputElement>('.spot-input')!; i.select(); i.dispatchEvent(new Event('focus')); };
+  addEventListener('keydown', (e) => {
+    const typing = /INPUT|TEXTAREA|SELECT/.test((document.activeElement as HTMLElement)?.tagName ?? '');
+    if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing)) {
+      e.preventDefault();
+      const hero = document.querySelector<HTMLInputElement>('.spot-hero .spot-input');
+      if (hero && hero.getBoundingClientRect().bottom > 0) hero.focus(); else openModal();
+    }
+  });
+  document.querySelectorAll('[data-open-search]').forEach((b) => b.addEventListener('click', openModal));
+  dlg?.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+</script>

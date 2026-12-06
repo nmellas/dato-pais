@@ -1,0 +1,43 @@
+﻿# fuente: Banco Mundial (https://data.worldbank.org/indicator/SH.STA.MMRT?locations=CL)
+# cita: World Bank (2026). Maternal mortality ratio (modeled estimate, per 100,000 live births), Chile. World Development Indicators, indicador SH.STA.MMRT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+date,value
+1985,73
+1986,70
+1987,67
+1988,64
+1989,62
+1990,56
+1991,54
+1992,52
+1993,49
+1994,47
+1995,44
+1996,41
+1997,39
+1998,36
+1999,35
+2000,33
+2001,32
+2002,30
+2003,29
+2004,28
+2005,27
+2006,27
+2007,26
+2008,24
+2009,24
+2010,22
+2011,20
+2012,18
+2013,17
+2014,16
+2015,14
+2016,13
+2017,12
+2018,11
+2019,11
+2020,12
+2021,14
+2022,12
+2023,10

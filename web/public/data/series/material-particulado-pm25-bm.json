@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "id": "material-particulado-pm25-bm",
+  "title": "Exposición media anual a PM2,5",
+  "description": "Exposición media anual a PM2,5. Serie anual del Banco Mundial (indicador EN.ATM.PM25.MC.M3: PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)).",
+  "topic": "medioambiente",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "microgramos por m3",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). PM2.5 air pollution, mean annual exposure (micrograms per cubic meter), Chile. World Development Indicators, indicador EN.ATM.PM25.MC.M3, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2023",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/material-particulado-pm25-bm.json",
+   "csv": "series/material-particulado-pm25-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 26.7508225186199
+  },
+  {
+   "date": "1991",
+   "value": 26.4151711570741
+  },
+  {
+   "date": "1992",
+   "value": 26.482187471369
+  },
+  {
+   "date": "1993",
+   "value": 26.549203785664
+  },
+  {
+   "date": "1994",
+   "value": 26.6162200999589
+  },
+  {
+   "date": "1995",
+   "value": 25.8779010625726
+  },
+  {
+   "date": "1996",
+   "value": 26.7502527285488
+  },
+  {
+   "date": "1997",
+   "value": 26.8172690428437
+  },
+  {
+   "date": "1998",
+   "value": 26.8842853571387
+  },
+  {
+   "date": "1999",
+   "value": 26.9513016714336
+  },
+  {
+   "date": "2000",
+   "value": 27.4209856615691
+  },
+  {
+   "date": "2001",
+   "value": 27.4116036062229
+  },
+  {
+   "date": "2002",
+   "value": 27.120140408603
+  },
+  {
+   "date": "2003",
+   "value": 27.1125957112241
+  },
+  {
+   "date": "2004",
+   "value": 25.9755267022457
+  },
+  {
+   "date": "2005",
+   "value": 25.5909128750775
+  },
+  {
+   "date": "2006",
+   "value": 22.7742033505889
+  },
+  {
+   "date": "2007",
+   "value": 21.6793166441615
+  },
+  {
+   "date": "2008",
+   "value": 21.8197503569535
+  },
+  {
+   "date": "2009",
+   "value": 21.7372316720536
+  },
+  {
+   "date": "2010",
+   "value": 21.5985270517892
+  },
+  {
+   "date": "2011",
+   "value": 23.8820538505398
+  },
+  {
+   "date": "2012",
+   "value": 21.5652714471192
+  },
+  {
+   "date": "2013",
+   "value": 21.4023310199417
+  },
+  {
+   "date": "2014",
+   "value": 21.8087186705955
+  },
+  {
+   "date": "2015",
+   "value": 22.6210355943474
+  },
+  {
+   "date": "2016",
+   "value": 22.4649726847552
+  },
+  {
+   "date": "2017",
+   "value": 21.6603146283732
+  },
+  {
+   "date": "2018",
+   "value": 20.5997873103713
+  },
+  {
+   "date": "2019",
+   "value": 20.755448395943
+  },
+  {
+   "date": "2020",
+   "value": 20.0102686850355
+  },
+  {
+   "date": "2021",
+   "value": 22.0634868594571
+  },
+  {
+   "date": "2022",
+   "value": 29.1705232939256
+  },
+  {
+   "date": "2023",
+   "value": 23.1032480114662
+  }
+ ]
+}

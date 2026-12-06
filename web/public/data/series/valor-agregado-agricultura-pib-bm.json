@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "valor-agregado-agricultura-pib-bm",
+  "title": "Valor agregado de agricultura, silvicultura y pesca",
+  "description": "Valor agregado de agricultura, silvicultura y pesca. Serie anual del Banco Mundial (indicador NV.AGR.TOTL.ZS: Agriculture, forestry, and fishing, value added (% of GDP)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.AGR.TOTL.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Agriculture, forestry, and fishing, value added (% of GDP), Chile. World Development Indicators, indicador NV.AGR.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/valor-agregado-agricultura-pib-bm.json",
+   "csv": "series/valor-agregado-agricultura-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 10.2519226323888
+  },
+  {
+   "date": "1961",
+   "value": 9.8586742099403
+  },
+  {
+   "date": "1962",
+   "value": 8.98697179355335
+  },
+  {
+   "date": "1963",
+   "value": 7.78280943928041
+  },
+  {
+   "date": "1964",
+   "value": 8.41728254579301
+  },
+  {
+   "date": "1965",
+   "value": 8.73959862063361
+  },
+  {
+   "date": "1966",
+   "value": 9.14526540595763
+  },
+  {
+   "date": "1967",
+   "value": 8.50133543697839
+  },
+  {
+   "date": "1968",
+   "value": 7.57658573857333
+  },
+  {
+   "date": "1969",
+   "value": 6.78133447131963
+  },
+  {
+   "date": "1970",
+   "value": 6.69575345771814
+  },
+  {
+   "date": "1971",
+   "value": 8.01100172861686
+  },
+  {
+   "date": "1972",
+   "value": 8.14911598905393
+  },
+  {
+   "date": "1973",
+   "value": 6.50538704311853
+  },
+  {
+   "date": "1974",
+   "value": 5.56041309490388
+  },
+  {
+   "date": "1975",
+   "value": 6.42234030498294
+  },
+  {
+   "date": "1976",
+   "value": 8.29057551216963
+  },
+  {
+   "date": "1977",
+   "value": 9.61903965883771
+  },
+  {
+   "date": "1978",
+   "value": 7.42390436023242
+  },
+  {
+   "date": "1979",
+   "value": 7.12394291966297
+  },
+  {
+   "date": "1980",
+   "value": 7.09042624083891
+  },
+  {
+   "date": "1981",
+   "value": 6.34140908822716
+  },
+  {
+   "date": "1982",
+   "value": 6.23030219959497
+  },
+  {
+   "date": "1983",
+   "value": 5.81117354492524
+  },
+  {
+   "date": "1984",
+   "value": 7.03812743981795
+  },
+  {
+   "date": "1985",
+   "value": 7.37883164165532
+  },
+  {
+   "date": "1986",
+   "value": 8.43538238536869
+  },
+  {
+   "date": "1987",
+   "value": 8.65561213174041
+  },
+  {
+   "date": "1988",
+   "value": 8.43888848320251
+  },
+  {
+   "date": "1989",
+   "value": 8.25943829562004
+  },
+  {
+   "date": "1990",
+   "value": 8.16488254727689
+  },
+  {
+   "date": "1991",
+   "value": 9.16272830802187
+  },
+  {
+   "date": "1992",
+   "value": 9.08922702257989
+  },
+  {
+   "date": "1993",
+   "value": 7.92947970299973
+  },
+  {
+   "date": "1994",
+   "value": 7.44478422975848
+  },
+  {
+   "date": "1995",
+   "value": 6.9674031262015
+  },
+  {
+   "date": "1996",
+   "value": 5.01955588968009
+  },
+  {
+   "date": "1997",
+   "value": 5.00655339523575
+  },
+  {
+   "date": "1998",
+   "value": 5.39423074782406
+  },
+  {
+   "date": "1999",
+   "value": 5.29404180944574
+  },
+  {
+   "date": "2000",
+   "value": 5.0829621682823
+  },
+  {
+   "date": "2001",
+   "value": 4.06242104814605
+  },
+  {
+   "date": "2002",
+   "value": 4.06503230945783
+  },
+  {
+   "date": "2003",
+   "value": 4.09477687354893
+  },
+  {
+   "date": "2004",
+   "value": 3.75826748721938
+  },
+  {
+   "date": "2005",
+   "value": 3.92221090062123
+  },
+  {
+   "date": "2006",
+   "value": 3.71204530338249
+  },
+  {
+   "date": "2007",
+   "value": 3.55057064236787
+  },
+  {
+   "date": "2008",
+   "value": 3.42443227784249
+  },
+  {
+   "date": "2009",
+   "value": 3.69712533488977
+  },
+  {
+   "date": "2010",
+   "value": 3.47828416321217
+  },
+  {
+   "date": "2011",
+   "value": 3.6261825670011
+  },
+  {
+   "date": "2012",
+   "value": 3.27493332872821
+  },
+  {
+   "date": "2013",
+   "value": 3.47337489216733
+  },
+  {
+   "date": "2014",
+   "value": 3.94662053881596
+  },
+  {
+   "date": "2015",
+   "value": 3.70940380878663
+  },
+  {
+   "date": "2016",
+   "value": 4.19908992069599
+  },
+  {
+   "date": "2017",
+   "value": 4.28097139019722
+  },
+  {
+   "date": "2018",
+   "value": 3.92743590539619
+  },
+  {
+   "date": "2019",
+   "value": 3.98747725626258
+  },
+  {
+   "date": "2020",
+   "value": 4.04444700251173
+  },
+  {
+   "date": "2021",
+   "value": 3.50384190334655
+  },
+  {
+   "date": "2022",
+   "value": 3.23604704755112
+  },
+  {
+   "date": "2023",
+   "value": 3.39083152306151
+  },
+  {
+   "date": "2024",
+   "value": 3.8252849419574
+  },
+  {
+   "date": "2025",
+   "value": 3.45290754387223
+  }
+ ]
+}

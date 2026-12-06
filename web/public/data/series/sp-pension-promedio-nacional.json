@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "id": "sp-pension-promedio-nacional",
+  "title": "Monto promedio de las pensiones pagadas en el mes (todos los tipos), total país",
+  "description": "Monto promedio de las pensiones pagadas en el mes (todos los tipos), total país.",
+  "topic": "pensiones",
+  "geo_level": "pais",
+  "frequency": "M",
+  "unit": "UF por mes",
+  "source": "Superintendencia de Pensiones",
+  "source_short": "SP",
+  "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sci&menuN1=pensypape&menuN2=penspag",
+  "api_url": "https://www.spensiones.cl/apps/loadEstadisticas/siSP.php?id=%2Finf_estadistica%2Fafipen%2Fmensual%2F2026%2F10%2Fm59.xls&menu=sci&menuN1=pensypape&menuN2=penspag&orden=450&ext=.xls",
+  "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
+  "citation": "Superintendencia de Pensiones (2026). Monto promedio de pensiones pagadas, total país. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "last_observation": "2026-10",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/sp-pension-promedio-nacional.json",
+   "csv": "series/sp-pension-promedio-nacional.csv"
+  },
+  "notes": "Pensiones pagadas por el sistema de AFP y compañías de seguros en el mes (cuadro 45 del Centro de Estadísticas, 'según región y tipo de pensión'), mensual desde enero de 2018 (serie de archivos mensuales; la SP puede corregir cifras). Monto promedio en UF del mes, no en pesos: cambia con la UF y con la composición de pensiones. Región según la planilla de la SP (ver su definición en el cuadro 45). Región XVI (Ñuble) solo desde que existe en la planilla. Corresponde a pensiones del sistema de capitalización individual; no se verificó que incluya beneficios solidarios (Pilar Solidario, PGU), por lo que no debe leerse como el ingreso total de los pensionados."
+ },
+ "data": [
+  {
+   "date": "2018-01",
+   "value": 6.04
+  },
+  {
+   "date": "2018-02",
+   "value": 6.06
+  },
+  {
+   "date": "2018-03",
+   "value": 6.07
+  },
+  {
+   "date": "2018-04",
+   "value": 6.05
+  },
+  {
+   "date": "2018-05",
+   "value": 6.03
+  },
+  {
+   "date": "2018-06",
+   "value": 6.0
+  },
+  {
+   "date": "2018-07",
+   "value": 5.99
+  },
+  {
+   "date": "2018-08",
+   "value": 5.99
+  },
+  {
+   "date": "2018-09",
+   "value": 5.97
+  },
+  {
+   "date": "2018-10",
+   "value": 5.96
+  },
+  {
+   "date": "2018-11",
+   "value": 5.94
+  },
+  {
+   "date": "2018-12",
+   "value": 5.97
+  },
+  {
+   "date": "2019-01",
+   "value": 5.94
+  },
+  {
+   "date": "2019-02",
+   "value": 5.97
+  },
+  {
+   "date": "2019-03",
+   "value": 5.96
+  },
+  {
+   "date": "2019-04",
+   "value": 5.96
+  },
+  {
+   "date": "2019-05",
+   "value": 5.99
+  },
+  {
+   "date": "2019-06",
+   "value": 5.99
+  },
+  {
+   "date": "2019-07",
+   "value": 6.02
+  },
+  {
+   "date": "2019-08",
+   "value": 6.05
+  },
+  {
+   "date": "2019-09",
+   "value": 6.06
+  },
+  {
+   "date": "2019-10",
+   "value": 6.08
+  },
+  {
+   "date": "2019-11",
+   "value": 6.06
+  },
+  {
+   "date": "2019-12",
+   "value": 6.37
+  },
+  {
+   "date": "2020-01",
+   "value": 6.35
+  },
+  {
+   "date": "2020-02",
+   "value": 6.39
+  },
+  {
+   "date": "2020-03",
+   "value": 6.45
+  },
+  {
+   "date": "2020-04",
+   "value": 6.47
+  },
+  {
+   "date": "2020-05",
+   "value": 6.48
+  },
+  {
+   "date": "2020-06",
+   "value": 6.43
+  },
+  {
+   "date": "2020-07",
+   "value": 6.49
+  },
+  {
+   "date": "2020-08",
+   "value": 6.63
+  },
+  {
+   "date": "2020-09",
+   "value": 6.79
+  },
+  {
+   "date": "2020-10",
+   "value": 6.83
+  },
+  {
+   "date": "2020-11",
+   "value": 6.82
+  },
+  {
+   "date": "2020-12",
+   "value": 6.9
+  },
+  {
+   "date": "2021-01",
+   "value": 7.15
+  },
+  {
+   "date": "2021-02",
+   "value": 7.17
+  },
+  {
+   "date": "2021-03",
+   "value": 7.29
+  },
+  {
+   "date": "2021-04",
+   "value": 7.18
+  },
+  {
+   "date": "2021-05",
+   "value": 7.24
+  },
+  {
+   "date": "2021-06",
+   "value": 7.2
+  },
+  {
+   "date": "2021-07",
+   "value": 7.19
+  },
+  {
+   "date": "2021-08",
+   "value": 7.13
+  },
+  {
+   "date": "2021-09",
+   "value": 7.05
+  },
+  {
+   "date": "2021-10",
+   "value": 6.99
+  },
+  {
+   "date": "2021-11",
+   "value": 6.89
+  },
+  {
+   "date": "2021-12",
+   "value": 6.88
+  },
+  {
+   "date": "2022-01",
+   "value": 6.9
+  },
+  {
+   "date": "2022-02",
+   "value": 6.75
+  },
+  {
+   "date": "2022-03",
+   "value": 6.69
+  },
+  {
+   "date": "2022-04",
+   "value": 6.67
+  },
+  {
+   "date": "2022-05",
+   "value": 6.49
+  },
+  {
+   "date": "2022-06",
+   "value": 6.64
+  },
+  {
+   "date": "2022-07",
+   "value": 6.64
+  },
+  {
+   "date": "2022-08",
+   "value": 6.56
+  },
+  {
+   "date": "2022-09",
+   "value": 6.51
+  },
+  {
+   "date": "2022-10",
+   "value": 6.47
+  },
+  {
+   "date": "2022-11",
+   "value": 6.35
+  },
+  {
+   "date": "2022-12",
+   "value": 6.28
+  },
+  {
+   "date": "2023-01",
+   "value": 6.14
+  },
+  {
+   "date": "2023-02",
+   "value": 6.09
+  },
+  {
+   "date": "2023-03",
+   "value": 5.8
+  },
+  {
+   "date": "2023-04",
+   "value": 5.72
+  },
+  {
+   "date": "2023-05",
+   "value": 5.66
+  },
+  {
+   "date": "2023-06",
+   "value": 5.62
+  },
+  {
+   "date": "2023-07",
+   "value": 5.53
+  },
+  {
+   "date": "2023-08",
+   "value": 5.49
+  },
+  {
+   "date": "2023-09",
+   "value": 5.45
+  },
+  {
+   "date": "2023-10",
+   "value": 5.43
+  },
+  {
+   "date": "2023-11",
+   "value": 5.38
+  },
+  {
+   "date": "2023-12",
+   "value": 5.34
+  },
+  {
+   "date": "2024-01",
+   "value": 5.32
+  },
+  {
+   "date": "2024-02",
+   "value": 5.31
+  },
+  {
+   "date": "2024-03",
+   "value": 5.31
+  },
+  {
+   "date": "2024-04",
+   "value": 5.29
+  },
+  {
+   "date": "2024-05",
+   "value": 5.27
+  },
+  {
+   "date": "2024-06",
+   "value": 5.24
+  },
+  {
+   "date": "2024-07",
+   "value": 5.2
+  },
+  {
+   "date": "2024-08",
+   "value": 5.17
+  },
+  {
+   "date": "2024-09",
+   "value": 5.18
+  },
+  {
+   "date": "2024-10",
+   "value": 5.17
+  },
+  {
+   "date": "2024-11",
+   "value": 5.19
+  },
+  {
+   "date": "2024-12",
+   "value": 5.15
+  },
+  {
+   "date": "2025-01",
+   "value": 5.09
+  },
+  {
+   "date": "2025-02",
+   "value": 5.05
+  },
+  {
+   "date": "2025-03",
+   "value": 4.98
+  },
+  {
+   "date": "2025-04",
+   "value": 4.93
+  },
+  {
+   "date": "2025-05",
+   "value": 4.89
+  },
+  {
+   "date": "2025-06",
+   "value": 4.85
+  },
+  {
+   "date": "2025-07",
+   "value": 4.81
+  },
+  {
+   "date": "2025-08",
+   "value": 4.78
+  },
+  {
+   "date": "2025-09",
+   "value": 4.78
+  },
+  {
+   "date": "2025-10",
+   "value": 4.74
+  },
+  {
+   "date": "2025-11",
+   "value": 4.72
+  },
+  {
+   "date": "2025-12",
+   "value": 4.71
+  },
+  {
+   "date": "2026-01",
+   "value": 4.69
+  },
+  {
+   "date": "2026-02",
+   "value": 4.69
+  },
+  {
+   "date": "2026-03",
+   "value": 4.68
+  },
+  {
+   "date": "2026-04",
+   "value": 4.7
+  },
+  {
+   "date": "2026-05",
+   "value": 4.68
+  },
+  {
+   "date": "2026-06",
+   "value": 4.69
+  },
+  {
+   "date": "2026-07",
+   "value": 4.69
+  },
+  {
+   "date": "2026-08",
+   "value": 4.68
+  },
+  {
+   "date": "2026-09",
+   "value": 4.67
+  },
+  {
+   "date": "2026-10",
+   "value": 4.65
+  }
+ ]
+}

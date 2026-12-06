@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "desempleo-juvenil-bm",
+  "title": "Desempleo juvenil (15 a 24 años)",
+  "description": "Desempleo juvenil (15 a 24 años). Serie anual del Banco Mundial (indicador SL.UEM.1524.ZS: Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la fuerza laboral de 15-24",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.1524.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.1524.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/desempleo-juvenil-bm.json",
+   "csv": "series/desempleo-juvenil-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 11.845
+  },
+  {
+   "date": "1992",
+   "value": 10.233
+  },
+  {
+   "date": "1993",
+   "value": 10.515
+  },
+  {
+   "date": "1994",
+   "value": 12.816
+  },
+  {
+   "date": "1995",
+   "value": 10.766
+  },
+  {
+   "date": "1996",
+   "value": 17.891
+  },
+  {
+   "date": "1997",
+   "value": 17.586
+  },
+  {
+   "date": "1998",
+   "value": 17.857
+  },
+  {
+   "date": "1999",
+   "value": 25.342
+  },
+  {
+   "date": "2000",
+   "value": 24.745
+  },
+  {
+   "date": "2001",
+   "value": 24.559
+  },
+  {
+   "date": "2002",
+   "value": 24.977
+  },
+  {
+   "date": "2003",
+   "value": 24.725
+  },
+  {
+   "date": "2004",
+   "value": 24.52
+  },
+  {
+   "date": "2005",
+   "value": 23.407
+  },
+  {
+   "date": "2006",
+   "value": 22.111
+  },
+  {
+   "date": "2007",
+   "value": 21.64
+  },
+  {
+   "date": "2008",
+   "value": 23.763
+  },
+  {
+   "date": "2009",
+   "value": 26.739
+  },
+  {
+   "date": "2010",
+   "value": 19.058
+  },
+  {
+   "date": "2011",
+   "value": 18.003
+  },
+  {
+   "date": "2012",
+   "value": 16.927
+  },
+  {
+   "date": "2013",
+   "value": 16.682
+  },
+  {
+   "date": "2014",
+   "value": 16.976
+  },
+  {
+   "date": "2015",
+   "value": 15.813
+  },
+  {
+   "date": "2016",
+   "value": 15.799
+  },
+  {
+   "date": "2017",
+   "value": 17.732
+  },
+  {
+   "date": "2018",
+   "value": 18.138
+  },
+  {
+   "date": "2019",
+   "value": 18.953
+  },
+  {
+   "date": "2020",
+   "value": 24.377
+  },
+  {
+   "date": "2021",
+   "value": 20.477
+  },
+  {
+   "date": "2022",
+   "value": 18.287
+  },
+  {
+   "date": "2023",
+   "value": 21.973
+  },
+  {
+   "date": "2024",
+   "value": 20.988
+  },
+  {
+   "date": "2025",
+   "value": 21.635
+  }
+ ]
+}

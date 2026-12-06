@@ -1,0 +1,54 @@
+/* Buscador tipo Spotlight */
+.spot{position:relative;color:var(--ink);--glass:rgba(255,255,255,.86);--ring:rgba(17,19,22,.08)}
+.spot-box{display:flex;align-items:center;gap:12px;background:var(--glass);backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border:1px solid rgba(255,255,255,.6);border-radius:16px;padding:0 18px;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 10px 40px rgba(0,0,0,.18);transition:box-shadow .25s,transform .25s,border-radius .2s}
+.spot-glass{color:var(--ink-3);flex:none;transition:color .2s,transform .3s cubic-bezier(.3,1.4,.6,1)}
+.spot.is-open .spot-glass,.spot-box:focus-within .spot-glass{color:var(--accent);transform:scale(1.08)}
+.spot-input{flex:1;min-width:0;border:0!important;outline:0!important;background:transparent!important;font:400 1.2rem var(--sans);color:var(--ink);padding:20px 0!important;letter-spacing:-.01em}
+.spot-input::placeholder{color:#8a9099}
+.spot-count{font:400 .75rem var(--mono);color:var(--ink-3);white-space:nowrap}
+.spot-kbd,.spot-foot kbd{font:500 .72rem var(--mono);color:var(--ink-3);background:rgba(17,19,22,.05);border:1px solid var(--ring);border-radius:6px;padding:2px 7px}
+.spot.is-open .spot-box{border-radius:16px 16px 0 0;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 24px 60px rgba(0,0,0,.28)}
+.spot-panel{position:absolute;left:0;right:0;top:100%;z-index:60;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;background:var(--glass);backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border:1px solid rgba(255,255,255,.6);border-top:1px solid var(--ring);border-radius:0 0 16px 16px;box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:min(560px,70vh);overflow:hidden;transform-origin:top center;animation:spotIn .22s cubic-bezier(.2,.9,.3,1.2)}
+.spot-panel[hidden]{display:none}
+@keyframes spotIn{from{opacity:0;transform:translateY(-6px) scale(.985)}to{opacity:1;transform:none}}
+.spot-list{overflow:auto;padding:6px 8px 10px;border-right:1px solid var(--ring)}
+.spot-group{font:600 .68rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);padding:12px 10px 6px}
+.spot-item{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;color:var(--ink);text-decoration:none;opacity:0;animation:itemIn .28s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:var(--d);transition:background .12s}
+@keyframes itemIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.spot-item.on{background:var(--c);color:#fff}
+.spot-ic{flex:none;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,white);color:var(--c);transition:transform .25s cubic-bezier(.3,1.6,.6,1),background .15s}
+.spot-item.on .spot-ic{background:rgba(255,255,255,.22);color:#fff;transform:scale(1.08) rotate(-4deg)}
+.spot-tx{display:flex;flex-direction:column;min-width:0;flex:1}
+.spot-t{font-weight:500;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spot-t mark{background:none;color:inherit;font-weight:700;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--c) 60%,transparent);text-decoration-thickness:2px;text-underline-offset:3px}
+.spot-item.on mark{text-decoration-color:rgba(255,255,255,.7)}
+.spot-s{font-size:.74rem;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spot-item.on .spot-s{color:rgba(255,255,255,.8)}
+.spot-v{font:500 .85rem var(--mono);color:var(--ink-2)} .spot-item.on .spot-v{color:#fff}
+.spot-go{font:500 .8rem var(--mono);opacity:0;transform:translateX(-4px);transition:.15s} .spot-item.on .spot-go{opacity:.9;transform:none}
+.spot-preview{padding:22px;overflow:auto}
+.spot-pv{animation:pvIn .25s ease}
+@keyframes pvIn{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:none}}
+.spot-pv-ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff;box-shadow:0 8px 22px color-mix(in srgb,var(--c) 45%,transparent);margin-bottom:14px}
+.spot-pv h3{font-size:1.15rem;line-height:1.25;margin:0 0 10px}
+.spot-chip{display:inline-block;font:500 .7rem var(--sans);background:rgba(17,19,22,.06);border-radius:20px;padding:3px 9px;margin:0 4px 6px 0}
+.spot-big{font:500 2.2rem var(--mono);letter-spacing:-.03em;margin:10px 0 0;line-height:1.1} .spot-big small{font:400 .8rem var(--sans);color:var(--ink-3);margin-left:6px;letter-spacing:0}
+.spot-spark{width:100%;height:64px;margin:8px 0}
+.spot-mut{color:var(--ink-3);font-size:.8rem;margin:4px 0}
+.spot-acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.spot-btn{font:500 .82rem var(--sans);padding:7px 13px;border-radius:8px;border:1px solid var(--ring);background:rgba(255,255,255,.7);color:var(--ink);text-decoration:none;transition:.15s}
+.spot-btn:hover{border-color:var(--ink)} .spot-btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)} .spot-btn.pri:hover{background:var(--accent);border-color:var(--accent)}
+.spot-pv-empty,.spot-empty{color:var(--ink-3);text-align:center;padding:28px 12px} .spot-pv-empty svg,.spot-empty svg{opacity:.5}
+.spot-sugg{display:flex;flex-wrap:wrap;gap:6px;padding:4px 10px 10px}
+.spot-sugg button{font:500 .82rem var(--sans);border:1px solid var(--ring);background:rgba(255,255,255,.75);border-radius:20px;padding:6px 12px;cursor:pointer;color:var(--ink);opacity:0;animation:itemIn .3s ease forwards;animation-delay:var(--d);transition:background .15s,transform .15s}
+.spot-sugg button:hover{background:var(--ink);color:#fff;transform:translateY(-1px)}
+.spot-foot{grid-column:1/-1;display:flex;gap:18px;padding:9px 16px;border-top:1px solid var(--ring);font-size:.72rem;color:var(--ink-3);background:rgba(244,245,242,.6)}
+.spot-foot kbd{padding:1px 5px;margin-right:2px}
+/* Diálogo global (⌘K) */
+.spot-dialog{border:0;padding:0;background:transparent;width:min(860px,92vw);max-width:none;margin:12vh auto auto;overflow:visible}
+.spot-dialog::backdrop{background:rgba(17,19,22,.35);backdrop-filter:blur(3px);animation:fadeBg .2s}
+@keyframes fadeBg{from{opacity:0}}
+.spot-dialog[open] .spot-box{animation:spotIn .2s cubic-bezier(.2,.9,.3,1.2)}
+.spot-modal .spot-panel{position:relative}
+@media (max-width:760px){.spot-panel{grid-template-columns:1fr}.spot-preview{display:none}.spot-list{border-right:0}.spot-foot{display:none}.spot-input{font-size:1rem}.spot-kbd,.spot-count{display:none}}
+@media (prefers-reduced-motion:reduce){.spot *,.spot-panel{animation:none!important;opacity:1!important;transition:none!important}}

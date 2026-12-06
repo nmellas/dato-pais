@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "id": "sp-ingreso-imponible-nacional",
+  "title": "Ingreso imponible promedio de los cotizantes, total país (diciembre)",
+  "description": "Ingreso imponible promedio de los cotizantes del sistema de AFP, total.",
+  "topic": "pensiones",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "pesos corrientes por mes",
+  "source": "Superintendencia de Pensiones",
+  "source_short": "SP",
+  "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sest&menuN1=sistpens&menuN2=cotiz",
+  "api_url": "https://www.spensiones.cl/inf_estadistica/series_afp/cotizantes/ingreso_imponible_promedio_region.xls",
+  "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
+  "citation": "Superintendencia de Pensiones (2026). Ingreso imponible promedio, series AFP. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/sp-ingreso-imponible-nacional.json",
+   "csv": "series/sp-ingreso-imponible-nacional.csv"
+  },
+  "notes": "Ingreso imponible promedio en pesos corrientes de diciembre de cada año de los afiliados que cotizaron ese mes (no deflactado; tiene tope legal de renta imponible y no equivale al ingreso total ni al salario medio de la economía)."
+ },
+ "data": [
+  {
+   "date": "1989",
+   "value": 62520.35273926019
+  },
+  {
+   "date": "1990",
+   "value": 82649.25981890273
+  },
+  {
+   "date": "1991",
+   "value": 104535.0
+  },
+  {
+   "date": "1992",
+   "value": 124984.0
+  },
+  {
+   "date": "1993",
+   "value": 152167.0
+  },
+  {
+   "date": "1994",
+   "value": 174919.0
+  },
+  {
+   "date": "1995",
+   "value": 200769.0
+  },
+  {
+   "date": "1996",
+   "value": 223842.0
+  },
+  {
+   "date": "1997",
+   "value": 248642.0
+  },
+  {
+   "date": "1998",
+   "value": 261187.0
+  },
+  {
+   "date": "1999",
+   "value": 271262.0
+  },
+  {
+   "date": "2000",
+   "value": 288792.0
+  },
+  {
+   "date": "2001",
+   "value": 299728.0
+  },
+  {
+   "date": "2002",
+   "value": 305770.0
+  },
+  {
+   "date": "2003",
+   "value": 316806.0
+  },
+  {
+   "date": "2004",
+   "value": 341298.0
+  },
+  {
+   "date": "2005",
+   "value": 347534.0
+  },
+  {
+   "date": "2006",
+   "value": 363030.0
+  },
+  {
+   "date": "2007",
+   "value": 393132.0
+  },
+  {
+   "date": "2008",
+   "value": 429034.0
+  },
+  {
+   "date": "2009",
+   "value": 442013.0
+  },
+  {
+   "date": "2010",
+   "value": 471108.0
+  },
+  {
+   "date": "2011",
+   "value": 507869.0
+  },
+  {
+   "date": "2012",
+   "value": 547553.0
+  },
+  {
+   "date": "2013",
+   "value": 593180.0
+  },
+  {
+   "date": "2014",
+   "value": 636713.0
+  },
+  {
+   "date": "2015",
+   "value": 679975.0
+  },
+  {
+   "date": "2016",
+   "value": 713612.0
+  },
+  {
+   "date": "2017",
+   "value": 753477.0
+  },
+  {
+   "date": "2018",
+   "value": 793573.0
+  },
+  {
+   "date": "2019",
+   "value": 834265.0
+  },
+  {
+   "date": "2020",
+   "value": 866270.0
+  },
+  {
+   "date": "2021",
+   "value": 926992.0
+  },
+  {
+   "date": "2022",
+   "value": 1046945.0
+  },
+  {
+   "date": "2023",
+   "value": 1148106.0
+  },
+  {
+   "date": "2024",
+   "value": 1229604.0
+  },
+  {
+   "date": "2025",
+   "value": 1299840.0
+  }
+ ]
+}

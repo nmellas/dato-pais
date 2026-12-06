@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "id": "deuda-bruta-gobierno-general-fmi",
+  "title": "Deuda bruta del gobierno general",
+  "description": "Deuda bruta del gobierno general como porcentaje del PIB, incluye proyecciones.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, GGXWDG_NGDP. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2031",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/deuda-bruta-gobierno-general-fmi.json",
+   "csv": "series/deuda-bruta-gobierno-general-fmi.csv"
+  },
+  "projection_from": "2026",
+  "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 37.1
+  },
+  {
+   "date": "1992",
+   "value": 30.5
+  },
+  {
+   "date": "1993",
+   "value": 28.1
+  },
+  {
+   "date": "1994",
+   "value": 22.6
+  },
+  {
+   "date": "1995",
+   "value": 17.3
+  },
+  {
+   "date": "1996",
+   "value": 14.6
+  },
+  {
+   "date": "1997",
+   "value": 12.8
+  },
+  {
+   "date": "1998",
+   "value": 12.1
+  },
+  {
+   "date": "1999",
+   "value": 13.3
+  },
+  {
+   "date": "2000",
+   "value": 13.1
+  },
+  {
+   "date": "2001",
+   "value": 14.3
+  },
+  {
+   "date": "2002",
+   "value": 15
+  },
+  {
+   "date": "2003",
+   "value": 12.6
+  },
+  {
+   "date": "2004",
+   "value": 10.3
+  },
+  {
+   "date": "2005",
+   "value": 7
+  },
+  {
+   "date": "2006",
+   "value": 5
+  },
+  {
+   "date": "2007",
+   "value": 3.9
+  },
+  {
+   "date": "2008",
+   "value": 4.9
+  },
+  {
+   "date": "2009",
+   "value": 5.8
+  },
+  {
+   "date": "2010",
+   "value": 8.6
+  },
+  {
+   "date": "2011",
+   "value": 11.1
+  },
+  {
+   "date": "2012",
+   "value": 11.9
+  },
+  {
+   "date": "2013",
+   "value": 12.8
+  },
+  {
+   "date": "2014",
+   "value": 15
+  },
+  {
+   "date": "2015",
+   "value": 17.4
+  },
+  {
+   "date": "2016",
+   "value": 21.1
+  },
+  {
+   "date": "2017",
+   "value": 23.7
+  },
+  {
+   "date": "2018",
+   "value": 25.8
+  },
+  {
+   "date": "2019",
+   "value": 28.3
+  },
+  {
+   "date": "2020",
+   "value": 32.4
+  },
+  {
+   "date": "2021",
+   "value": 36.4
+  },
+  {
+   "date": "2022",
+   "value": 37.9
+  },
+  {
+   "date": "2023",
+   "value": 39.4
+  },
+  {
+   "date": "2024",
+   "value": 41.8
+  },
+  {
+   "date": "2025",
+   "value": 41.5
+  },
+  {
+   "date": "2026",
+   "value": 42.8
+  },
+  {
+   "date": "2027",
+   "value": 44.5
+  },
+  {
+   "date": "2028",
+   "value": 46
+  },
+  {
+   "date": "2029",
+   "value": 47.2
+  },
+  {
+   "date": "2030",
+   "value": 48.1
+  },
+  {
+   "date": "2031",
+   "value": 49
+  }
+ ]
+}

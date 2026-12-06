@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "id": "razon-ingreso-q5-q1-cepal",
+  "title": "Relación del ingreso medio entre el quintil 5 y el quintil 1",
+  "description": "Cuántas veces es el ingreso medio del 20% más rico respecto del 20% más pobre, total nacional.",
+  "topic": "desigualdad",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "razón (veces)",
+  "source": "Comisión Económica para América Latina y el Caribe",
+  "source_short": "CEPAL",
+  "source_url": "https://statistics.cepal.org/portal/cepalstat/",
+  "api_url": "https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/3295/data?lang=es&format=json",
+  "license": "Términos de uso de CEPALSTAT; revisar antes de redistribuir",
+  "citation": "CEPAL (2026). CEPALSTAT, indicador 3295: Relación del ingreso medio entre el quintil 5 y el quintil 1, Chile. Comisión Económica para América Latina y el Caribe, base de datos CEPALSTAT. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/razon-ingreso-q5-q1-cepal.json",
+   "csv": "series/razon-ingreso-q5-q1-cepal.csv"
+  },
+  "notes": "Años de encuesta CASEN."
+ },
+ "data": [
+  {
+   "date": "2000",
+   "value": 15.1
+  },
+  {
+   "date": "2003",
+   "value": 15.2
+  },
+  {
+   "date": "2006",
+   "value": 13.7
+  },
+  {
+   "date": "2009",
+   "value": 13.1
+  },
+  {
+   "date": "2011",
+   "value": 12.6
+  },
+  {
+   "date": "2013",
+   "value": 12.3
+  },
+  {
+   "date": "2015",
+   "value": 11.3
+  },
+  {
+   "date": "2017",
+   "value": 11.2
+  },
+  {
+   "date": "2020",
+   "value": 15.5
+  },
+  {
+   "date": "2022",
+   "value": 10.6
+  },
+  {
+   "date": "2024",
+   "value": 10.3
+  }
+ ]
+}

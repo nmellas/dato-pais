@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "id": "participacion-laboral-mujeres-bm",
+  "title": "Participación laboral femenina (15 años o más)",
+  "description": "Participación laboral femenina (15 años o más). Serie anual del Banco Mundial (indicador SL.TLF.CACT.FE.ZS: Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de las mujeres de 15+",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.TLF.CACT.FE.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.TLF.CACT.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/participacion-laboral-mujeres-bm.json",
+   "csv": "series/participacion-laboral-mujeres-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 30.983
+  },
+  {
+   "date": "1991",
+   "value": 31.873
+  },
+  {
+   "date": "1992",
+   "value": 33.205
+  },
+  {
+   "date": "1993",
+   "value": 34.088
+  },
+  {
+   "date": "1994",
+   "value": 34.784
+  },
+  {
+   "date": "1995",
+   "value": 35.896
+  },
+  {
+   "date": "1996",
+   "value": 36.756
+  },
+  {
+   "date": "1997",
+   "value": 37.492
+  },
+  {
+   "date": "1998",
+   "value": 37.854
+  },
+  {
+   "date": "1999",
+   "value": 38.096
+  },
+  {
+   "date": "2000",
+   "value": 37.7
+  },
+  {
+   "date": "2001",
+   "value": 36.726
+  },
+  {
+   "date": "2002",
+   "value": 36.448
+  },
+  {
+   "date": "2003",
+   "value": 37.8
+  },
+  {
+   "date": "2004",
+   "value": 39.211
+  },
+  {
+   "date": "2005",
+   "value": 40.131
+  },
+  {
+   "date": "2006",
+   "value": 41.288
+  },
+  {
+   "date": "2007",
+   "value": 42.235
+  },
+  {
+   "date": "2008",
+   "value": 44.182
+  },
+  {
+   "date": "2009",
+   "value": 44.615
+  },
+  {
+   "date": "2010",
+   "value": 46.856
+  },
+  {
+   "date": "2011",
+   "value": 48.913
+  },
+  {
+   "date": "2012",
+   "value": 49.179
+  },
+  {
+   "date": "2013",
+   "value": 49.656
+  },
+  {
+   "date": "2014",
+   "value": 50.288
+  },
+  {
+   "date": "2015",
+   "value": 50.352
+  },
+  {
+   "date": "2016",
+   "value": 50.756
+  },
+  {
+   "date": "2017",
+   "value": 51.739
+  },
+  {
+   "date": "2018",
+   "value": 52.416
+  },
+  {
+   "date": "2019",
+   "value": 52.651
+  },
+  {
+   "date": "2020",
+   "value": 45.442
+  },
+  {
+   "date": "2021",
+   "value": 46.579
+  },
+  {
+   "date": "2022",
+   "value": 50.025
+  },
+  {
+   "date": "2023",
+   "value": 51.963
+  },
+  {
+   "date": "2024",
+   "value": 52.784
+  },
+  {
+   "date": "2025",
+   "value": 52.887
+  }
+ ]
+}

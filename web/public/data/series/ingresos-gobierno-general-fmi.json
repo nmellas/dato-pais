@@ -1,0 +1,195 @@
+{
+ "meta": {
+  "id": "ingresos-gobierno-general-fmi",
+  "title": "Ingresos del gobierno general",
+  "description": "Ingresos totales del gobierno general como porcentaje del PIB (Fiscal Monitor), incluye proyecciones.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGR_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2031",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/ingresos-gobierno-general-fmi.json",
+   "csv": "series/ingresos-gobierno-general-fmi.csv"
+  },
+  "projection_from": "2026",
+  "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 23.24169089946
+  },
+  {
+   "date": "1991",
+   "value": 22.789960737402
+  },
+  {
+   "date": "1992",
+   "value": 23.040160162923
+  },
+  {
+   "date": "1993",
+   "value": 22.633005518499
+  },
+  {
+   "date": "1994",
+   "value": 22.058509067144
+  },
+  {
+   "date": "1995",
+   "value": 22.551988239539
+  },
+  {
+   "date": "1996",
+   "value": 22.705694964506
+  },
+  {
+   "date": "1997",
+   "value": 22.620668948434
+  },
+  {
+   "date": "1998",
+   "value": 22.295546523734
+  },
+  {
+   "date": "1999",
+   "value": 21.674594709387
+  },
+  {
+   "date": "2000",
+   "value": 22.177170548025
+  },
+  {
+   "date": "2001",
+   "value": 22.686639100652
+  },
+  {
+   "date": "2002",
+   "value": 22.030860582971
+  },
+  {
+   "date": "2003",
+   "value": 21.80279934681
+  },
+  {
+   "date": "2004",
+   "value": 22.866486610103
+  },
+  {
+   "date": "2005",
+   "value": 24.817124335857
+  },
+  {
+   "date": "2006",
+   "value": 26.239243428335
+  },
+  {
+   "date": "2007",
+   "value": 27.261483066023
+  },
+  {
+   "date": "2008",
+   "value": 25.721567451487
+  },
+  {
+   "date": "2009",
+   "value": 20.716724064601
+  },
+  {
+   "date": "2010",
+   "value": 23.103754836123
+  },
+  {
+   "date": "2011",
+   "value": 24.312880142991
+  },
+  {
+   "date": "2012",
+   "value": 23.771789892768
+  },
+  {
+   "date": "2013",
+   "value": 22.642928278927
+  },
+  {
+   "date": "2014",
+   "value": 22.35624162987
+  },
+  {
+   "date": "2015",
+   "value": 22.939436139034
+  },
+  {
+   "date": "2016",
+   "value": 22.706036621632
+  },
+  {
+   "date": "2017",
+   "value": 22.865089354593
+  },
+  {
+   "date": "2018",
+   "value": 24.13344003783
+  },
+  {
+   "date": "2019",
+   "value": 23.764626452289
+  },
+  {
+   "date": "2020",
+   "value": 21.987715401956
+  },
+  {
+   "date": "2021",
+   "value": 26.075261631192
+  },
+  {
+   "date": "2022",
+   "value": 28.09696238249
+  },
+  {
+   "date": "2023",
+   "value": 25.101399125481
+  },
+  {
+   "date": "2024",
+   "value": 23.985402563827
+  },
+  {
+   "date": "2025",
+   "value": 23.468242622708
+  },
+  {
+   "date": "2026",
+   "value": 24.265872277645
+  },
+  {
+   "date": "2027",
+   "value": 24.084686092771
+  },
+  {
+   "date": "2028",
+   "value": 23.801080639767
+  },
+  {
+   "date": "2029",
+   "value": 23.82412331955
+  },
+  {
+   "date": "2030",
+   "value": 23.77791794179
+  },
+  {
+   "date": "2031",
+   "value": 23.694837722198
+  }
+ ]
+}

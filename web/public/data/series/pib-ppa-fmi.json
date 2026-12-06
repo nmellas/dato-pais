@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "id": "pib-ppa-fmi",
+  "title": "PIB en paridad de poder adquisitivo (PPA)",
+  "description": "PIB a precios corrientes en dólares internacionales PPA, incluye proyecciones.",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "miles de millones de US$ PPA",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/PPPGDP@WEO/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPGDP/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPGDP. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2031",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/pib-ppa-fmi.json",
+   "csv": "series/pib-ppa-fmi.csv"
+  },
+  "projection_from": "2026",
+  "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+ },
+ "data": [
+  {
+   "date": "1980",
+   "value": 38.88
+  },
+  {
+   "date": "1981",
+   "value": 45.202
+  },
+  {
+   "date": "1982",
+   "value": 41.474
+  },
+  {
+   "date": "1983",
+   "value": 41.89
+  },
+  {
+   "date": "1984",
+   "value": 45.956
+  },
+  {
+   "date": "1985",
+   "value": 48.343
+  },
+  {
+   "date": "1986",
+   "value": 52.076
+  },
+  {
+   "date": "1987",
+   "value": 56.878
+  },
+  {
+   "date": "1988",
+   "value": 63.176
+  },
+  {
+   "date": "1989",
+   "value": 72.616
+  },
+  {
+   "date": "1990",
+   "value": 78.099
+  },
+  {
+   "date": "1991",
+   "value": 87.042
+  },
+  {
+   "date": "1992",
+   "value": 98.967
+  },
+  {
+   "date": "1993",
+   "value": 107.987
+  },
+  {
+   "date": "1994",
+   "value": 115.841
+  },
+  {
+   "date": "1995",
+   "value": 128.835
+  },
+  {
+   "date": "1996",
+   "value": 137.734
+  },
+  {
+   "date": "1997",
+   "value": 150.466
+  },
+  {
+   "date": "1998",
+   "value": 158.518
+  },
+  {
+   "date": "1999",
+   "value": 160.321
+  },
+  {
+   "date": "2000",
+   "value": 172.104
+  },
+  {
+   "date": "2001",
+   "value": 181.53
+  },
+  {
+   "date": "2002",
+   "value": 190.255
+  },
+  {
+   "date": "2003",
+   "value": 203.175
+  },
+  {
+   "date": "2004",
+   "value": 222.563
+  },
+  {
+   "date": "2005",
+   "value": 242.941
+  },
+  {
+   "date": "2006",
+   "value": 265.584
+  },
+  {
+   "date": "2007",
+   "value": 286.877
+  },
+  {
+   "date": "2008",
+   "value": 303.484
+  },
+  {
+   "date": "2009",
+   "value": 301.942
+  },
+  {
+   "date": "2010",
+   "value": 323.495
+  },
+  {
+   "date": "2011",
+   "value": 350.719
+  },
+  {
+   "date": "2012",
+   "value": 379.239
+  },
+  {
+   "date": "2013",
+   "value": 398.454
+  },
+  {
+   "date": "2014",
+   "value": 412.661
+  },
+  {
+   "date": "2015",
+   "value": 425.453
+  },
+  {
+   "date": "2016",
+   "value": 437.025
+  },
+  {
+   "date": "2017",
+   "value": 450.892
+  },
+  {
+   "date": "2018",
+   "value": 478.094
+  },
+  {
+   "date": "2019",
+   "value": 491.729
+  },
+  {
+   "date": "2020",
+   "value": 491.181
+  },
+  {
+   "date": "2021",
+   "value": 566.265
+  },
+  {
+   "date": "2022",
+   "value": 619.225
+  },
+  {
+   "date": "2023",
+   "value": 646.791
+  },
+  {
+   "date": "2024",
+   "value": 681.966
+  },
+  {
+   "date": "2025",
+   "value": 717.131
+  },
+  {
+   "date": "2026",
+   "value": 745.751
+  },
+  {
+   "date": "2027",
+   "value": 789.3
+  },
+  {
+   "date": "2028",
+   "value": 825.103
+  },
+  {
+   "date": "2029",
+   "value": 860.462
+  },
+  {
+   "date": "2030",
+   "value": 896.725
+  },
+  {
+   "date": "2031",
+   "value": 933.261
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "valor-agregado-industria-pib-bm",
+  "title": "Valor agregado de la industria (incluye minería y construcción)",
+  "description": "Valor agregado de la industria (incluye minería y construcción). Serie anual del Banco Mundial (indicador NV.IND.TOTL.ZS: Industry (including construction), value added (% of GDP)).",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.IND.TOTL.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Industry (including construction), value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/valor-agregado-industria-pib-bm.json",
+   "csv": "series/valor-agregado-industria-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 34.9892294367181
+  },
+  {
+   "date": "1961",
+   "value": 34.9331124463066
+  },
+  {
+   "date": "1962",
+   "value": 36.8119948041159
+  },
+  {
+   "date": "1963",
+   "value": 38.7327722913936
+  },
+  {
+   "date": "1964",
+   "value": 39.600174368829
+  },
+  {
+   "date": "1965",
+   "value": 39.3872553446774
+  },
+  {
+   "date": "1966",
+   "value": 38.6993026696801
+  },
+  {
+   "date": "1967",
+   "value": 39.258980785178
+  },
+  {
+   "date": "1968",
+   "value": 40.6401338938751
+  },
+  {
+   "date": "1969",
+   "value": 42.2803070058237
+  },
+  {
+   "date": "1970",
+   "value": 40.8356675921505
+  },
+  {
+   "date": "1971",
+   "value": 38.165164787034
+  },
+  {
+   "date": "1972",
+   "value": 37.0962664801895
+  },
+  {
+   "date": "1973",
+   "value": 40.0044404403765
+  },
+  {
+   "date": "1974",
+   "value": 47.6328529225249
+  },
+  {
+   "date": "1975",
+   "value": 37.1997986830082
+  },
+  {
+   "date": "1976",
+   "value": 39.2689669075566
+  },
+  {
+   "date": "1977",
+   "value": 35.3344810988505
+  },
+  {
+   "date": "1978",
+   "value": 35.1632393861422
+  },
+  {
+   "date": "1979",
+   "value": 36.5524791024353
+  },
+  {
+   "date": "1980",
+   "value": 36.6033924697289
+  },
+  {
+   "date": "1981",
+   "value": 35.4785442814874
+  },
+  {
+   "date": "1982",
+   "value": 35.5402276991489
+  },
+  {
+   "date": "1983",
+   "value": 38.0687334742006
+  },
+  {
+   "date": "1984",
+   "value": 37.7862494882812
+  },
+  {
+   "date": "1985",
+   "value": 38.8062743473158
+  },
+  {
+   "date": "1986",
+   "value": 34.8077951769043
+  },
+  {
+   "date": "1987",
+   "value": 35.635553091306
+  },
+  {
+   "date": "1988",
+   "value": 40.9883945513975
+  },
+  {
+   "date": "1989",
+   "value": 39.7075817893127
+  },
+  {
+   "date": "1990",
+   "value": 38.874404083697
+  },
+  {
+   "date": "1991",
+   "value": 36.9954749325527
+  },
+  {
+   "date": "1992",
+   "value": 34.8170307202377
+  },
+  {
+   "date": "1993",
+   "value": 34.541908173271
+  },
+  {
+   "date": "1994",
+   "value": 36.3057858862368
+  },
+  {
+   "date": "1995",
+   "value": 37.8499822511135
+  },
+  {
+   "date": "1996",
+   "value": 30.8497179146161
+  },
+  {
+   "date": "1997",
+   "value": 29.9914832580073
+  },
+  {
+   "date": "1998",
+   "value": 27.3297181163357
+  },
+  {
+   "date": "1999",
+   "value": 27.02289529869
+  },
+  {
+   "date": "2000",
+   "value": 27.8328998538127
+  },
+  {
+   "date": "2001",
+   "value": 28.4825725985276
+  },
+  {
+   "date": "2002",
+   "value": 28.5180356876335
+  },
+  {
+   "date": "2003",
+   "value": 29.7153379108831
+  },
+  {
+   "date": "2004",
+   "value": 32.7525029296795
+  },
+  {
+   "date": "2005",
+   "value": 34.0353018551851
+  },
+  {
+   "date": "2006",
+   "value": 38.6847305323351
+  },
+  {
+   "date": "2007",
+   "value": 37.4665961887588
+  },
+  {
+   "date": "2008",
+   "value": 31.9839913965015
+  },
+  {
+   "date": "2009",
+   "value": 31.8892007323346
+  },
+  {
+   "date": "2010",
+   "value": 33.4669018680974
+  },
+  {
+   "date": "2011",
+   "value": 32.441754237811
+  },
+  {
+   "date": "2012",
+   "value": 30.5583002524338
+  },
+  {
+   "date": "2013",
+   "value": 29.4304382741697
+  },
+  {
+   "date": "2014",
+   "value": 28.9028693089623
+  },
+  {
+   "date": "2015",
+   "value": 27.8806409445573
+  },
+  {
+   "date": "2016",
+   "value": 26.7795648236165
+  },
+  {
+   "date": "2017",
+   "value": 27.3811558508707
+  },
+  {
+   "date": "2018",
+   "value": 27.8615223911065
+  },
+  {
+   "date": "2019",
+   "value": 27.1245649947609
+  },
+  {
+   "date": "2020",
+   "value": 29.8465647278291
+  },
+  {
+   "date": "2021",
+   "value": 30.899925407319
+  },
+  {
+   "date": "2022",
+   "value": 31.0038816004149
+  },
+  {
+   "date": "2023",
+   "value": 28.9994589242547
+  },
+  {
+   "date": "2024",
+   "value": 30.4616591689674
+  },
+  {
+   "date": "2025",
+   "value": 31.4236371449973
+  }
+ ]
+}

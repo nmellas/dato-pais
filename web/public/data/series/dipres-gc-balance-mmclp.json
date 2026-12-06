@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "id": "dipres-gc-balance-mmclp",
+  "title": "Balance efectivo del Gobierno Central (préstamo neto / endeudamiento neto) (millones de pesos)",
+  "description": "Balance efectivo: ingresos totales menos gastos totales (positivo = superávit, negativo = déficit).",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "millones de pesos de cada año",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-15494.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-45401_doc_xls_GCT1.xlsx?ts=1779999167",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, balance efectivo, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-gc-balance-mmclp.json",
+   "csv": "series/dipres-gc-balance-mmclp.csv"
+  },
+  "notes": "Serie anual del Estado de Operaciones del Gobierno Central Total (consolidado, moneda nacional más extranjera), clasificación económica según el Manual de Estadísticas de Finanzas Públicas. La cifra del año más reciente puede ser provisoria y las cifras pueden revisarse en cada actualización. Los montos están en pesos corrientes de cada año (no reales). Planilla: Estado De Operaciones De Gobierno: 1990-2025."
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 234554.0
+  },
+  {
+   "date": "1991",
+   "value": 202020.0
+  },
+  {
+   "date": "1992",
+   "value": 343956.0
+  },
+  {
+   "date": "1993",
+   "value": 273940.0
+  },
+  {
+   "date": "1994",
+   "value": 348149.0
+  },
+  {
+   "date": "1995",
+   "value": 879878.0
+  },
+  {
+   "date": "1996",
+   "value": 685175.0
+  },
+  {
+   "date": "1997",
+   "value": 709336.0
+  },
+  {
+   "date": "1998",
+   "value": 150940.0
+  },
+  {
+   "date": "1999",
+   "value": -790491.0
+  },
+  {
+   "date": "2000",
+   "value": -267082.0
+  },
+  {
+   "date": "2001",
+   "value": -232747.0
+  },
+  {
+   "date": "2002",
+   "value": -574825.0
+  },
+  {
+   "date": "2003",
+   "value": -230468.0
+  },
+  {
+   "date": "2004",
+   "value": 1244468.0
+  },
+  {
+   "date": "2005",
+   "value": 3021744.0
+  },
+  {
+   "date": "2006",
+   "value": 5998216.069319999
+  },
+  {
+   "date": "2007",
+   "value": 7051177.155609999
+  },
+  {
+   "date": "2008",
+   "value": 3647023.093209997
+  },
+  {
+   "date": "2009",
+   "value": -4196869.091679998
+  },
+  {
+   "date": "2010",
+   "value": -503448.4533400014
+  },
+  {
+   "date": "2011",
+   "value": 1559424.3180000037
+  },
+  {
+   "date": "2012",
+   "value": 727667.1569999941
+  },
+  {
+   "date": "2013",
+   "value": -823739.6690500081
+  },
+  {
+   "date": "2014",
+   "value": -2410946.228138998
+  },
+  {
+   "date": "2015",
+   "value": -3410578.3550976813
+  },
+  {
+   "date": "2016",
+   "value": -4596868.615030684
+  },
+  {
+   "date": "2017",
+   "value": -4947378.736829095
+  },
+  {
+   "date": "2018",
+   "value": -3153337.5478841215
+  },
+  {
+   "date": "2019",
+   "value": -5621103.305735923
+  },
+  {
+   "date": "2020",
+   "value": -14642921.500560693
+  },
+  {
+   "date": "2021",
+   "value": -18497666.223840013
+  },
+  {
+   "date": "2022",
+   "value": 2958526.700917363
+  },
+  {
+   "date": "2023",
+   "value": -6718708.520342991
+  },
+  {
+   "date": "2024",
+   "value": -8880648.328393504
+  },
+  {
+   "date": "2025",
+   "value": -9525509.660356002
+  }
+ ]
+}

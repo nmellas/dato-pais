@@ -1,0 +1,788 @@
+﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion)
+# cita: Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-06.
+# licencia: Información pública del INE (https://www.ine.gob.cl/); el INE permite su uso citando la fuente (sin licencia explícita en las planillas)
+date,value,region_code,region
+2002,986244,01,Tarapacá
+2003,1007752,01,Tarapacá
+2004,1029444,01,Tarapacá
+2005,1050814,01,Tarapacá
+2006,1072600,01,Tarapacá
+2007,1094246,01,Tarapacá
+2008,1116154,01,Tarapacá
+2009,1138966,01,Tarapacá
+2010,1162882,01,Tarapacá
+2011,1186714,01,Tarapacá
+2012,1211022,01,Tarapacá
+2013,1236258,01,Tarapacá
+2014,1262692,01,Tarapacá
+2015,1291474,01,Tarapacá
+2016,1325208,01,Tarapacá
+2017,1366842,01,Tarapacá
+2018,1408762,01,Tarapacá
+2019,1449256,01,Tarapacá
+2020,1476990,01,Tarapacá
+2021,1492710,01,Tarapacá
+2022,1520290,01,Tarapacá
+2023,1548588,01,Tarapacá
+2024,1570100,01,Tarapacá
+2025,1591778,01,Tarapacá
+2026,1611338,01,Tarapacá
+2027,1628364,01,Tarapacá
+2028,1643798,01,Tarapacá
+2029,1657626,01,Tarapacá
+2030,1669818,01,Tarapacá
+2031,1680332,01,Tarapacá
+2032,1689062,01,Tarapacá
+2033,1695872,01,Tarapacá
+2034,1700770,01,Tarapacá
+2035,1703712,01,Tarapacá
+2036,1704932,01,Tarapacá
+2037,1704526,01,Tarapacá
+2038,1702728,01,Tarapacá
+2039,1699860,01,Tarapacá
+2040,1696258,01,Tarapacá
+2041,1692262,01,Tarapacá
+2042,1688036,01,Tarapacá
+2043,1683606,01,Tarapacá
+2044,1678966,01,Tarapacá
+2045,1674168,01,Tarapacá
+2046,1669234,01,Tarapacá
+2047,1664130,01,Tarapacá
+2048,1658900,01,Tarapacá
+2049,1653560,01,Tarapacá
+2050,1648042,01,Tarapacá
+2002,2007722,02,Antofagasta
+2003,2036644,02,Antofagasta
+2004,2064324,02,Antofagasta
+2005,2090994,02,Antofagasta
+2006,2117150,02,Antofagasta
+2007,2144138,02,Antofagasta
+2008,2171040,02,Antofagasta
+2009,2198812,02,Antofagasta
+2010,2227744,02,Antofagasta
+2011,2256568,02,Antofagasta
+2012,2285896,02,Antofagasta
+2013,2317422,02,Antofagasta
+2014,2351446,02,Antofagasta
+2015,2390118,02,Antofagasta
+2016,2437934,02,Antofagasta
+2017,2497868,02,Antofagasta
+2018,2555308,02,Antofagasta
+2019,2609268,02,Antofagasta
+2020,2641568,02,Antofagasta
+2021,2652372,02,Antofagasta
+2022,2679628,02,Antofagasta
+2023,2705086,02,Antofagasta
+2024,2720108,02,Antofagasta
+2025,2734178,02,Antofagasta
+2026,2745062,02,Antofagasta
+2027,2753412,02,Antofagasta
+2028,2759760,02,Antofagasta
+2029,2764036,02,Antofagasta
+2030,2766240,02,Antofagasta
+2031,2766354,02,Antofagasta
+2032,2764154,02,Antofagasta
+2033,2759476,02,Antofagasta
+2034,2752302,02,Antofagasta
+2035,2742666,02,Antofagasta
+2036,2730754,02,Antofagasta
+2037,2716810,02,Antofagasta
+2038,2701104,02,Antofagasta
+2039,2684080,02,Antofagasta
+2040,2666298,02,Antofagasta
+2041,2648148,02,Antofagasta
+2042,2629914,02,Antofagasta
+2043,2611596,02,Antofagasta
+2044,2593258,02,Antofagasta
+2045,2574910,02,Antofagasta
+2046,2556560,02,Antofagasta
+2047,2538252,02,Antofagasta
+2048,2519976,02,Antofagasta
+2049,2501694,02,Antofagasta
+2050,2483412,02,Antofagasta
+2002,1054220,03,Atacama
+2003,1064576,03,Atacama
+2004,1074884,03,Atacama
+2005,1084544,03,Atacama
+2006,1094746,03,Atacama
+2007,1105662,03,Atacama
+2008,1116406,03,Atacama
+2009,1127746,03,Atacama
+2010,1139820,03,Atacama
+2011,1151314,03,Atacama
+2012,1162398,03,Atacama
+2013,1172904,03,Atacama
+2014,1183546,03,Atacama
+2015,1194210,03,Atacama
+2016,1204160,03,Atacama
+2017,1216126,03,Atacama
+2018,1228936,03,Atacama
+2019,1240572,03,Atacama
+2020,1247652,03,Atacama
+2021,1251794,03,Atacama
+2022,1260546,03,Atacama
+2023,1270924,03,Atacama
+2024,1278962,03,Atacama
+2025,1285970,03,Atacama
+2026,1291294,03,Atacama
+2027,1295890,03,Atacama
+2028,1299998,03,Atacama
+2029,1303570,03,Atacama
+2030,1306526,03,Atacama
+2031,1308838,03,Atacama
+2032,1310458,03,Atacama
+2033,1311272,03,Atacama
+2034,1311306,03,Atacama
+2035,1310566,03,Atacama
+2036,1309076,03,Atacama
+2037,1306918,03,Atacama
+2038,1304210,03,Atacama
+2039,1301042,03,Atacama
+2040,1297488,03,Atacama
+2041,1293710,03,Atacama
+2042,1289732,03,Atacama
+2043,1285546,03,Atacama
+2044,1281198,03,Atacama
+2045,1276660,03,Atacama
+2046,1271952,03,Atacama
+2047,1267020,03,Atacama
+2048,1261920,03,Atacama
+2049,1256634,03,Atacama
+2050,1251120,03,Atacama
+2002,2506342,04,Coquimbo
+2003,2543184,04,Coquimbo
+2004,2579864,04,Coquimbo
+2005,2616224,04,Coquimbo
+2006,2654424,04,Coquimbo
+2007,2693620,04,Coquimbo
+2008,2734448,04,Coquimbo
+2009,2778820,04,Coquimbo
+2010,2825138,04,Coquimbo
+2011,2873248,04,Coquimbo
+2012,2922140,04,Coquimbo
+2013,2972078,04,Coquimbo
+2014,3023508,04,Coquimbo
+2015,3076638,04,Coquimbo
+2016,3130392,04,Coquimbo
+2017,3186344,04,Coquimbo
+2018,3244668,04,Coquimbo
+2019,3306238,04,Coquimbo
+2020,3362530,04,Coquimbo
+2021,3409156,04,Coquimbo
+2022,3460464,04,Coquimbo
+2023,3512720,04,Coquimbo
+2024,3560420,04,Coquimbo
+2025,3605498,04,Coquimbo
+2026,3647452,04,Coquimbo
+2027,3686860,04,Coquimbo
+2028,3724326,04,Coquimbo
+2029,3759824,04,Coquimbo
+2030,3793404,04,Coquimbo
+2031,3825030,04,Coquimbo
+2032,3854396,04,Coquimbo
+2033,3881390,04,Coquimbo
+2034,3906012,04,Coquimbo
+2035,3928304,04,Coquimbo
+2036,3948254,04,Coquimbo
+2037,3966092,04,Coquimbo
+2038,3981980,04,Coquimbo
+2039,3995986,04,Coquimbo
+2040,4008420,04,Coquimbo
+2041,4019418,04,Coquimbo
+2042,4029096,04,Coquimbo
+2043,4037468,04,Coquimbo
+2044,4044478,04,Coquimbo
+2045,4050200,04,Coquimbo
+2046,4054562,04,Coquimbo
+2047,4057592,04,Coquimbo
+2048,4059294,04,Coquimbo
+2049,4059564,04,Coquimbo
+2050,4058478,04,Coquimbo
+2002,6393342,05,Valparaíso
+2003,6470108,05,Valparaíso
+2004,6542982,05,Valparaíso
+2005,6614406,05,Valparaíso
+2006,6686860,05,Valparaíso
+2007,6757846,05,Valparaíso
+2008,6830588,05,Valparaíso
+2009,6906722,05,Valparaíso
+2010,6984802,05,Valparaíso
+2011,7062684,05,Valparaíso
+2012,7141768,05,Valparaíso
+2013,7221404,05,Valparaíso
+2014,7302104,05,Valparaíso
+2015,7387466,05,Valparaíso
+2016,7477002,05,Valparaíso
+2017,7576054,05,Valparaíso
+2018,7684786,05,Valparaíso
+2019,7801672,05,Valparaíso
+2020,7902184,05,Valparaíso
+2021,7978410,05,Valparaíso
+2022,8064704,05,Valparaíso
+2023,8152354,05,Valparaíso
+2024,8231190,05,Valparaíso
+2025,8302538,05,Valparaíso
+2026,8366622,05,Valparaíso
+2027,8425378,05,Valparaíso
+2028,8479730,05,Valparaíso
+2029,8529826,05,Valparaíso
+2030,8575816,05,Valparaíso
+2031,8617542,05,Valparaíso
+2032,8654352,05,Valparaíso
+2033,8686072,05,Valparaíso
+2034,8712556,05,Valparaíso
+2035,8733976,05,Valparaíso
+2036,8750416,05,Valparaíso
+2037,8762266,05,Valparaíso
+2038,8769964,05,Valparaíso
+2039,8773836,05,Valparaíso
+2040,8774300,05,Valparaíso
+2041,8771872,05,Valparaíso
+2042,8766852,05,Valparaíso
+2043,8759288,05,Valparaíso
+2044,8749230,05,Valparaíso
+2045,8736748,05,Valparaíso
+2046,8721800,05,Valparaíso
+2047,8704544,05,Valparaíso
+2048,8684948,05,Valparaíso
+2049,8662996,05,Valparaíso
+2050,8638704,05,Valparaíso
+2002,3229226,06,Libertador General Bernardo O'Higgins
+2003,3264244,06,Libertador General Bernardo O'Higgins
+2004,3298024,06,Libertador General Bernardo O'Higgins
+2005,3332152,06,Libertador General Bernardo O'Higgins
+2006,3366526,06,Libertador General Bernardo O'Higgins
+2007,3401504,06,Libertador General Bernardo O'Higgins
+2008,3438738,06,Libertador General Bernardo O'Higgins
+2009,3478092,06,Libertador General Bernardo O'Higgins
+2010,3518812,06,Libertador General Bernardo O'Higgins
+2011,3559216,06,Libertador General Bernardo O'Higgins
+2012,3598978,06,Libertador General Bernardo O'Higgins
+2013,3638716,06,Libertador General Bernardo O'Higgins
+2014,3680400,06,Libertador General Bernardo O'Higgins
+2015,3723980,06,Libertador General Bernardo O'Higgins
+2016,3769132,06,Libertador General Bernardo O'Higgins
+2017,3819742,06,Libertador General Bernardo O'Higgins
+2018,3878850,06,Libertador General Bernardo O'Higgins
+2019,3941450,06,Libertador General Bernardo O'Higgins
+2020,3997522,06,Libertador General Bernardo O'Higgins
+2021,4046814,06,Libertador General Bernardo O'Higgins
+2022,4105244,06,Libertador General Bernardo O'Higgins
+2023,4167710,06,Libertador General Bernardo O'Higgins
+2024,4224042,06,Libertador General Bernardo O'Higgins
+2025,4277440,06,Libertador General Bernardo O'Higgins
+2026,4327386,06,Libertador General Bernardo O'Higgins
+2027,4374486,06,Libertador General Bernardo O'Higgins
+2028,4419318,06,Libertador General Bernardo O'Higgins
+2029,4461864,06,Libertador General Bernardo O'Higgins
+2030,4502172,06,Libertador General Bernardo O'Higgins
+2031,4540122,06,Libertador General Bernardo O'Higgins
+2032,4575394,06,Libertador General Bernardo O'Higgins
+2033,4607874,06,Libertador General Bernardo O'Higgins
+2034,4637436,06,Libertador General Bernardo O'Higgins
+2035,4664066,06,Libertador General Bernardo O'Higgins
+2036,4687882,06,Libertador General Bernardo O'Higgins
+2037,4709112,06,Libertador General Bernardo O'Higgins
+2038,4727862,06,Libertador General Bernardo O'Higgins
+2039,4744382,06,Libertador General Bernardo O'Higgins
+2040,4758774,06,Libertador General Bernardo O'Higgins
+2041,4771376,06,Libertador General Bernardo O'Higgins
+2042,4782206,06,Libertador General Bernardo O'Higgins
+2043,4791326,06,Libertador General Bernardo O'Higgins
+2044,4798770,06,Libertador General Bernardo O'Higgins
+2045,4804554,06,Libertador General Bernardo O'Higgins
+2046,4808710,06,Libertador General Bernardo O'Higgins
+2047,4811264,06,Libertador General Bernardo O'Higgins
+2048,4812154,06,Libertador General Bernardo O'Higgins
+2049,4811532,06,Libertador General Bernardo O'Higgins
+2050,4809298,06,Libertador General Bernardo O'Higgins
+2002,3764640,07,Maule
+2003,3797288,07,Maule
+2004,3829298,07,Maule
+2005,3860916,07,Maule
+2006,3894520,07,Maule
+2007,3928848,07,Maule
+2008,3964770,07,Maule
+2009,4003650,07,Maule
+2010,4043402,07,Maule
+2011,4083260,07,Maule
+2012,4124056,07,Maule
+2013,4165088,07,Maule
+2014,4209666,07,Maule
+2015,4258420,07,Maule
+2016,4308304,07,Maule
+2017,4361456,07,Maule
+2018,4419514,07,Maule
+2019,4481410,07,Maule
+2020,4538934,07,Maule
+2021,4591488,07,Maule
+2022,4653352,07,Maule
+2023,4721900,07,Maule
+2024,4785118,07,Maule
+2025,4843524,07,Maule
+2026,4898026,07,Maule
+2027,4949072,07,Maule
+2028,4997276,07,Maule
+2029,5042726,07,Maule
+2030,5085542,07,Maule
+2031,5125564,07,Maule
+2032,5162508,07,Maule
+2033,5196292,07,Maule
+2034,5226884,07,Maule
+2035,5254350,07,Maule
+2036,5278778,07,Maule
+2037,5300342,07,Maule
+2038,5319178,07,Maule
+2039,5335446,07,Maule
+2040,5349264,07,Maule
+2041,5360888,07,Maule
+2042,5370384,07,Maule
+2043,5377832,07,Maule
+2044,5383214,07,Maule
+2045,5386512,07,Maule
+2046,5387830,07,Maule
+2047,5387146,07,Maule
+2048,5384448,07,Maule
+2049,5379716,07,Maule
+2050,5372994,07,Maule
+2002,5918906,08,Biobío
+2003,5959302,08,Biobío
+2004,5999066,08,Biobío
+2005,6035598,08,Biobío
+2006,6073856,08,Biobío
+2007,6114324,08,Biobío
+2008,6154350,08,Biobío
+2009,6196216,08,Biobío
+2010,6239276,08,Biobío
+2011,6282234,08,Biobío
+2012,6325746,08,Biobío
+2013,6365506,08,Biobío
+2014,6404512,08,Biobío
+2015,6446042,08,Biobío
+2016,6486694,08,Biobío
+2017,6527896,08,Biobío
+2018,6573224,08,Biobío
+2019,6622370,08,Biobío
+2020,6668012,08,Biobío
+2021,6706372,08,Biobío
+2022,6753698,08,Biobío
+2023,6810044,08,Biobío
+2024,6860546,08,Biobío
+2025,6904304,08,Biobío
+2026,6941218,08,Biobío
+2027,6973802,08,Biobío
+2028,7002830,08,Biobío
+2029,7028422,08,Biobío
+2030,7050606,08,Biobío
+2031,7069308,08,Biobío
+2032,7084062,08,Biobío
+2033,7094824,08,Biobío
+2034,7101562,08,Biobío
+2035,7104288,08,Biobío
+2036,7103216,08,Biobío
+2037,7098540,08,Biobío
+2038,7090552,08,Biobío
+2039,7079398,08,Biobío
+2040,7065366,08,Biobío
+2041,7048702,08,Biobío
+2042,7029510,08,Biobío
+2043,7007824,08,Biobío
+2044,6983630,08,Biobío
+2045,6956980,08,Biobío
+2046,6927932,08,Biobío
+2047,6896486,08,Biobío
+2048,6862586,08,Biobío
+2049,6826226,08,Biobío
+2050,6787380,08,Biobío
+2002,3609712,09,La Araucanía
+2003,3630400,09,La Araucanía
+2004,3650708,09,La Araucanía
+2005,3671734,09,La Araucanía
+2006,3692988,09,La Araucanía
+2007,3716128,09,La Araucanía
+2008,3740624,09,La Araucanía
+2009,3766306,09,La Araucanía
+2010,3792560,09,La Araucanía
+2011,3818280,09,La Araucanía
+2012,3845262,09,La Araucanía
+2013,3871762,09,La Araucanía
+2014,3898698,09,La Araucanía
+2015,3928088,09,La Araucanía
+2016,3957690,09,La Araucanía
+2017,3989264,09,La Araucanía
+2018,4027254,09,La Araucanía
+2019,4069974,09,La Araucanía
+2020,4112444,09,La Araucanía
+2021,4155102,09,La Araucanía
+2022,4204594,09,La Araucanía
+2023,4262038,09,La Araucanía
+2024,4316874,09,La Araucanía
+2025,4368910,09,La Araucanía
+2026,4417262,09,La Araucanía
+2027,4463240,09,La Araucanía
+2028,4507430,09,La Araucanía
+2029,4549842,09,La Araucanía
+2030,4590260,09,La Araucanía
+2031,4628676,09,La Araucanía
+2032,4664788,09,La Araucanía
+2033,4698532,09,La Araucanía
+2034,4729926,09,La Araucanía
+2035,4758958,09,La Araucanía
+2036,4785682,09,La Araucanía
+2037,4810266,09,La Araucanía
+2038,4832770,09,La Araucanía
+2039,4853244,09,La Araucanía
+2040,4871702,09,La Araucanía
+2041,4888216,09,La Araucanía
+2042,4902848,09,La Araucanía
+2043,4915538,09,La Araucanía
+2044,4926402,09,La Araucanía
+2045,4935320,09,La Araucanía
+2046,4942304,09,La Araucanía
+2047,4947368,09,La Araucanía
+2048,4950496,09,La Araucanía
+2049,4951722,09,La Araucanía
+2050,4950948,09,La Araucanía
+2002,2970560,10,Los Lagos
+2003,3009406,10,Los Lagos
+2004,3046178,10,Los Lagos
+2005,3082304,10,Los Lagos
+2006,3117864,10,Los Lagos
+2007,3152898,10,Los Lagos
+2008,3189134,10,Los Lagos
+2009,3226860,10,Los Lagos
+2010,3264594,10,Los Lagos
+2011,3299946,10,Los Lagos
+2012,3333038,10,Los Lagos
+2013,3362980,10,Los Lagos
+2014,3392444,10,Los Lagos
+2015,3422522,10,Los Lagos
+2016,3452324,10,Los Lagos
+2017,3484974,10,Los Lagos
+2018,3522620,10,Los Lagos
+2019,3563814,10,Los Lagos
+2020,3603140,10,Los Lagos
+2021,3640000,10,Los Lagos
+2022,3684836,10,Los Lagos
+2023,3736454,10,Los Lagos
+2024,3784730,10,Los Lagos
+2025,3831216,10,Los Lagos
+2026,3874082,10,Los Lagos
+2027,3914640,10,Los Lagos
+2028,3953330,10,Los Lagos
+2029,3990152,10,Los Lagos
+2030,4024998,10,Los Lagos
+2031,4057768,10,Los Lagos
+2032,4088164,10,Los Lagos
+2033,4116196,10,Los Lagos
+2034,4141720,10,Los Lagos
+2035,4164698,10,Los Lagos
+2036,4185342,10,Los Lagos
+2037,4203752,10,Los Lagos
+2038,4220024,10,Los Lagos
+2039,4234296,10,Los Lagos
+2040,4246680,10,Los Lagos
+2041,4257348,10,Los Lagos
+2042,4266344,10,Los Lagos
+2043,4273630,10,Los Lagos
+2044,4279206,10,Los Lagos
+2045,4283098,10,Los Lagos
+2046,4285346,10,Los Lagos
+2047,4285890,10,Los Lagos
+2048,4284704,10,Los Lagos
+2049,4281826,10,Los Lagos
+2050,4277290,10,Los Lagos
+2002,369818,11,Aysén del General Carlos Ibáñez del Campo
+2003,372818,11,Aysén del General Carlos Ibáñez del Campo
+2004,375742,11,Aysén del General Carlos Ibáñez del Campo
+2005,378556,11,Aysén del General Carlos Ibáñez del Campo
+2006,381352,11,Aysén del General Carlos Ibáñez del Campo
+2007,384236,11,Aysén del General Carlos Ibáñez del Campo
+2008,387502,11,Aysén del General Carlos Ibáñez del Campo
+2009,390718,11,Aysén del General Carlos Ibáñez del Campo
+2010,393770,11,Aysén del General Carlos Ibáñez del Campo
+2011,396696,11,Aysén del General Carlos Ibáñez del Campo
+2012,399282,11,Aysén del General Carlos Ibáñez del Campo
+2013,401936,11,Aysén del General Carlos Ibáñez del Campo
+2014,404410,11,Aysén del General Carlos Ibáñez del Campo
+2015,407198,11,Aysén del General Carlos Ibáñez del Campo
+2016,409798,11,Aysén del General Carlos Ibáñez del Campo
+2017,412656,11,Aysén del General Carlos Ibáñez del Campo
+2018,414740,11,Aysén del General Carlos Ibáñez del Campo
+2019,417236,11,Aysén del General Carlos Ibáñez del Campo
+2020,418968,11,Aysén del General Carlos Ibáñez del Campo
+2021,420156,11,Aysén del General Carlos Ibáñez del Campo
+2022,422094,11,Aysén del General Carlos Ibáñez del Campo
+2023,424360,11,Aysén del General Carlos Ibáñez del Campo
+2024,426312,11,Aysén del General Carlos Ibáñez del Campo
+2025,427762,11,Aysén del General Carlos Ibáñez del Campo
+2026,428844,11,Aysén del General Carlos Ibáñez del Campo
+2027,429682,11,Aysén del General Carlos Ibáñez del Campo
+2028,430358,11,Aysén del General Carlos Ibáñez del Campo
+2029,430914,11,Aysén del General Carlos Ibáñez del Campo
+2030,431338,11,Aysén del General Carlos Ibáñez del Campo
+2031,431636,11,Aysén del General Carlos Ibáñez del Campo
+2032,431760,11,Aysén del General Carlos Ibáñez del Campo
+2033,431740,11,Aysén del General Carlos Ibáñez del Campo
+2034,431522,11,Aysén del General Carlos Ibáñez del Campo
+2035,431166,11,Aysén del General Carlos Ibáñez del Campo
+2036,430638,11,Aysén del General Carlos Ibáñez del Campo
+2037,429968,11,Aysén del General Carlos Ibáñez del Campo
+2038,429170,11,Aysén del General Carlos Ibáñez del Campo
+2039,428236,11,Aysén del General Carlos Ibáñez del Campo
+2040,427214,11,Aysén del General Carlos Ibáñez del Campo
+2041,426108,11,Aysén del General Carlos Ibáñez del Campo
+2042,424894,11,Aysén del General Carlos Ibáñez del Campo
+2043,423616,11,Aysén del General Carlos Ibáñez del Campo
+2044,422252,11,Aysén del General Carlos Ibáñez del Campo
+2045,420784,11,Aysén del General Carlos Ibáñez del Campo
+2046,419248,11,Aysén del General Carlos Ibáñez del Campo
+2047,417598,11,Aysén del General Carlos Ibáñez del Campo
+2048,415870,11,Aysén del General Carlos Ibáñez del Campo
+2049,414044,11,Aysén del General Carlos Ibáñez del Campo
+2050,412116,11,Aysén del General Carlos Ibáñez del Campo
+2002,608306,12,Magallanes y de la Antártica Chilena
+2003,612130,12,Magallanes y de la Antártica Chilena
+2004,615854,12,Magallanes y de la Antártica Chilena
+2005,619592,12,Magallanes y de la Antártica Chilena
+2006,623654,12,Magallanes y de la Antártica Chilena
+2007,627928,12,Magallanes y de la Antártica Chilena
+2008,632554,12,Magallanes y de la Antártica Chilena
+2009,637492,12,Magallanes y de la Antártica Chilena
+2010,642682,12,Magallanes y de la Antártica Chilena
+2011,648164,12,Magallanes y de la Antártica Chilena
+2012,653598,12,Magallanes y de la Antártica Chilena
+2013,659312,12,Magallanes y de la Antártica Chilena
+2014,665250,12,Magallanes y de la Antártica Chilena
+2015,671506,12,Magallanes y de la Antártica Chilena
+2016,678530,12,Magallanes y de la Antártica Chilena
+2017,686478,12,Magallanes y de la Antártica Chilena
+2018,694662,12,Magallanes y de la Antártica Chilena
+2019,701964,12,Magallanes y de la Antártica Chilena
+2020,706902,12,Magallanes y de la Antártica Chilena
+2021,709140,12,Magallanes y de la Antártica Chilena
+2022,712716,12,Magallanes y de la Antártica Chilena
+2023,716408,12,Magallanes y de la Antártica Chilena
+2024,718868,12,Magallanes y de la Antártica Chilena
+2025,720926,12,Magallanes y de la Antártica Chilena
+2026,722326,12,Magallanes y de la Antártica Chilena
+2027,723314,12,Magallanes y de la Antártica Chilena
+2028,723942,12,Magallanes y de la Antártica Chilena
+2029,724250,12,Magallanes y de la Antártica Chilena
+2030,724232,12,Magallanes y de la Antártica Chilena
+2031,723910,12,Magallanes y de la Antártica Chilena
+2032,723186,12,Magallanes y de la Antártica Chilena
+2033,722086,12,Magallanes y de la Antártica Chilena
+2034,720580,12,Magallanes y de la Antártica Chilena
+2035,718690,12,Magallanes y de la Antártica Chilena
+2036,716446,12,Magallanes y de la Antártica Chilena
+2037,713878,12,Magallanes y de la Antártica Chilena
+2038,711016,12,Magallanes y de la Antártica Chilena
+2039,707912,12,Magallanes y de la Antártica Chilena
+2040,704612,12,Magallanes y de la Antártica Chilena
+2041,701172,12,Magallanes y de la Antártica Chilena
+2042,697626,12,Magallanes y de la Antártica Chilena
+2043,693956,12,Magallanes y de la Antártica Chilena
+2044,690180,12,Magallanes y de la Antártica Chilena
+2045,686320,12,Magallanes y de la Antártica Chilena
+2046,682336,12,Magallanes y de la Antártica Chilena
+2047,678268,12,Magallanes y de la Antártica Chilena
+2048,674090,12,Magallanes y de la Antártica Chilena
+2049,669830,12,Magallanes y de la Antártica Chilena
+2050,665454,12,Magallanes y de la Antártica Chilena
+2002,25198586,13,Metropolitana de Santiago
+2003,25499006,13,Metropolitana de Santiago
+2004,25783118,13,Metropolitana de Santiago
+2005,26055040,13,Metropolitana de Santiago
+2006,26324028,13,Metropolitana de Santiago
+2007,26592916,13,Metropolitana de Santiago
+2008,26863584,13,Metropolitana de Santiago
+2009,27145816,13,Metropolitana de Santiago
+2010,27431890,13,Metropolitana de Santiago
+2011,27711600,13,Metropolitana de Santiago
+2012,27995638,13,Metropolitana de Santiago
+2013,28291864,13,Metropolitana de Santiago
+2014,28604704,13,Metropolitana de Santiago
+2015,28955792,13,Metropolitana de Santiago
+2016,29371756,13,Metropolitana de Santiago
+2017,29895778,13,Metropolitana de Santiago
+2018,30464758,13,Metropolitana de Santiago
+2019,31049900,13,Metropolitana de Santiago
+2020,31446296,13,Metropolitana de Santiago
+2021,31595426,13,Metropolitana de Santiago
+2022,31819462,13,Metropolitana de Santiago
+2023,31992724,13,Metropolitana de Santiago
+2024,32086152,13,Metropolitana de Santiago
+2025,32164344,13,Metropolitana de Santiago
+2026,32208822,13,Metropolitana de Santiago
+2027,32230168,13,Metropolitana de Santiago
+2028,32233020,13,Metropolitana de Santiago
+2029,32217758,13,Metropolitana de Santiago
+2030,32184852,13,Metropolitana de Santiago
+2031,32133910,13,Metropolitana de Santiago
+2032,32062382,13,Metropolitana de Santiago
+2033,31969258,13,Metropolitana de Santiago
+2034,31854134,13,Metropolitana de Santiago
+2035,31717618,13,Metropolitana de Santiago
+2036,31561396,13,Metropolitana de Santiago
+2037,31387628,13,Metropolitana de Santiago
+2038,31199098,13,Metropolitana de Santiago
+2039,30998862,13,Metropolitana de Santiago
+2040,30790638,13,Metropolitana de Santiago
+2041,30578186,13,Metropolitana de Santiago
+2042,30363386,13,Metropolitana de Santiago
+2043,30146596,13,Metropolitana de Santiago
+2044,29928026,13,Metropolitana de Santiago
+2045,29707840,13,Metropolitana de Santiago
+2046,29486218,13,Metropolitana de Santiago
+2047,29263250,13,Metropolitana de Santiago
+2048,29038986,13,Metropolitana de Santiago
+2049,28813210,13,Metropolitana de Santiago
+2050,28585656,13,Metropolitana de Santiago
+2002,1473322,14,Los Ríos
+2003,1478586,14,Los Ríos
+2004,1483364,14,Los Ríos
+2005,1488504,14,Los Ríos
+2006,1494108,14,Los Ríos
+2007,1500846,14,Los Ríos
+2008,1507944,14,Los Ríos
+2009,1516348,14,Los Ríos
+2010,1525232,14,Los Ríos
+2011,1534386,14,Los Ríos
+2012,1543788,14,Los Ríos
+2013,1553220,14,Los Ríos
+2014,1563042,14,Los Ríos
+2015,1573822,14,Los Ríos
+2016,1584448,14,Los Ríos
+2017,1596176,14,Los Ríos
+2018,1609428,14,Los Ríos
+2019,1623886,14,Los Ríos
+2020,1638796,14,Los Ríos
+2021,1654048,14,Los Ríos
+2022,1671204,14,Los Ríos
+2023,1692594,14,Los Ríos
+2024,1713946,14,Los Ríos
+2025,1734032,14,Los Ríos
+2026,1752748,14,Los Ríos
+2027,1770370,14,Los Ríos
+2028,1787070,14,Los Ríos
+2029,1802880,14,Los Ríos
+2030,1817832,14,Los Ríos
+2031,1831878,14,Los Ríos
+2032,1844908,14,Los Ríos
+2033,1856892,14,Los Ríos
+2034,1867812,14,Los Ríos
+2035,1877664,14,Los Ríos
+2036,1886518,14,Los Ríos
+2037,1894392,14,Los Ríos
+2038,1901312,14,Los Ríos
+2039,1907266,14,Los Ríos
+2040,1912342,14,Los Ríos
+2041,1916454,14,Los Ríos
+2042,1919670,14,Los Ríos
+2043,1921984,14,Los Ríos
+2044,1923390,14,Los Ríos
+2045,1923880,14,Los Ríos
+2046,1923444,14,Los Ríos
+2047,1922096,14,Los Ríos
+2048,1919860,14,Los Ríos
+2049,1916690,14,Los Ríos
+2050,1912652,14,Los Ríos
+2002,787928,15,Arica y Parinacota
+2003,795256,15,Arica y Parinacota
+2004,802922,15,Arica y Parinacota
+2005,810588,15,Arica y Parinacota
+2006,818428,15,Arica y Parinacota
+2007,826478,15,Arica y Parinacota
+2008,834918,15,Arica y Parinacota
+2009,844354,15,Arica y Parinacota
+2010,854692,15,Arica y Parinacota
+2011,865520,15,Arica y Parinacota
+2012,876654,15,Arica y Parinacota
+2013,888118,15,Arica y Parinacota
+2014,900688,15,Arica y Parinacota
+2015,914678,15,Arica y Parinacota
+2016,930850,15,Arica y Parinacota
+2017,950112,15,Arica y Parinacota
+2018,968690,15,Arica y Parinacota
+2019,987978,15,Arica y Parinacota
+2020,1003372,15,Arica y Parinacota
+2021,1012472,15,Arica y Parinacota
+2022,1024098,15,Arica y Parinacota
+2023,1035622,15,Arica y Parinacota
+2024,1044604,15,Arica y Parinacota
+2025,1053112,15,Arica y Parinacota
+2026,1060004,15,Arica y Parinacota
+2027,1066014,15,Arica y Parinacota
+2028,1071354,15,Arica y Parinacota
+2029,1075966,15,Arica y Parinacota
+2030,1080036,15,Arica y Parinacota
+2031,1083452,15,Arica y Parinacota
+2032,1086186,15,Arica y Parinacota
+2033,1088150,15,Arica y Parinacota
+2034,1089386,15,Arica y Parinacota
+2035,1089872,15,Arica y Parinacota
+2036,1089674,15,Arica y Parinacota
+2037,1088850,15,Arica y Parinacota
+2038,1087550,15,Arica y Parinacota
+2039,1085806,15,Arica y Parinacota
+2040,1083790,15,Arica y Parinacota
+2041,1081612,15,Arica y Parinacota
+2042,1079352,15,Arica y Parinacota
+2043,1077002,15,Arica y Parinacota
+2044,1074586,15,Arica y Parinacota
+2045,1072108,15,Arica y Parinacota
+2046,1069558,15,Arica y Parinacota
+2047,1066990,15,Arica y Parinacota
+2048,1064368,15,Arica y Parinacota
+2049,1061668,15,Arica y Parinacota
+2050,1058976,15,Arica y Parinacota
+2002,1815304,16,Ñuble
+2003,1824850,16,Ñuble
+2004,1834484,16,Ñuble
+2005,1844128,16,Ñuble
+2006,1854372,16,Ñuble
+2007,1865078,16,Ñuble
+2008,1876180,16,Ñuble
+2009,1888468,16,Ñuble
+2010,1900992,16,Ñuble
+2011,1913378,16,Ñuble
+2012,1926154,16,Ñuble
+2013,1938616,16,Ñuble
+2014,1951472,16,Ñuble
+2015,1965384,16,Ñuble
+2016,1979592,16,Ñuble
+2017,1995270,16,Ñuble
+2018,2012930,16,Ñuble
+2019,2030928,16,Ñuble
+2020,2048078,16,Ñuble
+2021,2067630,16,Ñuble
+2022,2092802,16,Ñuble
+2023,2122932,16,Ñuble
+2024,2152418,16,Ñuble
+2025,2179362,16,Ñuble
+2026,2204534,16,Ñuble
+2027,2228284,16,Ñuble
+2028,2250834,16,Ñuble
+2029,2272218,16,Ñuble
+2030,2292508,16,Ñuble
+2031,2311692,16,Ñuble
+2032,2329554,16,Ñuble
+2033,2346078,16,Ñuble
+2034,2361310,16,Ñuble
+2035,2375198,16,Ñuble
+2036,2387790,16,Ñuble
+2037,2399074,16,Ñuble
+2038,2409162,16,Ñuble
+2039,2418088,16,Ñuble
+2040,2425866,16,Ñuble
+2041,2432572,16,Ñuble
+2042,2438232,16,Ñuble
+2043,2442806,16,Ñuble
+2044,2446356,16,Ñuble
+2045,2448880,16,Ñuble
+2046,2450424,16,Ñuble
+2047,2450908,16,Ñuble
+2048,2450392,16,Ñuble
+2049,2448818,16,Ñuble
+2050,2446130,16,Ñuble

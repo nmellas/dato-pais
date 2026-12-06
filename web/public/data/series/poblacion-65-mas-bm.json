@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "id": "poblacion-65-mas-bm",
+  "title": "Población de 65 años o más",
+  "description": "Población de 65 años o más. Serie anual del Banco Mundial (indicador SP.POP.65UP.TO.ZS: Population ages 65 and above (% of total population)).",
+  "topic": "demografia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de la población",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Population ages 65 and above (% of total population), Chile. World Development Indicators, indicador SP.POP.65UP.TO.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/poblacion-65-mas-bm.json",
+   "csv": "series/poblacion-65-mas-bm.csv"
+  },
+  "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 3.33900176001276
+  },
+  {
+   "date": "1961",
+   "value": 3.40863942417853
+  },
+  {
+   "date": "1962",
+   "value": 3.47830328833169
+  },
+  {
+   "date": "1963",
+   "value": 3.54738052793587
+  },
+  {
+   "date": "1964",
+   "value": 3.61188101747629
+  },
+  {
+   "date": "1965",
+   "value": 3.67209338397757
+  },
+  {
+   "date": "1966",
+   "value": 3.72997550296254
+  },
+  {
+   "date": "1967",
+   "value": 3.78388392522403
+  },
+  {
+   "date": "1968",
+   "value": 3.83356686631529
+  },
+  {
+   "date": "1969",
+   "value": 3.88438580611598
+  },
+  {
+   "date": "1970",
+   "value": 3.93594677849753
+  },
+  {
+   "date": "1971",
+   "value": 3.98818606070251
+  },
+  {
+   "date": "1972",
+   "value": 4.04619684278952
+  },
+  {
+   "date": "1973",
+   "value": 4.11291230001968
+  },
+  {
+   "date": "1974",
+   "value": 4.18613326312461
+  },
+  {
+   "date": "1975",
+   "value": 4.26583855902223
+  },
+  {
+   "date": "1976",
+   "value": 4.35411119377102
+  },
+  {
+   "date": "1977",
+   "value": 4.44973108492203
+  },
+  {
+   "date": "1978",
+   "value": 4.54734043364916
+  },
+  {
+   "date": "1979",
+   "value": 4.64570361757948
+  },
+  {
+   "date": "1980",
+   "value": 4.74551963540151
+  },
+  {
+   "date": "1981",
+   "value": 4.84193618365511
+  },
+  {
+   "date": "1982",
+   "value": 4.93555643805251
+  },
+  {
+   "date": "1983",
+   "value": 5.03205206160332
+  },
+  {
+   "date": "1984",
+   "value": 5.13547458547277
+  },
+  {
+   "date": "1985",
+   "value": 5.24969818135129
+  },
+  {
+   "date": "1986",
+   "value": 5.37441535363636
+  },
+  {
+   "date": "1987",
+   "value": 5.50901648889902
+  },
+  {
+   "date": "1988",
+   "value": 5.6600779257634
+  },
+  {
+   "date": "1989",
+   "value": 5.8374325246188
+  },
+  {
+   "date": "1990",
+   "value": 6.03834466408716
+  },
+  {
+   "date": "1991",
+   "value": 6.2624817099605
+  },
+  {
+   "date": "1992",
+   "value": 6.50959310789255
+  },
+  {
+   "date": "1993",
+   "value": 6.76422018686913
+  },
+  {
+   "date": "1994",
+   "value": 7.00701356555792
+  },
+  {
+   "date": "1995",
+   "value": 7.23004692896652
+  },
+  {
+   "date": "1996",
+   "value": 7.43555122047098
+  },
+  {
+   "date": "1997",
+   "value": 7.62607061829068
+  },
+  {
+   "date": "1998",
+   "value": 7.80825088963702
+  },
+  {
+   "date": "1999",
+   "value": 7.99100808211857
+  },
+  {
+   "date": "2000",
+   "value": 8.17687271404416
+  },
+  {
+   "date": "2001",
+   "value": 8.36361979766574
+  },
+  {
+   "date": "2002",
+   "value": 8.55085048797839
+  },
+  {
+   "date": "2003",
+   "value": 8.73221341373063
+  },
+  {
+   "date": "2004",
+   "value": 8.91060636560533
+  },
+  {
+   "date": "2005",
+   "value": 9.08977750782895
+  },
+  {
+   "date": "2006",
+   "value": 9.26621223100861
+  },
+  {
+   "date": "2007",
+   "value": 9.4414083895645
+  },
+  {
+   "date": "2008",
+   "value": 9.61801564322036
+  },
+  {
+   "date": "2009",
+   "value": 9.80308006643609
+  },
+  {
+   "date": "2010",
+   "value": 9.99766376136516
+  },
+  {
+   "date": "2011",
+   "value": 10.203500031452
+  },
+  {
+   "date": "2012",
+   "value": 10.4269940743025
+  },
+  {
+   "date": "2013",
+   "value": 10.6787544856729
+  },
+  {
+   "date": "2014",
+   "value": 10.9545770184439
+  },
+  {
+   "date": "2015",
+   "value": 11.2496571917453
+  },
+  {
+   "date": "2016",
+   "value": 11.5448975094543
+  },
+  {
+   "date": "2017",
+   "value": 11.8130834222508
+  },
+  {
+   "date": "2018",
+   "value": 12.0636582777361
+  },
+  {
+   "date": "2019",
+   "value": 12.3260602912509
+  },
+  {
+   "date": "2020",
+   "value": 12.6268157391316
+  },
+  {
+   "date": "2021",
+   "value": 12.9564336220791
+  },
+  {
+   "date": "2022",
+   "value": 13.300080015705
+  },
+  {
+   "date": "2023",
+   "value": 13.6933190598527
+  },
+  {
+   "date": "2024",
+   "value": 14.1350862568788
+  },
+  {
+   "date": "2025",
+   "value": 14.5897458504493
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "reservas-internacionales-bm",
+  "title": "Reservas internacionales totales (incluye oro)",
+  "description": "Reservas internacionales totales (incluye oro). Serie anual del Banco Mundial (indicador FI.RES.TOTL.CD: Total reserves (includes gold, current US$)).",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "US$ corrientes",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FI.RES.TOTL.CD?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Total reserves (includes gold, current US$), Chile. World Development Indicators, indicador FI.RES.TOTL.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/reservas-internacionales-bm.json",
+   "csv": "series/reservas-internacionales-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 111888400
+  },
+  {
+   "date": "1961",
+   "value": 74114900
+  },
+  {
+   "date": "1962",
+   "value": 78890610
+  },
+  {
+   "date": "1963",
+   "value": 77083480
+  },
+  {
+   "date": "1964",
+   "value": 88838080
+  },
+  {
+   "date": "1965",
+   "value": 137640480
+  },
+  {
+   "date": "1966",
+   "value": 172330290
+  },
+  {
+   "date": "1967",
+   "value": 126672800
+  },
+  {
+   "date": "1968",
+   "value": 217559400
+  },
+  {
+   "date": "1969",
+   "value": 343766400
+  },
+  {
+   "date": "1970",
+   "value": 391661580
+  },
+  {
+   "date": "1971",
+   "value": 228798098.822617
+  },
+  {
+   "date": "1972",
+   "value": 184721791.951774
+  },
+  {
+   "date": "1973",
+   "value": 276042030.521003
+  },
+  {
+   "date": "1974",
+   "value": 309258541.232273
+  },
+  {
+   "date": "1975",
+   "value": 237806134.789049
+  },
+  {
+   "date": "1976",
+   "value": 585119225.425629
+  },
+  {
+   "date": "1977",
+   "value": 651475843.615936
+  },
+  {
+   "date": "1978",
+   "value": 1404231008.20356
+  },
+  {
+   "date": "1979",
+   "value": 2718629156.19322
+  },
+  {
+   "date": "1980",
+   "value": 4127728480.68479
+  },
+  {
+   "date": "1981",
+   "value": 3889887780.09863
+  },
+  {
+   "date": "1982",
+   "value": 2597195846.44885
+  },
+  {
+   "date": "1983",
+   "value": 2036312762.399
+  },
+  {
+   "date": "1984",
+   "value": 2303197858.25336
+  },
+  {
+   "date": "1985",
+   "value": 2449907557.11775
+  },
+  {
+   "date": "1986",
+   "value": 3052961211.47236
+  },
+  {
+   "date": "1987",
+   "value": 3380934165.52795
+  },
+  {
+   "date": "1988",
+   "value": 3908809762.43086
+  },
+  {
+   "date": "1989",
+   "value": 4331116601.67687
+  },
+  {
+   "date": "1990",
+   "value": 6783811633.49504
+  },
+  {
+   "date": "1991",
+   "value": 7700029232.73398
+  },
+  {
+   "date": "1992",
+   "value": 9789837752.475
+  },
+  {
+   "date": "1993",
+   "value": 10368846508.5187
+  },
+  {
+   "date": "1994",
+   "value": 13801961380.9487
+  },
+  {
+   "date": "1995",
+   "value": 14859706880.9617
+  },
+  {
+   "date": "1996",
+   "value": 15659156323.5519
+  },
+  {
+   "date": "1997",
+   "value": 18112424930.7211
+  },
+  {
+   "date": "1998",
+   "value": 16221026833.4084
+  },
+  {
+   "date": "1999",
+   "value": 14970636411.651
+  },
+  {
+   "date": "2000",
+   "value": 15055115211.0232
+  },
+  {
+   "date": "2001",
+   "value": 14399463580.6192
+  },
+  {
+   "date": "2002",
+   "value": 15343862166.6231
+  },
+  {
+   "date": "2003",
+   "value": 15842927419.0005
+  },
+  {
+   "date": "2004",
+   "value": 15997301155.2013
+  },
+  {
+   "date": "2005",
+   "value": 16933297690.4239
+  },
+  {
+   "date": "2006",
+   "value": 19396987006.6215
+  },
+  {
+   "date": "2007",
+   "value": 16843397511.3295
+  },
+  {
+   "date": "2008",
+   "value": 23079229513.8107
+  },
+  {
+   "date": "2009",
+   "value": 25292079030.7077
+  },
+  {
+   "date": "2010",
+   "value": 27827450636.1977
+  },
+  {
+   "date": "2011",
+   "value": 41943889984.8961
+  },
+  {
+   "date": "2012",
+   "value": 41649256237.5881
+  },
+  {
+   "date": "2013",
+   "value": 41093252538.7589
+  },
+  {
+   "date": "2014",
+   "value": 40447379051.6686
+  },
+  {
+   "date": "2015",
+   "value": 38641176606.0314
+  },
+  {
+   "date": "2016",
+   "value": 40493293729.5296
+  },
+  {
+   "date": "2017",
+   "value": 38981539753.7984
+  },
+  {
+   "date": "2018",
+   "value": 39858824174.8114
+  },
+  {
+   "date": "2019",
+   "value": 40655524238.3282
+  },
+  {
+   "date": "2020",
+   "value": 39166118109.4101
+  },
+  {
+   "date": "2021",
+   "value": 51252167799.6881
+  },
+  {
+   "date": "2022",
+   "value": 39102338845.0328
+  },
+  {
+   "date": "2023",
+   "value": 46377347796.8251
+  },
+  {
+   "date": "2024",
+   "value": 44403009394.3695
+  },
+  {
+   "date": "2025",
+   "value": 49449773295.6302
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "id": "credito-privado-pib-bm",
+  "title": "Crédito interno al sector privado",
+  "description": "Crédito interno al sector privado. Serie anual del Banco Mundial (indicador FS.AST.PRVT.GD.ZS: Domestic credit to private sector (% of GDP)).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del PIB",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Domestic credit to private sector (% of GDP), Chile. World Development Indicators, indicador FS.AST.PRVT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/credito-privado-pib-bm.json",
+   "csv": "series/credito-privado-pib-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2001",
+   "value": 73.0816959622537
+  },
+  {
+   "date": "2002",
+   "value": 74.3460982791172
+  },
+  {
+   "date": "2003",
+   "value": 75.8320621380067
+  },
+  {
+   "date": "2004",
+   "value": 76.7499857822204
+  },
+  {
+   "date": "2005",
+   "value": 77.634565408211
+  },
+  {
+   "date": "2006",
+   "value": 78.1133233692663
+  },
+  {
+   "date": "2007",
+   "value": 84.0752473162029
+  },
+  {
+   "date": "2008",
+   "value": 100.172568090545
+  },
+  {
+   "date": "2009",
+   "value": 102.687075908392
+  },
+  {
+   "date": "2010",
+   "value": 99.4755906592451
+  },
+  {
+   "date": "2011",
+   "value": 101.863485350982
+  },
+  {
+   "date": "2012",
+   "value": 104.266686517931
+  },
+  {
+   "date": "2013",
+   "value": 104.149344550832
+  },
+  {
+   "date": "2014",
+   "value": 107.29402770779
+  },
+  {
+   "date": "2015",
+   "value": 108.683157928884
+  },
+  {
+   "date": "2016",
+   "value": 109.658986217723
+  },
+  {
+   "date": "2017",
+   "value": 111.859731058874
+  },
+  {
+   "date": "2018",
+   "value": 116.098274611163
+  },
+  {
+   "date": "2019",
+   "value": 123.238729784071
+  },
+  {
+   "date": "2020",
+   "value": 123.532570614358
+  },
+  {
+   "date": "2021",
+   "value": 109.258846092778
+  },
+  {
+   "date": "2022",
+   "value": 112.669584808771
+  },
+  {
+   "date": "2023",
+   "value": 109.505087480448
+  },
+  {
+   "date": "2024",
+   "value": 104.567816282612
+  },
+  {
+   "date": "2025",
+   "value": 102.084209007189
+  }
+ ]
+}

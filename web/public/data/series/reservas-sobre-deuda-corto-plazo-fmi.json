@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "id": "reservas-sobre-deuda-corto-plazo-fmi",
+  "title": "Reservas internacionales sobre deuda externa de corto plazo",
+  "description": "Razón entre reservas y deuda de corto plazo (métrica ARA del FMI), incluye proyecciones.",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "razón",
+  "source": "Fondo Monetario Internacional",
+  "source_short": "FMI",
+  "source_url": "https://www.imf.org/external/datamapper/Reserves_STD@ARA/CHL",
+  "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_STD/CHL",
+  "license": "Términos de uso del FMI (https://www.imf.org/en/About/copyright-and-terms)",
+  "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_STD. IMF DataMapper. Consultado el 2026-12-06.",
+  "last_observation": "2026",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/reservas-sobre-deuda-corto-plazo-fmi.json",
+   "csv": "series/reservas-sobre-deuda-corto-plazo-fmi.csv"
+  },
+  "projection_from": "2026"
+ },
+ "data": [
+  {
+   "date": "2000",
+   "value": 1.434495278
+  },
+  {
+   "date": "2001",
+   "value": 1.255219496
+  },
+  {
+   "date": "2002",
+   "value": 1.136138753
+  },
+  {
+   "date": "2003",
+   "value": 0.9246603175
+  },
+  {
+   "date": "2004",
+   "value": 1.046210297
+  },
+  {
+   "date": "2005",
+   "value": 0.8547820416
+  },
+  {
+   "date": "2006",
+   "value": 0.9479503875
+  },
+  {
+   "date": "2007",
+   "value": 0.6950235869
+  },
+  {
+   "date": "2008",
+   "value": 0.7687974226
+  },
+  {
+   "date": "2009",
+   "value": 0.9056044131
+  },
+  {
+   "date": "2010",
+   "value": 0.8691897756
+  },
+  {
+   "date": "2011",
+   "value": 0.9681091764
+  },
+  {
+   "date": "2012",
+   "value": 0.8777037955
+  },
+  {
+   "date": "2013",
+   "value": 0.9512354175
+  },
+  {
+   "date": "2014",
+   "value": 1.035306764
+  },
+  {
+   "date": "2015",
+   "value": 1.04308563
+  },
+  {
+   "date": "2016",
+   "value": 0.8932158422
+  },
+  {
+   "date": "2017",
+   "value": 0.8507705483
+  },
+  {
+   "date": "2018",
+   "value": 0.7733922231
+  },
+  {
+   "date": "2019",
+   "value": 0.7434932531
+  },
+  {
+   "date": "2020",
+   "value": 0.9151561181
+  },
+  {
+   "date": "2021",
+   "value": 0.8968338929
+  },
+  {
+   "date": "2022",
+   "value": 0.651504575
+  },
+  {
+   "date": "2023",
+   "value": 0.7858386115
+  },
+  {
+   "date": "2024",
+   "value": 0.8253320589
+  },
+  {
+   "date": "2025",
+   "value": 0.9298361934
+  },
+  {
+   "date": "2026",
+   "value": 1.017283592
+  }
+ ]
+}

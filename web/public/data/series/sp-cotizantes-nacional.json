@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "id": "sp-cotizantes-nacional",
+  "title": "Cotizantes del sistema de AFP, total país (diciembre de cada año)",
+  "description": "Número de cotizantes en diciembre, total del sistema (incluye 'Sin información' de región).",
+  "topic": "pensiones",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "personas",
+  "source": "Superintendencia de Pensiones",
+  "source_short": "SP",
+  "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sest&menuN1=sistpens&menuN2=cotiz",
+  "api_url": "https://www.spensiones.cl/inf_estadistica/series_afp/cotizantes/cotizantes_region.xls",
+  "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
+  "citation": "Superintendencia de Pensiones (2026). Cotizantes totales, series AFP. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/sp-cotizantes-nacional.json",
+   "csv": "series/sp-cotizantes-nacional.csv"
+  },
+  "notes": "Cotizantes que cotizaron en diciembre de cada año; total del sistema de AFP."
+ },
+ "data": [
+  {
+   "date": "1985",
+   "value": 1321938.0
+  },
+  {
+   "date": "1986",
+   "value": 1493568.0
+  },
+  {
+   "date": "1987",
+   "value": 1675615.0
+  },
+  {
+   "date": "1988",
+   "value": 1772371.0
+  },
+  {
+   "date": "1989",
+   "value": 1917629.0
+  },
+  {
+   "date": "1990",
+   "value": 1961547.0
+  },
+  {
+   "date": "1991",
+   "value": 2118373.0
+  },
+  {
+   "date": "1992",
+   "value": 2297853.0
+  },
+  {
+   "date": "1993",
+   "value": 2367640.0
+  },
+  {
+   "date": "1994",
+   "value": 2436266.0
+  },
+  {
+   "date": "1995",
+   "value": 2489533.0
+  },
+  {
+   "date": "1996",
+   "value": 2548362.0
+  },
+  {
+   "date": "1997",
+   "value": 2661605.0
+  },
+  {
+   "date": "1998",
+   "value": 2619616.0
+  },
+  {
+   "date": "1999",
+   "value": 2690601.0
+  },
+  {
+   "date": "2000",
+   "value": 2747573.0
+  },
+  {
+   "date": "2001",
+   "value": 2835494.0
+  },
+  {
+   "date": "2002",
+   "value": 2863402.0
+  },
+  {
+   "date": "2003",
+   "value": 2982805.0
+  },
+  {
+   "date": "2004",
+   "value": 3036987.0
+  },
+  {
+   "date": "2005",
+   "value": 3321793.0
+  },
+  {
+   "date": "2006",
+   "value": 3474839.0
+  },
+  {
+   "date": "2007",
+   "value": 3862018.0
+  },
+  {
+   "date": "2008",
+   "value": 4022796.0
+  },
+  {
+   "date": "2009",
+   "value": 4103502.0
+  },
+  {
+   "date": "2010",
+   "value": 4420308.0
+  },
+  {
+   "date": "2011",
+   "value": 4640012.0
+  },
+  {
+   "date": "2012",
+   "value": 4871832.0
+  },
+  {
+   "date": "2013",
+   "value": 4992319.0
+  },
+  {
+   "date": "2014",
+   "value": 5093672.0
+  },
+  {
+   "date": "2015",
+   "value": 5192625.0
+  },
+  {
+   "date": "2016",
+   "value": 5284337.0
+  },
+  {
+   "date": "2017",
+   "value": 5393032.0
+  },
+  {
+   "date": "2018",
+   "value": 5559084.0
+  },
+  {
+   "date": "2019",
+   "value": 5618954.0
+  },
+  {
+   "date": "2020",
+   "value": 5508288.0
+  },
+  {
+   "date": "2021",
+   "value": 5927047.0
+  },
+  {
+   "date": "2022",
+   "value": 5968247.0
+  },
+  {
+   "date": "2023",
+   "value": 5810067.0
+  },
+  {
+   "date": "2024",
+   "value": 5918977.0
+  },
+  {
+   "date": "2025",
+   "value": 5974428.0
+  }
+ ]
+}

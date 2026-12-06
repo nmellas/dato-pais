@@ -1,0 +1,139 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+const comunal = loadCatalog().datasets.filter((d) => d.geo_level === 'comuna');
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],['02','Antofagasta'],['03','Atacama'],['04','Coquimbo'],['05','Valparaíso'],['13','Metropolitana'],['06',"O'Higgins"],['07','Maule'],['16','Ñuble'],['08','Biobío'],['09','La Araucanía'],['14','Los Ríos'],['10','Los Lagos'],['11','Aysén'],['12','Magallanes']];
+---
+<Base title="Gran Santiago" description="Mapa interactivo de indicadores por comuna del Gran Santiago y de Chile.">
+  <section class="wrap" style="padding-top:48px">
+    <p class="eyebrow">Gran Santiago · mapa comunal</p>
+    <h1>Santiago, comuna por comuna</h1>
+    {comunal.length === 0 ? <p class="muted">Las series comunales se están incorporando.</p> : (
+    <div class="controls">
+      <label>Indicador <select id="serie">{comunal.map((d) => <option value={d.id}>{d.title}</option>)}</select></label>
+      <label>Zona <select id="region"><option value="gs" selected>Gran Santiago (34 comunas)</option><option value="">Todo Chile</option>{REG.map(([c, n]) => <option value={c}>{c === '13' ? 'Región Metropolitana completa' : n}</option>)}</select></label>
+      <label>Período <select id="date"></select></label>
+      <label>Buscar comuna <input id="find" type="search" list="comlist" placeholder="Ej.: Puente Alto" /><datalist id="comlist"></datalist></label>
+    </div>)}
+  </section>
+  <section class="wrap layout" id="app" data-base={base} data-series={JSON.stringify(comunal.map((d) => ({ id: d.id, json: d.files.json })))}>
+    <div class="mapcol"><svg id="map" role="img" aria-label="Mapa coroplético comunal"></svg><div id="legend"></div><div id="tip" class="tip" hidden></div></div>
+    <div class="side">
+      <h2 id="title"></h2><p id="unit" class="muted"></p>
+      <div id="card" class="card"></div>
+      <div class="two"><div><h3>Más altos</h3><table id="top"></table></div><div><h3>Más bajos</h3><table id="bot"></table></div></div>
+      <div id="src"></div>
+    </div>
+  </section>
+</Base>
+<script>
+  import * as d3 from 'd3';
+  import { feature } from 'topojson-client';
+  import * as Plot from '@observablehq/plot';
+  import { renderActions } from '../lib/mapActions';
+  import { GRAN_SANTIAGO } from '../lib/tags';
+  const app = document.getElementById('app')!;
+  const base = app.dataset.base!;
+  const series = JSON.parse(app.dataset.series!) as { id: string; json: string }[];
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const serieSel = $<HTMLSelectElement>('serie'), regSel = $<HTMLSelectElement>('region'), dateSel = $<HTMLSelectElement>('date'), find = $<HTMLInputElement>('find'), tip = $('tip');
+  type Row = { date: string; value: number | null; comuna_code: string; comuna: string; region_code: string };
+  let geo: any, rows: Row[] = [], meta: any, selected: string | null = null;
+  const fmt = (v: number | null | undefined) => (v == null ? '—' : v.toLocaleString('es-CL', { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 1 }));
+  const COLORS = ['#fde7a9', '#f8a65a', '#e4572e', '#a3226b', '#3b0f70'];
+
+  async function init() {
+    if (!serieSel) return;
+    const topo = await (await fetch(`${base}/data/geo/comunas.topo.json`)).json();
+    geo = feature(topo, topo.objects.comunas);
+    $('comlist').innerHTML = geo.features.map((f: any) => `<option value="${f.properties.nombre}">`).join('');
+    const sp = new URLSearchParams(location.search);
+    if (sp.get('serie') && series.some((s) => s.id === sp.get('serie'))) serieSel.value = sp.get('serie')!;
+    const want = sp.get('comuna');
+    if (want) setTimeout(() => pick(want), 0);
+    serieSel.addEventListener('change', load); regSel.addEventListener('change', () => { selected = null; render(); }); dateSel.addEventListener('change', render);
+    find.addEventListener('change', () => {
+      const f = geo.features.find((x: any) => x.properties.nombre.toLowerCase() === find.value.toLowerCase());
+      if (f) pick(f.properties.cut);
+    });
+    await load();
+  }
+  async function load() {
+    const s = series.find((x) => x.id === serieSel.value)!;
+    const j = await (await fetch(`${base}/data/${s.json}`)).json();
+    meta = j.meta; rows = j.data;
+    const dates = [...new Set(rows.filter((r) => r.value != null).map((r) => r.date))].sort().reverse();
+    dateSel.innerHTML = dates.map((d) => `<option>${d}</option>`).join('');
+    $('title').textContent = meta.title; $('unit').textContent = meta.unit;
+    renderActions(document.getElementById('src')!, meta, base);
+    render();
+  }
+  function pick(cut: string) {
+    const f = geo.features.find((x: any) => x.properties.cut === cut);
+    if (!f) return;
+    selected = cut;
+    const reg = regSel.value;
+    const visible = !reg || (reg === 'gs' ? GRAN_SANTIAGO.has(cut) : f.properties.region === reg);
+    if (!visible) regSel.value = GRAN_SANTIAGO.has(cut) ? 'gs' : f.properties.region;
+    if (rows.length) render();
+  }
+  function render() {
+    const date = dateSel.value, reg = regSel.value;
+    const cur = new Map(rows.filter((r) => r.date === date).map((r) => [r.comuna_code, r]));
+    const feats = geo.features.filter((f: any) => !reg || (reg === 'gs' ? GRAN_SANTIAGO.has(f.properties.cut) : f.properties.region === reg));
+    const inView = feats.map((f: any) => cur.get(f.properties.cut)?.value).filter((v: any) => v != null) as number[];
+    const q = d3.scaleQuantile<string>().domain(inView).range(COLORS);
+    const W = reg ? 640 : 300, H = reg ? (reg === 'gs' ? 600 : 640) : 900;
+    const svg = d3.select('#map').attr('viewBox', `0 0 ${W} ${H}`);
+    const proj = d3.geoTransverseMercator().rotate([71, 0]).fitSize([W, H], { type: 'FeatureCollection', features: feats } as any);
+    const path = d3.geoPath(proj);
+    svg.selectAll('path').data(feats, (f: any) => f.properties.cut).join('path')
+      .attr('d', path as any)
+      .attr('fill', (f: any) => { const v = cur.get(f.properties.cut)?.value; return v != null ? q(v) : '#e5e5e5'; })
+      .attr('stroke', (f: any) => (f.properties.cut === selected ? '#111316' : '#fff'))
+      .attr('stroke-width', (f: any) => (f.properties.cut === selected ? 2.2 : reg ? 0.6 : 0.2))
+      .style('cursor', 'pointer')
+      .on('mousemove', (ev: MouseEvent, f: any) => {
+        const r = cur.get(f.properties.cut); tip.hidden = false;
+        tip.innerHTML = `<strong>${f.properties.nombre}</strong><br>${fmt(r?.value)} <span>${meta.unit}</span>`;
+        const b = (document.querySelector('.mapcol') as HTMLElement).getBoundingClientRect();
+        tip.style.left = ev.clientX - b.left + 14 + 'px'; tip.style.top = ev.clientY - b.top + 'px';
+      })
+      .on('mouseleave', () => (tip.hidden = true))
+      .on('click', (_: any, f: any) => { selected = f.properties.cut; render(); });
+    svg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
+    const th = q.quantiles();
+    $('legend').innerHTML = inView.length ? `<div class="qleg">${COLORS.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? '< ' + fmt(th[0]) : i === COLORS.length - 1 ? '≥ ' + fmt(th[i - 1]) : fmt(th[i - 1]) + '–' + fmt(th[i])}</span>`).join('')}</div><p class="small muted">Quintiles de las comunas visibles · ${meta.unit}</p>` : '';
+    const ranked = feats.map((f: any) => cur.get(f.properties.cut)).filter((r: any) => r && r.value != null).sort((a: Row, b: Row) => b.value! - a.value!) as Row[];
+    const tr = (r: Row, i: number) => `<tr data-c="${r.comuna_code}"><td>${i}</td><td>${r.comuna}</td><td class="n">${fmt(r.value)}</td></tr>`;
+    $('top').innerHTML = ranked.slice(0, 10).map((r, i) => tr(r, i + 1)).join('');
+    $('bot').innerHTML = ranked.slice(-10).reverse().map((r, i) => tr(r, ranked.length - i)).join('');
+    document.querySelectorAll<HTMLElement>('#top tr,#bot tr').forEach((t) => t.addEventListener('click', () => { selected = t.dataset.c!; render(); }));
+    const card = $('card');
+    if (!selected) { card.innerHTML = '<p class="small muted">Haz clic en una comuna del mapa o de las tablas, o búscala por nombre.</p>'; return; }
+    const hist = rows.filter((r) => r.comuna_code === selected && r.value != null);
+    const r = cur.get(selected);
+    const rank = ranked.findIndex((x) => x.comuna_code === selected) + 1;
+    card.innerHTML = `<h3>${hist[0]?.comuna ?? ''}</h3><p class="big num">${fmt(r?.value)} <small>${meta.unit}</small></p><p class="small muted">${rank ? `Puesto ${rank} de ${ranked.length} en ${reg === 'gs' ? 'el Gran Santiago' : reg ? 'la región' : 'Chile'} · ${date}` : ''}</p>`;
+    if (hist.length > 1) card.append(Plot.plot({ width: card.clientWidth || 480, height: 160, marginLeft: 50, x: { label: null }, y: { label: null, grid: true }, style: { background: 'transparent' }, marks: [Plot.lineY(hist, { x: 'date', y: 'value', stroke: '#e4572e', strokeWidth: 2 }), Plot.dot(hist, { x: 'date', y: 'value', fill: '#e4572e', r: 2.5, tip: true })] }));
+  }
+  init();
+</script>
+<style>
+.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:end;margin:20px 0 28px;padding-bottom:20px;border-bottom:2px solid var(--ink)}
+.controls label{display:flex;flex-direction:column;gap:4px;font:500 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.controls select,.controls input{font:400 .95rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink);min-width:180px}
+#serie{min-width:300px}
+.layout{display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,1fr);gap:48px}
+.mapcol{position:relative} #map{width:100%;height:auto;max-height:86vh;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:6px 9px;font-size:.8rem;border-radius:3px;white-space:nowrap;z-index:5}
+:global(.qleg){display:flex;flex-wrap:wrap;gap:10px;font:400 .75rem var(--mono);margin-top:12px}
+:global(.qleg i){display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-2px}
+.card{border-top:2px solid var(--ink);padding-top:12px;margin:16px 0 24px;min-height:90px}
+.card :global(.big){font-size:2rem;margin:0} .card :global(.big small){font:400 .8rem var(--sans);color:var(--ink-3)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px} .two h3{font-size:.95rem}
+.two :global(tr){cursor:pointer} .two :global(tr:hover){background:var(--card)} .two :global(td:first-child){color:var(--ink-3);width:2.5em;font-family:var(--mono)}
+.small{font-size:.8rem}
+@media (max-width:860px){.layout,.two{grid-template-columns:1fr}}
+</style>

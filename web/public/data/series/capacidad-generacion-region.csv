@@ -1,0 +1,20 @@
+﻿# fuente: Comisión Nacional de Energía (https://datos.gob.cl/dataset/capacidad-instalada)
+# cita: Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution (según datos.gob.cl)
+date,value,region_code,region
+2026,493.625,01,Tarapacá
+2026,10290.393,02,Antofagasta
+2026,5401.257,03,Atacama
+2026,2070.293,04,Coquimbo
+2026,3424.683,05,Valparaíso
+2026,2109.319,06,Libertador General Bernardo O'Higgins
+2026,2824.582,07,Maule
+2026,5165.363,08,Biobío
+2026,1090.627,09,La Araucanía
+2026,964.79,10,Los Lagos
+2026,67.484,11,Aysén del General Carlos Ibáñez del Campo
+2026,128.68,12,Magallanes y de la Antártica Chilena
+2026,2367.191,13,Metropolitana de Santiago
+2026,346.525,14,Los Ríos
+2026,166.72,15,Arica y Parinacota
+2026,368.109,16,Ñuble

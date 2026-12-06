@@ -1,0 +1,35 @@
+﻿# fuente: Banco Mundial (https://data.worldbank.org/indicator/SH.MED.BEDS.ZS?locations=CL)
+# cita: World Bank (2026). Hospital beds (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.BEDS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+date,value
+1960,3.6742901802063
+1970,3.77640008926392
+1980,3.40639996528625
+1989,3.17670011520386
+1990,3.1586000919
+1993,3.0999999046
+1996,2.6700000763
+2000,2.7
+2001,2.59
+2002,2.52
+2003,2.48
+2004,2.38
+2005,2.29
+2006,2.31
+2007,2.27
+2008,2.26
+2009,2.25
+2010,2.03
+2011,2.21
+2012,2.16
+2013,2.16
+2014,2.11
+2015,2.13
+2016,2.11
+2017,2.09
+2018,2.05
+2019,2.02
+2020,2.02
+2021,1.98
+2022,1.95
+2023,1.94

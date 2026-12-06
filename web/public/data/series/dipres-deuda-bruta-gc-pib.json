@@ -1,0 +1,322 @@
+{
+ "meta": {
+  "id": "dipres-deuda-bruta-gc-pib",
+  "title": "Deuda bruta del Gobierno Central (% del PIB)",
+  "description": "Stock de deuda bruta del Gobierno Central, trimestral.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "Q",
+  "unit": "% del PIB",
+  "source": "Dirección de Presupuestos, Ministerio de Hacienda",
+  "source_short": "DIPRES",
+  "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-24801.html",
+  "api_url": "https://www.dipres.gob.cl/598/articles-437424_version_EXCEL.xlsx",
+  "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
+  "citation": "Dirección de Presupuestos (2026). Reporte Trimestral de Deuda Bruta del Gobierno Central. Estadísticas de las Finanzas Públicas, Deuda Bruta Trimestral, dipres.gob.cl. Consultado el 2026-12-06.",
+  "last_observation": "2026-Q2",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/dipres-deuda-bruta-gc-pib.json",
+   "csv": "series/dipres-deuda-bruta-gc-pib.csv"
+  },
+  "notes": "Deuda bruta del Gobierno Central según el Reporte Trimestral de Deuda Bruta de DIPRES (stock al cierre del trimestre, valor nominal). Serie desde 2008. El último trimestre es provisorio y se revisa en la siguiente publicación; el % del PIB usa el PIB de Cuentas Nacionales (se mueve cuando el Banco Central cambia año base o revisa)."
+ },
+ "data": [
+  {
+   "date": "2008-Q1",
+   "value": 3.370256664534211
+  },
+  {
+   "date": "2008-Q2",
+   "value": 3.6675516391464478
+  },
+  {
+   "date": "2008-Q3",
+   "value": 4.220636507513639
+  },
+  {
+   "date": "2008-Q4",
+   "value": 4.915989093654558
+  },
+  {
+   "date": "2009-Q1",
+   "value": 4.808654572499622
+  },
+  {
+   "date": "2009-Q2",
+   "value": 4.638552433594408
+  },
+  {
+   "date": "2009-Q3",
+   "value": 5.518429232906578
+  },
+  {
+   "date": "2009-Q4",
+   "value": 5.844926430726904
+  },
+  {
+   "date": "2010-Q1",
+   "value": 6.504123733546802
+  },
+  {
+   "date": "2010-Q2",
+   "value": 7.10284139587216
+  },
+  {
+   "date": "2010-Q3",
+   "value": 8.22533770240644
+  },
+  {
+   "date": "2010-Q4",
+   "value": 8.6073277639456
+  },
+  {
+   "date": "2011-Q1",
+   "value": 8.963565081171746
+  },
+  {
+   "date": "2011-Q2",
+   "value": 9.371140906717322
+  },
+  {
+   "date": "2011-Q3",
+   "value": 10.570878368977246
+  },
+  {
+   "date": "2011-Q4",
+   "value": 11.126889523248146
+  },
+  {
+   "date": "2012-Q1",
+   "value": 11.072638542178815
+  },
+  {
+   "date": "2012-Q2",
+   "value": 11.48917408907919
+  },
+  {
+   "date": "2012-Q3",
+   "value": 11.325812242237355
+  },
+  {
+   "date": "2012-Q4",
+   "value": 11.939073035052397
+  },
+  {
+   "date": "2013-Q1",
+   "value": 11.462244760109117
+  },
+  {
+   "date": "2013-Q2",
+   "value": 12.046263073026193
+  },
+  {
+   "date": "2013-Q3",
+   "value": 12.605613944546823
+  },
+  {
+   "date": "2013-Q4",
+   "value": 12.784063924032237
+  },
+  {
+   "date": "2014-Q1",
+   "value": 12.722893689928586
+  },
+  {
+   "date": "2014-Q2",
+   "value": 13.466406721617
+  },
+  {
+   "date": "2014-Q3",
+   "value": 13.628904936616873
+  },
+  {
+   "date": "2014-Q4",
+   "value": 15.019748276696793
+  },
+  {
+   "date": "2015-Q1",
+   "value": 14.15531384021278
+  },
+  {
+   "date": "2015-Q2",
+   "value": 16.05236687833091
+  },
+  {
+   "date": "2015-Q3",
+   "value": 16.890441821333194
+  },
+  {
+   "date": "2015-Q4",
+   "value": 17.37465970587236
+  },
+  {
+   "date": "2016-Q1",
+   "value": 17.96821630328653
+  },
+  {
+   "date": "2016-Q2",
+   "value": 20.46416662463694
+  },
+  {
+   "date": "2016-Q3",
+   "value": 20.852205106120973
+  },
+  {
+   "date": "2016-Q4",
+   "value": 21.100504838968583
+  },
+  {
+   "date": "2017-Q1",
+   "value": 21.319351780438787
+  },
+  {
+   "date": "2017-Q2",
+   "value": 23.59038679077934
+  },
+  {
+   "date": "2017-Q3",
+   "value": 23.462755746285303
+  },
+  {
+   "date": "2017-Q4",
+   "value": 23.65163885394196
+  },
+  {
+   "date": "2018-Q1",
+   "value": 23.575091471527042
+  },
+  {
+   "date": "2018-Q2",
+   "value": 23.77783470745317
+  },
+  {
+   "date": "2018-Q3",
+   "value": 25.091507007603397
+  },
+  {
+   "date": "2018-Q4",
+   "value": 25.798027700539922
+  },
+  {
+   "date": "2019-Q1",
+   "value": 25.826639487075347
+  },
+  {
+   "date": "2019-Q2",
+   "value": 27.21872901385456
+  },
+  {
+   "date": "2019-Q3",
+   "value": 27.834347626572804
+  },
+  {
+   "date": "2019-Q4",
+   "value": 28.3271251755016
+  },
+  {
+   "date": "2020-Q1",
+   "value": 29.906558340244604
+  },
+  {
+   "date": "2020-Q2",
+   "value": 32.562620082442635
+  },
+  {
+   "date": "2020-Q3",
+   "value": 33.08413619566857
+  },
+  {
+   "date": "2020-Q4",
+   "value": 32.372257811881575
+  },
+  {
+   "date": "2021-Q1",
+   "value": 32.781322712844776
+  },
+  {
+   "date": "2021-Q2",
+   "value": 33.128855072812854
+  },
+  {
+   "date": "2021-Q3",
+   "value": 36.129314140240574
+  },
+  {
+   "date": "2021-Q4",
+   "value": 36.426838740653466
+  },
+  {
+   "date": "2022-Q1",
+   "value": 36.197480694129645
+  },
+  {
+   "date": "2022-Q2",
+   "value": 39.15861716879573
+  },
+  {
+   "date": "2022-Q3",
+   "value": 39.367417516928185
+  },
+  {
+   "date": "2022-Q4",
+   "value": 37.92336120913602
+  },
+  {
+   "date": "2023-Q1",
+   "value": 36.13038344288982
+  },
+  {
+   "date": "2023-Q2",
+   "value": 36.95654323874986
+  },
+  {
+   "date": "2023-Q3",
+   "value": 38.82629322512721
+  },
+  {
+   "date": "2023-Q4",
+   "value": 39.381774637900925
+  },
+  {
+   "date": "2024-Q1",
+   "value": 41.41681059614613
+  },
+  {
+   "date": "2024-Q2",
+   "value": 41.39644534884104
+  },
+  {
+   "date": "2024-Q3",
+   "value": 42.054813560162486
+  },
+  {
+   "date": "2024-Q4",
+   "value": 41.77732057901447
+  },
+  {
+   "date": "2025-Q1",
+   "value": 41.84059358768664
+  },
+  {
+   "date": "2025-Q2",
+   "value": 42.83329979711891
+  },
+  {
+   "date": "2025-Q3",
+   "value": 43.20737553923741
+  },
+  {
+   "date": "2025-Q4",
+   "value": 41.53631777476405
+  },
+  {
+   "date": "2026-Q1",
+   "value": 42.41095389562509
+  },
+  {
+   "date": "2026-Q2",
+   "value": 43.01894041597463
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+﻿# fuente: Banco Mundial (https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=CL)
+# cita: World Bank (2026). Physicians (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.PHYS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+date,value
+1960,0.559
+1965,0.473
+1970,0.463
+1979,0.516
+1984,0.817
+1990,1.1
+1991,1.066
+1992,0.983
+2002,0.882
+2003,0.936
+2004,0.974
+2005,0.97
+2006,1.031
+2007,1.028
+2008,1.031
+2009,1.022
+2010,1.423
+2011,1.575
+2012,1.735
+2013,1.868
+2014,2.016
+2015,2.138
+2016,2.286
+2017,2.43
+2018,2.569
+2019,2.627
+2020,2.798
+2021,2.979
+2022,3.178
+2023,3.334

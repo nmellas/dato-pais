@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "id": "energia-renovable-consumo-bm",
+  "title": "Consumo de energía renovable",
+  "description": "Consumo de energía renovable. Serie anual del Banco Mundial (indicador EG.FEC.RNEW.ZS: Renewable energy consumption (% of total final energy consumption)).",
+  "topic": "energia",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% del consumo final de energía",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.FEC.RNEW.ZS?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Renewable energy consumption (% of total final energy consumption), Chile. World Development Indicators, indicador EG.FEC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2021",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/energia-renovable-consumo-bm.json",
+   "csv": "series/energia-renovable-consumo-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1990",
+   "value": 34
+  },
+  {
+   "date": "1991",
+   "value": 37.3
+  },
+  {
+   "date": "1992",
+   "value": 38.6
+  },
+  {
+   "date": "1993",
+   "value": 35.8
+  },
+  {
+   "date": "1994",
+   "value": 34.8
+  },
+  {
+   "date": "1995",
+   "value": 34.2
+  },
+  {
+   "date": "1996",
+   "value": 32.2
+  },
+  {
+   "date": "1997",
+   "value": 30
+  },
+  {
+   "date": "1998",
+   "value": 29.8
+  },
+  {
+   "date": "1999",
+   "value": 29.1
+  },
+  {
+   "date": "2000",
+   "value": 31.4
+  },
+  {
+   "date": "2001",
+   "value": 32.1
+  },
+  {
+   "date": "2002",
+   "value": 33.1
+  },
+  {
+   "date": "2003",
+   "value": 31.6
+  },
+  {
+   "date": "2004",
+   "value": 31.4
+  },
+  {
+   "date": "2005",
+   "value": 32.3
+  },
+  {
+   "date": "2006",
+   "value": 32.9
+  },
+  {
+   "date": "2007",
+   "value": 30.5
+  },
+  {
+   "date": "2008",
+   "value": 30.8
+  },
+  {
+   "date": "2009",
+   "value": 31.5
+  },
+  {
+   "date": "2010",
+   "value": 27
+  },
+  {
+   "date": "2011",
+   "value": 28.8
+  },
+  {
+   "date": "2012",
+   "value": 30.3
+  },
+  {
+   "date": "2013",
+   "value": 30.2
+  },
+  {
+   "date": "2014",
+   "value": 27
+  },
+  {
+   "date": "2015",
+   "value": 25.1
+  },
+  {
+   "date": "2016",
+   "value": 24.6
+  },
+  {
+   "date": "2017",
+   "value": 24.1
+  },
+  {
+   "date": "2018",
+   "value": 25.5
+  },
+  {
+   "date": "2019",
+   "value": 25.3
+  },
+  {
+   "date": "2020",
+   "value": 26.7
+  },
+  {
+   "date": "2021",
+   "value": 24.2
+  }
+ ]
+}

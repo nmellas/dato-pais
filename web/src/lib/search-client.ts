@@ -1,0 +1,97 @@
+// Motor de búsqueda del lado del cliente: sinónimos (vía etiquetas del índice), prefijos y tolerancia a errores de tipeo.
+export interface Entry {
+  k: 'serie' | 'region' | 'comuna' | 'pagina'; t: string; u: string; ic: string; g: string; sub?: string;
+  id?: string; p?: string; pl?: string; geo?: string; s?: string; f?: string; un?: string; lo?: string; v?: number | null; sp?: number[]; n?: number; map?: string | null;
+  _tt?: string[]; _tn?: string; _gt?: string[];
+}
+export interface Hit { e: Entry; score: number; hl: string[] }
+
+const STOP = new Set(['de', 'la', 'el', 'los', 'las', 'por', 'en', 'y', 'del', 'a', 'con', 'para', 'al', 'un', 'una', 'e', 'o', 'que']);
+export const norm = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+const toks = (s: string) => norm(s).split(/[^a-z0-9ñ]+/).filter((w) => w && !STOP.has(w));
+
+const OFFICIAL = new Set(['INE', 'BCCh', 'DIPRES', 'Hacienda', 'CMF', 'SII', 'SINIM', 'MDSF', 'SP', 'Banco Central de Chile', 'SERNAPESCA', 'Mineduc', 'Ministerio de Minería', 'CNE']);
+let cache: Promise<Entry[]> | null = null;
+export function loadIndex(base: string) {
+  cache ??= fetch(`${base}/search-index.json`).then((r) => r.json()).then((list: Entry[]) => {
+    for (const e of list) { e._tn = norm(e.t); e._tt = toks(e.t); e._gt = [...new Set(toks(e.g))]; }
+    return list;
+  });
+  return cache;
+}
+
+function lev(a: string, b: string, max: number) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]; let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      best = Math.min(best, cur[j]);
+    }
+    if (best > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+function tokScore(q: string, words: string[], w: number, strict = false): [number, string | null] {
+  let best = 0, hit: string | null = null;
+  const maxEd = q.length >= 7 ? 2 : q.length >= (strict ? 6 : 4) ? 1 : 0;
+  for (const x of words) {
+    let s = 0;
+    if (x === q) s = 10; else if (x.startsWith(q)) s = q.length >= 3 ? 7 : 4; else if (q.length >= 4 && x.includes(q)) s = 4;
+    else if (maxEd && lev(q, x, maxEd) <= maxEd) s = 3;
+    if (s > best) { best = s; hit = x; }
+    if (best === 10) break;
+  }
+  return [best * w, hit];
+}
+
+export function search(list: Entry[], query: string, filter?: (e: Entry) => boolean, limit = 60): Hit[] {
+  const qt = toks(query);
+  const qn = norm(query).trim();
+  const out: Hit[] = [];
+  for (const e of list) {
+    if (filter && !filter(e)) continue;
+    if (!qt.length) { out.push({ e, score: 0, hl: [] }); continue; }
+    let total = 0, missed = 0; const hl: string[] = [];
+    for (const q of qt) {
+      const [a, ha] = tokScore(q, e._tt!, 1.4);
+      const [b] = a >= 9 ? [0] : tokScore(q, e._gt!, 0.8, true);
+      const s = Math.max(a, b);
+      if (s === 0) missed++; else total += s;
+      if (ha) hl.push(ha);
+    }
+    if (missed > (qt.length >= 3 ? 1 : 0)) continue;
+    total -= missed * 6;
+    if (qn.length > 2 && e._tn!.includes(qn)) total += 8;
+    if (qn.length > 2 && e._tn!.startsWith(qn)) total += 6;
+    if ((e.k === 'comuna' || e.k === 'region') && e._tn === qn) total += 25;
+    if (e.k === 'pagina') total += 1;
+    if (e.k === 'serie') {
+      if (e.geo === 'pais') total += 0.5;
+      if (OFFICIAL.has(e.s ?? '')) total += 2.5;           // fuentes oficiales chilenas primero
+      total -= Math.max(0, e.t.length - 32) * 0.04;        // títulos generales antes que subgrupos
+    }
+    out.push({ e, score: total, hl });
+  }
+  out.sort((a, b) => b.score - a.score || a.e.t.localeCompare(b.e.t));
+  return out.slice(0, limit);
+}
+
+export function highlight(text: string, words: string[]) {
+  if (!words.length) return esc(text);
+  const n = norm(text); let res = '', i = 0;
+  const ranges: [number, number][] = [];
+  for (const w of words) { let k = n.indexOf(w); while (k >= 0) { ranges.push([k, k + w.length]); k = n.indexOf(w, k + 1); } }
+  ranges.sort((a, b) => a[0] - b[0]);
+  for (const [a, b] of ranges) { if (a < i) continue; res += esc(text.slice(i, a)) + '<mark>' + esc(text.slice(a, b)) + '</mark>'; i = b; }
+  return res + esc(text.slice(i));
+}
+export const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+export function sparkPath(v: number[], w = 120, h = 32) {
+  if (!v || v.length < 2) return '';
+  const mn = Math.min(...v), mx = Math.max(...v), sp = mx - mn || 1;
+  return 'M' + v.map((y, i) => `${((i / (v.length - 1)) * (w - 2) + 1).toFixed(1)},${(h - 2 - ((y - mn) / sp) * (h - 4)).toFixed(1)}`).join('L');
+}
+export const fmtNum = (v: number | null | undefined) => v == null ? '—' : v.toLocaleString('es-CL', { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 100 ? 1 : 2 });

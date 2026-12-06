@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "id": "mortalidad-menores-5-bm",
+  "title": "Mortalidad de menores de 5 años",
+  "description": "Mortalidad de menores de 5 años. Serie anual del Banco Mundial (indicador SH.DYN.MORT: Mortality rate, under-5 (per 1,000 live births)).",
+  "topic": "salud",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "por 1.000 nacidos vivos",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SH.DYN.MORT?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.DYN.MORT?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Mortality rate, under-5 (per 1,000 live births), Chile. World Development Indicators, indicador SH.DYN.MORT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/mortalidad-menores-5-bm.json",
+   "csv": "series/mortalidad-menores-5-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "1960",
+   "value": 152.8
+  },
+  {
+   "date": "1961",
+   "value": 149
+  },
+  {
+   "date": "1962",
+   "value": 143.3
+  },
+  {
+   "date": "1963",
+   "value": 135.9
+  },
+  {
+   "date": "1964",
+   "value": 126.7
+  },
+  {
+   "date": "1965",
+   "value": 116
+  },
+  {
+   "date": "1966",
+   "value": 104.1
+  },
+  {
+   "date": "1967",
+   "value": 93.4
+  },
+  {
+   "date": "1968",
+   "value": 86
+  },
+  {
+   "date": "1969",
+   "value": 82.3
+  },
+  {
+   "date": "1970",
+   "value": 80.7
+  },
+  {
+   "date": "1971",
+   "value": 79.2
+  },
+  {
+   "date": "1972",
+   "value": 77.4
+  },
+  {
+   "date": "1973",
+   "value": 74.8
+  },
+  {
+   "date": "1974",
+   "value": 71
+  },
+  {
+   "date": "1975",
+   "value": 65
+  },
+  {
+   "date": "1976",
+   "value": 56.8
+  },
+  {
+   "date": "1977",
+   "value": 48.4
+  },
+  {
+   "date": "1978",
+   "value": 41.6
+  },
+  {
+   "date": "1979",
+   "value": 36.9
+  },
+  {
+   "date": "1980",
+   "value": 33.2
+  },
+  {
+   "date": "1981",
+   "value": 29.9
+  },
+  {
+   "date": "1982",
+   "value": 26.9
+  },
+  {
+   "date": "1983",
+   "value": 24.7
+  },
+  {
+   "date": "1984",
+   "value": 23.2
+  },
+  {
+   "date": "1985",
+   "value": 22.3
+  },
+  {
+   "date": "1986",
+   "value": 22.1
+  },
+  {
+   "date": "1987",
+   "value": 21.9
+  },
+  {
+   "date": "1988",
+   "value": 21.5
+  },
+  {
+   "date": "1989",
+   "value": 20.4
+  },
+  {
+   "date": "1990",
+   "value": 19
+  },
+  {
+   "date": "1991",
+   "value": 17.6
+  },
+  {
+   "date": "1992",
+   "value": 16.3
+  },
+  {
+   "date": "1993",
+   "value": 15
+  },
+  {
+   "date": "1994",
+   "value": 13.9
+  },
+  {
+   "date": "1995",
+   "value": 13.1
+  },
+  {
+   "date": "1996",
+   "value": 12.6
+  },
+  {
+   "date": "1997",
+   "value": 12.2
+  },
+  {
+   "date": "1998",
+   "value": 11.9
+  },
+  {
+   "date": "1999",
+   "value": 11.4
+  },
+  {
+   "date": "2000",
+   "value": 10.9
+  },
+  {
+   "date": "2001",
+   "value": 10.3
+  },
+  {
+   "date": "2002",
+   "value": 9.8
+  },
+  {
+   "date": "2003",
+   "value": 9.4
+  },
+  {
+   "date": "2004",
+   "value": 9.2
+  },
+  {
+   "date": "2005",
+   "value": 9.1
+  },
+  {
+   "date": "2006",
+   "value": 9
+  },
+  {
+   "date": "2007",
+   "value": 8.9
+  },
+  {
+   "date": "2008",
+   "value": 8.8
+  },
+  {
+   "date": "2009",
+   "value": 8.8
+  },
+  {
+   "date": "2010",
+   "value": 8.7
+  },
+  {
+   "date": "2011",
+   "value": 8.6
+  },
+  {
+   "date": "2012",
+   "value": 8.4
+  },
+  {
+   "date": "2013",
+   "value": 8.3
+  },
+  {
+   "date": "2014",
+   "value": 8.1
+  },
+  {
+   "date": "2015",
+   "value": 7.9
+  },
+  {
+   "date": "2016",
+   "value": 7.7
+  },
+  {
+   "date": "2017",
+   "value": 7.6
+  },
+  {
+   "date": "2018",
+   "value": 7.3
+  },
+  {
+   "date": "2019",
+   "value": 7
+  },
+  {
+   "date": "2020",
+   "value": 6.8
+  },
+  {
+   "date": "2021",
+   "value": 6.7
+  },
+  {
+   "date": "2022",
+   "value": 6.8
+  },
+  {
+   "date": "2023",
+   "value": 6.9
+  },
+  {
+   "date": "2024",
+   "value": 6.8
+  }
+ ]
+}

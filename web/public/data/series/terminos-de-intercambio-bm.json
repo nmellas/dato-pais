@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "id": "terminos-de-intercambio-bm",
+  "title": "Términos de intercambio netos del comercio de bienes (2015 = 100)",
+  "description": "Términos de intercambio netos del comercio de bienes (2015 = 100). Serie anual del Banco Mundial (indicador TT.PRI.MRCH.XD.WD: Net barter terms of trade index (2015 = 100)).",
+  "topic": "externo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "índice (2015 = 100)",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/TT.PRI.MRCH.XD.WD?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). Net barter terms of trade index (2015 = 100), Chile. World Development Indicators, indicador TT.PRI.MRCH.XD.WD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/terminos-de-intercambio-bm.json",
+   "csv": "series/terminos-de-intercambio-bm.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2005",
+   "value": 79.5
+  },
+  {
+   "date": "2006",
+   "value": 103.3
+  },
+  {
+   "date": "2007",
+   "value": 106.9
+  },
+  {
+   "date": "2008",
+   "value": 91.3
+  },
+  {
+   "date": "2009",
+   "value": 94.8
+  },
+  {
+   "date": "2010",
+   "value": 115.4
+  },
+  {
+   "date": "2011",
+   "value": 117.2
+  },
+  {
+   "date": "2012",
+   "value": 109.1
+  },
+  {
+   "date": "2013",
+   "value": 105.7
+  },
+  {
+   "date": "2014",
+   "value": 102.7
+  },
+  {
+   "date": "2015",
+   "value": 100
+  },
+  {
+   "date": "2016",
+   "value": 103.8
+  },
+  {
+   "date": "2017",
+   "value": 114.3
+  },
+  {
+   "date": "2018",
+   "value": 111.3
+  },
+  {
+   "date": "2019",
+   "value": 109.4
+  },
+  {
+   "date": "2020",
+   "value": 121.8
+  },
+  {
+   "date": "2021",
+   "value": 136.7
+  },
+  {
+   "date": "2022",
+   "value": 124.4
+  },
+  {
+   "date": "2023",
+   "value": 127.9
+  },
+  {
+   "date": "2024",
+   "value": 134.9
+  }
+ ]
+}

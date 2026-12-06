@@ -1,0 +1,31 @@
+﻿# fuente: Banco Mundial (https://data.worldbank.org/indicator/GOV_WGI_RQ.EST?locations=CL)
+# cita: World Bank (2026). Regulatory Quality - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RQ.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.
+# licencia: Creative Commons Attribution 4.0 (CC BY 4.0)
+date,value
+1996,1.3368091
+1998,1.2844972
+2000,1.3987994
+2002,1.480982
+2003,1.5774698
+2004,1.4806834
+2005,1.5999509
+2006,1.590942
+2007,1.5928304
+2008,1.5911054
+2009,1.5618377
+2010,1.4932493
+2011,1.5057395
+2012,1.5695684
+2013,1.5283767
+2014,1.3647467
+2015,1.241921
+2016,1.298187
+2017,1.2610194
+2018,1.2143921
+2019,1.1179577
+2020,0.9379372
+2021,0.9268728
+2022,0.8891167
+2023,0.8260504
+2024,0.7294172
+2025,0.6359222

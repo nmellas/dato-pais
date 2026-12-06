@@ -1,0 +1,16 @@
+---
+interface Props { values: number[]; w?: number; h?: number }
+const { values, w = 160, h = 40 } = Astro.props;
+const v = values.filter((x) => x != null && !Number.isNaN(x));
+let d = '', last: [number, number] | null = null;
+if (v.length > 1) {
+  const min = Math.min(...v), max = Math.max(...v), span = max - min || 1;
+  const pts = v.map((y, i) => [ (i / (v.length - 1)) * (w - 4) + 2, h - 3 - ((y - min) / span) * (h - 6) ] as [number, number]);
+  d = 'M' + pts.map((p) => p.map((n) => n.toFixed(1)).join(',')).join('L');
+  last = pts[pts.length - 1];
+}
+---
+<svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true">
+  {d && <path d={d} fill="none" stroke="currentColor" stroke-width="1.4" />}
+  {last && <circle cx={last[0]} cy={last[1]} r="2.6" fill="var(--accent-2)" />}
+</svg>

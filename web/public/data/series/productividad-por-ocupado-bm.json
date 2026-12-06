@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "productividad-por-ocupado-bm",
+  "title": "PIB por persona ocupada (productividad laboral)",
+  "description": "PIB por persona ocupada (productividad laboral). Serie anual del Banco Mundial (indicador SL.GDP.PCAP.EM.KD: GDP per person employed (constant 2021 PPP $)).",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "US$ PPA constantes de 2021",
+  "source": "Banco Mundial",
+  "source_short": "Banco Mundial",
+  "source_url": "https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD?locations=CL",
+  "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=200",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "citation": "World Bank (2026). GDP per person employed (constant 2021 PPP $), Chile. World Development Indicators, indicador SL.GDP.PCAP.EM.KD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "last_observation": "2025",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/productividad-por-ocupado-bm.json",
+   "csv": "series/productividad-por-ocupado-bm.csv"
+  },
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 32690.3451502718
+  },
+  {
+   "date": "1992",
+   "value": 34743.9027095415
+  },
+  {
+   "date": "1993",
+   "value": 36051.4194512095
+  },
+  {
+   "date": "1994",
+   "value": 37459.8205598513
+  },
+  {
+   "date": "1995",
+   "value": 39109.2417295413
+  },
+  {
+   "date": "1996",
+   "value": 41904.323603961
+  },
+  {
+   "date": "1997",
+   "value": 44087.4987352764
+  },
+  {
+   "date": "1998",
+   "value": 45092.399209727
+  },
+  {
+   "date": "1999",
+   "value": 46161.2200497622
+  },
+  {
+   "date": "2000",
+   "value": 47861.4551996137
+  },
+  {
+   "date": "2001",
+   "value": 49227.8967667631
+  },
+  {
+   "date": "2002",
+   "value": 50236.2091086274
+  },
+  {
+   "date": "2003",
+   "value": 50959.5962963379
+  },
+  {
+   "date": "2004",
+   "value": 53277.5656564277
+  },
+  {
+   "date": "2005",
+   "value": 54552.5901059194
+  },
+  {
+   "date": "2006",
+   "value": 55503.7406797669
+  },
+  {
+   "date": "2007",
+   "value": 56535.6112499221
+  },
+  {
+   "date": "2008",
+   "value": 57072.4089558567
+  },
+  {
+   "date": "2009",
+   "value": 57009.6396848963
+  },
+  {
+   "date": "2010",
+   "value": 55690.3797343864
+  },
+  {
+   "date": "2011",
+   "value": 56359.7644296301
+  },
+  {
+   "date": "2012",
+   "value": 58575.0733913698
+  },
+  {
+   "date": "2013",
+   "value": 59308.8060158672
+  },
+  {
+   "date": "2014",
+   "value": 59524.5143009569
+  },
+  {
+   "date": "2015",
+   "value": 59753.5014934899
+  },
+  {
+   "date": "2016",
+   "value": 60006.3501507094
+  },
+  {
+   "date": "2017",
+   "value": 59242.2894825317
+  },
+  {
+   "date": "2018",
+   "value": 60264.8352897173
+  },
+  {
+   "date": "2019",
+   "value": 59510.5274620498
+  },
+  {
+   "date": "2020",
+   "value": 64117.6021579912
+  },
+  {
+   "date": "2021",
+   "value": 68065.6464782789
+  },
+  {
+   "date": "2022",
+   "value": 65141.384129718
+  },
+  {
+   "date": "2023",
+   "value": 64007.9045880781
+  },
+  {
+   "date": "2024",
+   "value": 64104.1483966222
+  },
+  {
+   "date": "2025",
+   "value": 65210.7996385107
+  }
+ ]
+}

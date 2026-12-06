@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "id": "hacienda-deuda-bruta-gc-mmclp",
+  "title": "Deuda bruta del Gobierno Central, stock anual (millones de pesos)",
+  "description": "Stock de deuda pública del Gobierno Central al cierre de cada año, según la Oficina de la Deuda Pública.",
+  "topic": "fiscal",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "millones de pesos corrientes",
+  "source": "Ministerio de Hacienda, Oficina de la Deuda Pública",
+  "source_short": "Hacienda",
+  "source_url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/estadisticas",
+  "api_url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/estadisticas/evolucion-de-la-deuda-excel",
+  "license": "Información pública del Ministerio de Hacienda (https://www.hacienda.cl); citar la fuente",
+  "citation": "Ministerio de Hacienda (2026). Evolución de la deuda del Gobierno Central, Oficina de la Deuda Pública. Estadísticas de deuda pública, hacienda.cl. Consultado el 2026-12-06.",
+  "last_observation": "2024",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/hacienda-deuda-bruta-gc-mmclp.json",
+   "csv": "series/hacienda-deuda-bruta-gc-mmclp.csv"
+  },
+  "notes": "Stock de deuda del Gobierno Central al cierre de cada año (Oficina de la Deuda Pública). La planilla agrega al final una fila con un corte intermedio más reciente (fecha completa, p. ej. 30-09-2025) que no se incluye para no mezclar cierres anuales con cortes parciales; la serie trimestral actualizada está en los datasets dipres-deuda-bruta-gc-*. 'Deuda neta' es deuda bruta menos activos financieros del Tesoro según la definición de Hacienda. El % del PIB viene redondeado a 2 decimales en fracción (precisión de 1 punto porcentual), por lo que es poco preciso; para el ratio exacto usar la serie de DIPRES."
+ },
+ "data": [
+  {
+   "date": "1991",
+   "value": 4937066.0
+  },
+  {
+   "date": "1992",
+   "value": 5117626.0
+  },
+  {
+   "date": "1993",
+   "value": 5635739.0
+  },
+  {
+   "date": "1994",
+   "value": 5454233.0
+  },
+  {
+   "date": "1995",
+   "value": 5062569.0
+  },
+  {
+   "date": "1996",
+   "value": 4724475.0
+  },
+  {
+   "date": "1997",
+   "value": 4593961.0
+  },
+  {
+   "date": "1998",
+   "value": 4572509.0
+  },
+  {
+   "date": "1999",
+   "value": 5106574.0
+  },
+  {
+   "date": "2000",
+   "value": 5549436.0
+  },
+  {
+   "date": "2001",
+   "value": 6515329.0
+  },
+  {
+   "date": "2002",
+   "value": 7286297.0
+  },
+  {
+   "date": "2003",
+   "value": 6650792.0
+  },
+  {
+   "date": "2004",
+   "value": 6228846.0
+  },
+  {
+   "date": "2005",
+   "value": 4819883.0
+  },
+  {
+   "date": "2006",
+   "value": 4097148.0
+  },
+  {
+   "date": "2007",
+   "value": 3517356.0
+  },
+  {
+   "date": "2008",
+   "value": 4614497.0
+  },
+  {
+   "date": "2009",
+   "value": 5619223.0
+  },
+  {
+   "date": "2010",
+   "value": 9535014.0
+  },
+  {
+   "date": "2011",
+   "value": 13520205.0
+  },
+  {
+   "date": "2012",
+   "value": 15517618.0
+  },
+  {
+   "date": "2013",
+   "value": 17553695.0
+  },
+  {
+   "date": "2014",
+   "value": 22221911.0
+  },
+  {
+   "date": "2015",
+   "value": 27560190.0
+  },
+  {
+   "date": "2016",
+   "value": 35610201.0
+  },
+  {
+   "date": "2017",
+   "value": 42410915.0
+  },
+  {
+   "date": "2018",
+   "value": 48870460.0
+  },
+  {
+   "date": "2019",
+   "value": 55393169.18417091
+  },
+  {
+   "date": "2020",
+   "value": 65167461.532398514
+  },
+  {
+   "date": "2021",
+   "value": 87262776.47422497
+  },
+  {
+   "date": "2022",
+   "value": 99721087.1882735
+  },
+  {
+   "date": "2023",
+   "value": 111094665.41125184
+  },
+  {
+   "date": "2024",
+   "value": 129794268.2220189
+  }
+ ]
+}

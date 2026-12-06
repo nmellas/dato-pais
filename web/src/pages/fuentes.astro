@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+const { datasets } = loadCatalog();
+const bySource = new Map<string, typeof datasets>();
+for (const d of datasets) { const k = d.source; bySource.set(k, [...(bySource.get(k) ?? []), d]); }
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Fuentes y método">
+  <article class="wrap prose">
+    <p class="eyebrow">Fuentes y método</p>
+    <h1>De dónde vienen los datos</h1>
+    <p class="lede muted">Este sitio no produce estadísticas: las reúne desde los organismos que las producen, sin modificar las cifras, y documenta exactamente de dónde salió cada una.</p>
+
+    <h2>Principios</h2>
+    <ol>
+      <li><strong>Fuente original siempre.</strong> Cada serie enlaza a la página del organismo y al endpoint exacto que usamos.</li>
+      <li><strong>Automatización primero.</strong> Las series con API se actualizan solas mediante un pipeline programado. Las que solo existen como planillas o PDF se actualizan a mano, y su fecha de extracción queda indicada.</li>
+      <li><strong>Reproducible.</strong> El código del pipeline es abierto: cualquiera puede regenerar los archivos desde las fuentes.</li>
+      <li><strong>Sin transformaciones ocultas.</strong> Si una serie se deriva (por ejemplo, per cápita), la descripción lo dice.</li>
+    </ol>
+
+    <h2>Fuentes en uso</h2>
+    {[...bySource.entries()].map(([src, ds]) => (
+      <section class="src">
+        <h3><a href={ds[0].source_url} target="_blank" rel="noopener">{src}</a></h3>
+        <p class="small muted">{ds[0].license ?? 'Revisar las condiciones de uso en el sitio de la fuente.'}</p>
+        <ul>{ds.map((d) => <li><a href={`${base}/datos/${d.id}`}>{d.title}</a> <span class="muted small">· extraído {d.updated}</span></li>)}</ul>
+      </section>
+    ))}
+
+    <h2>Geografía</h2>
+    <p>Los límites regionales provienen de <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a> (datos originales de BCN y OCHA ROLAC), con licencia CC BY 3.0 IGO. Están simplificados para la web y se omitió el territorio insular por legibilidad. Las regiones se identifican por su código CUT oficial.</p>
+
+    <h2>Próximamente</h2>
+    <p class="muted">Datos comunales (SII, SINIM, estimaciones de pobreza comunal CASEN), ingresos y deuda de los hogares, finanzas públicas (DIPRES) y calidad de vida urbana (ICVU).</p>
+  </article>
+</Base>
+<style>
+.prose{max-width:760px;padding-top:56px} .lede{font-size:1.1rem}
+.prose h2{margin-top:48px;padding-top:16px;border-top:1px solid var(--ink)}
+.prose li{margin-bottom:.4em} .src{margin:22px 0} .src h3{margin-bottom:2px} .small{font-size:.82rem}
+</style>
