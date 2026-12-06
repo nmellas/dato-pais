@@ -38,7 +38,20 @@ def apply_overrides():
         json.dump(doc, open(f, "w", encoding="utf-8"), ensure_ascii=False)
 
 
+def load_env():
+    """Lee credenciales locales desde .env (ignorado por git) sin sobrescribir variables ya definidas."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
+    if not os.path.exists(path):
+        return
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
 def main():
+    load_env()
     only = set(sys.argv[1:])
     for mod in SOURCES:
         if only and mod.__name__.rsplit(".", 1)[-1] not in only:

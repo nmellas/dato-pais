@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:27:14Z",
+ "generated": "2026-12-06T23:10:42Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -221,6 +221,300 @@
    }
   },
   {
+   "id": "bcch-ahorro-hogares",
+   "title": "Ahorro bruto de los hogares, % del ingreso disponible",
+   "description": "Ahorro bruto de los hogares e IPSFL como porcentaje de su ingreso disponible (promedio móvil anual).",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del ingreso disponible",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.AHO.PIND.53.10.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.AHO.PIND.53.10.N.2018.CLP.T: Ahorro bruto de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-ahorro-hogares.json",
+    "csv": "series/bcch-ahorro-hogares.csv"
+   }
+  },
+  {
+   "id": "bcch-balanza-comercial",
+   "title": "Saldo de la balanza comercial (mensual)",
+   "description": "Exportaciones menos importaciones de bienes.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "millones de dólares",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M: Saldo de la balanza comercial (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-balanza-comercial.json",
+    "csv": "series/bcch-balanza-comercial.csv"
+   }
+  },
+  {
+   "id": "bcch-bcp-10",
+   "title": "Tasa de bonos BCP a 10 años, mercado secundario (diaria)",
+   "description": "Tasa de interés de mercado secundario de los bonos en pesos del Banco Central a 10 años.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "% anual",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.BCLP.TIS.AN10.NO.Z.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.BCLP.TIS.AN10.NO.Z.D: Tasa de bonos BCP a 10 años, mercado secundario (diaria). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-03",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-bcp-10.json",
+    "csv": "series/bcch-bcp-10.csv"
+   }
+  },
+  {
+   "id": "bcch-cuenta-corriente-pib",
+   "title": "Cuenta corriente, % del PIB (últimos 12 meses)",
+   "description": "Saldo en cuenta corriente de la balanza de pagos acumulado en 12 meses, como porcentaje del PIB.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del PIB",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.A.PFA18.Z.0.S.N.Z.Z.Z.Z.6.0.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.A.PFA18.Z.0.S.N.Z.Z.Z.Z.6.0.T: Cuenta corriente, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-cuenta-corriente-pib.json",
+    "csv": "series/bcch-cuenta-corriente-pib.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-empresas-pib",
+   "title": "Deuda de las empresas no financieras, % del PIB",
+   "description": "Deuda de las empresas no financieras como porcentaje del PIB (promedio móvil anual).",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del PIB",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PPB2.10.52.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.10.52.N.2018.CLP.T: Deuda de las empresas no financieras, % del PIB. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-empresas-pib.json",
+    "csv": "series/bcch-deuda-empresas-pib.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-externa-pib",
+   "title": "Deuda externa total, % del PIB (últimos 12 meses)",
+   "description": "Deuda externa bruta total de Chile como porcentaje del PIB.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del PIB",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F065.DEB.PP.10.PPIB18.TP.10.USD.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F065.DEB.PP.10.PPIB18.TP.10.USD.T: Deuda externa total, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-externa-pib.json",
+    "csv": "series/bcch-deuda-externa-pib.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-hogares-consumo",
+   "title": "Deuda bancaria de consumo de los hogares, % del ingreso disponible",
+   "description": "Deuda bancaria de consumo de los hogares e IPSFL como porcentaje de su ingreso disponible.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del ingreso disponible",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUBC.PIND.53.10.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBC.PIND.53.10.N.2018.CLP.T: Deuda bancaria de consumo de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-hogares-consumo.json",
+    "csv": "series/bcch-deuda-hogares-consumo.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-hogares-hipotecaria",
+   "title": "Deuda hipotecaria de los hogares, % del ingreso disponible",
+   "description": "Deuda bancaria hipotecaria de los hogares e IPSFL como porcentaje de su ingreso disponible.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del ingreso disponible",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUBH.PIND.53.10.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBH.PIND.53.10.N.2018.CLP.T: Deuda hipotecaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-hogares-hipotecaria.json",
+    "csv": "series/bcch-deuda-hogares-hipotecaria.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-hogares-ingreso",
+   "title": "Deuda de los hogares, % del ingreso disponible",
+   "description": "Deuda total de los hogares e IPSFL como porcentaje de su ingreso disponible (promedio móvil anual).",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del ingreso disponible",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PIND.10.53.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PIND.10.53.N.2018.CLP.T: Deuda de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-hogares-ingreso.json",
+    "csv": "series/bcch-deuda-hogares-ingreso.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-hogares-no-bancaria",
+   "title": "Deuda no bancaria de los hogares, % del ingreso disponible",
+   "description": "Deuda no bancaria (casas comerciales, cajas, cooperativas, etc.) de los hogares como porcentaje de su ingreso disponible.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del ingreso disponible",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUNB.PIND.53.10.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-hogares-no-bancaria.json",
+    "csv": "series/bcch-deuda-hogares-no-bancaria.csv"
+   }
+  },
+  {
+   "id": "bcch-deuda-hogares-pib",
+   "title": "Deuda de los hogares, % del PIB",
+   "description": "Deuda total de los hogares e IPSFL como porcentaje del PIB (promedio móvil anual).",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "% del PIB",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PPB2.53.10.N.2018.CLP.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.53.10.N.2018.CLP.T: Deuda de los hogares, % del PIB. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-deuda-hogares-pib.json",
+    "csv": "series/bcch-deuda-hogares-pib.csv"
+   }
+  },
+  {
+   "id": "bcch-euro-dolar",
+   "title": "Euro por dólar de EE.UU. (diario)",
+   "description": "Paridad euro por dólar estadounidense.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "euros por dólar",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F072.EUR.USD.N.O.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F072.EUR.USD.N.O.D: Euro por dólar de EE.UU. (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-04",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-euro-dolar.json",
+    "csv": "series/bcch-euro-dolar.csv"
+   }
+  },
+  {
+   "id": "bcch-expectativa-inflacion-11m",
+   "title": "Expectativa de inflación a 11 meses (Encuesta de Expectativas Económicas)",
+   "description": "Mediana de la inflación esperada en 11 meses, según la Encuesta de Expectativas Económicas.",
+   "topic": "precios",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% variación en 12 meses",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F089.IPC.V12.14.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.14.M: Expectativa de inflación a 11 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-11",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-expectativa-inflacion-11m.json",
+    "csv": "series/bcch-expectativa-inflacion-11m.csv"
+   }
+  },
+  {
+   "id": "bcch-expectativa-inflacion-23m",
+   "title": "Expectativa de inflación a 23 meses (Encuesta de Expectativas Económicas)",
+   "description": "Mediana de la inflación esperada en 23 meses, según la Encuesta de Expectativas Económicas.",
+   "topic": "precios",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% variación en 12 meses",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F089.IPC.V12.15.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.15.M: Expectativa de inflación a 23 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-11",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-expectativa-inflacion-23m.json",
+    "csv": "series/bcch-expectativa-inflacion-23m.csv"
+   }
+  },
+  {
    "id": "bcch-exportaciones-bienes-regional-real-trimestral",
    "title": "Exportaciones de bienes por región (BCCh, volumen encadenado, trimestral)",
    "description": "Exportaciones de bienes de cada región en volumen a precios encadenados, referencia 2018, trimestral.",
@@ -242,6 +536,48 @@
    },
    "notes": "Cuentas Nacionales Regionales del Banco Central, referencia 2018: exportaciones de bienes y servicios por región de origen de la producción. Está en pesos, no en US$ (el cuadro público de la BDE no entrega dólares por región). La página de la BDE muestra los valores redondeados a miles de millones de pesos, por lo que las regiones pequeñas (p. ej. Arica, Aysén) pierden precisión. Parte de las exportaciones no se asigna a ninguna región («extrarregional») y no está en el dataset, así que las regiones no suman el total nacional. El último año es preliminar y el Banco Central revisa las cifras cada año. Solo bienes; serie trimestral sin ajuste estacional, el último trimestre es preliminar. ",
    "region_code_system": "CUT-2"
+  },
+  {
+   "id": "bcch-exportaciones-cobre",
+   "title": "Exportaciones de cobre, FOB (mensual)",
+   "description": "Valor FOB de las exportaciones de cobre.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "millones de dólares",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.A1.0.C.N.Z.Z.Z.Z.6.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.A1.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones de cobre, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-exportaciones-cobre.json",
+    "csv": "series/bcch-exportaciones-cobre.csv"
+   }
+  },
+  {
+   "id": "bcch-exportaciones-industriales",
+   "title": "Exportaciones industriales, FOB (mensual)",
+   "description": "Valor FOB de las exportaciones industriales.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "millones de dólares",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.C.0.C.N.Z.Z.Z.Z.6.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.C.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones industriales, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-exportaciones-industriales.json",
+    "csv": "series/bcch-exportaciones-industriales.csv"
+   }
   },
   {
    "id": "bcch-exportaciones-regional-nominal-anual",
@@ -311,6 +647,153 @@
    },
    "notes": "Cuentas Nacionales Regionales del Banco Central, referencia 2018: exportaciones de bienes y servicios por región de origen de la producción. Está en pesos, no en US$ (el cuadro público de la BDE no entrega dólares por región). La página de la BDE muestra los valores redondeados a miles de millones de pesos, por lo que las regiones pequeñas (p. ej. Arica, Aysén) pierden precisión. Parte de las exportaciones no se asigna a ninguna región («extrarregional») y no está en el dataset, así que las regiones no suman el total nacional. El último año es preliminar y el Banco Central revisa las cifras cada año. Volumen encadenado: las regiones no suman exactamente el total. ",
    "region_code_system": "CUT-2"
+  },
+  {
+   "id": "bcch-imacec-desest",
+   "title": "Imacec desestacionalizado (índice 2018=100)",
+   "description": "Indicador mensual de actividad económica, serie empalmada, desestacionalizada.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice 2018=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.Z.Z.1.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.1.M: Imacec desestacionalizado (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-imacec-desest.json",
+    "csv": "series/bcch-imacec-desest.csv"
+   }
+  },
+  {
+   "id": "bcch-imacec-minero",
+   "title": "Imacec minero (índice 2018=100)",
+   "description": "Imacec de la minería, serie empalmada, original.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice 2018=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.03.Z.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.03.Z.0.M: Imacec minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-imacec-minero.json",
+    "csv": "series/bcch-imacec-minero.csv"
+   }
+  },
+  {
+   "id": "bcch-imacec-no-minero",
+   "title": "Imacec no minero (índice 2018=100)",
+   "description": "Imacec sin minería, serie empalmada, original.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice 2018=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.N03.Z.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.N03.Z.0.M: Imacec no minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-imacec-no-minero.json",
+    "csv": "series/bcch-imacec-no-minero.csv"
+   }
+  },
+  {
+   "id": "bcch-imacec",
+   "title": "Imacec, serie original (índice 2018=100)",
+   "description": "Indicador mensual de actividad económica, serie empalmada, original.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice 2018=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.Z.Z.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.0.M: Imacec, serie original (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-imacec.json",
+    "csv": "series/bcch-imacec.csv"
+   }
+  },
+  {
+   "id": "bcch-importaciones",
+   "title": "Importaciones de bienes, FOB (mensual)",
+   "description": "Valor FOB de las importaciones de bienes.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "millones de dólares",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.Z.0.D.N.0.T.Z.Z.6.0.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.Z.0.D.N.0.T.Z.Z.6.0.M: Importaciones de bienes, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-importaciones.json",
+    "csv": "series/bcch-importaciones.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-nominal-trim",
+   "title": "PIB trimestral a precios corrientes",
+   "description": "PIB nominal trimestral, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.N.CLP.EP18.Z.Z.0.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.N.CLP.EP18.Z.Z.0.T: PIB trimestral a precios corrientes. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-pib-nominal-trim.json",
+    "csv": "series/bcch-pib-nominal-trim.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-real-desest",
+   "title": "PIB trimestral real, desestacionalizado",
+   "description": "PIB a precios del año anterior encadenado, referencia 2018, desestacionalizado.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T: PIB trimestral real, desestacionalizado. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-pib-real-desest.json",
+    "csv": "series/bcch-pib-real-desest.csv"
+   }
   },
   {
    "id": "bcch-pib-regional-nominal-anual",
@@ -403,6 +886,153 @@
    },
    "notes": "Cuentas Nacionales Regionales del Banco Central, referencia 2018. Las cifras del año más reciente son preliminares y el Banco Central las revisa cada año; los cambios de año de referencia alteran todos los niveles históricos. La suma de regiones más la producción extrarregional (no asignable a una región) da el PIB nacional: las regiones solas no suman el total. El valor de la página de la BDE se muestra redondeado a miles de millones de pesos (o a dólares enteros). Serie trimestral sin ajuste estacional; el último trimestre es preliminar.",
    "region_code_system": "CUT-2"
+  },
+  {
+   "id": "bcch-precio-cobre",
+   "title": "Precio del cobre refinado BML (diario)",
+   "description": "Precio del cobre refinado en la Bolsa de Metales de Londres.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "dólares por libra",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F019.PPB.PRE.100.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F019.PPB.PRE.100.D: Precio del cobre refinado BML (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-04",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-precio-cobre.json",
+    "csv": "series/bcch-precio-cobre.csv"
+   }
+  },
+  {
+   "id": "bcch-reservas",
+   "title": "Reservas internacionales del Banco Central",
+   "description": "Activos de reserva del Banco Central de Chile, saldo a fin de mes.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "millones de dólares",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F062.A5.STO.PF.USD.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F062.A5.STO.PF.USD.M: Reservas internacionales del Banco Central. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-reservas.json",
+    "csv": "series/bcch-reservas.csv"
+   }
+  },
+  {
+   "id": "bcch-tasa-consumo",
+   "title": "Tasa de interés promedio de créditos de consumo",
+   "description": "Tasa de interés promedio de los créditos de consumo en pesos, total.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% anual",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.CON.TIP.Z.NO.Z.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.CON.TIP.Z.NO.Z.M: Tasa de interés promedio de créditos de consumo. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-tasa-consumo.json",
+    "csv": "series/bcch-tasa-consumo.csv"
+   }
+  },
+  {
+   "id": "bcch-tasa-vivienda",
+   "title": "Tasa de interés promedio de créditos de vivienda (UF, más de 3 años)",
+   "description": "Tasa de interés promedio de los créditos para la vivienda en UF a más de 3 años.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% anual sobre UF",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.VIV.TIP.MA03.UF.Z.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.VIV.TIP.MA03.UF.Z.M: Tasa de interés promedio de créditos de vivienda (UF, más de 3 años). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-tasa-vivienda.json",
+    "csv": "series/bcch-tasa-vivienda.csv"
+   }
+  },
+  {
+   "id": "bcch-tcr",
+   "title": "Índice de tipo de cambio real (1986=100)",
+   "description": "Tipo de cambio real multilateral calculado por el Banco Central.",
+   "topic": "externo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice 1986=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.TCR.IND.199101.M",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCR.IND.199101.M: Índice de tipo de cambio real (1986=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-tcr.json",
+    "csv": "series/bcch-tcr.csv"
+   }
+  },
+  {
+   "id": "bcch-tpm",
+   "title": "Tasa de política monetaria (TPM), diaria",
+   "description": "Tasa de política monetaria fijada por el Consejo del Banco Central.",
+   "topic": "finanzas",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "% anual",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.TPM.TIN.D001.NO.Z.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.TPM.TIN.D001.NO.Z.D: Tasa de política monetaria (TPM), diaria. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-04",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-tpm.json",
+    "csv": "series/bcch-tpm.csv"
+   }
+  },
+  {
+   "id": "bcch-uf",
+   "title": "Unidad de fomento (UF), diaria",
+   "description": "Valor diario de la unidad de fomento.",
+   "topic": "precios",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "pesos por UF",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.UFF.PRE.Z.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.UFF.PRE.Z.D: Unidad de fomento (UF), diaria. Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-06",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/bcch-uf.json",
+    "csv": "series/bcch-uf.csv"
+   }
   },
   {
    "id": "camas-hospitalarias-bm",
@@ -2490,6 +3120,27 @@
     "csv": "series/dipres-gc-ingresos-tributarios-trimestral.csv"
    },
    "notes": "Serie trimestral 'Serie_Trim_GC' (Estado De Operaciones: 2017 - 2T 2026 Gobierno Central Total1 Tipo De Cambio Promedio Mensual), pesos corrientes de cada trimestre, Gobierno Central Total. Las cifras del año en curso son provisorias según la propia planilla; las trimestrales no suman exactamente el anual hasta que DIPRES publica el cierre anual. Solo desde 2017 (no hay serie trimestral más larga en este archivo). Estacionalidad alta (ingresos tributarios concentrados en el segundo trimestre)."
+  },
+  {
+   "id": "dolar-observado",
+   "title": "Dólar observado (diario)",
+   "description": "Tipo de cambio dólar observado, promedio diario.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "D",
+   "unit": "pesos chilenos por dólar",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.TCO.PRE.Z.D",
+   "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCO.PRE.Z.D: Dólar observado (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "last_observation": "2026-12-04",
+   "updated": "2026-12-06",
+   "files": {
+    "json": "series/dolar-observado.json",
+    "csv": "series/dolar-observado.csv"
+   }
   },
   {
    "id": "electricidad-fosil-bm",

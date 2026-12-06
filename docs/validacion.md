@@ -1,6 +1,6 @@
 # Validación de series (2026-12-06)
 
-370 series revisadas · 97 con alertas · 0 errores, 98 avisos, 9 info
+401 series revisadas · 100 con alertas · 0 errores, 101 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -12,6 +12,12 @@
   - AVISO: porcentaje negativo (mín -7.5)
 - **balance-primario-ajustado-ciclo-fmi**
   - AVISO: 1 saltos bruscos (ej. _ 2021→2022: -9.223→0.9311)
+- **bcch-ahorro-hogares**
+  - AVISO: porcentaje negativo (mín -0.751)
+- **bcch-cuenta-corriente-pib**
+  - AVISO: porcentaje negativo (mín -9.81)
+- **bcch-tpm**
+  - AVISO: 10 saltos bruscos (ej. _ 2010-06-15→2010-06-16: 0.5→1)
 - **cmf-mora-menor90-comercial-regional**
   - AVISO: 10 saltos bruscos (ej. 06 2016-05→2016-06: 1.655→5.737)
 - **cmf-mora-menor90-consumo-regional**

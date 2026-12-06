@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "bcch-deuda-hogares-pib",
+  "title": "Deuda de los hogares, % del PIB",
+  "description": "Deuda total de los hogares e IPSFL como porcentaje del PIB (promedio móvil anual).",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "Q",
+  "unit": "% del PIB",
+  "source": "Banco Central de Chile",
+  "source_short": "BCCh",
+  "source_url": "https://si3.bcentral.cl/siete",
+  "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PPB2.53.10.N.2018.CLP.T",
+  "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+  "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.53.10.N.2018.CLP.T: Deuda de los hogares, % del PIB. Banco Central de Chile. Consultado el 2026-12-06.",
+  "last_observation": "2026-Q2",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/bcch-deuda-hogares-pib.json",
+   "csv": "series/bcch-deuda-hogares-pib.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010-Q1",
+   "value": 36.3671
+  },
+  {
+   "date": "2010-Q2",
+   "value": 36.1259
+  },
+  {
+   "date": "2010-Q3",
+   "value": 35.5691
+  },
+  {
+   "date": "2010-Q4",
+   "value": 35.4073
+  },
+  {
+   "date": "2011-Q1",
+   "value": 34.9784
+  },
+  {
+   "date": "2011-Q2",
+   "value": 35.1613
+  },
+  {
+   "date": "2011-Q3",
+   "value": 35.5271
+  },
+  {
+   "date": "2011-Q4",
+   "value": 36.4433
+  },
+  {
+   "date": "2012-Q1",
+   "value": 36.6008
+  },
+  {
+   "date": "2012-Q2",
+   "value": 36.8784
+  },
+  {
+   "date": "2012-Q3",
+   "value": 36.8716
+  },
+  {
+   "date": "2012-Q4",
+   "value": 37.5381
+  },
+  {
+   "date": "2013-Q1",
+   "value": 37.8036
+  },
+  {
+   "date": "2013-Q2",
+   "value": 38.1845
+  },
+  {
+   "date": "2013-Q3",
+   "value": 38.6239
+  },
+  {
+   "date": "2013-Q4",
+   "value": 39.5112
+  },
+  {
+   "date": "2014-Q1",
+   "value": 39.9984
+  },
+  {
+   "date": "2014-Q2",
+   "value": 40.509
+  },
+  {
+   "date": "2014-Q3",
+   "value": 40.6968
+  },
+  {
+   "date": "2014-Q4",
+   "value": 41.627
+  },
+  {
+   "date": "2015-Q1",
+   "value": 41.5292
+  },
+  {
+   "date": "2015-Q2",
+   "value": 42.0658
+  },
+  {
+   "date": "2015-Q3",
+   "value": 42.5019
+  },
+  {
+   "date": "2015-Q4",
+   "value": 43.6758
+  },
+  {
+   "date": "2016-Q1",
+   "value": 43.817
+  },
+  {
+   "date": "2016-Q2",
+   "value": 44.2739
+  },
+  {
+   "date": "2016-Q3",
+   "value": 44.3433
+  },
+  {
+   "date": "2016-Q4",
+   "value": 44.9447
+  },
+  {
+   "date": "2017-Q1",
+   "value": 45.5231
+  },
+  {
+   "date": "2017-Q2",
+   "value": 45.8113
+  },
+  {
+   "date": "2017-Q3",
+   "value": 45.8491
+  },
+  {
+   "date": "2017-Q4",
+   "value": 46.4272
+  },
+  {
+   "date": "2018-Q1",
+   "value": 46.4713
+  },
+  {
+   "date": "2018-Q2",
+   "value": 46.8461
+  },
+  {
+   "date": "2018-Q3",
+   "value": 47.5192
+  },
+  {
+   "date": "2018-Q4",
+   "value": 48.6246
+  },
+  {
+   "date": "2019-Q1",
+   "value": 49.159
+  },
+  {
+   "date": "2019-Q2",
+   "value": 49.952
+  },
+  {
+   "date": "2019-Q3",
+   "value": 50.5846
+  },
+  {
+   "date": "2019-Q4",
+   "value": 51.1619
+  },
+  {
+   "date": "2020-Q1",
+   "value": 51.3091
+  },
+  {
+   "date": "2020-Q2",
+   "value": 51.454
+  },
+  {
+   "date": "2020-Q3",
+   "value": 51.2236
+  },
+  {
+   "date": "2020-Q4",
+   "value": 50.6971
+  },
+  {
+   "date": "2021-Q1",
+   "value": 50.3398
+  },
+  {
+   "date": "2021-Q2",
+   "value": 48.9248
+  },
+  {
+   "date": "2021-Q3",
+   "value": 47.6178
+  },
+  {
+   "date": "2021-Q4",
+   "value": 47.3556
+  },
+  {
+   "date": "2022-Q1",
+   "value": 47.2067
+  },
+  {
+   "date": "2022-Q2",
+   "value": 47.9881
+  },
+  {
+   "date": "2022-Q3",
+   "value": 48.4706
+  },
+  {
+   "date": "2022-Q4",
+   "value": 49.1761
+  },
+  {
+   "date": "2023-Q1",
+   "value": 48.9308
+  },
+  {
+   "date": "2023-Q2",
+   "value": 48.6323
+  },
+  {
+   "date": "2023-Q3",
+   "value": 48.4002
+  },
+  {
+   "date": "2023-Q4",
+   "value": 48.7499
+  },
+  {
+   "date": "2024-Q1",
+   "value": 48.4256
+  },
+  {
+   "date": "2024-Q2",
+   "value": 48.1906
+  },
+  {
+   "date": "2024-Q3",
+   "value": 47.6715
+  },
+  {
+   "date": "2024-Q4",
+   "value": 47.3416
+  },
+  {
+   "date": "2025-Q1",
+   "value": 47.594
+  },
+  {
+   "date": "2025-Q2",
+   "value": 47.1398
+  },
+  {
+   "date": "2025-Q3",
+   "value": 46.5294
+  },
+  {
+   "date": "2025-Q4",
+   "value": 46.2118
+  },
+  {
+   "date": "2026-Q1",
+   "value": 45.8636
+  },
+  {
+   "date": "2026-Q2",
+   "value": 46.0492
+  }
+ ]
+}

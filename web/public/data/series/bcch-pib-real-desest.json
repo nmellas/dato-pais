@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "id": "bcch-pib-real-desest",
+  "title": "PIB trimestral real, desestacionalizado",
+  "description": "PIB a precios del año anterior encadenado, referencia 2018, desestacionalizado.",
+  "topic": "macro",
+  "geo_level": "pais",
+  "frequency": "Q",
+  "unit": "miles de millones de pesos encadenados",
+  "source": "Banco Central de Chile",
+  "source_short": "BCCh",
+  "source_url": "https://si3.bcentral.cl/siete",
+  "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T",
+  "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+  "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T: PIB trimestral real, desestacionalizado. Banco Central de Chile. Consultado el 2026-12-06.",
+  "last_observation": "2026-Q3",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/bcch-pib-real-desest.json",
+   "csv": "series/bcch-pib-real-desest.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010-Q1",
+   "value": 35018.501546624
+  },
+  {
+   "date": "2010-Q2",
+   "value": 36206.825460412
+  },
+  {
+   "date": "2010-Q3",
+   "value": 37056.737978772
+  },
+  {
+   "date": "2010-Q4",
+   "value": 37497.663266754
+  },
+  {
+   "date": "2011-Q1",
+   "value": 37934.75689879
+  },
+  {
+   "date": "2011-Q2",
+   "value": 38479.805079135
+  },
+  {
+   "date": "2011-Q3",
+   "value": 38726.610263729
+  },
+  {
+   "date": "2011-Q4",
+   "value": 39568.859204164
+  },
+  {
+   "date": "2012-Q1",
+   "value": 40382.12349914
+  },
+  {
+   "date": "2012-Q2",
+   "value": 41130.619483934
+  },
+  {
+   "date": "2012-Q3",
+   "value": 41450.259695131
+  },
+  {
+   "date": "2012-Q4",
+   "value": 41696.323498115
+  },
+  {
+   "date": "2013-Q1",
+   "value": 42048.034518948
+  },
+  {
+   "date": "2013-Q2",
+   "value": 42404.724611756
+  },
+  {
+   "date": "2013-Q3",
+   "value": 42663.924242576
+  },
+  {
+   "date": "2013-Q4",
+   "value": 42814.408066943
+  },
+  {
+   "date": "2014-Q1",
+   "value": 42936.56717916
+  },
+  {
+   "date": "2014-Q2",
+   "value": 43282.635354484
+  },
+  {
+   "date": "2014-Q3",
+   "value": 43099.933163581
+  },
+  {
+   "date": "2014-Q4",
+   "value": 43562.686568366
+  },
+  {
+   "date": "2015-Q1",
+   "value": 43843.529002363
+  },
+  {
+   "date": "2015-Q2",
+   "value": 44259.322360399
+  },
+  {
+   "date": "2015-Q3",
+   "value": 44064.209968346
+  },
+  {
+   "date": "2015-Q4",
+   "value": 44409.339342578
+  },
+  {
+   "date": "2016-Q1",
+   "value": 44837.468035067
+  },
+  {
+   "date": "2016-Q2",
+   "value": 44683.316913219
+  },
+  {
+   "date": "2016-Q3",
+   "value": 44963.59562796
+  },
+  {
+   "date": "2016-Q4",
+   "value": 44934.552571986
+  },
+  {
+   "date": "2017-Q1",
+   "value": 44639.823141033
+  },
+  {
+   "date": "2017-Q2",
+   "value": 45236.744162469
+  },
+  {
+   "date": "2017-Q3",
+   "value": 46094.176810711
+  },
+  {
+   "date": "2017-Q4",
+   "value": 46411.831200424
+  },
+  {
+   "date": "2018-Q1",
+   "value": 46964.858414239
+  },
+  {
+   "date": "2018-Q2",
+   "value": 47476.793830576
+  },
+  {
+   "date": "2018-Q3",
+   "value": 47341.812222058
+  },
+  {
+   "date": "2018-Q4",
+   "value": 47919.468305835
+  },
+  {
+   "date": "2019-Q1",
+   "value": 47718.653040645
+  },
+  {
+   "date": "2019-Q2",
+   "value": 48363.041165866
+  },
+  {
+   "date": "2019-Q3",
+   "value": 48292.70264592
+  },
+  {
+   "date": "2019-Q4",
+   "value": 46372.153620898
+  },
+  {
+   "date": "2020-Q1",
+   "value": 47328.283347785
+  },
+  {
+   "date": "2020-Q2",
+   "value": 41389.73192989
+  },
+  {
+   "date": "2020-Q3",
+   "value": 43468.458083376
+  },
+  {
+   "date": "2020-Q4",
+   "value": 46319.047646278
+  },
+  {
+   "date": "2021-Q1",
+   "value": 48126.201662815
+  },
+  {
+   "date": "2021-Q2",
+   "value": 48693.530530143
+  },
+  {
+   "date": "2021-Q3",
+   "value": 50760.770507672
+  },
+  {
+   "date": "2021-Q4",
+   "value": 51637.021725578
+  },
+  {
+   "date": "2022-Q1",
+   "value": 50929.073988146
+  },
+  {
+   "date": "2022-Q2",
+   "value": 51107.934725014
+  },
+  {
+   "date": "2022-Q3",
+   "value": 50733.565669031
+  },
+  {
+   "date": "2022-Q4",
+   "value": 50590.009423883
+  },
+  {
+   "date": "2023-Q1",
+   "value": 50767.13059789
+  },
+  {
+   "date": "2023-Q2",
+   "value": 50994.200742532
+  },
+  {
+   "date": "2023-Q3",
+   "value": 51579.28553158
+  },
+  {
+   "date": "2023-Q4",
+   "value": 51611.644224167
+  },
+  {
+   "date": "2024-Q1",
+   "value": 52182.930696754
+  },
+  {
+   "date": "2024-Q2",
+   "value": 51874.724273506
+  },
+  {
+   "date": "2024-Q3",
+   "value": 52934.716409416
+  },
+  {
+   "date": "2024-Q4",
+   "value": 53271.661310223
+  },
+  {
+   "date": "2025-Q1",
+   "value": 53664.008706545
+  },
+  {
+   "date": "2025-Q2",
+   "value": 53923.866385311
+  },
+  {
+   "date": "2025-Q3",
+   "value": 54040.937340649
+  },
+  {
+   "date": "2025-Q4",
+   "value": 54091.868631002
+  },
+  {
+   "date": "2026-Q1",
+   "value": 53823.001079427
+  },
+  {
+   "date": "2026-Q2",
+   "value": 53850.457780016
+  },
+  {
+   "date": "2026-Q3",
+   "value": 52880.150242742
+  }
+ ]
+}

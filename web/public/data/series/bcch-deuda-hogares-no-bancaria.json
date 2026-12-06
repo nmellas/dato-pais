@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "id": "bcch-deuda-hogares-no-bancaria",
+  "title": "Deuda no bancaria de los hogares, % del ingreso disponible",
+  "description": "Deuda no bancaria (casas comerciales, cajas, cooperativas, etc.) de los hogares como porcentaje de su ingreso disponible.",
+  "topic": "finanzas",
+  "geo_level": "pais",
+  "frequency": "Q",
+  "unit": "% del ingreso disponible",
+  "source": "Banco Central de Chile",
+  "source_short": "BCCh",
+  "source_url": "https://si3.bcentral.cl/siete",
+  "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUNB.PIND.53.10.N.2018.CLP.T",
+  "license": "Términos de uso del Banco Central de Chile; citar la fuente",
+  "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+  "last_observation": "2026-Q2",
+  "updated": "2026-12-06",
+  "files": {
+   "json": "series/bcch-deuda-hogares-no-bancaria.json",
+   "csv": "series/bcch-deuda-hogares-no-bancaria.csv"
+  }
+ },
+ "data": [
+  {
+   "date": "2010-Q1",
+   "value": 15.4888
+  },
+  {
+   "date": "2010-Q2",
+   "value": 15.0591
+  },
+  {
+   "date": "2010-Q3",
+   "value": 14.6165
+  },
+  {
+   "date": "2010-Q4",
+   "value": 14.569
+  },
+  {
+   "date": "2011-Q1",
+   "value": 14.258
+  },
+  {
+   "date": "2011-Q2",
+   "value": 13.9492
+  },
+  {
+   "date": "2011-Q3",
+   "value": 13.4273
+  },
+  {
+   "date": "2011-Q4",
+   "value": 13.7349
+  },
+  {
+   "date": "2012-Q1",
+   "value": 13.201
+  },
+  {
+   "date": "2012-Q2",
+   "value": 12.7633
+  },
+  {
+   "date": "2012-Q3",
+   "value": 12.3799
+  },
+  {
+   "date": "2012-Q4",
+   "value": 12.7498
+  },
+  {
+   "date": "2013-Q1",
+   "value": 12.5983
+  },
+  {
+   "date": "2013-Q2",
+   "value": 12.4947
+  },
+  {
+   "date": "2013-Q3",
+   "value": 12.4532
+  },
+  {
+   "date": "2013-Q4",
+   "value": 13.0029
+  },
+  {
+   "date": "2014-Q1",
+   "value": 13.11
+  },
+  {
+   "date": "2014-Q2",
+   "value": 12.9971
+  },
+  {
+   "date": "2014-Q3",
+   "value": 12.7352
+  },
+  {
+   "date": "2014-Q4",
+   "value": 13.3822
+  },
+  {
+   "date": "2015-Q1",
+   "value": 13.389
+  },
+  {
+   "date": "2015-Q2",
+   "value": 13.3841
+  },
+  {
+   "date": "2015-Q3",
+   "value": 13.3138
+  },
+  {
+   "date": "2015-Q4",
+   "value": 14.057
+  },
+  {
+   "date": "2016-Q1",
+   "value": 14.0999
+  },
+  {
+   "date": "2016-Q2",
+   "value": 13.8779
+  },
+  {
+   "date": "2016-Q3",
+   "value": 13.7417
+  },
+  {
+   "date": "2016-Q4",
+   "value": 14.2877
+  },
+  {
+   "date": "2017-Q1",
+   "value": 14.5773
+  },
+  {
+   "date": "2017-Q2",
+   "value": 14.6975
+  },
+  {
+   "date": "2017-Q3",
+   "value": 14.9343
+  },
+  {
+   "date": "2017-Q4",
+   "value": 15.7375
+  },
+  {
+   "date": "2018-Q1",
+   "value": 16.0044
+  },
+  {
+   "date": "2018-Q2",
+   "value": 16.1681
+  },
+  {
+   "date": "2018-Q3",
+   "value": 16.4338
+  },
+  {
+   "date": "2018-Q4",
+   "value": 17.269
+  },
+  {
+   "date": "2019-Q1",
+   "value": 17.5608
+  },
+  {
+   "date": "2019-Q2",
+   "value": 17.5961
+  },
+  {
+   "date": "2019-Q3",
+   "value": 17.8237
+  },
+  {
+   "date": "2019-Q4",
+   "value": 17.693
+  },
+  {
+   "date": "2020-Q1",
+   "value": 18.1294
+  },
+  {
+   "date": "2020-Q2",
+   "value": 17.7644
+  },
+  {
+   "date": "2020-Q3",
+   "value": 17.8978
+  },
+  {
+   "date": "2020-Q4",
+   "value": 18.4656
+  },
+  {
+   "date": "2021-Q1",
+   "value": 18.471
+  },
+  {
+   "date": "2021-Q2",
+   "value": 18.2171
+  },
+  {
+   "date": "2021-Q3",
+   "value": 17.5589
+  },
+  {
+   "date": "2021-Q4",
+   "value": 17.151
+  },
+  {
+   "date": "2022-Q1",
+   "value": 17.3609
+  },
+  {
+   "date": "2022-Q2",
+   "value": 17.9165
+  },
+  {
+   "date": "2022-Q3",
+   "value": 18.3899
+  },
+  {
+   "date": "2022-Q4",
+   "value": 19.179
+  },
+  {
+   "date": "2023-Q1",
+   "value": 19.1013
+  },
+  {
+   "date": "2023-Q2",
+   "value": 18.4357
+  },
+  {
+   "date": "2023-Q3",
+   "value": 18.019
+  },
+  {
+   "date": "2023-Q4",
+   "value": 18.038
+  },
+  {
+   "date": "2024-Q1",
+   "value": 18.3511
+  },
+  {
+   "date": "2024-Q2",
+   "value": 18.6149
+  },
+  {
+   "date": "2024-Q3",
+   "value": 18.7076
+  },
+  {
+   "date": "2024-Q4",
+   "value": 19.0928
+  },
+  {
+   "date": "2025-Q1",
+   "value": 19.9314
+  },
+  {
+   "date": "2025-Q2",
+   "value": 19.9944
+  },
+  {
+   "date": "2025-Q3",
+   "value": 20.067
+  },
+  {
+   "date": "2025-Q4",
+   "value": 20.3917
+  },
+  {
+   "date": "2026-Q1",
+   "value": 20.7181
+  },
+  {
+   "date": "2026-Q2",
+   "value": 20.8323
+  }
+ ]
+}
