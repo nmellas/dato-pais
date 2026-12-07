@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+import { comunaProfiles, regionProfiles } from '../lib/profiles';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const series = datasets.filter((d) => d.geo_level === 'region' || d.geo_level === 'comuna')
+  .map((d) => ({ id: d.id, t: d.title, g: d.geo_level, u: d.unit, f: d.frequency, j: d.files.json }))
+  .sort((a, b) => a.t.localeCompare(b.t, 'es'));
+const terr = {
+  region: [...regionProfiles().values()].map((p) => [p.cut, p.name]).sort((a, b) => a[1].localeCompare(b[1], 'es')),
+  comuna: [...comunaProfiles().values()].map((p) => [p.cut, `${p.name} (${p.region})`]).sort((a, b) => a[1].localeCompare(b[1], 'es')),
+};
+---
+<Base title="Comparador de territorios" description="Compara regiones o comunas de Chile lado a lado en cualquier indicador oficial: desempleo, pobreza, población, ingresos y más.">
+  <article class="wrap page">
+    <p class="eyebrow">Herramientas</p>
+    <h1>Comparador de territorios</h1>
+    <p class="muted lede">Elige un indicador y hasta 8 regiones o comunas para verlas lado a lado en el tiempo.</p>
+    <div class="ctl">
+      <label>Nivel <select id="lvl"><option value="region">Regiones</option><option value="comuna">Comunas</option></select></label>
+      <label class="grow">Indicador <select id="ser"></select></label>
+    </div>
+    <div class="ctl">
+      <label class="grow">Agregar territorio <input id="add" list="terrlist" placeholder="Escribe un nombre y elígelo de la lista" autocomplete="off" /></label>
+      <datalist id="terrlist"></datalist>
+    </div>
+    <p id="chips" class="chips"></p>
+    <p class="small muted" id="unit"></p>
+    <div id="chart" class="plot"></div>
+    <div id="tbl"></div>
+    <p class="small"><button class="btn copy" id="share">Copiar enlace a esta comparación</button> <a id="src" href="#">Ver la serie completa →</a></p>
+  </article>
+</Base>
+<style>
+.page{padding-top:40px}.lede{max-width:65ch}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.ctl label{display:grid;gap:4px;font-size:.85rem}.ctl .grow{flex:1;min-width:260px}
+.ctl select,.ctl input{width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:30px}
+.chips :global(button){border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:14px;padding:3px 10px 3px 8px;font:inherit;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chips :global(i){width:10px;height:10px;border-radius:50%;display:inline-block}
+#chart{border-top:1px solid var(--ink);padding-top:12px;min-height:200px}
+</style>
+<script define:vars={{ series, terr, base }}>
+window.__cmp = { series, terr, base };
+</script>
+<script>
+  import * as Plot from '@observablehq/plot';
+  import { toDate, yTickFor } from '../lib/chartUtil';
+  const { series, terr, base } = (window as any).__cmp;
+  const COLORS = ['#1d4ed8', '#e4572e', '#2a9d8f', '#9c27b0', '#f4a261', '#264653', '#c2185b', '#6d8f00'];
+  const $ = (id: string) => document.getElementById(id) as any;
+  const q = new URLSearchParams(location.search);
+  let lvl: 'region' | 'comuna' = q.get('nivel') === 'comuna' ? 'comuna' : 'region';
+  let chosen: string[] = (q.get('t') ?? '').split(',').filter(Boolean);
+  const cache: Record<string, any> = {};
+  const nameOf = (c: string) => (terr[lvl].find((x: string[]) => x[0] === c) ?? [c, c])[1];
+  function fillSeries(keep?: string) {
+    const list = series.filter((s: any) => s.g === lvl);
+    $('ser').innerHTML = list.map((s: any) => `<option value="${s.id}">${s.t}</option>`).join('');
+    const def = lvl === 'region' ? 'ene-desocupacion-regional' : 'casen-pobreza-ingresos-comunal';
+    $('ser').value = list.some((s: any) => s.id === keep) ? keep : list.some((s: any) => s.id === def) ? def : list[0]?.id;
+    $('terrlist').innerHTML = terr[lvl].map((x: string[]) => `<option value="${x[1]}"></option>`).join('');
+  }
+  async function draw() {
+    const s = series.find((x: any) => x.id === $('ser').value);
+    if (!s) return;
+    $('src').href = `${base}/datos/${s.id}/`;
+    $('chips').innerHTML = chosen.map((c, i) => `<button data-c="${c}" title="Quitar"><i style="background:${COLORS[i]}"></i>${nameOf(c)} ✕</button>`).join('') || '<span class="small muted">Agrega territorios para comparar.</span>';
+    const u = new URL(location.href); u.searchParams.set('nivel', lvl); u.searchParams.set('serie', s.id); u.searchParams.set('t', chosen.join(',')); history.replaceState(null, '', u);
+    const data = (cache[s.id] ??= await (await fetch(`${base}/data/${s.j}`)).json()).data;
+    const key = lvl === 'region' ? 'region_code' : 'comuna_code';
+    const rows = data.filter((r: any) => r.value != null && chosen.includes(r[key])).map((r: any) => ({ ...r, d: toDate(r.date), k: nameOf(r[key]), i: chosen.indexOf(r[key]) }));
+    $('unit').textContent = s.u;
+    const el = $('chart'), width = el.clientWidth || 800;
+    if (!rows.length) { el.innerHTML = '<p class="small muted">Sin datos para los territorios elegidos.</p>'; $('tbl').innerHTML = ''; return; }
+    const one = new Set(rows.map((r: any) => r.date)).size === 1;
+    el.replaceChildren(Plot.plot({
+      width, height: Math.min(440, width * 0.55), marginLeft: /pesos/.test(s.u) ? 84 : 56,
+      x: one ? { label: null } : { label: null, type: 'time' }, y: { label: null, grid: true, tickFormat: yTickFor(s.u), zero: one },
+      color: { domain: chosen.map(nameOf), range: COLORS },
+      style: { background: 'transparent' },
+      marks: one
+        ? [Plot.barY(rows, { x: 'k', y: 'value', fill: 'k', tip: true }), Plot.ruleY([0])]
+        : [Plot.lineY(rows, { x: 'd', y: 'value', stroke: 'k', strokeWidth: 2 }), Plot.dot(rows, { x: 'd', y: 'value', fill: 'k', r: rows.length < 200 ? 2.5 : 0 }),
+           Plot.tip(rows, Plot.pointer({ x: 'd', y: 'value', title: (r: any) => `${r.k}\n${r.date}: ${r.value.toLocaleString('es-CL')}` }))],
+    }));
+    const last = chosen.map((c) => { const rs = rows.filter((r: any) => r[key] === c); return rs.sort((a: any, b: any) => (a.date < b.date ? 1 : -1))[0]; }).filter(Boolean);
+    $('tbl').innerHTML = `<table><thead><tr><th>Territorio</th><th>Último período</th><th class="n">Valor</th></tr></thead><tbody>${last.map((r: any) => `<tr><td><a href="${base}/${lvl}/${r[key]}/">${r.k}</a></td><td>${r.date}</td><td class="n">${r.value.toLocaleString('es-CL', { maximumFractionDigits: 2 })}</td></tr>`).join('')}</tbody></table>`;
+  }
+  $('lvl').value = lvl;
+  fillSeries(q.get('serie') ?? undefined);
+  if (!chosen.length) chosen = lvl === 'region' ? ['13', '08', '05'] : ['13101', '13201', '13114'];
+  $('lvl').addEventListener('change', () => { lvl = $('lvl').value; chosen = lvl === 'region' ? ['13', '08', '05'] : ['13101', '13201', '13114']; fillSeries(); draw(); });
+  $('ser').addEventListener('change', draw);
+  $('add').addEventListener('change', () => {
+    const hit = terr[lvl].find((x: string[]) => x[1].toLowerCase() === $('add').value.trim().toLowerCase());
+    if (hit && !chosen.includes(hit[0]) && chosen.length < 8) { chosen.push(hit[0]); draw(); }
+    $('add').value = '';
+  });
+  $('chips').addEventListener('click', (e: any) => { const b = e.target.closest('button'); if (b) { chosen = chosen.filter((c) => c !== b.dataset.c); draw(); } });
+  $('share').addEventListener('click', async () => { await navigator.clipboard.writeText(location.href); $('share').textContent = 'Enlace copiado ✓'; setTimeout(() => ($('share').textContent = 'Copiar enlace a esta comparación'), 1500); });
+  let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });
+  draw();
+</script>
