@@ -12,7 +12,7 @@ const sources = [...new Set(rows.map((d) => d.source_short || d.source))].sort()
   <section class="wrap" style="padding-top:40px">
     <p class="eyebrow">Data catalog</p>
     <h1>All series</h1>
-    <p class="lede muted">{datasets.length} series with direct CSV and JSON downloads. Titles and units are translated; the original Spanish title is shown below each one. Chart pages are in Spanish.</p>
+    <p class="lede muted">{datasets.length} series with direct CSV and JSON downloads. Titles and units are translated; the original Spanish title is shown below each one. Each series has an English page with chart, table, download and citation.</p>
     <div class="flt">
       <label>Search <input id="q" type="search" placeholder="e.g. unemployment, copper, poverty, GDP" autocomplete="off" /></label>
       <label>Topic <select id="t"><option value="">All topics</option>{topics.map((t) => <option value={t}>{TOPICS[t] ?? t}</option>)}</select></label>
@@ -24,7 +24,7 @@ const sources = [...new Set(rows.map((d) => d.source_short || d.source))].sort()
       <thead><tr><th>Series</th><th>Geography</th><th>Frequency</th><th>Unit</th><th>Latest</th><th>Source</th><th>Download</th></tr></thead>
       <tbody>{rows.map((d) => (
         <tr data-t={d.topic} data-g={d.geo_level} data-s={d.source_short || d.source} data-q={`${d.en} ${d.title} ${d.id} ${TOPICS[d.topic] ?? ''}`.toLowerCase()}>
-          <td><a href={`${base}/datos/${d.id}/`} hreflang="es">{d.en}</a><span class="es">{d.title} · <code>{d.id}</code></span></td>
+          <td><a href={`${base}/en/data/${d.id}/`}>{d.en}</a><span class="es">{d.title} · <code>{d.id}</code></span></td>
           <td>{GEO[d.geo_level]?.replace(/ \(\d+\)/, '') ?? d.geo_level}</td>
           <td>{FREQ[d.frequency] ?? d.frequency}</td>
           <td>{unitEn(d.unit)}</td>

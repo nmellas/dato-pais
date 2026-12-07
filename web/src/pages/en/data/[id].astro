@@ -1,0 +1,141 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadCatalog, loadSeries, type Dataset } from '../../../lib/catalog';
+import { titleEn, unitEn, TOPICS, GEO, FREQ, SRC_EN } from '../../../lib/en';
+export function getStaticPaths() {
+  return loadCatalog().datasets.map((d) => ({ params: { id: d.id }, props: { d } }));
+}
+const { d } = Astro.props as { d: Dataset };
+const rows = loadSeries(d);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const site = (Astro.site?.href ?? 'https://datopais.cl/').replace(/\/$/, '') + base;
+const en = titleEn(d.id, d.title);
+const unit = unitEn(d.unit);
+const isRegional = d.geo_level === 'region', isComunal = d.geo_level === 'comuna';
+const valid = rows.filter((r) => r.value != null);
+const first = valid[0]?.date, last = valid.at(-1)?.date;
+const num = (v: number | null | undefined) => (v == null ? '—' : v.toLocaleString('en-US', { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 100 ? 1 : 2 }));
+const table = isRegional || isComunal
+  ? rows.filter((r) => r.date === last && r.value != null).sort((a, b) => (b.value ?? 0) - (a.value ?? 0))
+  : valid.slice(-12).reverse();
+const csvUrl = `${site}/data/${d.files.csv}`;
+const dtype = isComunal ? ', dtype={"comuna_code": str}' : isRegional ? ', dtype={"region_code": str}' : '';
+const py = `import pandas as pd\ndf = pd.read_csv("${csvUrl}", skiprows=3${dtype})`;
+const rcode = `df <- read.csv("${csvUrl}", skip = 3, fileEncoding = "UTF-8-BOM")`;
+const stata = `import delimited "${csvUrl}", varnames(4) rowrange(5) clear`;
+const dbCite = 'Mella, N. (2026). Dato País: base de datos de indicadores económicos y sociales de Chile [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24929455';
+const src = SRC_EN[d.source_short ?? ''] ? `${SRC_EN[d.source_short!]} — ${d.source}` : d.source;
+---
+<Base lang="en" alt={`/datos/${d.id}/`} title={en} description={`${en} (${unit}). ${GEO[d.geo_level] ?? ''} data for Chile, ${first}–${last}. Source: ${d.source}. Free CSV/JSON download.`}>
+  <article class="wrap page">
+    <a class="back" href={`${base}/en/data`}>← Data catalog</a>
+    <p class="eyebrow">{TOPICS[d.topic] ?? d.topic} · {GEO[d.geo_level] ?? d.geo_level} · {FREQ[d.frequency] ?? d.frequency}</p>
+    <h1>{en}</h1>
+    <p class="muted orig">Original title (Spanish): {d.title} · id <code>{d.id}</code></p>
+
+    <div class="grid">
+      <section>
+        <div class="chart-head"><span class="muted">{unit}</span>
+          {isRegional && <select id="reg" aria-label="Region"><option value="">All regions</option>{[...new Map(rows.map((r: any) => [r.region_code, r.region])).entries()].sort().map(([c, n]) => <option value={c}>{n}</option>)}</select>}
+        </div>
+        <div id="chart" data-json={`${base}/data/${d.files.json}`} data-kind={isComunal ? 'comuna' : isRegional ? 'region' : 'pais'}></div>
+        {isComunal && <p class="note">Distribution across municipalities in each period: the box spans the 25th to 75th percentile and the line is the median.</p>}
+        <p class="note"><a href={`${base}/datos/${d.id}/`} hreflang="es">Interactive version in Spanish</a> (year range, country comparisons, second axis{isRegional ? ', regional map' : isComunal ? ', municipal map' : ''}, image download).</p>
+
+        <h3 style="margin-top:32px">{isRegional ? `By region, ${last}` : isComunal ? `By municipality, ${last} (${table.length})` : 'Latest observations'}</h3>
+        <div class="tscroll"><table>
+          <thead><tr>{isRegional && <th>Region</th>}{isComunal && <th>Municipality</th>}<th>Period</th><th class="n">Value</th></tr></thead>
+          <tbody>{table.map((r: any) => <tr>{isRegional && <td>{r.region}</td>}{isComunal && <td>{r.comuna}</td>}<td>{r.date}</td><td class="n">{num(r.value)}</td></tr>)}</tbody>
+        </table></div>
+
+        {(d.description || d.notes) && <div class="notes">
+          <p class="eyebrow">Description and methodological notes (in Spanish, as published)</p>
+          {d.description && <p>{d.description}</p>}
+          {d.notes && <p>{d.notes}</p>}
+        </div>}
+      </section>
+
+      <aside>
+        <div class="box">
+          <p class="eyebrow">Download</p>
+          <div class="dl"><a class="btn primary" href={`${base}/data/${d.files.csv}`} download>CSV</a> <a class="btn" href={`${base}/data/${d.files.json}`} download>JSON</a></div>
+          <p class="small muted">CSV: the first 3 lines are comments with source, citation and license; then <code>date,value</code>{isRegional ? ',region_code,region' : isComunal ? ',comuna_code,comuna,region_code' : ''}.</p>
+          <details open><summary class="small">Python</summary><pre>{py}</pre></details>
+          <details><summary class="small">R</summary><pre>{rcode}</pre></details>
+          <details><summary class="small">Stata</summary><pre>{stata}</pre></details>
+        </div>
+        <div class="box">
+          <p class="eyebrow">About this series</p>
+          <table class="facts">
+            <tr><th>Unit</th><td>{unit}</td></tr>
+            <tr><th>Frequency</th><td>{FREQ[d.frequency] ?? d.frequency}</td></tr>
+            <tr><th>Coverage</th><td>{first} – {last}</td></tr>
+            <tr><th>Geography</th><td>{GEO[d.geo_level] ?? d.geo_level}</td></tr>
+            <tr><th>Source</th><td><a href={d.source_url} target="_blank" rel="noopener">{src}</a></td></tr>
+            <tr><th>Retrieved</th><td>{d.updated}</td></tr>
+          </table>
+          {d.license && <p class="small"><span class="muted">License (as stated by the source, in Spanish):</span> {d.license}</p>}
+        </div>
+        <div class="box">
+          <p class="eyebrow">How to cite</p>
+          <p class="small muted">Original source:</p>
+          <p class="cite">{d.citation}</p>
+          <p class="small muted">Database:</p>
+          <p class="cite">{dbCite}</p>
+        </div>
+      </aside>
+    </div>
+  </article>
+</Base>
+<script>
+  import * as Plot from '@observablehq/plot';
+  import { toDate } from '../../../lib/chartUtil';
+  import { regionColor } from '../../../lib/regionColors';
+  const el = document.getElementById('chart')!;
+  const reg = document.getElementById('reg') as HTMLSelectElement | null;
+  const kind = el.dataset.kind;
+  let rows: any[] = [];
+  const tick = (v: number) => (Math.abs(v) >= 10000 ? v.toLocaleString('en-US', { notation: 'compact', maximumFractionDigits: 1 }) : v.toLocaleString('en-US'));
+  function draw() {
+    if (!rows.length) return;
+    const width = el.clientWidth || 700, height = Math.min(420, Math.max(260, width * 0.55));
+    const data = rows.filter((r) => r.value != null).map((r) => ({ ...r, d: toDate(r.date) }));
+    const base = { width, height, marginLeft: 60, x: { label: null }, y: { label: null, grid: true, tickFormat: tick }, style: { background: 'transparent', color: 'var(--ink-2)' } };
+    let marks: any[];
+    if (kind === 'comuna') {
+      const ds = [...new Set(data.map((r) => r.date))], step = Math.ceil(ds.length / 10);
+      el.replaceChildren(Plot.plot({ ...base, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, marks: [Plot.boxY(data, { x: 'date', y: 'value', fill: 'var(--accent)', fillOpacity: 0.15, stroke: 'var(--ink)', r: 1.2 })] }));
+      return;
+    } else if (kind === 'region') {
+      const sel = reg?.value;
+      marks = [Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r: any) => (!sel ? regionColor(r.region_code) : 'var(--rule)'), strokeWidth: 1.3 })];
+      if (sel) marks.push(Plot.lineY(data.filter((r) => r.region_code === sel), { x: 'd', y: 'value', stroke: regionColor(sel), strokeWidth: 2.6 }));
+      marks.push(Plot.tip(data, Plot.pointer({ x: 'd', y: 'value', title: (r: any) => `${r.region}\n${r.date}: ${r.value.toLocaleString('en-US')}` })));
+    } else {
+      marks = [Plot.areaY(data, { x: 'd', y: 'value', fill: 'var(--accent)', fillOpacity: 0.06 }), Plot.lineY(data, { x: 'd', y: 'value', stroke: 'var(--accent)', strokeWidth: 1.8 }),
+        Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r: any) => `${r.date}: ${r.value.toLocaleString('en-US')}` }))];
+    }
+    el.replaceChildren(Plot.plot({ ...base, marks: [Plot.ruleY([0], { stroke: 'var(--rule)' }), ...marks] }));
+  }
+  fetch(el.dataset.json!).then((r) => r.json()).then((j) => { rows = j.data; draw(); });
+  reg?.addEventListener('change', draw);
+  let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });
+</script>
+<style>
+.page{padding-top:40px} .back{font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:22px}
+.orig{font-size:.85rem;margin-top:-6px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:28px}
+.chart-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-size:.85rem}
+#chart{min-height:280px;border-top:1px solid var(--ink);padding-top:12px}
+.tscroll{max-height:480px;overflow:auto}
+.note{font-size:.82rem;color:var(--ink-2)}
+.notes{background:var(--card);border-left:3px solid var(--accent-2);padding:10px 14px;margin:24px 0;font-size:.86rem}.notes p{margin:4px 0}
+.box{border-top:1px solid var(--ink);padding:14px 0 22px}
+.dl{display:flex;gap:8px;margin:8px 0}
+.facts{font-size:.85rem;width:100%}.facts th{text-align:left;font-weight:500;color:var(--ink-3);padding-right:10px;white-space:nowrap;vertical-align:top}
+.cite{font-size:.85rem;background:var(--card);border-left:3px solid var(--accent);padding:8px 10px;margin-top:2px}
+pre{font-size:.72rem;background:var(--card);padding:10px;overflow:auto;border:1px solid var(--rule)}
+details{margin-top:10px} summary{cursor:pointer}
+.small{font-size:.8rem}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
