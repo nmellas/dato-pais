@@ -15,6 +15,7 @@ export function GET() {
     ['Inicio', '/', 'home', 'Portada con el buscador y los últimos datos', 'inicio portada principal home'],
     ['Mapa regional', '/regiones', 'map', '16 regiones, ranking y evolución', 'mapa regiones regional territorio comparar regiones coropletico'],
     ['Gran Santiago, comuna por comuna', '/comunas', 'map', 'Mapa comunal (Gran Santiago y resto de Chile)', 'mapa comunas comunal santiago gran santiago municipios barrios'],
+    ['Ficha de tu comuna', '/comuna/', 'map', 'Todos los indicadores de cada comuna y su posición en el país', 'ficha comunal mi comuna fichas comunas indicadores comunales perfil comunal'],
     ['Catálogo de datos', '/datos', 'list', 'Todas las series con filtros', 'catalogo lista todas las series descargar datasets bases de datos'],
     ['Acerca de', '/acerca', 'book', 'Qué es Dato País, origen de los datos, licencias y método', 'acerca de quienes somos contacto fuentes metodologia licencias citar como citar origen'],
   ];
@@ -60,7 +61,7 @@ export function GET() {
     for (const g of com.objects.comunas.geometries) {
       const { cut, nombre, region } = g.properties;
       const gs = GRAN_SANTIAGO.has(cut);
-      out.push({ k: 'comuna', t: nombre, u: `${base}/comunas?comuna=${cut}`, ic: 'comuna', sub: `Comuna · ${gs ? 'Gran Santiago' : regName[region] ?? ''}`, g: norm(`${nombre} comuna municipio ${regName[region] ?? ''} ${gs ? 'gran santiago santiago' : ''}`) });
+      out.push({ k: 'comuna', t: nombre, u: `${base}/comuna/${cut}/`, ic: 'comuna', sub: `Ficha comunal · ${gs ? 'Gran Santiago' : regName[region] ?? ''}`, g: norm(`${nombre} comuna municipio ${regName[region] ?? ''} ${gs ? 'gran santiago santiago' : ''}`) });
     }
   } catch { /* geografía opcional */ }
 

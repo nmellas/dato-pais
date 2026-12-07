@@ -8,7 +8,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
 const en = lang === 'en';
 const altHref = alt ?? (en ? '/' : '/en/');
-const navEs = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/comuna/', 'Mi comuna'], ['/datos', 'Catálogo'], ['/comparar', 'Comparar'], ['/api', 'API'], ['/acerca', 'Acerca de'] ];
+const navEs = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/comparar', 'Comparar'], ['/api', 'API'], ['/acerca', 'Acerca de'] ];
 const navEn = [ ['/en/', 'Home'], ['/en/data', 'Data catalog'], ['/en/api', 'API & downloads'], ['/regiones', 'Maps (ES)'] ];
 const nav = en ? navEn : navEs;
 ---
