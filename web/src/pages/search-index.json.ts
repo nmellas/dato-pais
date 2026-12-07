@@ -61,7 +61,7 @@ export function GET() {
     for (const g of com.objects.comunas.geometries) {
       const { cut, nombre, region } = g.properties;
       const gs = GRAN_SANTIAGO.has(cut);
-      out.push({ k: 'comuna', t: nombre, u: `${base}/comuna/${cut}/`, ic: 'comuna', sub: `Ficha comunal · ${gs ? 'Gran Santiago' : regName[region] ?? ''}`, g: norm(`${nombre} comuna municipio ${regName[region] ?? ''} ${gs ? 'gran santiago santiago' : ''}`) });
+      out.push({ k: 'comuna', t: nombre, u: `${base}/comunas?comuna=${cut}`, ic: 'comuna', sub: `Comuna · ${gs ? 'Gran Santiago' : regName[region] ?? ''}`, g: norm(`${nombre} comuna municipio ${regName[region] ?? ''} ${gs ? 'gran santiago santiago' : ''}`) });
     }
   } catch { /* geografía opcional */ }
 
