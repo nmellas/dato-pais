@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:48:13Z",
+ "generated": "2026-12-07T09:03:40Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -5484,9 +5484,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/base-2017/ine_estimaciones-y-proyecciones-2002-2035_base-2017_comunas0381d25bc2224f51b9770a705a434b74.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.",
    "last_observation": "2035",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ine-pct-0-14-proyectada-comuna.json",
     "csv": "series/ine-pct-0-14-proyectada-comuna.csv"
@@ -5508,9 +5508,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/base-2017/ine_estimaciones-y-proyecciones-2002-2035_base-2017_comunas0381d25bc2224f51b9770a705a434b74.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.",
    "last_observation": "2035",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ine-pct-65mas-proyectada-comuna.json",
     "csv": "series/ine-pct-65mas-proyectada-comuna.csv"
@@ -5532,9 +5532,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/base-2017/ine_estimaciones-y-proyecciones-2002-2035_base-2017_comunas0381d25bc2224f51b9770a705a434b74.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2035, base Censo 2017, comunas. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.",
    "last_observation": "2035",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ine-poblacion-proyectada-comuna.json",
     "csv": "series/ine-poblacion-proyectada-comuna.csv"
@@ -5542,6 +5542,29 @@
    "comuna_code_system": "CUT-5",
    "projection_from": "2018",
    "notes": "Estimaciones (2002-2017) y proyecciones (2018-2035) de población del INE con base en el Censo 2017, suma de sexo y edad simple. Esta base NO incorpora el Censo 2024: sus totales difieren de la población censada en 2024 (ver datasets censo2024-*) y, para calcular indicadores per cápita recientes, hay que tener presente esa diferencia. El INE publicó en noviembre de 2026 la base 2024 solo a nivel país y región; cuando publique las comunales, este conector debe migrarse. Fecha de referencia de la población: ver la metodología del INE de la base 2017 (no indicada en el CSV). "
+  },
+  {
+   "id": "ine-poblacion-proyectada-nacional",
+   "title": "Población total de Chile (estimada y proyectada, INE)",
+   "description": "Población total del país estimada y proyectada por el INE con base en el Censo 2024 (2002-2050): número de habitantes de Chile al 30 de junio de cada año.",
+   "topic": "demografia",
+   "geo_level": "pais",
+   "frequency": "A",
+   "unit": "personas",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/proyección-base-2024/estimaciones-y-proyecciones-de-población-2002-2050_base-2024_nivel_regional_base-de-datos.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.",
+   "last_observation": "2050",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ine-poblacion-proyectada-nacional.json",
+    "csv": "series/ine-poblacion-proyectada-nacional.csv"
+   },
+   "projection_from": "2025",
+   "notes": "Estimaciones y proyecciones de población del INE con base en el Censo 2024 (2002-2050), suma de sexo y edad simple. Los años recientes y futuros son proyecciones. La planilla indica como fecha de referencia el 1 de enero de cada año; no es comparable en nivel con la base 2017.  Total nacional = suma de las 16 regiones."
   },
   {
    "id": "ine-poblacion-proyectada-region-base2024",
@@ -5556,9 +5579,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/proyección-base-2024/estimaciones-y-proyecciones-de-población-2002-2050_base-2024_nivel_regional_base-de-datos.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.",
    "last_observation": "2050",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ine-poblacion-proyectada-region-base2024.json",
     "csv": "series/ine-poblacion-proyectada-region-base2024.csv"

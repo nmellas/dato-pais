@@ -31,6 +31,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 </Base>
 <script>
   import * as d3 from 'd3';
+  import { zoomLayer, resetZoom } from '../lib/mapZoom';
   import { feature } from 'topojson-client';
   import * as Plot from '@observablehq/plot';
   import { toDate, yTick } from '../lib/chartUtil';
@@ -84,8 +85,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     svg.attr('viewBox', `0 0 ${W} ${H}`);
     const proj = d3.geoTransverseMercator().rotate([71, 0]).fitSize([W, H], geo);
     const path = d3.geoPath(proj);
-    svg.selectAll('path').data(geo.features, (f: any) => f.properties.cut).join('path')
-      .attr('d', path as any)
+    const zg = zoomLayer('#map', document.querySelector('.mapcol') as HTMLElement);
+    zg.selectAll('path').data(geo.features, (f: any) => f.properties.cut).join('path')
+      .attr('d', path as any).attr('vector-effect', 'non-scaling-stroke')
       .attr('fill', (f: any) => { const r = cur.get(f.properties.cut); return r?.value != null ? color(r.value, f.properties.cut) : 'var(--paper-2)'; })
       .attr('fill-opacity', (f: any) => (selected && f.properties.cut !== selected ? 0.35 : 1))
       .attr('stroke', (f: any) => (f.properties.cut === selected ? 'var(--ink)' : 'var(--paper)'))
@@ -99,11 +101,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       })
       .on('mouseleave', () => (tip.hidden = true))
       .on('click', (_: any, f: any) => { selected = selected === f.properties.cut ? null : f.properties.cut; render(); });
-    svg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
+    zg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
     // Leyenda
     const lg = document.getElementById('legend')!;
     if (mode === 'valor') lg.replaceChildren(Plot.legend({ color: { type: 'sequential', scheme: 'plasma', domain: scale.domain() }, width: 240, label: meta.unit, tickFormat: (d: number) => d.toLocaleString('es-CL') }));
-    else lg.innerHTML = '<p class="small muted">Cada región tiene su propio color, igual en el mapa, el ranking y los gráficos. El valor está en el ranking y en el tooltip.</p>';
+    else lg.replaceChildren();
     // Ranking
     const ranked = [...cur.values()].filter((r) => r.value != null).sort((a, b) => b.value! - a.value!);
     const rank = document.getElementById('rank')!;

@@ -52,3 +52,12 @@
 .spot-modal .spot-panel{position:relative}
 @media (max-width:760px){.spot-panel{grid-template-columns:1fr}.spot-preview{display:none}.spot-list{border-right:0}.spot-foot{display:none}.spot-input{font-size:1rem}.spot-kbd,.spot-count{display:none}}
 @media (prefers-reduced-motion:reduce){.spot *,.spot-panel{animation:none!important;opacity:1!important;transition:none!important}}
+
+/* Modo oscuro: vidrio oscuro y textos claros */
+:root[data-theme=dark] .spot{--glass:rgba(26,29,34,.94);--ring:rgba(255,255,255,.12)}
+:root[data-theme=dark] .spot-box{border-color:rgba(255,255,255,.12)}
+:root[data-theme=dark] .spot-input::placeholder{color:#868c96}
+:root[data-theme=dark] .spot-kbd,:root[data-theme=dark] .spot-foot kbd,:root[data-theme=dark] .spot-chip{background:rgba(255,255,255,.08)}
+:root[data-theme=dark] .spot-btn,:root[data-theme=dark] .spot-sugg button{background:rgba(255,255,255,.06)}
+:root[data-theme=dark] .spot-foot{background:rgba(18,20,23,.7)}
+:root[data-theme=dark] .spot-dialog::backdrop{background:rgba(0,0,0,.55)}

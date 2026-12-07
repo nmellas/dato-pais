@@ -74,7 +74,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <details open><summary class="small">Python</summary><pre>{py}</pre><button class="btn copy" data-copy={py}>Copiar</button></details>
           <details><summary class="small">R</summary><pre>{rcode}</pre><button class="btn copy" data-copy={rcode}>Copiar</button></details>
           <details><summary class="small">Stata</summary><pre>{stata}</pre><button class="btn copy" data-copy={stata}>Copiar</button></details>
-          <p class="small muted">URL estable, sin clave. JSON: <code class="url">{jsonUrl}</code> · <a href={`${base}/api`}>Documentación de la API</a> · <a href={`${base}/descargar`}>Combinar con otras series</a></p>
+          <p class="small muted">URL estable, sin clave. JSON: <code class="url">{jsonUrl}</code> · <a href={`${base}/api`}>Documentación de la API</a> · <a href={`${base}/descargar?series=${d.id}`}>Combinar con otras series</a></p>
         </div>
         <div class="box">
           <p class="eyebrow">Insertar gráfico</p>

@@ -6,4 +6,6 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: process.env.SITE_URL || 'http://localhost:4321',
   base: process.env.BASE_PATH || '/',
+  // CSS dentro de cada página: una página guardada en caché nunca queda sin estilos tras un despliegue
+  build: { inlineStylesheets: 'always' },
 });

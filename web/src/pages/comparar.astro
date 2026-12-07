@@ -26,7 +26,7 @@ const terr = {
       <datalist id="terrlist"></datalist>
     </div>
     <p id="chips" class="chips"></p>
-    <p class="small muted" id="unit"></p>
+    <div class="head"><p class="small muted" id="unit"></p><span class="range small" id="range">Desde <select id="y0" aria-label="Año inicial"></select> hasta <select id="y1" aria-label="Año final"></select></span></div>
     <div id="chart" class="plot"></div>
     <div id="tbl"></div>
     <p class="small"><button class="btn copy" id="share">Copiar enlace a esta comparación</button> <a id="src" href="#">Ver la serie completa →</a></p>
@@ -36,6 +36,8 @@ const terr = {
 .page{padding-top:40px}.lede{max-width:65ch}
 .ctl{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.ctl label{display:grid;gap:4px;font-size:.85rem}.ctl .grow{flex:1;min-width:260px}
 .ctl select,.ctl input{width:100%}
+.head{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;align-items:center;margin-top:8px}.head p{margin:0}
+.range{display:inline-flex;gap:6px;align-items:center}.range select{font:inherit;padding:3px 28px 3px 8px;background-position:right 8px center}
 .chips{display:flex;flex-wrap:wrap;gap:8px;min-height:30px}
 .chips :global(button){border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:14px;padding:3px 10px 3px 8px;font:inherit;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .chips :global(i){width:10px;height:10px;border-radius:50%;display:inline-block}
@@ -54,6 +56,8 @@ window.__cmp = { series, terr, base };
   let lvl: 'region' | 'comuna' = q.get('nivel') === 'comuna' ? 'comuna' : 'region';
   let chosen: string[] = (q.get('t') ?? '').split(',').filter(Boolean);
   const cache: Record<string, any> = {};
+  let yr: [string, string] | null = q.get('desde') ? [q.get('desde')!, q.get('hasta') ?? '9999'] : null;
+  let lastSer = '';
   const nameOf = (c: string) => (terr[lvl].find((x: string[]) => x[0] === c) ?? [c, c])[1];
   function fillSeries(keep?: string) {
     const list = series.filter((s: any) => s.g === lvl);
@@ -70,7 +74,21 @@ window.__cmp = { series, terr, base };
     const u = new URL(location.href); u.searchParams.set('nivel', lvl); u.searchParams.set('serie', s.id); u.searchParams.set('t', chosen.join(',')); history.replaceState(null, '', u);
     const data = (cache[s.id] ??= await (await fetch(`${base}/data/${s.j}`)).json()).data;
     const key = lvl === 'region' ? 'region_code' : 'comuna_code';
-    const rows = data.filter((r: any) => r.value != null && chosen.includes(r[key])).map((r: any) => ({ ...r, d: toDate(r.date), k: nameOf(r[key]), i: chosen.indexOf(r[key]) }));
+    // Rango de años: se rehace la lista al cambiar de serie y se conserva la elección si cabe
+    const years = [...new Set(data.map((r: any) => String(r.date).slice(0, 4)))].sort() as string[];
+    if (s.id !== lastSer) {
+      lastSer = s.id;
+      const opts = years.map((y) => `<option>${y}</option>`).join('');
+      $('y0').innerHTML = opts; $('y1').innerHTML = opts;
+      $('y0').value = yr && years.includes(yr[0]) ? yr[0] : years[0];
+      $('y1').value = yr && years.includes(yr[1]) ? yr[1] : years.at(-1);
+      $('range').hidden = years.length < 2;
+    }
+    const y0 = $('y0').value ?? '0000', y1 = $('y1').value ?? '9999';
+    if (y0 !== years[0] || y1 !== years.at(-1)) { u.searchParams.set('desde', y0); u.searchParams.set('hasta', y1); } else { u.searchParams.delete('desde'); u.searchParams.delete('hasta'); }
+    history.replaceState(null, '', u);
+    const inR = (d: string) => { const y = String(d).slice(0, 4); return y >= y0 && y <= y1; };
+    const rows = data.filter((r: any) => r.value != null && chosen.includes(r[key]) && inR(r.date)).map((r: any) => ({ ...r, d: toDate(r.date), k: nameOf(r[key]), i: chosen.indexOf(r[key]) }));
     $('unit').textContent = s.u;
     const el = $('chart'), width = el.clientWidth || 800;
     if (!rows.length) { el.innerHTML = '<p class="small muted">Sin datos para los territorios elegidos.</p>'; $('tbl').innerHTML = ''; return; }
@@ -93,6 +111,11 @@ window.__cmp = { series, terr, base };
   if (!chosen.length) chosen = lvl === 'region' ? ['13', '08', '05'] : ['13101', '13201', '13114'];
   $('lvl').addEventListener('change', () => { lvl = $('lvl').value; chosen = lvl === 'region' ? ['13', '08', '05'] : ['13101', '13201', '13114']; fillSeries(); draw(); });
   $('ser').addEventListener('change', draw);
+  const onRange = (which: 'y0' | 'y1') => () => {
+    if ($('y0').value > $('y1').value) $(which === 'y0' ? 'y1' : 'y0').value = $(which).value;
+    yr = [$('y0').value, $('y1').value]; draw();
+  };
+  $('y0').addEventListener('change', onRange('y0')); $('y1').addEventListener('change', onRange('y1'));
   $('add').addEventListener('change', () => {
     const hit = terr[lvl].find((x: string[]) => x[1].toLowerCase() === $('add').value.trim().toLowerCase());
     if (hit && !chosen.includes(hit[0]) && chosen.length < 8) { chosen.push(hit[0]); draw(); }

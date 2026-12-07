@@ -35,6 +35,10 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Modo claro por defecto; la elección claro/oscuro queda guardada en el navegador.
 - Celular: menú desplegable en el encabezado, sin desplazamiento horizontal y gráficos más altos.
 - Viviendas autorizadas por comuna (permisos de edificación del INE, 2016 y 2019-2024), en número y por cada 1.000 habitantes.
+- Zoom en los mapas (botones, pellizco y ctrl/⌘ + rueda), botón destacado «Ficha completa de la serie», comparador con rango de años.
+- Descarga combinada rediseñada: filtros por tema y fuente, chips de series elegidas y enlace desde el catálogo y cada serie.
+- Población total de Chile (INE, base Censo 2024, 2002-2050).
+- Las páginas llevan su CSS incluido y el despliegue conserva los scripts anteriores 14 días (evita páginas sin estilo tras publicar).
 
 ## Siguiente (en este orden)
 

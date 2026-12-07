@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadCatalog, loadSeries, FREQ } from '../lib/catalog';
+import { loadCatalog, loadSeries, FREQ, TOPICS } from '../lib/catalog';
 const { datasets } = loadCatalog();
 const terr = (lvl: 'region' | 'comuna') => {
   const pref = lvl === 'region' ? 'ine-poblacion-proyectada-region-base2024' : 'ine-poblacion-proyectada-comuna';
@@ -11,18 +11,19 @@ const terr = (lvl: 'region' | 'comuna') => {
 };
 const regions = terr('region'), comunas = terr('comuna');
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.unit, s: d.source_short ?? d.source, g: d.geo_level }))
+const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.unit, s: d.source_short ?? d.source, g: d.geo_level, p: d.topic, l: d.last_observation }))
   .sort((a, b) => a.t.localeCompare(b.t, 'es'));
 ---
 <Base title="Descarga combinada" description="Descarga varias series de Chile en un solo archivo, con fechas alineadas y transformaciones: variación anual, base 100, valores reales y en dólares.">
-  <article class="wrap prose">
+  <article class="wrap dlpage">
     <p class="eyebrow">Para investigadores</p>
     <h1>Descarga combinada</h1>
-    <p class="lede muted">Elige varias series de Chile, una región o una comuna (o un panel de todas) y descárgalas en un solo archivo, con las fechas alineadas. Todo se calcula en tu navegador a partir de los archivos públicos.</p>
+    <p class="lede muted">Elige varias series y descárgalas en un solo archivo, con las fechas alineadas. Todo se calcula en tu navegador a partir de los archivos públicos.</p>
 
-    <div class="box dlform">
+    <section class="step">
+      <h2><span>1</span> Territorio</h2>
       <div class="row">
-        <label>Territorio
+        <label>Nivel y territorio
           <select id="geo">
             <option value="pais">Chile (series nacionales)</option>
             <optgroup label="Regional"><option value="region:*">Todas las regiones (panel)</option>{regions.map(([c, n]) => <option value={`region:${c}`}>{n}</option>)}</optgroup>
@@ -32,21 +33,41 @@ const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.u
           <input id="com" list="comlist" placeholder="Escribe una comuna o deja vacío para todas" autocomplete="off" />
           <datalist id="comlist">{comunas.map(([c, n]) => <option value={n} data-c={c} />)}</datalist></label>
       </div>
-      <label>Buscar series <input id="q" type="search" placeholder="ej. imacec, desocupación, cobre" autocomplete="off" /></label>
-      <div id="opts" class="opts"></div>
-      <p class="small"><b>Seleccionadas:</b> <span id="sel" class="muted">ninguna</span></p>
+    </section>
+
+    <section class="step">
+      <h2><span>2</span> Series <small id="count" class="muted"></small></h2>
+      <div class="pick">
+        <aside class="facets" aria-label="Filtros">
+          <details open><summary>Tema</summary><div id="ftopic" class="fl"></div></details>
+          <details open><summary>Origen de los datos</summary><div id="fsrc" class="fl"></div></details>
+          <button id="fclear" type="button" class="link small">Quitar filtros</button>
+        </aside>
+        <div class="results">
+          <div class="rhead">
+            <input id="q" type="search" placeholder="Buscar: imacec, desocupación, cobre…" autocomplete="off" aria-label="Buscar series" />
+            <button id="all" type="button" class="btn">Marcar visibles</button>
+          </div>
+          <div id="opts" class="opts" role="group" aria-label="Series disponibles"></div>
+        </div>
+      </div>
+      <div class="selbar"><b>Seleccionadas (<span id="nsel">0</span>)</b> <span id="sel" class="chips"></span> <button id="none" type="button" class="link small" hidden>Vaciar</button></div>
+    </section>
+
+    <section class="step">
+      <h2><span>3</span> Formato</h2>
       <div class="row">
         <label>Frecuencia de salida
           <select id="freq"><option value="">Original (sin agregar)</option><option value="M">Mensual</option><option value="Q">Trimestral</option><option value="A">Anual</option></select></label>
         <label>Transformación
           <select id="tr"><option value="">Nivel (sin cambios)</option><option value="yoy">Variación % en 12 meses</option><option value="b100">Índice base 100 (primer período común)</option><option value="real">Real (deflactado por IPC, pesos del último período)</option><option value="usd">En dólares (dólar observado promedio)</option></select></label>
-        <label>Formato
+        <label>Archivo
           <select id="fmt"><option value="csv">CSV (coma)</option><option value="xls">CSV para Excel (punto y coma, coma decimal)</option></select></label>
       </div>
-      <button id="go" class="btn primary" disabled>Descargar</button>
+      <button id="go" class="btn primary big" disabled>Descargar</button>
       <p id="msg" class="small muted"></p>
-    </div>
-    <ul class="small muted">
+    </section>
+    <ul class="small muted notes">
       <li>Al agregar a una frecuencia menor se usa el <b>promedio</b> del período. Para flujos (exportaciones, nacimientos) quizá prefieras la suma: calcúlala desde la serie original.</li>
       <li>«Real» y «En dólares» requieren frecuencia mensual o menor y tienen sentido solo para montos en pesos.</li>
       <li>En modo panel el archivo queda en formato largo: una fila por período y territorio, con su código (región 01-16 o CUT comunal de 5 dígitos).</li>
@@ -55,30 +76,94 @@ const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.u
   </article>
 </Base>
 <style>
-.dlform{display:grid;gap:12px;margin:24px 0}
-.dlform input,.dlform select{width:100%;font:inherit;padding:8px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:inherit}
-.opts{max-height:260px;overflow:auto;border:1px solid var(--line,#ddd)}
-.opts label{display:flex;gap:8px;padding:4px 8px;font-size:.92rem;cursor:pointer}
-.opts label:hover{background:var(--card,#f4f4f4)}
-.opts .m{margin-left:auto;color:var(--muted,#777);font-size:.8rem;white-space:nowrap}
-.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.dlpage{padding-top:40px;max-width:1100px}.lede{max-width:65ch}
+.step{border-top:2px solid var(--ink);padding:18px 0 22px;margin-top:18px}
+.step h2{font-size:1.1rem;display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.step h2 span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font:600 .85rem var(--mono)}
+.step h2 small{font-weight:400;font-size:.8rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.row label{display:grid;gap:4px;font-size:.85rem}
+.row label[hidden]{display:none}
+.dlpage input,.dlpage select{width:100%}
+.pick{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px}
+.facets details{border:1px solid var(--rule);background:var(--card);border-radius:8px;padding:8px 10px;margin-bottom:10px}
+.facets summary{font:600 .8rem var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
+.fl{display:grid;gap:2px;margin-top:8px;max-height:280px;overflow:auto}
+.fl :global(label){display:flex;align-items:center;gap:8px;font-size:.88rem;padding:3px 2px;cursor:pointer;border-radius:4px}
+.fl :global(label:hover){background:var(--paper-2)}
+.fl :global(input){width:auto}
+.fl :global(span){margin-left:auto;font:400 .75rem var(--mono);color:var(--ink-3)}
+.fl :global(label.zero){opacity:.45}
+.link{background:none;border:0;color:var(--accent);cursor:pointer;padding:0;font:inherit;text-decoration:underline}
+.rhead{display:flex;gap:8px;margin-bottom:8px}.rhead input{flex:1}.rhead .btn{white-space:nowrap}
+.opts{height:420px;overflow:auto;border:1px solid var(--rule);border-radius:8px;background:var(--card)}
+.opts :global(label){display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;padding:8px 12px;border-bottom:1px solid var(--rule);cursor:pointer}
+.opts :global(label:hover){background:var(--paper-2)}
+.opts :global(label.on){background:color-mix(in srgb,var(--accent) 9%,var(--card))}
+.opts :global(input){grid-row:1/3;width:auto;margin-top:3px}
+.opts :global(.t){font-size:.92rem}
+.opts :global(.m){font-size:.76rem;color:var(--ink-3)}
+.opts :global(.empty){padding:24px;color:var(--ink-3);text-align:center}
+.selbar{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.88rem}
+.chips{display:contents}
+.chips :global(button){border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:14px;padding:3px 10px;font:inherit;font-size:.8rem;cursor:pointer;max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chips :global(button:hover){border-color:var(--accent-2)}
+.big{font-size:1rem;padding:.6em 1.4em;margin-top:14px}
+.notes{margin-top:24px}
+@media (max-width:760px){.pick{grid-template-columns:minmax(0,1fr)}.facets details{margin-bottom:6px}.facets details:not([open]){padding:6px 10px}.opts{height:360px}}
 </style>
-<script define:vars={{ list, base, FREQ, comunas }}>
+<script define:vars={{ list, base, FREQ, comunas, TOPICS }}>
 const $ = (id) => document.getElementById(id);
 const chosen = new Set();
+const fTopic = new Set(), fSrc = new Set();
 const norm = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const byId = new Map(list.map((d) => [d.id, d]));
+let visible = [];
+function facet(el, set, key, label, pool) {
+  const counts = new Map();
+  for (const d of pool) counts.set(d[key], (counts.get(d[key]) ?? 0) + 1);
+  const keys = [...new Set(list.filter((d) => d.g === $('geo').value.split(':')[0]).map((d) => d[key]))].sort((a, b) => label(a).localeCompare(label(b), 'es'));
+  el.innerHTML = keys.map((k) => `<label class="${counts.get(k) ? '' : 'zero'}"><input type="checkbox" value="${esc(k)}" ${set.has(k) ? 'checked' : ''}/> ${esc(label(k))}<span>${counts.get(k) ?? 0}</span></label>`).join('');
+}
 function render() {
   const w = norm($('q').value).split(/\s+/).filter(Boolean);
   const lvl = $('geo').value.split(':')[0];
-  const hits = list.filter((d) => d.g === lvl).filter((d) => chosen.has(d.id) || w.every((x) => norm(d.t + ' ' + d.id + ' ' + d.s).includes(x))).slice(0, 80);
-  $('opts').innerHTML = hits.map((d) => `<label><input type="checkbox" value="${d.id}" ${chosen.has(d.id) ? 'checked' : ''}/> ${d.t} <span class="m">${FREQ[d.f] ?? d.f} · ${d.s}</span></label>`).join('');
-  $('sel').textContent = chosen.size ? [...chosen].join(', ') : 'ninguna';
+  const atLvl = list.filter((d) => d.g === lvl);
+  const bySearch = atLvl.filter((d) => w.every((x) => norm(d.t + ' ' + d.id + ' ' + d.s).includes(x)));
+  // Cada filtro cuenta con los demás filtros aplicados
+  facet($('ftopic'), fTopic, 'p', (k) => TOPICS[k] ?? k, bySearch.filter((d) => !fSrc.size || fSrc.has(d.s)));
+  facet($('fsrc'), fSrc, 's', (k) => k, bySearch.filter((d) => !fTopic.size || fTopic.has(d.p)));
+  visible = bySearch.filter((d) => (!fTopic.size || fTopic.has(d.p)) && (!fSrc.size || fSrc.has(d.s)));
+  $('count').textContent = `${visible.length} de ${atLvl.length}`;
+  $('opts').innerHTML = visible.length
+    ? visible.map((d) => `<label class="${chosen.has(d.id) ? 'on' : ''}"><input type="checkbox" value="${d.id}" ${chosen.has(d.id) ? 'checked' : ''}/><span class="t">${esc(d.t)}</span><span class="m">${FREQ[d.f] ?? d.f} · ${esc(d.u)} · ${esc(d.s)}${d.l ? ' · hasta ' + d.l : ''}</span></label>`).join('')
+    : '<p class="empty">Ninguna serie coincide. Prueba otra palabra o quita filtros.</p>';
+  $('sel').innerHTML = [...chosen].map((id) => `<button type="button" data-id="${id}" title="Quitar">${esc(byId.get(id)?.t ?? id)} ✕</button>`).join('') || '<span class="muted">ninguna</span>';
+  $('nsel').textContent = chosen.size;
+  $('none').hidden = !chosen.size;
   $('go').disabled = !chosen.size;
+  $('go').textContent = chosen.size ? `Descargar ${chosen.size} serie${chosen.size > 1 ? 's' : ''}` : 'Descargar';
 }
 $('q').addEventListener('input', render);
 const comByName = new Map(comunas.map(([c, n]) => [n.toLowerCase(), c]));
-$('geo').addEventListener('change', () => { chosen.clear(); $('comwrap').hidden = !$('geo').value.startsWith('comuna'); render(); });
+$('geo').addEventListener('change', () => { chosen.clear(); fTopic.clear(); fSrc.clear(); $('comwrap').hidden = !$('geo').value.startsWith('comuna'); render(); });
 $('opts').addEventListener('change', (e) => { e.target.checked ? chosen.add(e.target.value) : chosen.delete(e.target.value); render(); });
+$('ftopic').addEventListener('change', (e) => { e.target.checked ? fTopic.add(e.target.value) : fTopic.delete(e.target.value); render(); });
+$('fsrc').addEventListener('change', (e) => { e.target.checked ? fSrc.add(e.target.value) : fSrc.delete(e.target.value); render(); });
+$('fclear').addEventListener('click', () => { fTopic.clear(); fSrc.clear(); $('q').value = ''; render(); });
+$('all').addEventListener('click', () => { visible.slice(0, 60).forEach((d) => chosen.add(d.id)); render(); });
+$('none').addEventListener('click', () => { chosen.clear(); render(); });
+$('sel').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { chosen.delete(b.dataset.id); render(); } });
+// Preselección desde el catálogo o una ficha: ?series=a,b&tema=x&fuente=y&q=texto
+{
+  const p = new URLSearchParams(location.search);
+  const pre = (p.get('series') ?? '').split(',').filter((id) => byId.has(id));
+  if (pre.length) { const g = byId.get(pre[0]).g; $('geo').value = g === 'pais' ? 'pais' : g + ':*'; $('comwrap').hidden = g !== 'comuna'; pre.forEach((id) => byId.get(id).g === g && chosen.add(id)); }
+  (p.get('tema') ?? '').split(',').filter(Boolean).forEach((t) => fTopic.add(t));
+  (p.get('fuente') ?? '').split(',').filter(Boolean).forEach((s) => fSrc.add(s));
+  if (p.get('q')) $('q').value = p.get('q');
+}
 const cache = {};
 const get = async (id) => (cache[id] ??= fetch(`${base}/data/series/${id}.json`).then((r) => r.json()));
 function toFreq(date, f) {

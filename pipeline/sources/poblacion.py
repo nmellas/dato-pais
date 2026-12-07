@@ -125,5 +125,15 @@ def run():
                            "demografia", "region", "A", "personas", AUTHOR, "INE", PAGE, url, LICENSE, cite_r,
                            {"projection_from": "2025", "notes": NOTE_REG})
         c.save_dataset(meta, [{"date": y, "value": v, "region_code": k, "region": c.REGIONS[k]} for (k, y), v in tot.items()])
+        nat = {}
+        for (k, y), v in tot.items():
+            nat[y] = nat.get(y, 0) + v
+        if len({k for k, _ in tot}) == 16:
+            meta = c.make_meta("ine-poblacion-proyectada-nacional", "Población total de Chile (estimada y proyectada, INE)",
+                               "Población total del país estimada y proyectada por el INE con base en el Censo 2024 (2002-2050): "
+                               "número de habitantes de Chile al 30 de junio de cada año.",
+                               "demografia", "pais", "A", "personas", AUTHOR, "INE", PAGE, url, LICENSE, cite_r,
+                               {"projection_from": "2025", "notes": NOTE_REG + " Total nacional = suma de las 16 regiones."})
+            c.save_dataset(meta, [{"date": y, "value": v} for y, v in sorted(nat.items())])
     except Exception as e:
         c.record_error(NAME, f"regional: {e}")

@@ -22,12 +22,25 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: "24", cache: npm, cache-dependency-path: web/package-lock.json }
+      - name: Recuperar archivos de despliegues anteriores
+        uses: actions/cache@v4
+        with:
+          path: old-assets
+          key: astro-assets-${{ github.run_id }}
+          restore-keys: astro-assets-
       - name: Compilar
         working-directory: web
         env:
           SITE_URL: https://datopais.cl
           BASE_PATH: /
         run: npm ci && npx astro build
+      - name: Conservar scripts de versiones anteriores
+        # Las páginas en caché (10 min) piden los scripts con el nombre antiguo; se mantienen 14 días.
+        run: |
+          mkdir -p old-assets
+          find old-assets -type f -mtime +14 -delete
+          cp -n old-assets/* web/dist/_astro/ 2>/dev/null || true
+          cp -p web/dist/_astro/* old-assets/
       - uses: actions/upload-pages-artifact@v3
         with: { path: web/dist }
   deploy:

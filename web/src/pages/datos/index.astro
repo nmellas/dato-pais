@@ -10,7 +10,8 @@ const topics = count((d) => d.topic), levels = count((d) => d.geo_level), source
   <section class="wrap cat" id="cat" data-base={base}>
     <header class="cat-head">
       <p class="eyebrow">Catálogo</p>
-      <h1>{datasets.length} series para investigar</h1>
+      <div class="cat-title"><h1>{datasets.length} series para investigar</h1>
+        <a id="dl-combo" class="btn primary dl-combo" href={`${base}/descargar`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Descargar varias series en un archivo</a></div>
       <div class="cat-search spot-box">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" class="spot-input" type="search" autocomplete="off" placeholder="Buscar con tus palabras: paro juvenil, AFP, municipios pobres, cobre…" aria-label="Buscar series" />
@@ -103,10 +104,19 @@ const topics = count((d) => d.topic), levels = count((d) => d.geo_level), source
   document.querySelectorAll('.filters input, .filters select, #sort').forEach((el) => el.addEventListener('change', sync));
   more.addEventListener('click', () => { shown += 60; render(); });
   document.getElementById('reset')!.addEventListener('click', () => { document.querySelectorAll<HTMLInputElement>('.filters input').forEach((i) => (i.checked = false)); recent.value = ''; q.value = ''; sync(); });
+
+  document.getElementById('dl-combo')?.addEventListener('click', (e) => {
+    const a = e.currentTarget as HTMLAnchorElement, u = new URL(a.href);
+    const vals = (n: string) => [...document.querySelectorAll<HTMLInputElement>(`.filters input[name="${n}"]:checked`)].map((i) => i.value).join(',');
+    if (vals('p')) u.searchParams.set('tema', vals('p'));
+    if (vals('s')) u.searchParams.set('fuente', vals('s'));
+    a.href = u.toString();
+  });
 </script>
 <style>
 .cat{padding-top:44px}
 .cat-head h1{margin-bottom:20px}
+.cat-title{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 24px}.dl-combo{margin-top:8px;padding:.6em 1em}
 .cat-search{max-width:880px;background:var(--card);border:1px solid var(--rule);box-shadow:0 8px 30px rgba(0,0,0,.08)}
 .cat-search svg{color:var(--ink-3)} .cat-search:focus-within{border-color:var(--accent);box-shadow:0 8px 30px rgba(29,78,216,.15)}
 .cat-body{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;margin-top:32px}

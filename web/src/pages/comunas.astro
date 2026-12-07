@@ -29,6 +29,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
 </Base>
 <script>
   import * as d3 from 'd3';
+  import { zoomLayer, resetZoom } from '../lib/mapZoom';
   import { feature } from 'topojson-client';
   import * as Plot from '@observablehq/plot';
   import { renderActions } from '../lib/mapActions';
@@ -86,11 +87,13 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     const inView = feats.map((f: any) => cur.get(f.properties.cut)?.value).filter((v: any) => v != null) as number[];
     const q = d3.scaleQuantile<string>().domain(inView).range(COLORS);
     const W = reg ? 640 : 300, H = reg ? (reg === 'gs' ? 600 : 640) : 900;
-    const svg = d3.select('#map').attr('viewBox', `0 0 ${W} ${H}`);
+    const svg = d3.select('#map');
+    if (svg.attr('viewBox') !== `0 0 ${W} ${H}`) { svg.attr('viewBox', `0 0 ${W} ${H}`); resetZoom('#map'); }
+    const zg = zoomLayer('#map', document.querySelector('.mapcol') as HTMLElement);
     const proj = d3.geoTransverseMercator().rotate([71, 0]).fitSize([W, H], { type: 'FeatureCollection', features: feats } as any);
     const path = d3.geoPath(proj);
-    svg.selectAll('path').data(feats, (f: any) => f.properties.cut).join('path')
-      .attr('d', path as any)
+    zg.selectAll('path').data(feats, (f: any) => f.properties.cut).join('path')
+      .attr('d', path as any).attr('vector-effect', 'non-scaling-stroke')
       .attr('fill', (f: any) => { const v = cur.get(f.properties.cut)?.value; return v != null ? q(v) : 'var(--paper-2)'; })
       .attr('stroke', (f: any) => (f.properties.cut === selected ? 'var(--ink)' : 'var(--paper)'))
       .attr('stroke-width', (f: any) => (f.properties.cut === selected ? 2.2 : reg ? 0.6 : 0.2))
@@ -103,7 +106,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
       })
       .on('mouseleave', () => (tip.hidden = true))
       .on('click', (_: any, f: any) => { selected = f.properties.cut; render(); });
-    svg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
+    zg.selectAll('path').filter((f: any) => f.properties.cut === selected).raise();
     const th = q.quantiles();
     $('legend').innerHTML = inView.length ? `<div class="qleg">${COLORS.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? '< ' + fmt(th[0]) : i === COLORS.length - 1 ? '≥ ' + fmt(th[i - 1]) : fmt(th[i - 1]) + '–' + fmt(th[i])}</span>`).join('')}</div><p class="small muted">Quintiles de las comunas visibles · ${meta.unit}</p>` : '';
     const ranked = feats.map((f: any) => cur.get(f.properties.cut)).filter((r: any) => r && r.value != null).sort((a: Row, b: Row) => b.value! - a.value!) as Row[];
