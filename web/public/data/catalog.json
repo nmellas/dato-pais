@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:05:54Z",
+ "generated": "2026-12-07T00:09:55Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -233,9 +233,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.AHO.PIND.53.10.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.AHO.PIND.53.10.N.2018.CLP.T: Ahorro bruto de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.AHO.PIND.53.10.N.2018.CLP.T: Ahorro bruto de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-ahorro-hogares.json",
     "csv": "series/bcch-ahorro-hogares.csv"
@@ -254,9 +254,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M: Saldo de la balanza comercial (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M: Saldo de la balanza comercial (mensual). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-balanza-comercial.json",
     "csv": "series/bcch-balanza-comercial.csv"
@@ -275,12 +275,54 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.BCLP.TIS.AN10.NO.Z.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.BCLP.TIS.AN10.NO.Z.D: Tasa de bonos BCP a 10 años, mercado secundario (diaria). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.BCLP.TIS.AN10.NO.Z.D: Tasa de bonos BCP a 10 años, mercado secundario (diaria). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-03",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-bcp-10.json",
     "csv": "series/bcch-bcp-10.csv"
+   }
+  },
+  {
+   "id": "bcch-consumo-gobierno",
+   "title": "Consumo de gobierno, trimestral real",
+   "description": "Consumo de gobierno (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.COG.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.COG.FLU.R.CLP.EP18.0.T: Consumo de gobierno, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-consumo-gobierno.json",
+    "csv": "series/bcch-consumo-gobierno.csv"
+   }
+  },
+  {
+   "id": "bcch-consumo-hogares",
+   "title": "Consumo privado (hogares e IPSFL), trimestral real",
+   "description": "Consumo privado (hogares e IPSFL) (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.CPR.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.CPR.FLU.R.CLP.EP18.0.T: Consumo privado (hogares e IPSFL), trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-consumo-hogares.json",
+    "csv": "series/bcch-consumo-hogares.csv"
    }
   },
   {
@@ -296,12 +338,33 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.A.PFA18.Z.0.S.N.Z.Z.Z.Z.6.0.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.A.PFA18.Z.0.S.N.Z.Z.Z.Z.6.0.T: Cuenta corriente, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.A.PFA18.Z.0.S.N.Z.Z.Z.Z.6.0.T: Cuenta corriente, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q3",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-cuenta-corriente-pib.json",
     "csv": "series/bcch-cuenta-corriente-pib.csv"
+   }
+  },
+  {
+   "id": "bcch-demanda-interna",
+   "title": "Demanda interna, trimestral real",
+   "description": "Demanda interna (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.DDI.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.DDI.FLU.R.CLP.EP18.0.T: Demanda interna, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-demanda-interna.json",
+    "csv": "series/bcch-demanda-interna.csv"
    }
   },
   {
@@ -317,9 +380,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PPB2.10.52.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.10.52.N.2018.CLP.T: Deuda de las empresas no financieras, % del PIB. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.10.52.N.2018.CLP.T: Deuda de las empresas no financieras, % del PIB. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-empresas-pib.json",
     "csv": "series/bcch-deuda-empresas-pib.csv"
@@ -338,9 +401,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F065.DEB.PP.10.PPIB18.TP.10.USD.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F065.DEB.PP.10.PPIB18.TP.10.USD.T: Deuda externa total, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F065.DEB.PP.10.PPIB18.TP.10.USD.T: Deuda externa total, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q3",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-externa-pib.json",
     "csv": "series/bcch-deuda-externa-pib.csv"
@@ -359,9 +422,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUBC.PIND.53.10.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBC.PIND.53.10.N.2018.CLP.T: Deuda bancaria de consumo de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBC.PIND.53.10.N.2018.CLP.T: Deuda bancaria de consumo de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-hogares-consumo.json",
     "csv": "series/bcch-deuda-hogares-consumo.csv"
@@ -380,9 +443,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUBH.PIND.53.10.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBH.PIND.53.10.N.2018.CLP.T: Deuda hipotecaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBH.PIND.53.10.N.2018.CLP.T: Deuda hipotecaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-hogares-hipotecaria.json",
     "csv": "series/bcch-deuda-hogares-hipotecaria.csv"
@@ -401,9 +464,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PIND.10.53.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PIND.10.53.N.2018.CLP.T: Deuda de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PIND.10.53.N.2018.CLP.T: Deuda de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-hogares-ingreso.json",
     "csv": "series/bcch-deuda-hogares-ingreso.csv"
@@ -422,9 +485,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUNB.PIND.53.10.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-hogares-no-bancaria.json",
     "csv": "series/bcch-deuda-hogares-no-bancaria.csv"
@@ -443,9 +506,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F038.DEUD.PPB2.53.10.N.2018.CLP.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.53.10.N.2018.CLP.T: Deuda de los hogares, % del PIB. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUD.PPB2.53.10.N.2018.CLP.T: Deuda de los hogares, % del PIB. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q2",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-deuda-hogares-pib.json",
     "csv": "series/bcch-deuda-hogares-pib.csv"
@@ -464,9 +527,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F072.EUR.USD.N.O.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F072.EUR.USD.N.O.D: Euro por dólar de EE.UU. (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F072.EUR.USD.N.O.D: Euro por dólar de EE.UU. (diario). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-04",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-euro-dolar.json",
     "csv": "series/bcch-euro-dolar.csv"
@@ -485,9 +548,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F089.IPC.V12.14.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.14.M: Expectativa de inflación a 11 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.14.M: Expectativa de inflación a 11 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-11",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-expectativa-inflacion-11m.json",
     "csv": "series/bcch-expectativa-inflacion-11m.csv"
@@ -506,9 +569,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F089.IPC.V12.15.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.15.M: Expectativa de inflación a 23 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F089.IPC.V12.15.M: Expectativa de inflación a 23 meses (Encuesta de Expectativas Económicas). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-11",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-expectativa-inflacion-23m.json",
     "csv": "series/bcch-expectativa-inflacion-23m.csv"
@@ -538,6 +601,27 @@
    "region_code_system": "CUT-2"
   },
   {
+   "id": "bcch-exportaciones-bys",
+   "title": "Exportaciones de bienes y servicios, trimestral real",
+   "description": "Exportaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.XBS.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.XBS.FLU.R.CLP.EP18.0.T: Exportaciones de bienes y servicios, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-exportaciones-bys.json",
+    "csv": "series/bcch-exportaciones-bys.csv"
+   }
+  },
+  {
    "id": "bcch-exportaciones-cobre",
    "title": "Exportaciones de cobre, FOB (mensual)",
    "description": "Valor FOB de las exportaciones de cobre.",
@@ -550,9 +634,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.A1.0.C.N.Z.Z.Z.Z.6.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.A1.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones de cobre, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.A1.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones de cobre, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-exportaciones-cobre.json",
     "csv": "series/bcch-exportaciones-cobre.csv"
@@ -571,9 +655,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.C.0.C.N.Z.Z.Z.Z.6.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.C.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones industriales, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.C.0.C.N.Z.Z.Z.Z.6.0.M: Exportaciones industriales, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-exportaciones-industriales.json",
     "csv": "series/bcch-exportaciones-industriales.csv"
@@ -649,6 +733,27 @@
    "region_code_system": "CUT-2"
   },
   {
+   "id": "bcch-fbcf",
+   "title": "Formación bruta de capital fijo (inversión), trimestral real",
+   "description": "Formación bruta de capital fijo (inversión) (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.FKF.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.FKF.FLU.R.CLP.EP18.0.T: Formación bruta de capital fijo (inversión), trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-fbcf.json",
+    "csv": "series/bcch-fbcf.csv"
+   }
+  },
+  {
    "id": "bcch-imacec-desest",
    "title": "Imacec desestacionalizado (índice 2018=100)",
    "description": "Indicador mensual de actividad económica, serie empalmada, desestacionalizada.",
@@ -661,9 +766,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.Z.Z.1.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.1.M: Imacec desestacionalizado (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.1.M: Imacec desestacionalizado (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-imacec-desest.json",
     "csv": "series/bcch-imacec-desest.csv"
@@ -682,9 +787,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.03.Z.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.03.Z.0.M: Imacec minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.03.Z.0.M: Imacec minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-imacec-minero.json",
     "csv": "series/bcch-imacec-minero.csv"
@@ -703,9 +808,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.N03.Z.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.N03.Z.0.M: Imacec no minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.N03.Z.0.M: Imacec no minero (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-imacec-no-minero.json",
     "csv": "series/bcch-imacec-no-minero.csv"
@@ -724,12 +829,33 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.IMC.IND.Z.Z.EP18.Z.Z.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.0.M: Imacec, serie original (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.IMC.IND.Z.Z.EP18.Z.Z.0.M: Imacec, serie original (índice 2018=100). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-imacec.json",
     "csv": "series/bcch-imacec.csv"
+   }
+  },
+  {
+   "id": "bcch-importaciones-bys",
+   "title": "Importaciones de bienes y servicios, trimestral real",
+   "description": "Importaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018.",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F033.IBS.FLU.R.CLP.EP18.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F033.IBS.FLU.R.CLP.EP18.0.T: Importaciones de bienes y servicios, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-importaciones-bys.json",
+    "csv": "series/bcch-importaciones-bys.csv"
    }
   },
   {
@@ -745,12 +871,159 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F068.B1.FLU.Z.0.D.N.0.T.Z.Z.6.0.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.Z.0.D.N.0.T.Z.Z.6.0.M: Importaciones de bienes, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F068.B1.FLU.Z.0.D.N.0.T.Z.Z.6.0.M: Importaciones de bienes, FOB (mensual). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-importaciones.json",
     "csv": "series/bcch-importaciones.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-adm-publica",
+   "title": "PIB administración pública, trimestral real",
+   "description": "PIB de la actividad administración pública, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.12.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.12.Z.0.T: PIB administración pública, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-adm-publica.json",
+    "csv": "series/bcch-pib-adm-publica.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-agro",
+   "title": "PIB agropecuario-silvícola, trimestral real",
+   "description": "PIB de la actividad agropecuario-silvícola, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.01.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.01.Z.0.T: PIB agropecuario-silvícola, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-agro.json",
+    "csv": "series/bcch-pib-agro.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-comercio",
+   "title": "PIB comercio, trimestral real",
+   "description": "PIB de la actividad comercio, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.07.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.07.Z.0.T: PIB comercio, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-comercio.json",
+    "csv": "series/bcch-pib-comercio.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-construccion",
+   "title": "PIB construcción, trimestral real",
+   "description": "PIB de la actividad construcción, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.06.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.06.Z.0.T: PIB construcción, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-construccion.json",
+    "csv": "series/bcch-pib-construccion.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-egw",
+   "title": "PIB electricidad, gas y agua, trimestral real",
+   "description": "PIB de la actividad electricidad, gas y agua, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.05.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.05.Z.0.T: PIB electricidad, gas y agua, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-egw.json",
+    "csv": "series/bcch-pib-egw.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-industria",
+   "title": "PIB industria manufacturera, trimestral real",
+   "description": "PIB de la actividad industria manufacturera, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.04.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.04.Z.0.T: PIB industria manufacturera, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-industria.json",
+    "csv": "series/bcch-pib-industria.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-mineria",
+   "title": "PIB minería, trimestral real",
+   "description": "PIB de la actividad minería, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.03.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.03.Z.0.T: PIB minería, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-mineria.json",
+    "csv": "series/bcch-pib-mineria.csv"
    }
   },
   {
@@ -766,12 +1039,33 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.N.CLP.EP18.Z.Z.0.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.N.CLP.EP18.Z.Z.0.T: PIB trimestral a precios corrientes. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.N.CLP.EP18.Z.Z.0.T: PIB trimestral a precios corrientes. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q3",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-pib-nominal-trim.json",
     "csv": "series/bcch-pib-nominal-trim.csv"
+   }
+  },
+  {
+   "id": "bcch-pib-personales",
+   "title": "PIB servicios personales, trimestral real",
+   "description": "PIB de la actividad servicios personales, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.11.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.11.Z.0.T: PIB servicios personales, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-personales.json",
+    "csv": "series/bcch-pib-personales.csv"
    }
   },
   {
@@ -787,9 +1081,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T: PIB trimestral real, desestacionalizado. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.Z.Z.1.T: PIB trimestral real, desestacionalizado. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-Q3",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-pib-real-desest.json",
     "csv": "series/bcch-pib-real-desest.csv"
@@ -888,6 +1182,27 @@
    "region_code_system": "CUT-2"
   },
   {
+   "id": "bcch-pib-vivienda",
+   "title": "PIB servicios de vivienda, trimestral real",
+   "description": "PIB de la actividad servicios de vivienda, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
+   "topic": "macro",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "miles de millones de pesos encadenados",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F032.PIB.FLU.R.CLP.EP18.10.Z.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F032.PIB.FLU.R.CLP.EP18.10.Z.0.T: PIB servicios de vivienda, trimestral real. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q3",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-pib-vivienda.json",
+    "csv": "series/bcch-pib-vivienda.csv"
+   }
+  },
+  {
    "id": "bcch-precio-cobre",
    "title": "Precio del cobre refinado BML (diario)",
    "description": "Precio del cobre refinado en la Bolsa de Metales de Londres.",
@@ -900,9 +1215,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F019.PPB.PRE.100.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F019.PPB.PRE.100.D: Precio del cobre refinado BML (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F019.PPB.PRE.100.D: Precio del cobre refinado BML (diario). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-04",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-precio-cobre.json",
     "csv": "series/bcch-precio-cobre.csv"
@@ -921,9 +1236,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F062.A5.STO.PF.USD.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F062.A5.STO.PF.USD.M: Reservas internacionales del Banco Central. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F062.A5.STO.PF.USD.M: Reservas internacionales del Banco Central. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-reservas.json",
     "csv": "series/bcch-reservas.csv"
@@ -942,9 +1257,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.CON.TIP.Z.NO.Z.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.CON.TIP.Z.NO.Z.M: Tasa de interés promedio de créditos de consumo. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.CON.TIP.Z.NO.Z.M: Tasa de interés promedio de créditos de consumo. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-tasa-consumo.json",
     "csv": "series/bcch-tasa-consumo.csv"
@@ -963,9 +1278,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.VIV.TIP.MA03.UF.Z.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.VIV.TIP.MA03.UF.Z.M: Tasa de interés promedio de créditos de vivienda (UF, más de 3 años). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.VIV.TIP.MA03.UF.Z.M: Tasa de interés promedio de créditos de vivienda (UF, más de 3 años). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-tasa-vivienda.json",
     "csv": "series/bcch-tasa-vivienda.csv"
@@ -984,9 +1299,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.TCR.IND.199101.M",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCR.IND.199101.M: Índice de tipo de cambio real (1986=100). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCR.IND.199101.M: Índice de tipo de cambio real (1986=100). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-tcr.json",
     "csv": "series/bcch-tcr.csv"
@@ -1005,9 +1320,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F022.TPM.TIN.D001.NO.Z.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.TPM.TIN.D001.NO.Z.D: Tasa de política monetaria (TPM), diaria. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F022.TPM.TIN.D001.NO.Z.D: Tasa de política monetaria (TPM), diaria. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-04",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-tpm.json",
     "csv": "series/bcch-tpm.csv"
@@ -1026,9 +1341,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.UFF.PRE.Z.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.UFF.PRE.Z.D: Unidad de fomento (UF), diaria. Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.UFF.PRE.Z.D: Unidad de fomento (UF), diaria. Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-06",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/bcch-uf.json",
     "csv": "series/bcch-uf.csv"
@@ -3134,9 +3449,9 @@
    "source_url": "https://si3.bcentral.cl/siete",
    "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F073.TCO.PRE.Z.D",
    "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
-   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCO.PRE.Z.D: Dólar observado (diario). Banco Central de Chile. Consultado el 2026-12-06.",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F073.TCO.PRE.Z.D: Dólar observado (diario). Banco Central de Chile. Consultado el 2026-12-07.",
    "last_observation": "2026-12-04",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/dolar-observado.json",
     "csv": "series/dolar-observado.csv"

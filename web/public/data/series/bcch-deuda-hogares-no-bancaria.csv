@@ -1,7 +1,32 @@
 ﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
-# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.
+# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUNB.PIND.53.10.N.2018.CLP.T: Deuda no bancaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.
 # licencia: Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).
 date,value
+2003-Q4,10.5476
+2004-Q1,10.7175
+2004-Q2,10.8297
+2004-Q3,10.882
+2004-Q4,11.0948
+2005-Q1,11.136
+2005-Q2,11.2655
+2005-Q3,11.1944
+2005-Q4,11.34
+2006-Q1,11.3736
+2006-Q2,11.4557
+2006-Q3,11.9136
+2006-Q4,12.2928
+2007-Q1,12.9937
+2007-Q2,13.915
+2007-Q3,14.3484
+2007-Q4,15.4966
+2008-Q1,15.0132
+2008-Q2,15.1758
+2008-Q3,15.3397
+2008-Q4,15.6442
+2009-Q1,15.1446
+2009-Q2,15.2946
+2009-Q3,15.0915
+2009-Q4,15.5097
 2010-Q1,15.4888
 2010-Q2,15.0591
 2010-Q3,14.6165

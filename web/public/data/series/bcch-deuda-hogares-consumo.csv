@@ -1,7 +1,32 @@
 ﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
-# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBC.PIND.53.10.N.2018.CLP.T: Deuda bancaria de consumo de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.
+# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBC.PIND.53.10.N.2018.CLP.T: Deuda bancaria de consumo de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.
 # licencia: Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).
 date,value
+2003-Q4,9.7141
+2004-Q1,11.2573
+2004-Q2,11.3558
+2004-Q3,11.7784
+2004-Q4,12.2108
+2005-Q1,12.6058
+2005-Q2,12.7335
+2005-Q3,13.1604
+2005-Q4,13.6482
+2006-Q1,14.1187
+2006-Q2,14.2959
+2006-Q3,14.6928
+2006-Q4,14.9349
+2007-Q1,15.2628
+2007-Q2,15.4141
+2007-Q3,15.886
+2007-Q4,16.2383
+2008-Q1,16.1198
+2008-Q2,15.5533
+2008-Q3,15.2893
+2008-Q4,15.0405
+2009-Q1,15.025
+2009-Q2,15.2756
+2009-Q3,15.3309
+2009-Q4,15.7283
 2010-Q1,15.671
 2010-Q2,15.7494
 2010-Q3,15.9411

@@ -22,6 +22,12 @@ const bibtex = `@misc{${key},
   howpublished = {\\url{${d.api_url ?? d.source_url}}},
   note = {Consultado el ${d.updated}. ${d.license ? 'Licencia: ' + d.license + '.' : ''}}
 }`;
+const site = (Astro.site?.href ?? 'https://datopais.cl/').replace(/\/$/, '') + base;
+const csvUrl = `${site}/data/${d.files.csv}`;
+const jsonUrl = `${site}/data/${d.files.json}`;
+const py = `import pandas as pd\ndf = pd.read_csv("${csvUrl}", skiprows=3${isComunal ? ', dtype={"comuna_code": str}' : isRegional ? ', dtype={"region_code": str}' : ''})`;
+const rcode = `df <- read.csv("${csvUrl}", skip = 3, fileEncoding = "UTF-8-BOM"${isComunal ? ', colClasses = c(comuna_code = "character")' : isRegional ? ', colClasses = c(region_code = "character")' : ''})`;
+const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 ---
 <Base title={d.title} description={d.description}>
   <article class="wrap page">
@@ -57,6 +63,13 @@ const bibtex = `@misc{${key},
             <a class="btn" href={`${base}/data/${d.files.json}`} download>JSON</a>
           </div>
           <p class="small muted">{rows.length.toLocaleString('es-CL')} observaciones · último dato {d.last_observation ?? lastDate}</p>
+        </div>
+        <div class="box">
+          <p class="eyebrow">Usar en código</p>
+          <details open><summary class="small">Python</summary><pre>{py}</pre><button class="btn copy" data-copy={py}>Copiar</button></details>
+          <details><summary class="small">R</summary><pre>{rcode}</pre><button class="btn copy" data-copy={rcode}>Copiar</button></details>
+          <details><summary class="small">Stata</summary><pre>{stata}</pre><button class="btn copy" data-copy={stata}>Copiar</button></details>
+          <p class="small muted">URL estable, sin clave. JSON: <code class="url">{jsonUrl}</code> · <a href={`${base}/api`}>Documentación de la API</a> · <a href={`${base}/descargar`}>Combinar con otras series</a></p>
         </div>
         <div class="box">
           <p class="eyebrow">Fuente original</p>

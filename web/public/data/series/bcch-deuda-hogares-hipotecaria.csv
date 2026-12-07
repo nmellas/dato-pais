@@ -1,7 +1,32 @@
 ﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
-# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBH.PIND.53.10.N.2018.CLP.T: Deuda hipotecaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-06.
+# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F038.DEUBH.PIND.53.10.N.2018.CLP.T: Deuda hipotecaria de los hogares, % del ingreso disponible. Banco Central de Chile. Consultado el 2026-12-07.
 # licencia: Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).
 date,value
+2003-Q4,17.8711
+2004-Q1,17.8498
+2004-Q2,18.6222
+2004-Q3,19.5594
+2004-Q4,20.3423
+2005-Q1,20.4928
+2005-Q2,20.8752
+2005-Q3,21.7881
+2005-Q4,22.2092
+2006-Q1,22.2983
+2006-Q2,22.568
+2006-Q3,23.1288
+2006-Q4,23.0693
+2007-Q1,23.621
+2007-Q2,24.6156
+2007-Q3,26.1312
+2007-Q4,27.1634
+2008-Q1,27.3356
+2008-Q2,27.4723
+2008-Q3,28.1777
+2008-Q4,28.4191
+2009-Q1,27.8832
+2009-Q2,28.7238
+2009-Q3,29.0923
+2009-Q4,30.1771
 2010-Q1,30.429
 2010-Q2,30.4455
 2010-Q3,30.3743

@@ -6,7 +6,7 @@ interface Props { title: string; description?: string }
 const { title, description = 'Datos económicos de Chile de fuentes oficiales, con mapas, descargas y citas.' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
-const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/fuentes', 'Fuentes y método'] ];
+const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes y método'] ];
 ---
 <!doctype html>
 <html lang="es">

@@ -1,0 +1,42 @@
+# Hoja de ruta de Dato País
+
+Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores primero) y por costo.
+
+## Hecho (2026-12-06)
+
+- Banco Central: historia larga (dólar desde 1986; Imacec y PIB desde 1996).
+- 15 series nuevas de PIB trimestral: 9 por actividad y 6 por componente del gasto.
+- Recuadro «Usar en código» (Python, R y Stata) en cada serie.
+- Página /api con endpoints, ejemplos y condiciones.
+- /llms.txt: índice en texto plano para IA.
+- Servidor MCP `web/public/mcp/datopais_mcp.py`, descargable desde /api.
+- /descargar: varias series nacionales alineadas, con frecuencia M/Q/A, variación 12 meses, base 100, valores reales (IPC) y en dólares; salida CSV o CSV para Excel.
+- Corrección: el pipeline descarta valores NaN o infinitos (rompían el JSON).
+
+## Siguiente (en este orden)
+
+### Investigadores
+1. **Descarga combinada regional/comunal:** elegir región o comuna en /descargar (hoy solo series nacionales).
+2. **Calendario de publicaciones:** fechas de IPC, Imacec, ENE y Cuentas Nacionales (calendarios oficiales de INE y BCCh), en una página /calendario.
+3. **Alertas por RSS:** un `feed.xml` generado en la compilación con las series cuyo último dato cambió. El correo, más adelante, con un servicio externo.
+4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
+
+### Datos
+5. **Mercado laboral regional por sexo:** ENE (INE) por región y sexo, informalidad e ingresos ESI. Usa `lib_ine`, como `ene.py`.
+6. **Vivienda:** índice de precios de vivienda del BCCh (buscar el código en bde.json) y permisos de edificación por comuna (INE).
+7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
+8. **Comparación internacional:** Chile frente a la OCDE y América Latina con el Banco Mundial (ya conectado: agregar los agregados OED y LCN).
+9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
+
+### Interfaz
+10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
+11. **Comparador:** dos o más regiones o comunas lado a lado, y dos series con doble eje.
+12. **Dispersión entre comunas:** elegir dos series comunales y graficar una contra otra.
+13. **Gráficos insertables:** /embed/{id} sin encabezado, con un botón «Insertar» que entrega el iframe.
+14. **Modo oscuro** (variables CSS ya centralizadas en global.css) y revisión en el celular.
+
+### Difusión
+15. Página «Acerca de».
+16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.
+17. SEO: sitemap (`@astrojs/sitemap`) y robots.txt.
+18. Nota mensual con los datos destacados.

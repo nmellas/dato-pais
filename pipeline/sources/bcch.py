@@ -7,7 +7,7 @@ from .. import common as c
 
 NAME = "bcch"
 ENDPOINT = "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx"
-FIRST_DATE = "2010-01-01"
+FIRST_DATE = "1986-01-01"  # la API devuelve desde donde exista cada serie
 
 # id, código BDE, título, topic, frecuencia, unidad, descripción
 SERIES = [
@@ -78,6 +78,36 @@ SERIES = [
      "Ahorro bruto de los hogares e IPSFL como porcentaje de su ingreso disponible (promedio móvil anual)."),
     ("bcch-deuda-empresas-pib", "F038.DEUD.PPB2.10.52.N.2018.CLP.T", "Deuda de las empresas no financieras, % del PIB", "finanzas", "Q", "% del PIB",
      "Deuda de las empresas no financieras como porcentaje del PIB (promedio móvil anual)."),
+    ("bcch-pib-agro", "F032.PIB.FLU.R.CLP.EP18.01.Z.0.T", "PIB agropecuario-silvícola, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad agropecuario-silvícola, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-mineria", "F032.PIB.FLU.R.CLP.EP18.03.Z.0.T", "PIB minería, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad minería, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-industria", "F032.PIB.FLU.R.CLP.EP18.04.Z.0.T", "PIB industria manufacturera, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad industria manufacturera, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-egw", "F032.PIB.FLU.R.CLP.EP18.05.Z.0.T", "PIB electricidad, gas y agua, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad electricidad, gas y agua, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-construccion", "F032.PIB.FLU.R.CLP.EP18.06.Z.0.T", "PIB construcción, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad construcción, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-comercio", "F032.PIB.FLU.R.CLP.EP18.07.Z.0.T", "PIB comercio, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad comercio, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-vivienda", "F032.PIB.FLU.R.CLP.EP18.10.Z.0.T", "PIB servicios de vivienda, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad servicios de vivienda, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-personales", "F032.PIB.FLU.R.CLP.EP18.11.Z.0.T", "PIB servicios personales, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad servicios personales, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-pib-adm-publica", "F032.PIB.FLU.R.CLP.EP18.12.Z.0.T", "PIB administración pública, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "PIB de la actividad administración pública, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original)."),
+    ("bcch-consumo-hogares", "F033.CPR.FLU.R.CLP.EP18.0.T", "Consumo privado (hogares e IPSFL), trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Consumo privado (hogares e IPSFL) (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-consumo-gobierno", "F033.COG.FLU.R.CLP.EP18.0.T", "Consumo de gobierno, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Consumo de gobierno (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-fbcf", "F033.FKF.FLU.R.CLP.EP18.0.T", "Formación bruta de capital fijo (inversión), trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Formación bruta de capital fijo (inversión) (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-demanda-interna", "F033.DDI.FLU.R.CLP.EP18.0.T", "Demanda interna, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Demanda interna (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-exportaciones-bys", "F033.XBS.FLU.R.CLP.EP18.0.T", "Exportaciones de bienes y servicios, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Exportaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-importaciones-bys", "F033.IBS.FLU.R.CLP.EP18.0.T", "Importaciones de bienes y servicios, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
+     "Importaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
 ]
 
 DOC_URL = "https://si3.bcentral.cl/siete"

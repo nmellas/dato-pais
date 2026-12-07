@@ -4,6 +4,7 @@ import datetime
 import json
 import os
 import sys
+import math
 import ssl
 import time
 import urllib.error
@@ -135,7 +136,7 @@ def _sort_key(r):
 
 def save_dataset(meta, rows):
     """Escribe series/<id>.json y .csv según el contrato. Lanza error si no hay datos."""
-    rows = [r for r in rows if r.get("value") is not None]
+    rows = [r for r in rows if r.get("value") is not None and not (isinstance(r["value"], float) and not math.isfinite(r["value"]))]
     if not rows:
         raise ValueError(f"{meta['id']}: sin observaciones")
     rows.sort(key=_sort_key)
@@ -152,7 +153,7 @@ def save_dataset(meta, rows):
             o["region"] = r.get("region") or REGIONS.get(r["region_code"], "")
         out.append(o)
     base = os.path.join(DATA_DIR, meta["files"]["json"])
-    _atomic_write(base, json.dumps({"meta": meta, "data": out}, ensure_ascii=False, indent=1) + "\n")
+    _atomic_write(base, json.dumps({"meta": meta, "data": out}, ensure_ascii=False, indent=1, allow_nan=False) + "\n")
     with open(os.path.join(DATA_DIR, meta["files"]["csv"]) + ".tmp", "w", encoding="utf-8-sig", newline="") as f:
         f.write(f"# fuente: {meta['source']} ({meta['source_url']})\n")
         f.write(f"# cita: {meta['citation']}\n")

@@ -1,7 +1,35 @@
 ﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
-# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F065.DEB.PP.10.PPIB18.TP.10.USD.T: Deuda externa total, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-06.
+# cita: Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F065.DEB.PP.10.PPIB18.TP.10.USD.T: Deuda externa total, % del PIB (últimos 12 meses). Banco Central de Chile. Consultado el 2026-12-07.
 # licencia: Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).
 date,value
+2003-Q1,65.9951792363904
+2003-Q2,60.7945662135396
+2003-Q3,57.7314146813872
+2003-Q4,51.2680871702641
+2004-Q1,52.49760594849
+2004-Q2,50.5967454034121
+2004-Q3,47.5439789650649
+2004-Q4,42.0102092628689
+2005-Q1,43.4637243735921
+2005-Q2,41.6886496254142
+2005-Q3,37.1162844479026
+2005-Q4,35.0153633795904
+2006-Q1,35.394908105397
+2006-Q2,35.4740308580696
+2006-Q3,33.376760377081
+2006-Q4,32.4286937599001
+2007-Q1,31.3225137889072
+2007-Q2,31.5267587722658
+2007-Q3,31.538782540329
+2007-Q4,31.0897059363483
+2008-Q1,28.3011163148044
+2008-Q2,34.739709763231
+2008-Q3,39.3364412411071
+2008-Q4,43.0871414813171
+2009-Q1,39.9995434592896
+2009-Q2,36.1389726933911
+2009-Q3,39.5239835915151
+2009-Q4,39.1351731213873
 2010-Q1,39.973293885817
 2010-Q2,41.738340543136
 2010-Q3,38.8709571584744
