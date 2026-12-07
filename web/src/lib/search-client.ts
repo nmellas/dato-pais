@@ -47,7 +47,51 @@ function tokScore(q: string, words: string[], w: number, strict = false): [numbe
   return [best * w, hit];
 }
 
-export function search(list: Entry[], query: string, filter?: (e: Entry) => boolean, limit = 60): Hit[] {
+// Serie principal para las consultas más comunes (si no, ganan subseries con títulos parecidos)
+const PREF: Record<string, string> = {
+  inflacion: 'ipc-general-variacion-12m', ipc: 'ipc-general-variacion-12m', 'deuda publica': 'dipres-deuda-bruta-gc-pib', 'deuda fiscal': 'dipres-deuda-bruta-gc-pib',
+  desempleo: 'ene-desocupacion-nacional', desocupacion: 'ene-desocupacion-nacional', 'salarios reales': 'ir-real-variacion-12m', sueldos: 'ir-real-variacion-12m',
+  pib: 'bcch-pib-real-desest', imacec: 'bcch-imacec', dolar: 'dolar-observado', uf: 'bcch-uf', tpm: 'bcch-tpm', cobre: 'bcch-precio-cobre', pobreza: 'casen-pobreza-ingresos-comunal',
+};
+// Palabras que solo indican el nivel territorial («por región», «comunal»): no cuentan como tema
+const LEVEL = new Set(['region', 'regiones', 'regional', 'comuna', 'comunas', 'comunal', 'municipio', 'municipal']);
+const near = (q: string, w: string) => q === w || (w.length >= 5 && q.length >= 5 && lev(q, w, 1) <= 1);
+
+// «pobreza en La Pintana», «desempleo Biobío»: separa el lugar del tema y devuelve la serie en ese lugar
+function placeHits(list: Entry[], qt: string[]): Hit[] {
+  let best: { e: Entry; used: Set<number> }[] = [], bestN = 0;
+  for (const e of list) {
+    if (e.k !== 'comuna' && e.k !== 'region') continue;
+    const name = e._tt!.filter((w) => w !== 'region');
+    if (!name.length) continue;
+    const used = new Set<number>();
+    const ok = name.every((w) => { const i = qt.findIndex((q, j) => !used.has(j) && near(q, w)); if (i < 0) return false; used.add(i); return true; });
+    if (!ok || used.size === qt.length) continue;
+    const exact = name.filter((w) => qt.includes(w)).length;
+    const n = used.size * 10 + exact; // a igual largo, gana la coincidencia exacta (Temuco antes que Pemuco)
+    if (n > bestN) { best = [{ e, used }]; bestN = n; } else if (n === bestN) best.push({ e, used });
+  }
+  if (!best.length) return [];
+  const wantsReg = qt.some((q) => q.startsWith('region')), wantsCom = qt.some((q) => q.startsWith('comun') || q.startsWith('municip'));
+  best.sort((a, b) => (a.e.k === 'region' ? (wantsReg ? -1 : 1) : (wantsCom ? -1 : 0)) - (b.e.k === 'region' ? (wantsReg ? -1 : 1) : (wantsCom ? -1 : 0)));
+  const out: Hit[] = [];
+  for (const { e: place, used } of best.slice(0, 2)) {
+    const rest = qt.filter((_, i) => !used.has(i) && !LEVEL.has(qt[i]));
+    if (!rest.length) continue;
+    const lvl = place.k === 'region' ? 'region' : 'comuna';
+    const cut = (place.u.match(/(?:comuna|region)=(\w+)/) ?? [])[1];
+    const all = search(list, rest.join(' '), (x) => x.k === 'serie' && x.geo === lvl, 6, true);
+    const series = all.filter((h) => h.score >= all[0].score * 0.6); // solo las cercanas a la mejor
+    series.forEach((h, i) => {
+      const url = `${place.u.split('?')[0]}?serie=${h.e.id}&${lvl}=${cut}`;
+      out.push({ e: { ...h.e, t: `${h.e.t} · ${place.t}`, u: url, map: url, v: null, sp: [] }, score: 200 + h.score - i, hl: [...h.hl, ...place._tt!] });
+    });
+    out.push({ e: place, score: 150, hl: place._tt! });
+  }
+  return out;
+}
+
+export function search(list: Entry[], query: string, filter?: (e: Entry) => boolean, limit = 60, noPlace = false): Hit[] {
   const qt = toks(query);
   const qn = norm(query).trim();
   const out: Hit[] = [];
@@ -74,7 +118,17 @@ export function search(list: Entry[], query: string, filter?: (e: Entry) => bool
       if (OFFICIAL.has(e.s ?? '') && qn.length > 3 && (e as any).kw?.split(' | ').includes(qn)) total += 20; // sinónimo exacto en serie oficial ("desempleo" → desocupación INE)
       total -= Math.max(0, e.t.length - 32) * 0.04;        // títulos generales antes que subgrupos
     }
+    const pref = PREF[qt.filter((q) => !LEVEL.has(q)).join(' ')];
+    if (e.k === 'serie' && pref) {
+      const wantsReg = qt.some((q) => q.startsWith('region'));
+      const target = wantsReg ? pref.replace(/-nacional$/, '-regional') : pref;
+      if (e.id === target) total += 30;
+    }
     out.push({ e, score: total, hl });
+  }
+  if (!noPlace && qt.length > 1) {
+    const ph = placeHits(list, qt);
+    if (ph.length) { const seen = new Set(ph.map((h) => h.e.u)); out.push(...ph); for (let i = out.length - 1; i >= 0; i--) if (out[i].score < 150 && seen.has(out[i].e.u)) out.splice(i, 1); }
   }
   out.sort((a, b) => b.score - a.score || a.e.t.localeCompare(b.e.t));
   return out.slice(0, limit);
