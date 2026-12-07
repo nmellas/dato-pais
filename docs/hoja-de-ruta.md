@@ -26,6 +26,9 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Vivienda: índice de precios de vivienda del BCCh (total, casas, departamentos, nuevas, usadas y 3 zonas).
 - Banner compacto con el mapa de regiones de Chile.
 
+- Fichas regionales /region/{código} (16), enlazadas desde el mapa regional, las tablas y las fichas comunales.
+- Gráficos insertables: cada serie tiene «Insertar gráfico» (iframe a /datos/{id}/?embed=1, que muestra solo título, gráfico y fuente).
+
 ## Siguiente (en este orden)
 
 ### Investigadores
@@ -42,7 +45,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
 11. **Comparador:** dos o más regiones o comunas lado a lado, y dos series con doble eje.
 12. **Dispersión entre comunas:** elegir dos series comunales y graficar una contra otra.
-13. **Gráficos insertables:** /embed/{id} sin encabezado, con un botón «Insertar» que entrega el iframe.
 14. **Modo oscuro** (variables CSS ya centralizadas en global.css) y revisión en el celular.
 
 ### Difusión

@@ -28,6 +28,7 @@ const csvUrl = `${site}/data/${d.files.csv}`;
 const jsonUrl = `${site}/data/${d.files.json}`;
 const py = `import pandas as pd\ndf = pd.read_csv("${csvUrl}", skiprows=3${isComunal ? ', dtype={"comuna_code": str}' : isRegional ? ', dtype={"region_code": str}' : ''})`;
 const rcode = `df <- read.csv("${csvUrl}", skip = 3, fileEncoding = "UTF-8-BOM"${isComunal ? ', colClasses = c(comuna_code = "character")' : isRegional ? ', colClasses = c(region_code = "character")' : ''})`;
+const embed = `<iframe src="${site}/datos/${d.id}/?embed=1" width="100%" height="480" style="border:0" loading="lazy" title="${d.title.replace(/"/g, '&quot;')} · Dato País"></iframe>`;
 const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 ---
 <Base title={d.title} description={d.description}>
@@ -46,6 +47,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         </div>
         <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit} data-compare={(d as any).compare ? `${base}/data/${(d as any).compare}` : ''}></div>
         {(d as any).compare && <p class="note" id="cmpnote"><label><input type="checkbox" id="cmp" checked /> Comparar con OCDE, América Latina y el mundo</label> <span id="cmpleg"></span></p>}
+        <p class="embed-credit">Fuente: {d.source} · <a href={`${site}/datos/${d.id}/`} target="_blank" rel="noopener">Ver en Dato País</a></p>
         {d.projection_from && <p class="note">La zona sombreada corresponde a proyecciones de la fuente, desde {d.projection_from}.</p>}
         {isRegional && <p class="note"><a href={`${base}/regiones?serie=${d.id}`}>Ver en el mapa regional →</a></p>}
         {isComunal && <p class="note">Distribución entre comunas por período: la caja va del percentil 25 al 75 y la línea es la mediana. <a href={`${base}/comunas?serie=${d.id}`}>Ver en el mapa comunal →</a></p>}
@@ -54,7 +56,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         <h3 style="margin-top:36px">{isRegional ? `Por región, ${lastDate}` : isComunal ? `Por comuna, ${lastDate} (${table.length})` : 'Últimas observaciones'}</h3>
         <div class="tscroll"><table>
           <thead><tr>{isRegional && <th>Región</th>}{isComunal && <th>Comuna</th>}<th>Período</th><th class="n">Valor</th></tr></thead>
-          <tbody>{table.map((r) => <tr>{isRegional && <td>{r.region}</td>}{isComunal && <td><a href={`${base}/comuna/${r.comuna_code}/`}>{r.comuna}</a></td>}<td>{r.date}</td><td class="n">{fmt(r.value)}</td></tr>)}</tbody>
+          <tbody>{table.map((r) => <tr>{isRegional && <td><a href={`${base}/region/${r.region_code}/`}>{r.region}</a></td>}{isComunal && <td><a href={`${base}/comuna/${r.comuna_code}/`}>{r.comuna}</a></td>}<td>{r.date}</td><td class="n">{fmt(r.value)}</td></tr>)}</tbody>
         </table></div>
       </section>
 
@@ -73,6 +75,12 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <details><summary class="small">R</summary><pre>{rcode}</pre><button class="btn copy" data-copy={rcode}>Copiar</button></details>
           <details><summary class="small">Stata</summary><pre>{stata}</pre><button class="btn copy" data-copy={stata}>Copiar</button></details>
           <p class="small muted">URL estable, sin clave. JSON: <code class="url">{jsonUrl}</code> · <a href={`${base}/api`}>Documentación de la API</a> · <a href={`${base}/descargar`}>Combinar con otras series</a></p>
+        </div>
+        <div class="box">
+          <p class="eyebrow">Insertar gráfico</p>
+          <pre>{embed}</pre>
+          <button class="btn copy" data-copy={embed}>Copiar código</button>
+          <p class="small muted">Pega este código en tu sitio, blog o Notion. El gráfico se actualiza solo y muestra la fuente.</p>
         </div>
         <div class="box">
           <p class="eyebrow">Fuente original</p>
@@ -175,6 +183,11 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .dl{display:flex;gap:8px;margin:8px 0}
 .small{font-size:.8rem} .url{font-size:.72rem;word-break:break-all}
 .range{display:inline-flex;gap:6px;align-items:center;margin-left:auto}.range select{font:inherit;padding:3px 28px 3px 8px;background-position:right 8px center}
+.embed-credit{display:none}
+:global(html.embed) :global(header.top),:global(html.embed) :global(footer.foot),:global(html.embed) aside,:global(html.embed) .back,:global(html.embed) .tscroll,:global(html.embed) h3,:global(html.embed) .notes,:global(html.embed) .lede,:global(html.embed) .eyebrow{display:none}
+:global(html.embed) .page{padding-top:12px}:global(html.embed) .grid{display:block;margin-top:8px}:global(html.embed) h1{font-size:1.4rem;margin:0}
+:global(html.embed) .embed-credit{display:block;font-size:.78rem;color:var(--ink-2);margin:6px 0 0}
+:global(html.embed) :global(#spot-dialog){display:none}
 .cite{font-size:.95rem;background:var(--card);border-left:3px solid var(--accent);padding:10px 12px}
 pre{font-size:.72rem;background:var(--card);padding:10px;overflow:auto;border:1px solid var(--rule)}
 details{margin-top:12px} summary{cursor:pointer}

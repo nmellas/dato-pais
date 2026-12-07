@@ -18,7 +18,7 @@ const pop = p.entries.find((e) => e.d.id === 'censo2024-poblacion-comuna') ?? p.
 <Base title={`${p.name}: ficha comunal`} description={`Indicadores de ${p.name} (${p.region}): ${p.entries.length} series oficiales con su posición entre las comunas de Chile.`}>
   <article class="wrap page">
     <a class="back" href={`${base}/comunas`}>← Mapa comunal</a>
-    <p class="eyebrow">Ficha comunal · {p.region} · CUT {p.cut}</p>
+    <p class="eyebrow">Ficha comunal · <a href={`${base}/region/${p.regionCode}/`}>{p.region}</a> · CUT {p.cut}</p>
     <h1>{p.name}</h1>
     <p class="muted lede">{p.entries.length} indicadores oficiales{pop ? `, población ${pop.value.toLocaleString('es-CL')} (${pop.date})` : ''}. La posición compara con todas las comunas que tienen dato en el mismo período: el puesto 1 es el valor más alto, no necesariamente el mejor.</p>
     {topics.map((t) => (
