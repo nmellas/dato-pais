@@ -348,6 +348,7 @@ def run_ipc():
     ix = {h: i for i, h in enumerate(hdr)}
     div_rows = {}  # código -> {fecha: (índice, var_m, var_12)}
     div_names = {}
+    rent = {}  # grupo 4.1 «Arriendo» (canasta CCIF 2018)
     for r in main[1:]:
         if len(r) < len(hdr) or not r[0].strip().isdigit():
             continue
@@ -355,6 +356,8 @@ def run_ipc():
         vals = (xl.num(r[ix["Índice"]]), xl.num(r[ix["Variación Mensual (%)"]]), xl.num(r[ix["Variación 12 Meses (%)"]]))
         if r[ix["Glosa"]].strip().upper() == "IPC GENERAL":
             gen[d] = vals
+        elif r[ix["División"]].strip() == "4" and r[ix["Grupo"]].strip() == "1" and not r[ix["Clase"]].strip():
+            rent[d] = vals
         elif r[ix["División"]].strip() and not r[ix["Grupo"]].strip():
             code = int(r[ix["División"]])
             div_rows.setdefault(code, {})[d] = vals
@@ -376,6 +379,30 @@ def run_ipc():
             c.save_dataset(meta, rows)
         except Exception as e:
             c.record_error(NAME, f"IPC general {key}: {e}")
+
+    # Arriendo (grupo 4.1 del IPC): índice y variación en 12 meses
+    try:
+        notes_a = ("Grupo «Arriendo» del IPC (división 4, Vivienda y servicios básicos; canasta CCIF 2018, base anual 2023=100). "
+                   "Mide la variación del precio de los arriendos efectivamente pagados por los hogares de las capitales regionales "
+                   "y sus zonas conurbadas; pondera cerca de 7,2% de la canasta. Disponible desde enero de 2024 (inicio de la base "
+                   "2023=100). Donde el INE no publica la variación en 12 meses se calcula como índice(t)/índice(t-12)-1.")
+        if not rent:
+            raise RuntimeError("no se encontró el grupo Arriendo en el archivo del IPC")
+        meta = _meta("ipc-arriendo-indice", "IPC arriendo: índice", "Índice de precios de los arriendos pagados por los hogares (grupo Arriendo del IPC), Chile.",
+                     "vivienda", "pais", "M", "índice (base 2023=100)", src, u_main, "IPC, grupo Arriendo, índice (base anual 2023=100)", cite_d, notes_a)
+        c.save_dataset(meta, [{"date": d, "value": v[0]} for d, v in sorted(rent.items()) if v[0] is not None])
+        rows = []
+        for d in sorted(rent):
+            v = rent[d][2]
+            if v is None and rent[d][0] is not None and rent.get(_prev12(d), (None,))[0]:
+                v = round((rent[d][0] / rent[_prev12(d)][0] - 1) * 100, 1)
+            if v is not None:
+                rows.append({"date": d, "value": v})
+        meta = _meta("ipc-arriendo-variacion-12m", "IPC arriendo: variación en 12 meses", "Variación en 12 meses del precio de los arriendos (grupo Arriendo del IPC), Chile.",
+                     "vivienda", "pais", "M", "% variación en 12 meses", src, u_main, "IPC, grupo Arriendo, variación en 12 meses (base anual 2023=100)", cite_d, notes_a)
+        c.save_dataset(meta, rows)
+    except Exception as e:
+        c.record_error(NAME, f"IPC arriendo: {e}")
 
     # Divisiones: base 2023 oficial (2024-) sobre la serie analítica retropolada CCIF 2018 (2019-)
     try:

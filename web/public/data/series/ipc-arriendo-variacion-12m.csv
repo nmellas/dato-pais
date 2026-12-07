@@ -1,0 +1,26 @@
+﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor)
+# cita: Instituto Nacional de Estadísticas (2026). IPC, grupo Arriendo, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.
+# licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
+date,value
+2025-01,5.3
+2025-02,4.7
+2025-03,4.2
+2025-04,4.1
+2025-05,4.0
+2025-06,4.2
+2025-07,4.1
+2025-08,3.8
+2025-09,3.9
+2025-10,3.8
+2025-11,3.6
+2025-12,3.5
+2026-01,2.9
+2026-02,2.3
+2026-03,2.3
+2026-04,2.5
+2026-05,2.5
+2026-06,2.3
+2026-07,2.8
+2026-08,2.9
+2026-09,2.8
+2026-10,2.8

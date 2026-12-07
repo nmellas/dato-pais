@@ -41,21 +41,23 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Las páginas llevan su CSS incluido y el despliegue conserva los scripts anteriores 14 días (evita páginas sin estilo tras publicar).
 - Comparador: descarga en CSV de la serie, territorios y años elegidos.
 - /dispersion: dos indicadores regionales o comunales en un gráfico de dispersión, con correlación, recta de tendencia, escala logarítmica y descarga.
+- Arriendos: IPC del grupo Arriendo (índice y variación en 12 meses, desde 2024).
+- Doble eje: en cada serie nacional se puede agregar otra serie en el eje derecho (también por URL ?con=id).
+- MCP remoto listo en `mcp-worker/` con su flujo de publicación; falta que el usuario cree el token (docs/tutorial-mcp-remoto.md).
 
 ## Siguiente (en este orden)
 
 ### Investigadores
 3. **Alertas por correo:** sobre el RSS ya publicado, con un servicio externo (requiere cuenta del usuario).
-4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
+4. **MCP remoto:** código listo; falta el token de Cloudflare del usuario (ver `docs/tutorial-mcp-remoto.md`).
 
 ### Datos
 5. ~~Ingresos ESI por región y sexo~~: descartado; el INE solo los publica en cuadros hasta 2017, y desde 2022 en PDF o microdatos.
-6. **Vivienda:** arriendos (los permisos por comuna ya están).
+6. **Vivienda:** arriendos por región o comuna, si aparece una fuente pública (el IPC solo da el nacional).
 7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
 ### Interfaz
-11. **Doble eje:** dos series distintas en un mismo gráfico.
 
 ### Difusión
 16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.

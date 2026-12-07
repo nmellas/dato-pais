@@ -46,6 +46,12 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           {isRegional && <select id="reg" aria-label="Región"><option value="">Todas las regiones</option>{[...new Map(rows.map((r) => [r.region_code, r.region])).entries()].sort().map(([c, n]) => <option value={c}>{n}</option>)}</select>}
         </div>
         <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit} data-compare={(d as any).compare ? `${base}/data/${(d as any).compare}` : ''}></div>
+        {!isRegional && !isComunal && <div class="dual" id="dual" data-catalog={`${base}/data/catalog.json`} data-self={d.id} data-title={d.title}>
+          <label for="s2">Comparar con otra serie (eje derecho)</label>
+          <div class="dualrow"><input id="s2" list="s2list" placeholder="Escribe y elige: dólar, cobre, Imacec…" autocomplete="off" /><button id="s2x" class="btn" type="button" hidden>Quitar</button></div>
+          <datalist id="s2list"></datalist>
+          <p class="small" id="s2leg" hidden></p>
+        </div>}
         {(d as any).compare && <p class="note" id="cmpnote"><label><input type="checkbox" id="cmp" checked /> Comparar con OCDE, América Latina y el mundo</label> <span id="cmpleg"></span></p>}
         <p class="embed-credit">Fuente: {d.source} · <a href={`${site}/datos/${d.id}/`} target="_blank" rel="noopener">Ver en Dato País</a></p>
         {d.projection_from && <p class="note">La zona sombreada corresponde a proyecciones de la fuente, desde {d.projection_from}.</p>}
@@ -129,6 +135,41 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
     draw();
   }).catch(() => document.getElementById('cmpnote')?.remove());
   cmpBox?.addEventListener('change', () => draw());
+  // Segunda serie en eje derecho (solo series nacionales)
+  const dual = document.getElementById('dual');
+  const s2in = document.getElementById('s2') as HTMLInputElement | null;
+  let s2: { id: string; t: string; u: string; data: { date: string; value: number }[] } | null = null;
+  let natList: { id: string; title: string; unit: string; files: { json: string } }[] = [];
+  const S2C = '#e4572e';
+  async function loadList() {
+    if (natList.length || !dual) return;
+    const cat = await (await fetch(dual.dataset.catalog!)).json();
+    natList = (cat.datasets ?? cat).filter((x: any) => x.geo_level === 'pais' && x.id !== dual.dataset.self).sort((a: any, b: any) => a.title.localeCompare(b.title, 'es'));
+    document.getElementById('s2list')!.innerHTML = natList.map((x) => `<option value="${x.title.replace(/"/g, '&quot;')}"></option>`).join('');
+  }
+  async function setS2(id: string | null) {
+    const m = id ? natList.find((x) => x.id === id) : null;
+    const u = new URL(location.href);
+    if (!m) { s2 = null; u.searchParams.delete('con'); }
+    else {
+      const j = await (await fetch(dual!.dataset.catalog!.replace('catalog.json', m.files.json))).json();
+      s2 = { id: m.id, t: m.title, u: m.unit, data: j.data.filter((r: any) => r.value != null) };
+      u.searchParams.set('con', m.id);
+    }
+    history.replaceState(null, '', u);
+    document.getElementById('s2x')!.hidden = !s2;
+    const leg = document.getElementById('s2leg')!;
+    leg.hidden = !s2;
+    if (s2) leg.innerHTML = `<span style="color:var(--accent)">━ ${dual!.dataset.title} (eje izquierdo)</span> &nbsp; <span style="color:${S2C}">━ ${s2.t}, ${s2.u} (eje derecho)</span> &nbsp; <a href="${dual!.dataset.catalog!.replace('/data/catalog.json', '')}/datos/${s2.id}/">ver serie</a>`;
+    if (cmpBox && s2) cmpBox.checked = false;
+    draw();
+  }
+  s2in?.addEventListener('focus', loadList);
+  s2in?.addEventListener('change', async () => { await loadList(); const m = natList.find((x) => x.title === s2in.value.trim()); if (m) setS2(m.id); });
+  document.getElementById('s2x')?.addEventListener('click', () => { s2in!.value = ''; setS2(null); });
+  if (dual && init.get('con')) loadList().then(() => { const m = natList.find((x) => x.id === init.get('con')); if (m) { s2in!.value = m.title; setS2(m.id); } });
+  let s2map: { fwd: (v: number) => number; inv: (v: number) => number } | null = null;
+  const niceStep = (raw: number) => { const p = 10 ** Math.floor(Math.log10(raw)), f = raw / p; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; };
   function draw() {
     const sel = reg?.value;
     let [a, b] = [y0.value, y1.value]; if (a > b) [a, b] = [b, a];
@@ -155,12 +196,29 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         marks.push(Plot.lineY(cd, { x: 'd', y: 'value', stroke: CMP_COLORS[i], strokeWidth: 1.4, strokeDasharray: '4,3' }));
       });
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: 'var(--accent)', strokeWidth: 1.8 }));
+      if (s2) {
+        const sd = s2.data.filter((r) => r.date.slice(0, 4) >= a && r.date.slice(0, 4) <= b);
+        if (sd.length > 1) {
+          const v1 = data.map((r) => r.value as number), v2 = sd.map((r) => r.value);
+          const [a1, b1] = [Math.min(...v1), Math.max(...v1)], [a2, b2] = [Math.min(...v2), Math.max(...v2)];
+          const k = b2 > a2 ? (b1 - a1) / (b2 - a2) : 1;
+          const fwd = (v: number) => a1 + (v - a2) * k, inv = (v: number) => a2 + (v - a1) / (k || 1);
+          s2map = { fwd, inv };
+          marks.push(Plot.lineY(sd.map((r) => ({ d: toDate(r.date), y: fwd(r.value) })), { x: 'd', y: 'y', stroke: S2C, strokeWidth: 1.6 }));
+          const step = niceStep((b2 - a2) / 5 || 1), ticks: number[] = [];
+          for (let v = Math.ceil(a2 / step) * step; v <= b2 + 1e-9; v += step) ticks.push(fwd(v));
+          const ty = yTickFor(s2.u);
+          marks.push(Plot.axisY({ anchor: 'left', tickFormat: yTick, label: null }), Plot.gridY({ strokeOpacity: 0.1 }));
+          marks.push(Plot.axisY(ticks, { anchor: 'right', tickFormat: (v: number) => ty(+inv(v).toPrecision(10)), color: S2C, label: null }));
+        }
+      }
       marks.push(Plot.ruleX(data, Plot.pointerX({ x: 'd', stroke: '#e4572e', strokeOpacity: 0.5 })));
       const on = cmp && cmpBox?.checked;
       const extra = (date: string) => on ? Object.entries(cmp!).map(([k, rows]) => { const v = rows.find((x) => x.date === date)?.value; return v == null ? '' : `\n${k}: ${v.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`; }).join('') : '';
-      marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}${on ? '\nChile' : ''}: ${r.value.toLocaleString('es-CL')}${extra(String(r.date))}` })));
+      const s2v = (date: string) => { if (!s2) return ''; const hit = s2.data.find((x) => x.date === date) ?? s2.data.filter((x) => x.date.startsWith(date.slice(0, 4))).at(-1); return hit ? `\n${s2.t}: ${hit.value.toLocaleString('es-CL')} (${hit.date})` : ''; };
+      marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}${on ? '\nChile' : ''}: ${r.value.toLocaleString('es-CL')}${extra(String(r.date))}${s2v(String(r.date))}` })));
     }
-    el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
+    el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, marginRight: s2 ? (/pesos/.test(s2.u) ? 84 : 60) : 20, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
   }
   draw(); reg?.addEventListener('change', draw);
   for (const sel of [y0, y1]) sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('desde', y0.value); u.searchParams.set('hasta', y1.value); history.replaceState(null, '', u); draw(); });
@@ -172,6 +230,8 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 <style>
 .page{padding-top:40px} .back{font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:22px}
 .lede{max-width:65ch;font-size:1.05rem}
+.dual{margin:14px 0 4px;font-size:.88rem}.dual label{display:block;color:var(--ink-2);margin-bottom:4px}
+.dualrow{display:flex;gap:8px;max-width:560px}.dualrow input{flex:1;min-width:0}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:32px}
 .chart-head{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.85rem}
 #chart{min-height:300px;border-top:1px solid var(--ink);padding-top:12px}
@@ -184,7 +244,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .small{font-size:.8rem} .url{font-size:.72rem;word-break:break-all}
 .range{display:inline-flex;gap:6px;align-items:center;margin-left:auto}.range select{font:inherit;padding:3px 28px 3px 8px;background-position:right 8px center}
 .embed-credit{display:none}
-:global(html.embed) :global(header.top),:global(html.embed) :global(footer.foot),:global(html.embed) aside,:global(html.embed) .back,:global(html.embed) .tscroll,:global(html.embed) h3,:global(html.embed) .notes,:global(html.embed) .lede,:global(html.embed) .eyebrow{display:none}
+:global(html.embed) :global(header.top),:global(html.embed) :global(footer.foot),:global(html.embed) aside,:global(html.embed) .back,:global(html.embed) .tscroll,:global(html.embed) h3,:global(html.embed) .notes,:global(html.embed) .lede,:global(html.embed) .eyebrow,:global(html.embed) .dual{display:none}
 :global(html.embed) .page{padding-top:12px}:global(html.embed) .grid{display:block;margin-top:8px}:global(html.embed) h1{font-size:1.4rem;margin:0}
 :global(html.embed) .embed-credit{display:block;font-size:.78rem;color:var(--ink-2);margin:6px 0 0}
 :global(html.embed) :global(#spot-dialog){display:none}

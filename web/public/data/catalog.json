@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:03:40Z",
+ "generated": "2026-12-07T09:53:03Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -6015,6 +6015,50 @@
    "compare": "compare/investigadores-id-bm.json"
   },
   {
+   "id": "ipc-arriendo-indice",
+   "title": "IPC arriendo: índice",
+   "description": "Índice de precios de los arriendos pagados por los hogares (grupo Arriendo del IPC), Chile.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "índice (base 2023=100)",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC, grupo Arriendo, índice (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ipc-arriendo-indice.json",
+    "csv": "series/ipc-arriendo-indice.csv"
+   },
+   "notes": "Grupo «Arriendo» del IPC (división 4, Vivienda y servicios básicos; canasta CCIF 2018, base anual 2023=100). Mide la variación del precio de los arriendos efectivamente pagados por los hogares de las capitales regionales y sus zonas conurbadas; pondera cerca de 7,2% de la canasta. Disponible desde enero de 2024 (inicio de la base 2023=100). Donde el INE no publica la variación en 12 meses se calcula como índice(t)/índice(t-12)-1."
+  },
+  {
+   "id": "ipc-arriendo-variacion-12m",
+   "title": "IPC arriendo: variación en 12 meses",
+   "description": "Variación en 12 meses del precio de los arriendos (grupo Arriendo del IPC), Chile.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% variación en 12 meses",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC, grupo Arriendo, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ipc-arriendo-variacion-12m.json",
+    "csv": "series/ipc-arriendo-variacion-12m.csv"
+   },
+   "notes": "Grupo «Arriendo» del IPC (división 4, Vivienda y servicios básicos; canasta CCIF 2018, base anual 2023=100). Mide la variación del precio de los arriendos efectivamente pagados por los hogares de las capitales regionales y sus zonas conurbadas; pondera cerca de 7,2% de la canasta. Disponible desde enero de 2024 (inicio de la base 2023=100). Donde el INE no publica la variación en 12 meses se calcula como índice(t)/índice(t-12)-1."
+  },
+  {
    "id": "ipc-division-01-alimentos-bebidas-no-alcoholicas",
    "title": "IPC división 1: Alimentos y bebidas no alcohólicas (variación 12 meses)",
    "description": "Variación en 12 meses del IPC de la división «Alimentos y bebidas no alcohólicas» (CCIF 2018), Chile.",
@@ -6027,9 +6071,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Alimentos y bebidas no alcohólicas, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Alimentos y bebidas no alcohólicas, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-01-alimentos-bebidas-no-alcoholicas.json",
     "csv": "series/ipc-division-01-alimentos-bebidas-no-alcoholicas.csv"
@@ -6049,9 +6093,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Bebidas alcohólicas y tabaco, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Bebidas alcohólicas y tabaco, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-02-bebidas-alcoholicas-tabaco.json",
     "csv": "series/ipc-division-02-bebidas-alcoholicas-tabaco.csv"
@@ -6071,9 +6115,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Vestuario y calzado, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Vestuario y calzado, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-03-vestuario-calzado.json",
     "csv": "series/ipc-division-03-vestuario-calzado.csv"
@@ -6093,9 +6137,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Vivienda y servicios básicos, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Vivienda y servicios básicos, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-04-vivienda-servicios-basicos.json",
     "csv": "series/ipc-division-04-vivienda-servicios-basicos.csv"
@@ -6115,9 +6159,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Equipamiento y mantención del hogar, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Equipamiento y mantención del hogar, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-05-equipamiento-mantencion-hogar.json",
     "csv": "series/ipc-division-05-equipamiento-mantencion-hogar.csv"
@@ -6137,9 +6181,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Salud, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Salud, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-06-salud.json",
     "csv": "series/ipc-division-06-salud.csv"
@@ -6159,9 +6203,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Transporte, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Transporte, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-07-transporte.json",
     "csv": "series/ipc-division-07-transporte.csv"
@@ -6181,9 +6225,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Información y comunicación, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Información y comunicación, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-08-informacion-comunicacion.json",
     "csv": "series/ipc-division-08-informacion-comunicacion.csv"
@@ -6203,9 +6247,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Recreación, deportes y cultura, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Recreación, deportes y cultura, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-09-recreacion-deportes-cultura.json",
     "csv": "series/ipc-division-09-recreacion-deportes-cultura.csv"
@@ -6225,9 +6269,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Educación, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Educación, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-10-educacion.json",
     "csv": "series/ipc-division-10-educacion.csv"
@@ -6247,9 +6291,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Restaurantes y alojamiento, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Restaurantes y alojamiento, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-11-restaurantes-alojamiento.json",
     "csv": "series/ipc-division-11-restaurantes-alojamiento.csv"
@@ -6269,9 +6313,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Seguros y servicios financieros, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Seguros y servicios financieros, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-12-seguros-servicios-financieros.json",
     "csv": "series/ipc-division-12-seguros-servicios-financieros.csv"
@@ -6291,9 +6335,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Bienes y servicios diversos, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC por división, Bienes y servicios diversos, variación en 12 meses (base anual 2023=100). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-division-13-bienes-servicios-diversos.json",
     "csv": "series/ipc-division-13-bienes-servicios-diversos.csv"
@@ -6313,9 +6357,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-general-indice.json",
     "csv": "series/ipc-general-indice.csv"
@@ -6335,9 +6379,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-general-variacion-12m.json",
     "csv": "series/ipc-general-variacion-12m.csv"
@@ -6357,9 +6401,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
    "api_url": "https://www.ine.gob.cl/docs/default-source/índice-de-precios-al-consumidor/cuadros-estadisticos/base-anual-2023_100/series-de-tiempo/ipc_base_20237baa955a44fe4eada201c196338fb3be.csv",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). IPC general, base anual 2023=100 (serie empalmada). Índice de Precios al Consumidor (IPC), series de tiempo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ipc-general-variacion-mensual.json",
     "csv": "series/ipc-general-variacion-mensual.csv"
