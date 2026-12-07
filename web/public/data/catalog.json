@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:47:38Z",
+ "generated": "2026-12-07T00:05:54Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -1210,7 +1210,7 @@
     "csv": "series/censo2024-asistencia-neta-basica-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-asistencia-neta-media-comuna",
@@ -1233,7 +1233,7 @@
     "csv": "series/censo2024-asistencia-neta-media-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-asistencia-neta-parvularia-comuna",
@@ -1256,7 +1256,7 @@
     "csv": "series/censo2024-asistencia-neta-parvularia-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-asistencia-neta-superior-comuna",
@@ -1279,7 +1279,7 @@
     "csv": "series/censo2024-asistencia-neta-superior-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Definición y tramos de edad según la nota metodológica del INE. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-escolaridad-18mas-comuna",
@@ -1302,7 +1302,7 @@
     "csv": "series/censo2024-escolaridad-18mas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-escolaridad-promedio-comuna",
@@ -1325,7 +1325,7 @@
     "csv": "series/censo2024-escolaridad-promedio-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Incluye a niños y jóvenes que aún estudian; para comparar comunas es mejor la versión de 18 años o más. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Incluye a niños y jóvenes que aún estudian; para comparar comunas es mejor la versión de 18 años o más. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-hogares-comuna",
@@ -1348,7 +1348,7 @@
     "csv": "series/censo2024-hogares-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-hombres-comuna",
@@ -1371,7 +1371,7 @@
     "csv": "series/censo2024-hombres-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-indice-envejecimiento-comuna",
@@ -1394,7 +1394,7 @@
     "csv": "series/censo2024-indice-envejecimiento-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-inmigrantes-comuna",
@@ -1417,7 +1417,7 @@
     "csv": "series/censo2024-inmigrantes-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-mujeres-comuna",
@@ -1440,7 +1440,7 @@
     "csv": "series/censo2024-mujeres-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-paridez-media-comuna",
@@ -1463,7 +1463,7 @@
     "csv": "series/censo2024-paridez-media-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. No es la tasa global de fecundidad (TGF): es un promedio acumulado de hijos de mujeres de 15-49 años. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. No es la tasa global de fecundidad (TGF): es un promedio acumulado de hijos de mujeres de 15-49 años. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-0-14-comuna",
@@ -1486,7 +1486,7 @@
     "csv": "series/censo2024-pct-0-14-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-15-64-comuna",
@@ -1509,7 +1509,7 @@
     "csv": "series/censo2024-pct-15-64-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-65mas-comuna",
@@ -1532,7 +1532,7 @@
     "csv": "series/censo2024-pct-65mas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: tramo de edad / población censada de la comuna. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-alfabetismo-comuna",
@@ -1555,12 +1555,12 @@
     "csv": "series/censo2024-pct-alfabetismo-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: Sí / (Sí + No); se excluyen los casos no declarados. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: Sí / (Sí + No); se excluyen los casos no declarados. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-discapacidad-comuna",
    "title": "Población de 5 años o más con discapacidad, % (Censo 2024)",
-   "description": "Porcentaje de la población de 5 años o más con discapacidad (dificultad severa en al menos una actividad según el Censo 2024).",
+   "description": "Porcentaje de la población de 5 años o más con discapacidad (según la definición del INE para el Censo 2024).",
    "topic": "social",
    "geo_level": "comuna",
    "frequency": "A",
@@ -1578,7 +1578,7 @@
     "csv": "series/censo2024-pct-discapacidad-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: personas con discapacidad / población de 5 años o más. La definición de discapacidad es la del INE para el Censo 2024 (no comparable con ENDISC ni Censo 2017). Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: personas con discapacidad / población de 5 años o más. La definición de discapacidad es la del INE para el Censo 2024 (no comparable con ENDISC ni Censo 2017). Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-educacion-superior-comuna",
@@ -1601,7 +1601,7 @@
     "csv": "series/censo2024-pct-educacion-superior-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: personas con nivel superior / población censada (todas las edades, incluidos niños y personas con nivel no declarado). Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: personas con nivel superior / población censada (todas las edades, incluidos niños y personas con nivel no declarado). Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-hacinamiento-comuna",
@@ -1624,7 +1624,7 @@
     "csv": "series/censo2024-pct-hacinamiento-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: (hacinamiento medio + crítico) / viviendas ocupadas con moradores presentes (incluye las con índice ignorado en el denominador). Índice de hacinamiento según la definición del INE (personas por dormitorio). Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: (hacinamiento medio + crítico) / viviendas ocupadas con moradores presentes (incluye las con índice ignorado en el denominador). Índice de hacinamiento según la definición del INE (personas por dormitorio). Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-inmigrantes-comuna",
@@ -1647,7 +1647,7 @@
     "csv": "series/censo2024-pct-inmigrantes-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: inmigrantes / población censada (el denominador incluye las personas con lugar de nacimiento no declarado, por lo que el porcentaje subestima levemente la proporción de inmigrantes). Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: inmigrantes / población censada (el denominador incluye las personas con lugar de nacimiento no declarado, por lo que el porcentaje subestima levemente la proporción de inmigrantes). Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-pueblos-originarios-comuna",
@@ -1670,7 +1670,7 @@
     "csv": "series/censo2024-pct-pueblos-originarios-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: población indígena / población censada. Se basa en la autoidentificación; la pregunta cambió respecto del Censo 2017. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: población indígena / población censada. Se basa en la autoidentificación; revisar la nota metodológica del INE antes de comparar con el Censo 2017. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pct-viviendas-desocupadas-comuna",
@@ -1693,7 +1693,7 @@
     "csv": "series/censo2024-pct-viviendas-desocupadas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Derivada: viviendas particulares desocupadas / viviendas censadas. Las comunas turísticas tienen muchas viviendas de temporada. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Derivada: viviendas particulares desocupadas / viviendas censadas. Las comunas turísticas tienen muchas viviendas de temporada. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-personas-por-hogar-comuna",
@@ -1716,7 +1716,7 @@
     "csv": "series/censo2024-personas-por-hogar-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-poblacion-0-14-comuna",
@@ -1739,7 +1739,7 @@
     "csv": "series/censo2024-poblacion-0-14-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-poblacion-15-64-comuna",
@@ -1762,7 +1762,7 @@
     "csv": "series/censo2024-poblacion-15-64-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-poblacion-65mas-comuna",
@@ -1785,7 +1785,7 @@
     "csv": "series/censo2024-poblacion-65mas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-poblacion-comuna",
@@ -1808,7 +1808,7 @@
     "csv": "series/censo2024-poblacion-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-pueblos-originarios-comuna",
@@ -1831,7 +1831,7 @@
     "csv": "series/censo2024-pueblos-originarios-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-razon-hombre-mujer-comuna",
@@ -1854,7 +1854,7 @@
     "csv": "series/censo2024-razon-hombre-mujer-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-viviendas-comuna",
@@ -1877,7 +1877,7 @@
     "csv": "series/censo2024-viviendas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "censo2024-viviendas-ocupadas-comuna",
@@ -1900,7 +1900,7 @@
     "csv": "series/censo2024-viviendas-ocupadas-comuna.csv"
    },
    "comuna_code_system": "CUT-5",
-   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las planillas comunales no omiten celdas por reserva estadística. Fecha de referencia: Censo 2024."
+   "notes": "Resultados del Censo 2024 publicados por el INE (población efectivamente censada, no proyección). Los resultados definitivos pueden diferir de las proyecciones y estimaciones previas basadas en el Censo 2017. Las comunas sin dato en una planilla (p. ej. Antártica en algunos indicadores) quedan fuera del dataset. Fecha de referencia: Censo 2024."
   },
   {
    "id": "cmf-mora-menor90-comercial-regional",
@@ -3542,7 +3542,7 @@
   {
    "id": "enusc-victimizacion-violenta-comuna",
    "title": "Hogares víctimas de delitos violentos, % (ENUSC, áreas pequeñas) por comuna",
-   "description": "Porcentaje de hogares de la comuna en que algún miembro fue víctima de un delito violento en los últimos 12 meses (robo con violencia o intimidación, robo por sorpresa, lesiones), estimado por el INE.",
+   "description": "Porcentaje de hogares de la comuna en que algún miembro fue víctima de un delito violento en los últimos 12 meses, según la definición de delitos violentos de la ENUSC, estimado por el INE.",
    "topic": "social",
    "geo_level": "comuna",
    "frequency": "A",
