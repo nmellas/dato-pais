@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Spark from '../components/Spark.astro';
 import Spotlight from '../components/Spotlight.astro';
 import { loadCatalog, loadSeries, fmt, TOPICS, GEO } from '../lib/catalog';
+import { articulos } from '../lib/articulos';
 const { datasets, generated } = loadCatalog();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pick = (ids: string[]) => ids.map((id) => datasets.find((d) => d.id === id)).filter(Boolean) as typeof datasets;
@@ -16,6 +17,7 @@ const tiles = national.slice(0, 8).map((d) => {
 });
 const counts = Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[d.topic] = (a[d.topic] ?? 0) + 1), a), {})).sort((a, b) => b[1] - a[1]);
 const levels = Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[d.geo_level] = (a[d.geo_level] ?? 0) + 1), a), {}));
+const arts = articulos();
 const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
 ---
 <Base title="Inicio">
@@ -31,6 +33,20 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
         {counts.map(([t, n]) => <a href={`${base}/datos?tema=${t}`}>{TOPICS[t] ?? t}<span>{n}</span></a>)}
         {levels.map(([g, n]) => <a class="lvl" href={g === 'region' ? `${base}/regiones` : g === 'comuna' ? `${base}/comunas` : `${base}/datos?nivel=${g}`}>{GEO[g]}<span>{n}</span></a>)}
       </div>
+    </div>
+  </section>
+
+  <section class="wrap board arts">
+    <div class="board-head"><h2>Chile en datos</h2><span class="arts-nav"><button type="button" class="arr" data-d="-1" aria-label="Anteriores">←</button><button type="button" class="arr" data-d="1" aria-label="Siguientes">→</button><a href={`${base}/articulos`}>Todos los artículos</a></span></div>
+    <div class="acar" id="acar">
+      {arts.map((a) => (
+        <a class="acard" href={`${base}/articulos/${a.slug}/`}>
+          <img src={a.hero.src.replace('/960px-', '/500px-')} alt={a.hero.alt} loading="lazy" />
+          <span class="k">{a.kicker}</span>
+          <b>{a.title}</b>
+          <span class="s">{a.summary}</span>
+        </a>
+      ))}
     </div>
   </section>
 
@@ -56,6 +72,10 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
     <a href={`${base}/descargar`}><span class="n">04</span><strong>Arma tu panel</strong><span>Varias series, regiones o comunas en un solo CSV, en valores reales o en dólares.</span></a>
   </section>
 </Base>
+<script>
+  const car = document.getElementById('acar');
+  document.querySelectorAll<HTMLButtonElement>('.arts-nav .arr').forEach((b) => b.addEventListener('click', () => car?.scrollBy({ left: +b.dataset.d! * car.clientWidth * 0.75, behavior: 'smooth' })));
+</script>
 
 <style>
 .intro{background:radial-gradient(1200px 500px at 85% -10%,#24364f 0%,transparent 60%),radial-gradient(900px 400px at 0% 120%,#3a2420 0%,transparent 55%),#111316;color:#e9ebe6;padding:72px 0 44px}
@@ -70,6 +90,20 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
 .topics .lvl{border-color:#4a3a33;color:#f0b8a6}
 @media (max-width:720px){.topics{display:none}}
 .board{margin-top:48px}
+.arts .board-head a{font-size:.9rem}
+.arts-nav{display:flex;align-items:center;gap:6px}
+.arts-nav .arr{width:30px;height:30px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:50%;cursor:pointer;font-size:.9rem;line-height:1}
+.arts-nav .arr:hover{border-color:var(--ink)}
+.arts-nav a{margin-left:8px}
+.acar{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px) / 4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;border-top:2px solid var(--ink);padding:16px 0 10px;scrollbar-width:thin}
+.acard{scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;color:var(--ink);text-decoration:none}
+.acard img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:5px;background:var(--rule)}
+.acard .k{font:500 .7rem var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--accent-2);margin-top:4px}
+.acard b{font-size:1rem;line-height:1.25}
+.acard .s{font-size:.82rem;color:var(--ink-2);line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.acard:hover b{text-decoration:underline}
+@media (max-width:900px){.acar{grid-auto-columns:calc((100% - 18px) / 2.2)}}
+@media (max-width:520px){.acar{grid-auto-columns:78%}.arts-nav .arr{display:none}}
 .board-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
 .board-head h2{font-size:1.1rem;margin:0}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
