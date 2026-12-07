@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:20:41Z",
+ "generated": "2026-12-07T08:48:13Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -5565,6 +5565,52 @@
    },
    "projection_from": "2025",
    "notes": "Estimaciones y proyecciones de población del INE con base en el Censo 2024 (2002-2050), suma de sexo y edad simple. Los años recientes y futuros son proyecciones. La planilla indica como fecha de referencia el 1 de enero de cada año; no es comparable en nivel con la base 2017. "
+  },
+  {
+   "id": "ine-viviendas-autorizadas-comuna",
+   "title": "Viviendas autorizadas por comuna (permisos de edificación)",
+   "description": "Número de viviendas autorizadas en permisos de edificación de obras nuevas y ampliaciones, por comuna y año.",
+   "topic": "vivienda",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "viviendas",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/permisos-de-edificacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/permisos-de-edificacion/bbdd/bases-edificación/base-edificación-2024.zip",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Permisos de edificación, bases de datos anuales 2016-2024. INE, https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/permisos-de-edificacion. Consultado el 2026-12-07.",
+   "last_observation": "2024",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ine-viviendas-autorizadas-comuna.json",
+    "csv": "series/ine-viviendas-autorizadas-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Viviendas autorizadas en permisos de edificación de obras nuevas y ampliaciones (destinos habitacionales: casas y edificios de departamentos), sector público y privado, según el año de emisión del permiso. Se excluyen las regularizaciones, igual que en las cifras oficiales del INE. Agregado por comuna en este sitio a partir de la base de datos anual del INE; el total nacional coincide con el publicado (86.013 viviendas en 2024). Un permiso no garantiza que la obra se construya, y los proyectos grandes hacen que una comuna salte de un año a otro. Años disponibles: 2016 y desde 2019; las bases de 2017, 2018 y anteriores a 2016 solo están en formato Access y no se incluyen. "
+  },
+  {
+   "id": "ine-viviendas-autorizadas-por-mil-comuna",
+   "title": "Viviendas autorizadas por cada 1.000 habitantes, por comuna",
+   "description": "Viviendas autorizadas en permisos de edificación (obras nuevas y ampliaciones) por cada 1.000 habitantes de la comuna.",
+   "topic": "vivienda",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "viviendas por 1.000 habitantes",
+   "source": "Instituto Nacional de Estadísticas (INE)",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/permisos-de-edificacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/permisos-de-edificacion/bbdd/bases-edificación/base-edificación-2024.zip",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (INE) (2026). Permisos de edificación, bases de datos anuales 2016-2024. INE, https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/permisos-de-edificacion. Consultado el 2026-12-07.",
+   "last_observation": "2024",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ine-viviendas-autorizadas-por-mil-comuna.json",
+    "csv": "series/ine-viviendas-autorizadas-por-mil-comuna.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Viviendas autorizadas en permisos de edificación de obras nuevas y ampliaciones (destinos habitacionales: casas y edificios de departamentos), sector público y privado, según el año de emisión del permiso. Se excluyen las regularizaciones, igual que en las cifras oficiales del INE. Agregado por comuna en este sitio a partir de la base de datos anual del INE; el total nacional coincide con el publicado (86.013 viviendas en 2024). Un permiso no garantiza que la obra se construya, y los proyectos grandes hacen que una comuna salte de un año a otro. Años disponibles: 2016 y desde 2019; las bases de 2017, 2018 y anteriores a 2016 solo están en formato Access y no se incluyen. Tasa calculada en este sitio con la población proyectada del INE (ine-poblacion-proyectada-comuna); se omite en comunas con menos de 1.000 habitantes. "
   },
   {
    "id": "inflacion-fin-de-periodo-fmi",

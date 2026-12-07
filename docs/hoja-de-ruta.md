@@ -32,6 +32,9 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Comparador de territorios (/comparar): hasta 8 regiones o comunas en un mismo indicador.
 - Modo oscuro: sigue la preferencia del sistema y tiene un botón en el encabezado.
 - Informalidad laboral (ENE): tasa total, de hombres y de mujeres, y ocupados informales, nacional y por región.
+- Modo claro por defecto; la elección claro/oscuro queda guardada en el navegador.
+- Celular: menú desplegable en el encabezado, sin desplazamiento horizontal y gráficos más altos.
+- Viviendas autorizadas por comuna (permisos de edificación del INE, 2016 y 2019-2024), en número y por cada 1.000 habitantes.
 
 ## Siguiente (en este orden)
 
@@ -40,8 +43,8 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
 
 ### Datos
-5. **Ingresos ESI por región y sexo** (la ENE por sexo y la informalidad ya están).
-6. **Vivienda:** permisos de edificación por comuna (INE) y arriendos.
+5. ~~Ingresos ESI por región y sexo~~: descartado; el INE solo los publica en cuadros hasta 2017, y desde 2022 en PDF o microdatos.
+6. **Vivienda:** arriendos (los permisos por comuna ya están).
 7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
@@ -49,7 +52,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
 11. **Doble eje:** dos series distintas en un mismo gráfico.
 12. **Dispersión entre comunas:** elegir dos series comunales y graficar una contra otra.
-14. Revisión en el celular.
 
 ### Difusión
 16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.

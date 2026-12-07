@@ -136,5 +136,5 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px} .two h3{font-size:.95rem}
 .two :global(tr){cursor:pointer} .two :global(tr:hover){background:var(--card)} .two :global(td:first-child){color:var(--ink-3);width:2.5em;font-family:var(--mono)}
 .small{font-size:.8rem}
-@media (max-width:860px){.layout,.two{grid-template-columns:1fr}}
+@media (max-width:860px){.layout,.two{grid-template-columns:minmax(0,1fr)}}
 </style>

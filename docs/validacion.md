@@ -1,6 +1,6 @@
-# Validación de series (2026-12-06)
+# Validación de series (2026-12-07)
 
-446 series revisadas · 101 con alertas · 0 errores, 102 avisos, 9 info
+448 series revisadas · 103 con alertas · 0 errores, 104 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -106,6 +106,10 @@
   - INFO: 2 saltos bruscos (ej. 12202 2004→2005: 0→4.84)
 - **ine-poblacion-proyectada-comuna**
   - AVISO: serie detenida: último dato 2017 (9 años)
+- **ine-viviendas-autorizadas-comuna**
+  - AVISO: 39 saltos bruscos (ej. 01401 2022→2023: 8→227)
+- **ine-viviendas-autorizadas-por-mil-comuna**
+  - AVISO: 42 saltos bruscos (ej. 01401 2022→2023: 0.44→12.3)
 - **inflacion-fin-de-periodo-fmi**
   - AVISO: porcentaje negativo (mín -1.5)
   - AVISO: 1 saltos bruscos (ej. _ 1980→1981: 31.2→11.2)

@@ -7,7 +7,6 @@
   color-scheme:light;
 }
 :root[data-theme=dark]{--paper:#121417; --paper-2:#1b1e23; --ink:#e8eaed; --ink-2:#b4b9c1; --ink-3:#868c96; --rule:#2e333a; --accent:#7aa2ff; --accent-2:#ff7a52; --card:#1a1d22; color-scheme:dark}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#121417; --paper-2:#1b1e23; --ink:#e8eaed; --ink-2:#b4b9c1; --ink-3:#868c96; --rule:#2e333a; --accent:#7aa2ff; --accent-2:#ff7a52; --card:#1a1d22; color-scheme:dark}}
 
 *{box-sizing:border-box}
 html{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -45,4 +44,17 @@ details[open]>summary::before{transform:rotate(45deg)}
 
 .plot svg,figure svg{--plot-background:var(--card)!important;background:transparent!important;color:var(--ink-2)}
 :root[data-theme=dark] select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23b4b9c1' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23b4b9c1' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}}
+
+/* Celular: sin scroll horizontal; tablas y código se desplazan dentro de su caja */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video,iframe{max-width:100%}
+pre{max-width:100%;overflow-x:auto}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  h1{font-size:clamp(1.7rem,7vw,2.2rem)}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  input,select{font-size:16px}
+  select,input{max-width:100%;min-width:0!important}
+  label{max-width:100%;min-width:0}
+  code{overflow-wrap:anywhere}
+}

@@ -142,7 +142,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
       const vs = data.map((r) => r.value as number).sort((a, b) => a - b);
       const med = vs[Math.floor(vs.length / 2)], log = vs[0] > 0 && vs.at(-1)! / med > 20;
       const ds = [...new Set(data.map((r) => r.date))], step = Math.ceil(ds.length / 10);
-      el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear', tickFormat: yTick }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
+      el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear', tickFormat: yTick }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
       return;
     } else if (regional) {
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r) => (!sel ? regionColor(r.region_code) : 'var(--rule)'), strokeWidth: 1.3, strokeOpacity: sel ? 1 : 0.85 }));
@@ -160,7 +160,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
       const extra = (date: string) => on ? Object.entries(cmp!).map(([k, rows]) => { const v = rows.find((x) => x.date === date)?.value; return v == null ? '' : `\n${k}: ${v.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`; }).join('') : '';
       marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}${on ? '\nChile' : ''}: ${r.value.toLocaleString('es-CL')}${extra(String(r.date))}` })));
     }
-    el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
+    el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
   }
   draw(); reg?.addEventListener('change', draw);
   for (const sel of [y0, y1]) sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('desde', y0.value); u.searchParams.set('hasta', y1.value); history.replaceState(null, '', u); draw(); });
@@ -191,5 +191,5 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .cite{font-size:.95rem;background:var(--card);border-left:3px solid var(--accent);padding:10px 12px}
 pre{font-size:.72rem;background:var(--card);padding:10px;overflow:auto;border:1px solid var(--rule)}
 details{margin-top:12px} summary{cursor:pointer}
-@media (max-width:900px){.grid{grid-template-columns:1fr}}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
