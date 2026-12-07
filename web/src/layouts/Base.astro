@@ -41,9 +41,9 @@ const nav = en ? navEn : navEs;
       <nav id="site-nav">{nav.map(([href, label]) => {
         const active = href === '/' || href === '/en/' ? path === base + href || path === base + href.replace(/\/$/, '') : path.startsWith(base + href);
         return <a href={base + href} aria-current={active ? 'page' : undefined}>{label}</a>;
-      })}<a class="lang" href={base + altHref} hreflang={en ? 'es' : 'en'} lang={en ? 'es' : 'en'} title={en ? 'Versión en español' : 'English version'}>{en ? 'ES' : 'EN'}</a></nav>
+      })}</nav>
       {!en && <button class="qs" type="button" data-open-search aria-label="Abrir buscador"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Buscar<kbd>⌘K</kbd></button>}
-      <button class="qs theme" type="button" id="theme-btn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <div class="tools"><a class="qs sq lang" href={base + altHref} hreflang={en ? 'es' : 'en'} lang={en ? 'es' : 'en'} title={en ? 'Versión en español' : 'English version'} aria-label={en ? 'Ver en español' : 'View in English'}>{en ? 'ES' : 'EN'}</a><button class="qs sq theme" type="button" id="theme-btn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
     </div>
   </header>
   <main><slot /></main>
@@ -65,7 +65,6 @@ const nav = en ? navEn : navEs;
 </body>
 </html>
 <style>
-nav .lang{font:500 .72rem var(--mono);letter-spacing:.06em;border:1px solid var(--rule);border-radius:3px;padding:2px 6px}
 .top{border-bottom:1px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:20}
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:24px}
 .brand{display:flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font:400 1rem var(--mono);letter-spacing:-.02em}
@@ -75,7 +74,9 @@ nav .lang{font:500 .72rem var(--mono);letter-spacing:.06em;border:1px solid var(
 .mark{width:10px;height:10px;background:var(--accent-2);display:inline-block}
 nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
 .qs{display:inline-flex;align-items:center;gap:7px;font:500 .82rem var(--sans);color:var(--ink-2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 8px 6px 10px;cursor:pointer;transition:.15s}
-.qs.theme{padding:6px 8px}
+.tools{display:flex;gap:8px;margin-left:8px}
+.qs.sq{width:33px;height:31px;padding:0;justify-content:center;flex:none}
+.qs.lang{font:600 .72rem var(--mono);letter-spacing:.04em;text-decoration:none}
 .qs:hover{border-color:var(--ink);color:var(--ink)}
 .qs kbd{font:500 .68rem var(--mono);color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;padding:0 5px}
 .credit{font-size:.75rem;color:var(--ink-3)} .credit a{color:var(--ink-3)}
@@ -95,5 +96,5 @@ nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:
   nav a[aria-current]{border-color:var(--rule);color:var(--accent-2);font-weight:600}
   .qs kbd,.qs.search-label{display:none}
 }
-@media (max-width:420px){.qs:not(.theme){font-size:0;gap:0;padding:7px 9px}.qs:not(.theme) svg{width:16px;height:16px}}
+@media (max-width:420px){.tools{margin-left:0}.qs:not(.sq){font-size:0;gap:0;padding:7px 9px}.qs:not(.sq) svg{width:16px;height:16px}}
 </style>
