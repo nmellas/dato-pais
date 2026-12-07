@@ -1,0 +1,74 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadCatalog } from '../../../lib/catalog';
+import { titleEn, unitEn, TOPICS, GEO, FREQ, SRC_EN } from '../../../lib/en';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const rows = [...datasets].map((d: any) => ({ ...d, en: titleEn(d.id, d.title) })).sort((a, b) => a.en.localeCompare(b.en, 'en'));
+const topics = [...new Set(rows.map((d) => d.topic))].sort((a, b) => (TOPICS[a] ?? a).localeCompare(TOPICS[b] ?? b));
+const sources = [...new Set(rows.map((d) => d.source_short || d.source))].sort();
+---
+<Base lang="en" alt="/datos" title="Data catalog" description={`All ${datasets.length} Chilean economic and social series on Dato País, with English titles, units, coverage, sources and direct CSV/JSON downloads.`}>
+  <section class="wrap" style="padding-top:40px">
+    <p class="eyebrow">Data catalog</p>
+    <h1>All series</h1>
+    <p class="lede muted">{datasets.length} series with direct CSV and JSON downloads. Titles and units are translated; the original Spanish title is shown below each one. Chart pages are in Spanish.</p>
+    <div class="flt">
+      <label>Search <input id="q" type="search" placeholder="e.g. unemployment, copper, poverty, GDP" autocomplete="off" /></label>
+      <label>Topic <select id="t"><option value="">All topics</option>{topics.map((t) => <option value={t}>{TOPICS[t] ?? t}</option>)}</select></label>
+      <label>Geography <select id="g"><option value="">All levels</option>{Object.entries(GEO).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <label>Source <select id="s"><option value="">All sources</option>{sources.map((s) => <option value={s}>{SRC_EN[s] ?? s}</option>)}</select></label>
+    </div>
+    <p class="small muted" id="n">{rows.length} series</p>
+    <div class="tscroll"><table class="cat">
+      <thead><tr><th>Series</th><th>Geography</th><th>Frequency</th><th>Unit</th><th>Latest</th><th>Source</th><th>Download</th></tr></thead>
+      <tbody>{rows.map((d) => (
+        <tr data-t={d.topic} data-g={d.geo_level} data-s={d.source_short || d.source} data-q={`${d.en} ${d.title} ${d.id} ${TOPICS[d.topic] ?? ''}`.toLowerCase()}>
+          <td><a href={`${base}/datos/${d.id}/`} hreflang="es">{d.en}</a><span class="es">{d.title} · <code>{d.id}</code></span></td>
+          <td>{GEO[d.geo_level]?.replace(/ \(\d+\)/, '') ?? d.geo_level}</td>
+          <td>{FREQ[d.frequency] ?? d.frequency}</td>
+          <td>{unitEn(d.unit)}</td>
+          <td class="num">{d.last_observation}</td>
+          <td>{d.source_short || d.source}</td>
+          <td class="dl"><a href={`${base}/data/${d.files.csv}`} download>CSV</a> <a href={`${base}/data/${d.files.json}`} download>JSON</a></td>
+        </tr>))}</tbody>
+    </table></div>
+    <p class="small muted" style="margin-top:20px">Need everything? Download the full database from <a href="https://doi.org/10.5281/zenodo.24929455">Zenodo</a>, or see the <a href={`${base}/en/api`}>API page</a> for code examples in Python, R and Stata.</p>
+  </section>
+</Base>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const trs = [...document.querySelectorAll<HTMLTableRowElement>('table.cat tbody tr')];
+  const sp = new URLSearchParams(location.search);
+  for (const k of ['q', 't', 'g', 's']) if (sp.get(k)) $(k).value = sp.get(k)!;
+  function apply() {
+    const words = $('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const t = $('t').value, g = $('g').value, s = $('s').value;
+    let n = 0;
+    for (const tr of trs) {
+      const ok = (!t || tr.dataset.t === t) && (!g || tr.dataset.g === g) && (!s || tr.dataset.s === s) && words.every((w) => tr.dataset.q!.includes(w));
+      tr.hidden = !ok; if (ok) n++;
+    }
+    $('n').textContent = `${n} series`;
+    const u = new URL(location.href);
+    for (const k of ['q', 't', 'g', 's']) $(k).value ? u.searchParams.set(k, $(k).value) : u.searchParams.delete(k);
+    history.replaceState(null, '', u);
+  }
+  for (const k of ['q', 't', 'g', 's']) $(k).addEventListener(k === 'q' ? 'input' : 'change', apply);
+  apply();
+</script>
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 8px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.flt label{display:flex;flex-direction:column;gap:4px;font:500 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.flt input,.flt select{font:400 .92rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink);min-width:170px;max-width:100%}
+.flt label:first-child{flex:1;min-width:240px}.flt label:first-child input{width:100%}
+.tscroll{overflow-x:auto}
+.cat{font-size:.86rem;width:100%}
+.cat td{vertical-align:top}
+.cat td:first-child{min-width:260px}
+.cat .es{display:block;font-size:.74rem;color:var(--ink-3);margin-top:2px}
+.cat .es code{font-size:.7rem}
+.cat .dl,.cat .num{white-space:nowrap}.cat .dl a{margin-right:6px}
+.cat tr[hidden]{display:none}
+.small{font-size:.82rem}
+</style>

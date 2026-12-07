@@ -1,0 +1,455 @@
+acceso-electricidad-bm	Access to electricity
+agua-potable-basica-bm	Population using basic drinking water services
+ahorro-bruto-pib-bm	Gross savings
+areas-protegidas-bm	Terrestrial and marine protected areas
+balance-ajustado-ciclo-fmi	General government cyclically adjusted balance
+balance-gobierno-central-pib-bm	Central government net lending (+) / net borrowing (-)
+balance-gobierno-general-fmi	General government net lending/borrowing
+balance-primario-ajustado-ciclo-fmi	Cyclically adjusted primary balance
+balance-primario-gobierno-general-fmi	General government primary balance
+banda-ancha-fija-bm	Fixed broadband subscriptions
+bcch-ahorro-hogares	Household gross saving, % of disposable income
+bcch-balanza-comercial	Trade balance (monthly)
+bcch-bcp-10	10-year Central Bank peso bond (BCP) yield, secondary market (daily)
+bcch-consumo-gobierno	Government consumption, quarterly real
+bcch-consumo-hogares	Private consumption (households and NPISHs), quarterly real
+bcch-cuenta-corriente-pib	Current account, % of GDP (last 12 months)
+bcch-demanda-interna	Domestic demand, quarterly real
+bcch-deuda-empresas-pib	Non-financial corporate debt, % of GDP
+bcch-deuda-externa-pib	Total external debt, % of GDP (last 12 months)
+bcch-deuda-hogares-consumo	Household bank consumer debt, % of disposable income
+bcch-deuda-hogares-hipotecaria	Household mortgage debt, % of disposable income
+bcch-deuda-hogares-ingreso	Household debt, % of disposable income
+bcch-deuda-hogares-no-bancaria	Household non-bank debt, % of disposable income
+bcch-deuda-hogares-pib	Household debt, % of GDP
+bcch-euro-dolar	Euros per US dollar (daily)
+bcch-expectativa-inflacion-11m	Inflation expectations 11 months ahead (Economic Expectations Survey)
+bcch-expectativa-inflacion-23m	Inflation expectations 23 months ahead (Economic Expectations Survey)
+bcch-exportaciones-bienes-regional-real-trimestral	Goods exports by region (chained volume, quarterly)
+bcch-exportaciones-bys	Exports of goods and services, quarterly real
+bcch-exportaciones-cobre	Copper exports, FOB (monthly)
+bcch-exportaciones-industriales	Industrial exports, FOB (monthly)
+bcch-exportaciones-regional-nominal-anual	Exports of goods and services by region (current prices)
+bcch-exportaciones-regional-participacion	Regional share of national exports
+bcch-exportaciones-regional-real-anual	Exports of goods and services by region (chained volume)
+bcch-fbcf	Gross fixed capital formation (investment), quarterly real
+bcch-imacec	Imacec monthly economic activity index, original series (2018=100)
+bcch-imacec-desest	Imacec, seasonally adjusted (2018=100)
+bcch-imacec-minero	Imacec, mining (2018=100)
+bcch-imacec-no-minero	Imacec, non-mining (2018=100)
+bcch-importaciones	Goods imports, FOB (monthly)
+bcch-importaciones-bys	Imports of goods and services, quarterly real
+bcch-ipv	Housing price index, national
+bcch-ipv-casas	Housing price index: houses
+bcch-ipv-departamentos	Housing price index: apartments
+bcch-ipv-nuevas	Housing price index: new homes
+bcch-ipv-usadas	Housing price index: existing homes
+bcch-ipv-zona-centro	Housing price index: central zone
+bcch-ipv-zona-norte	Housing price index: northern zone
+bcch-ipv-zona-sur	Housing price index: southern zone
+bcch-pib-adm-publica	GDP, public administration, quarterly real
+bcch-pib-agro	GDP, agriculture and forestry, quarterly real
+bcch-pib-comercio	GDP, retail and wholesale trade, quarterly real
+bcch-pib-construccion	GDP, construction, quarterly real
+bcch-pib-egw	GDP, electricity, gas and water, quarterly real
+bcch-pib-industria	GDP, manufacturing, quarterly real
+bcch-pib-mineria	GDP, mining, quarterly real
+bcch-pib-nominal-trim	Quarterly GDP at current prices
+bcch-pib-personales	GDP, personal services, quarterly real
+bcch-pib-real-desest	Quarterly real GDP, seasonally adjusted
+bcch-pib-regional-nominal-anual	Regional GDP, nominal (annual)
+bcch-pib-regional-per-capita-usd	Regional GDP per capita (current US$)
+bcch-pib-regional-real-anual	Regional real GDP, chained (annual)
+bcch-pib-regional-real-trimestral	Regional real GDP, chained (quarterly)
+bcch-pib-vivienda	GDP, housing services, quarterly real
+bcch-precio-cobre	Refined copper price, LME (daily)
+bcch-reservas	Central Bank international reserves
+bcch-tasa-consumo	Average interest rate on consumer loans
+bcch-tasa-vivienda	Average interest rate on mortgage loans (UF, over 3 years)
+bcch-tcr	Real exchange rate index (1986=100)
+bcch-tpm	Monetary policy rate (TPM), daily
+bcch-uf	Unidad de Fomento (UF), daily
+camas-hospitalarias-bm	Hospital beds
+capacidad-ernc-region	Installed non-conventional renewable capacity by region
+capacidad-generacion-region	Installed power generation capacity by region
+capitalizacion-bursatil-pib-bm	Market capitalization of listed domestic companies
+cartera-vencida-bancos-bm	Bank nonperforming loans to total gross loans
+casen-pobreza-ingresos-comunal	Income poverty rate by municipality (CASEN, small area estimates)
+casen-pobreza-multidimensional-comunal	Multidimensional poverty by municipality (CASEN, small area estimates)
+censo2024-asistencia-neta-basica-comuna	Net attendance rate, primary education (2024 Census), by municipality
+censo2024-asistencia-neta-media-comuna	Net attendance rate, secondary education (2024 Census), by municipality
+censo2024-asistencia-neta-parvularia-comuna	Net attendance rate, early childhood education (2024 Census), by municipality
+censo2024-asistencia-neta-superior-comuna	Net attendance rate, higher education (2024 Census), by municipality
+censo2024-escolaridad-18mas-comuna	Average years of schooling, population aged 18+, 2024, by municipality
+censo2024-escolaridad-promedio-comuna	Average years of schooling, 2024, by municipality
+censo2024-hogares-comuna	Households, 2024 Census, by municipality
+censo2024-hombres-comuna	Men, 2024 Census, by municipality
+censo2024-indice-envejecimiento-comuna	Ageing index, 2024, by municipality
+censo2024-inmigrantes-comuna	International immigrants, 2024, by municipality
+censo2024-mujeres-comuna	Women, 2024 Census, by municipality
+censo2024-paridez-media-comuna	Live births per woman aged 15-49 (mean parity), 2024 Census
+censo2024-pct-0-14-comuna	Population aged 0-14, % of population (2024 Census)
+censo2024-pct-15-64-comuna	Population aged 15-64, % of population (2024 Census)
+censo2024-pct-65mas-comuna	Population aged 65+, % of population (2024 Census)
+censo2024-pct-alfabetismo-comuna	Literate population aged 5+, % (2024 Census)
+censo2024-pct-discapacidad-comuna	Population aged 5+ with a disability, % (2024 Census)
+censo2024-pct-educacion-superior-comuna	Population with higher education as highest level attained, % (2024 Census)
+censo2024-pct-hacinamiento-comuna	Overcrowded dwellings (moderate or critical), % (2024 Census)
+censo2024-pct-inmigrantes-comuna	International immigrants, % of population (2024 Census)
+censo2024-pct-pueblos-originarios-comuna	Indigenous peoples, % of population (2024 Census)
+censo2024-pct-viviendas-desocupadas-comuna	Vacant private dwellings, % of total (2024 Census)
+censo2024-personas-por-hogar-comuna	Average household size, 2024, by municipality
+censo2024-poblacion-0-14-comuna	Population aged 0-14 (2024 Census), by municipality
+censo2024-poblacion-15-64-comuna	Population aged 15-64 (2024 Census), by municipality
+censo2024-poblacion-65mas-comuna	Population aged 65+ (2024 Census), by municipality
+censo2024-poblacion-comuna	Census population 2024, by municipality
+censo2024-pueblos-originarios-comuna	Indigenous population, 2024, by municipality
+censo2024-razon-hombre-mujer-comuna	Sex ratio (men per 100 women), 2024, by municipality
+censo2024-viviendas-comuna	Dwellings, 2024 Census, by municipality
+censo2024-viviendas-ocupadas-comuna	Occupied private dwellings, 2024, by municipality
+cmf-mora-menor90-comercial-regional	Delinquency rate <90 days, commercial loans, by region
+cmf-mora-menor90-consumo-regional	Delinquency rate <90 days, consumer loans, by region
+cmf-mora-menor90-vivienda-regional	Delinquency rate <90 days, mortgage loans, by region
+cmf-mora90-comercial-regional	Delinquency rate 90+ days, commercial loans, by region
+cmf-mora90-consumo-regional	Delinquency rate 90+ days, consumer loans, by region
+cmf-mora90-vivienda-regional	Delinquency rate 90+ days, mortgage loans, by region
+cobre-catodos-sxew-region	SX-EW copper cathodes by region
+cobre-concentrados-region	Fine copper in concentrates by region
+cobre-produccion-region	Fine copper production by region
+consumo-electricidad-region	Final electricity consumption
+consumo-electrico-per-capita-bm	Electric power consumption per capita
+consumo-energia-final-region	Final energy consumption
+consumo-gobierno-pib-bm	General government final consumption
+consumo-hogares-pib-bm	Household final consumption
+cosecha-acuicultura-region	Aquaculture harvest by region
+credito-privado-pib-bm	Domestic credit to the private sector
+cuenta-corriente-pib-bm	Current account balance, % of GDP (World Bank)
+cuenta-corriente-pib-fmi	Current account balance (% of GDP)
+cuenta-corriente-usd-fmi	Current account balance, US$ (IMF)
+densidad-poblacional-region	Population density by region
+dependencia-yge65-region	Old-age dependency ratio
+dependencia-ylt15-region	Child dependency ratio
+dependencia-ylt15ge65-region	Total dependency ratio
+desembarque-artesanal-region	Artisanal fishery landings by region
+desembarque-industrial-region	Industrial fishery landings by region
+desembarque-pesquero-region	Fishery landings and aquaculture harvest by region
+desempleo	Total unemployment
+desempleo-fmi	Unemployment rate (WEO)
+desempleo-juvenil-bm	Youth unemployment (ages 15-24)
+desempleo-mujeres-bm	Female unemployment
+desocupacion-cepal	Unemployment rate (both sexes)
+desocupacion-mujeres-cepal	Unemployment rate, women
+desocupacion-regional	Regional unemployment rate (ages 15-64)
+deuda-bruta-gobierno-general-fmi	General government gross debt
+deuda-empresas-no-financieras-pib-fmi	Non-financial corporate debt
+deuda-externa-pib-cepal	Total external debt
+deuda-hogares-pib-fmi	Household debt
+deuda-neta-gobierno-general-fmi	General government net debt
+deuda-privada-pib-fmi	Private sector debt
+deuda-publica-gobierno-central-pib-cepal	Central government total public debt
+dias-calurosos-region	Hot days per year
+dipres-deuda-bruta-gc-mmclp	Central government gross debt (millions of pesos)
+dipres-deuda-bruta-gc-pib	Central government gross debt (% of GDP)
+dipres-gc-balance-mmclp	Central government overall balance (net lending/borrowing) (millions of pesos)
+dipres-gc-balance-pib	Central government overall balance (net lending/borrowing) (% of GDP)
+dipres-gc-balance-trimestral	Central government overall balance (net lending/borrowing) (quarterly, millions of pesos)
+dipres-gc-gastos-totales-mmclp	Central government total expenditure (millions of pesos)
+dipres-gc-gastos-totales-pib	Central government total expenditure (% of GDP)
+dipres-gc-gastos-totales-trimestral	Central government total expenditure (quarterly, millions of pesos)
+dipres-gc-ingresos-totales-mmclp	Central government total revenue (millions of pesos)
+dipres-gc-ingresos-totales-pib	Central government total revenue (% of GDP)
+dipres-gc-ingresos-totales-trimestral	Central government total revenue (quarterly, millions of pesos)
+dipres-gc-ingresos-tributarios-mmclp	Central government net tax revenue (millions of pesos)
+dipres-gc-ingresos-tributarios-pib	Central government net tax revenue (% of GDP)
+dipres-gc-ingresos-tributarios-trimestral	Central government net tax revenue (quarterly, millions of pesos)
+dolar-observado	Observed US dollar exchange rate (daily)
+electricidad-fosil-bm	Electricity from oil, gas and coal
+electricidad-renovable-bm	Renewable electricity output
+emisiones-co2-per-capita-bm	CO2 emissions per capita (excluding LULUCF)
+emisiones-gei-per-capita-region	Greenhouse gas emissions per capita
+emisiones-gei-region	Greenhouse gas emissions
+emisiones-gei-total-bm	Total greenhouse gas emissions (excluding LULUCF)
+empleo-informal-cepal	Informal employment share (both sexes, 19th ICLS)
+empleo-poblacion-bm	Employment-to-population ratio (15+)
+empleo-vulnerable-bm	Vulnerable employment
+ene-brecha-participacion-nacional	Gender gap in labor force participation (ENE, national)
+ene-brecha-participacion-regional	Gender gap in labor force participation (ENE, by region)
+ene-desocupacion-hombres-nacional	Unemployment rate, men (ENE, national)
+ene-desocupacion-hombres-regional	Unemployment rate, men (ENE, by region)
+ene-desocupacion-mujeres-nacional	Unemployment rate, women (ENE, national)
+ene-desocupacion-mujeres-regional	Unemployment rate, women (ENE, by region)
+ene-desocupacion-nacional	Unemployment rate (ENE, national)
+ene-desocupacion-regional	Unemployment rate (ENE, by region)
+ene-fuerza-trabajo-nacional	Labor force (ENE, national)
+ene-fuerza-trabajo-regional	Labor force (ENE, by region)
+ene-informalidad-hombres-nacional	Informal employment rate, men (ENE, national)
+ene-informalidad-hombres-regional	Informal employment rate, men (ENE, by region)
+ene-informalidad-mujeres-nacional	Informal employment rate, women (ENE, national)
+ene-informalidad-mujeres-regional	Informal employment rate, women (ENE, by region)
+ene-informalidad-nacional	Informal employment rate (ENE, national)
+ene-informalidad-regional	Informal employment rate (ENE, by region)
+ene-ocupacion-hombres-nacional	Employment rate, men (ENE, national)
+ene-ocupacion-hombres-regional	Employment rate, men (ENE, by region)
+ene-ocupacion-mujeres-nacional	Employment rate, women (ENE, national)
+ene-ocupacion-mujeres-regional	Employment rate, women (ENE, by region)
+ene-ocupados-informales-nacional	Informally employed persons (ENE, national)
+ene-ocupados-informales-regional	Informally employed persons (ENE, by region)
+ene-ocupados-nacional	Employed persons (ENE, national)
+ene-ocupados-regional	Employed persons (ENE, by region)
+ene-participacion-hombres-nacional	Labor force participation rate, men (ENE, national)
+ene-participacion-hombres-regional	Labor force participation rate, men (ENE, by region)
+ene-participacion-mujeres-nacional	Labor force participation rate, women (ENE, national)
+ene-participacion-mujeres-regional	Labor force participation rate, women (ENE, by region)
+ene-participacion-nacional	Labor force participation rate (ENE, national)
+ene-participacion-regional	Labor force participation rate (ENE, by region)
+energia-renovable-consumo-bm	Renewable energy consumption
+enusc-victimizacion-violenta-comuna	Households victimized by violent crime, % (ENUSC, small areas), by municipality
+esi-ingreso-medio-nacional	Mean monthly income from main job, national (ESI, 2010-2021)
+esi-ingreso-medio-regional	Mean monthly income from main job, by region (ESI, 2010-2021)
+esperanza-vida-bm	Life expectancy at birth
+esperanza-vida-hombres-bm	Life expectancy at birth, men
+esperanza-vida-hombres-region	Life expectancy at birth, men
+esperanza-vida-mujeres-bm	Life expectancy at birth, women
+esperanza-vida-mujeres-region	Life expectancy at birth, women
+esperanza-vida-region	Life expectancy at birth
+exportaciones-minerales-metales-bm	Ores and metals exports
+exportaciones-pib	Exports of goods and services
+exportaciones-regionales-per-capita	Regional exports per capita
+exportaciones-regionales-usd	Regional goods exports
+factor-conversion-ppa-fmi	Implied PPP conversion rate
+fecundidad-bm	Total fertility rate
+gasto-educacion-pib-bm	Government expenditure on education
+gasto-educacion-publico-pib-cepal	Central government public expenditure on education
+gasto-gobierno-central-pib-bm	Central government expense
+gasto-gobierno-general-fmi	General government total expenditure
+gasto-id-pib-bm	Research and development expenditure
+gasto-proteccion-social-pib-cepal	Central government public expenditure on social protection
+gasto-salud-bolsillo-bm	Out-of-pocket health expenditure
+gasto-salud-pib-bm	Current health expenditure
+gasto-salud-publico-pib-cepal	Central government public expenditure on health
+gasto-social-pib-cepal	Central government social public expenditure
+gini	Gini index
+gini-cepal	Income Gini index (ECLAC, national total)
+hacienda-deuda-bruta-gc-mmclp	Central government gross debt, annual stock (millions of pesos)
+hacienda-deuda-bruta-gc-musd	Central government gross debt, annual stock (millions of US$)
+hacienda-deuda-bruta-gc-pib	Central government gross debt, % of GDP (annual stock)
+hacienda-deuda-neta-gc-mmclp	Central government net debt, annual stock (millions of pesos)
+hacienda-deuda-neta-gc-musd	Central government net debt, annual stock (millions of US$)
+hacienda-deuda-neta-gc-pib	Central government net debt, % of GDP (annual stock)
+icl-indice	Labor Cost Index (nominal): index
+icl-variacion-12m	Labor Cost Index (nominal): 12-month change
+importaciones-energia-netas-bm	Net energy imports
+importaciones-pib-bm	Imports of goods and services
+indice-desempeno-logistico-bm	Logistics Performance Index, overall
+ine-ipega-electricidad-gas-agua	Electricity, Gas and Water Production Index (IPEGA)
+ine-ipi-industrial	Industrial Production Index (IPI)
+ine-ipman-manufacturera	Manufacturing Production Index (IPMan)
+ine-ipmin-minera	Mining Production Index (IPMin)
+ine-pct-0-14-proyectada-comuna	Population aged 0-14, % (INE projections, 2017 base), by municipality
+ine-pct-65mas-proyectada-comuna	Population aged 65+, % (INE projections, 2017 base), by municipality
+ine-poblacion-proyectada-comuna	Estimated and projected population by municipality (2017 Census base)
+ine-poblacion-proyectada-nacional	Total population of Chile (estimated and projected, INE)
+ine-poblacion-proyectada-region-base2024	Estimated and projected population by region (2024 Census base)
+ine-viviendas-autorizadas-comuna	Housing units authorized by municipality (building permits)
+ine-viviendas-autorizadas-por-mil-comuna	Housing units authorized per 1,000 inhabitants, by municipality
+inflacion-fin-de-periodo-fmi	Inflation (CPI, end of period)
+inflacion-fmi	Inflation (CPI, annual average)
+inflacion-ipc	Inflation (CPI, annual change)
+ingreso-disponible-hogares-region	Household net disposable income per capita
+ingreso-nacional-per-capita-atlas-bm	GNI per capita, Atlas method
+ingreso-quintil-1-bm	Income share held by lowest 20%
+ingreso-quintil-1-cepal	Income share of quintile 1 (poorest)
+ingreso-quintil-5-bm	Income share held by highest 20%
+ingreso-quintil-5-cepal	Income share of quintile 5 (richest)
+ingresos-gobierno-central-pib-bm	Central government revenue (excluding grants)
+ingresos-gobierno-general-fmi	General government revenue
+ingresos-recursos-naturales-pib-cepal	Public revenue from non-renewable natural resources (mining)
+ingresos-tributarios-gobierno-central-pib-bm	Central government tax revenue
+ingresos-tributarios-pib-cepal	Central government tax revenue (tax burden)
+inversion-extranjera-directa-pib-bm	Foreign direct investment, net inflows
+inversion-fija-pib-bm	Gross fixed capital formation
+investigadores-id-bm	Researchers in R&D
+ipc-arriendo-indice	CPI rent: index
+ipc-arriendo-variacion-12m	CPI rent: 12-month change
+ipc-division-01-alimentos-bebidas-no-alcoholicas	CPI division 1: Food and non-alcoholic beverages (12-month change)
+ipc-division-02-bebidas-alcoholicas-tabaco	CPI division 2: Alcoholic beverages and tobacco (12-month change)
+ipc-division-03-vestuario-calzado	CPI division 3: Clothing and footwear (12-month change)
+ipc-division-04-vivienda-servicios-basicos	CPI division 4: Housing and utilities (12-month change)
+ipc-division-05-equipamiento-mantencion-hogar	CPI division 5: Household equipment and maintenance (12-month change)
+ipc-division-06-salud	CPI division 6: Health (12-month change)
+ipc-division-07-transporte	CPI division 7: Transport (12-month change)
+ipc-division-08-informacion-comunicacion	CPI division 8: Information and communication (12-month change)
+ipc-division-09-recreacion-deportes-cultura	CPI division 9: Recreation, sport and culture (12-month change)
+ipc-division-10-educacion	CPI division 10: Education (12-month change)
+ipc-division-11-restaurantes-alojamiento	CPI division 11: Restaurants and accommodation (12-month change)
+ipc-division-12-seguros-servicios-financieros	CPI division 12: Insurance and financial services (12-month change)
+ipc-division-13-bienes-servicios-diversos	CPI division 13: Miscellaneous goods and services (12-month change)
+ipc-general-indice	Headline CPI: index
+ipc-general-variacion-12m	Headline CPI: 12-month change
+ipc-general-variacion-mensual	Headline CPI: monthly change
+ir-indice	Wage Index (nominal): index
+ir-real-indice	Real Wage Index: index
+ir-real-variacion-12m	Real Wage Index: 12-month change
+ir-variacion-12m	Wage Index (nominal): 12-month change
+jovenes-ni-estudian-ni-trabajan-bm	Youth not in education, employment or training (NEET)
+material-particulado-pm25-bm	Mean annual exposure to PM2.5
+matricula-15-19-region	Enrollment rate, ages 15-19
+matricula-20-29-region	Enrollment rate, ages 20-29
+matricula-secundaria-bm	Secondary school enrollment (gross)
+matricula-terciaria-bm	Tertiary school enrollment (gross)
+medicos-bm	Physicians
+migracion-interna-neta-region	Net internal migration (% of population)
+migracion-internacional-region	International immigration (% of population)
+migracion-neta-bm	Net migration
+mineduc-establecimientos-comuna	Schools with enrolled students, by municipality
+mineduc-matricula-publica-comuna	Enrollment in municipal and SLEP public schools, by municipality
+mineduc-matricula-total-comuna	Total school enrollment by municipality
+mineduc-pct-matricula-publica-comuna	Municipal and SLEP public school enrollment, % of total, by municipality
+mortalidad-infantil-bm	Infant mortality
+mortalidad-materna-bm	Maternal mortality ratio (modeled estimate)
+mortalidad-menores-5-bm	Under-5 mortality
+mortalidad-suicidio-bm	Suicide mortality rate
+mujeres-parlamento-bm	Seats held by women in national parliament
+natalidad-bm	Crude birth rate
+nivel-educacional-0t2-region	Population aged 25-64 with at most lower secondary education (ISCED 0-2)
+nivel-educacional-3_4-region	Population aged 25-64 with upper secondary education (ISCED 3-4)
+nivel-educacional-5t8-region	Population aged 25-64 with tertiary education (ISCED 5-8)
+ocupados-a-region	Employment in agriculture, forestry and fishing by region
+ocupados-bte-region	Employment in industry (mining, manufacturing, energy and water) by region
+ocupados-c-region	Employment in manufacturing by region
+ocupados-f-region	Employment in construction by region
+ocupados-gti-region	Employment in trade, transport, accommodation and food by region
+ocupados-j-region	Employment in information and communication by region
+ocupados-k-region	Employment in financial and insurance activities by region
+ocupados-l-region	Employment in real estate activities by region
+ocupados-mn-region	Employment in professional and administrative services by region
+ocupados-otq-region	Employment in public administration, defense, education and health by region
+ocupados-region	Employment by region
+ocupados-rtu-region	Employment in other services by region
+participacion-50-inferior-ingreso-nacional-cepal	Bottom 50% share of national income
+participacion-laboral-bm	Labor force participation rate (15+)
+participacion-laboral-cepal	Labor force participation rate (both sexes)
+participacion-laboral-mujeres-bm	Female labor force participation rate (15+)
+participacion-laboral-mujeres-cepal	Labor force participation rate, women
+participacion-top1-ingreso-nacional-cepal	Top 1% share of national income
+participacion-trabajo-pib-cepal	Labor share of GDP
+pib-crecimiento-bm	Real GDP growth (annual)
+pib-crecimiento-real	Real GDP growth
+pib-per-capita-ppa	GDP per capita, PPP (World Bank)
+pib-per-capita-ppa-fmi	GDP per capita, PPP (IMF, with projections)
+pib-per-capita-usd-bm	GDP per capita, current prices
+pib-per-capita-usd-fmi	GDP per capita, current prices, US$
+pib-por-habitante-cepal	GDP per capita (constant prices, US$)
+pib-ppa-fmi	GDP in purchasing power parity (PPP)
+pib-regional-corriente	Regional GDP at current prices
+pib-regional-per-capita	Regional GDP per capita
+pib-regional-real	Regional real GDP
+pib-regional-real-per-capita	Regional real GDP per capita
+pib-regional-usd-ppa	Regional GDP in PPP dollars
+pib-usd-corrientes-bm	GDP, current prices
+pib-usd-fmi	GDP, current prices, US$
+poblacion-65-mas-bm	Population aged 65+
+poblacion-crecimiento-bm	Population growth
+poblacion-fmi	Population
+poblacion-region	Population by region
+poblacion-total-bm	Total population
+poblacion-urbana-bm	Urban population
+poblacion-y15t64-region	Population aged 15-64 (% of total)
+poblacion-yge65-region	Population aged 65+ (% of total)
+poblacion-ylt15-region	Population under 15 (% of total)
+pobreza-3-00-usd-bm	Poverty: population below US$3.00 a day (2021 PPP)
+pobreza-cepal	Poverty, ECLAC (national figures, national total)
+pobreza-extrema-cepal	Extreme poverty, ECLAC (national figures, national total)
+pobreza-linea-nacional-bm	Poverty headcount at national poverty lines
+pobreza-multidimensional-cepal	Multidimensional poverty (incidence, national total)
+precipitacion-anual-region	Annual precipitation
+productividad-a-region	Regional labor productivity: agriculture, forestry and fishing
+productividad-bte-region	Regional labor productivity: industry (mining, manufacturing, energy and water)
+productividad-c-region	Regional labor productivity: manufacturing
+productividad-f-region	Regional labor productivity: construction
+productividad-gti-region	Regional labor productivity: trade, transport, accommodation and food
+productividad-laboral-real-region	Regional real labor productivity
+productividad-laboral-region	Regional labor productivity
+productividad-mn-region	Regional labor productivity: professional and administrative services
+productividad-otq-region	Regional labor productivity: public administration, defense, education and health
+productividad-por-ocupado-bm	GDP per person employed (labor productivity)
+productividad-rtu-region	Regional labor productivity: other services
+razon-ingreso-q5-q1-cepal	Ratio of mean income, quintile 5 to quintile 1
+rentas-recursos-naturales-pib-bm	Total natural resources rents
+reservas-internacionales-bm	Total international reserves (including gold)
+reservas-sobre-deuda-corto-plazo-fmi	International reserves to short-term external debt
+reservas-sobre-dinero-amplio-fmi	International reserves to broad money
+reservas-sobre-importaciones-fmi	International reserves in months of imports
+reservas-sobre-metrica-ara-fmi	International reserves to the ARA metric
+salario-medio-real-cepal	Average real annual wage (2018 = 100)
+salario-minimo-real-cepal	Real minimum wage (2018 = 100)
+secundaria-completa-poblacion-bm	Population with at least completed upper secondary (25+)
+sii-empresas-comuna	Number of firms by municipality
+sii-trabajadores-dependientes-comuna	Reported employees by municipality
+sii-ventas-comuna	Annual firm sales by municipality
+sii-ventas-por-empresa-comuna	Average sales per firm, by municipality
+sii-ventas-por-trabajador-comuna	Sales per employee, by municipality
+sinim-aporte-municipal-educacion	Municipal contribution to education relative to municipal revenue
+sinim-dependencia-fcm	Dependence on the Municipal Common Fund relative to own revenue
+sinim-gasto-educacion-municipal	Municipal spending on education
+sinim-gasto-municipal-per-capita	Municipal spending per inhabitant
+sinim-gasto-salud-municipal	Municipal spending on health
+sinim-gastos-municipales	Total municipal spending
+sinim-ingresos-municipales	Total municipal revenue
+sinim-ingresos-municipales-per-capita	Municipal revenue per capita (budget availability per inhabitant)
+sinim-ingresos-propios-permanentes-per-capita	Permanent own revenue per capita (IPPP)
+sinim-participacion-fcm-ingreso-total	Municipal Common Fund share of total revenue
+sinim-participacion-inversion-gasto-total	Investment share of total municipal spending
+sinim-participacion-ipp-ingreso-total	Permanent own revenue share of total revenue
+sp-afiliados-nacional	Pension fund (AFP) members, national (monthly)
+sp-afiliados-regional	Pension fund (AFP) members by region (December of each year)
+sp-cotizantes-nacional	Contributing pension fund (AFP) members, national (December of each year)
+sp-cotizantes-regional	Contributing pension fund (AFP) members by region (December of each year)
+sp-ingreso-imponible-nacional	Average taxable earnings of contributors, national (December)
+sp-ingreso-imponible-regional	Average taxable earnings of contributors by region (December)
+sp-pension-promedio-nacional	Average pension paid in the month (all types), national
+sp-pension-promedio-regional	Average pension paid in the month (all types), by region
+sp-pension-vejez-edad-promedio-nacional	Average old-age pension paid in the month, national
+sp-pension-vejez-edad-promedio-regional	Average old-age pension paid in the month, by region
+sp-pensiones-pagadas-numero-nacional	Number of pensions paid in the month (all types), national
+sp-pensiones-pagadas-numero-regional	Number of pensions paid in the month (all types), by region
+superficie-forestal-bm	Forest area
+tasa-empleo-region	Employed persons as % of population
+temperatura-media-region	Mean air temperature
+terminos-de-intercambio-bm	Net barter terms of trade (2015 = 100)
+tipo-de-cambio-real-efectivo-bm	Real effective exchange rate (2010 = 100)
+universitaria-completa-poblacion-bm	Population with at least a bachelor's degree or equivalent (25+)
+usuarios-internet-bm	Individuals using the internet
+vab-a-region	Regional GVA, agriculture, forestry and fishing
+vab-bte-region	Regional GVA, industry (mining, manufacturing, energy and water)
+vab-c-region	Regional GVA, manufacturing
+vab-f-region	Regional GVA, construction
+vab-gti-region	Regional GVA, trade, transport, accommodation and food
+vab-l-region	Regional GVA, real estate activities
+vab-mn-region	Regional GVA, professional and administrative services
+vab-otq-region	Regional GVA, public administration, defense, education and health
+vab-participacion-a-region	Regional GVA: share of agriculture, forestry and fishing
+vab-participacion-bte-region	Regional GVA: share of industry (mining, manufacturing, energy and water)
+vab-participacion-c-region	Regional GVA: share of manufacturing
+vab-participacion-f-region	Regional GVA: share of construction
+vab-participacion-gti-region	Regional GVA: share of trade, transport, accommodation and food
+vab-participacion-l-region	Regional GVA: share of real estate activities
+vab-participacion-mn-region	Regional GVA: share of professional and administrative services
+vab-participacion-otq-region	Regional GVA: share of public administration, defense, education and health
+vab-participacion-rtu-region	Regional GVA: share of other services
+vab-regional-corriente	Regional GVA at current prices
+vab-rtu-region	Regional GVA, other services
+valor-agregado-agricultura-pib-bm	Agriculture, forestry and fishing, value added
+valor-agregado-industria-pib-bm	Industry (including mining and construction), value added
+valor-agregado-manufactura-pib-bm	Manufacturing, value added
+vitales-defunciones-comuna	Deaths by municipality of residence
+vitales-mortalidad-general-comuna	Crude death rate by municipality (per 1,000 inhabitants)
+vitales-mortalidad-infantil-comuna	Infant mortality rate by municipality (per 1,000 live births)
+vitales-nacimientos-comuna	Live births by mother's municipality of residence
+vitales-natalidad-comuna	Crude birth rate by municipality (per 1,000 inhabitants)
+wgi-calidad-regulatoria-bm	Regulatory quality (WGI)
+wgi-control-corrupcion-bm	Control of corruption (WGI)
+wgi-efectividad-gobierno-bm	Government effectiveness (WGI)
+wgi-estabilidad-politica-bm	Political stability and absence of violence (WGI)
+wgi-estado-derecho-bm	Rule of law (WGI)
+wgi-voz-rendicion-cuentas-bm	Voice and accountability (WGI)

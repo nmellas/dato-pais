@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadCatalog } from '../../lib/catalog';
+import { TOPICS, GEO, SRC_EN } from '../../lib/en';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const count = (f: (d: any) => string) => Object.entries(datasets.reduce((a: Record<string, number>, d: any) => ((a[f(d)] = (a[f(d)] ?? 0) + 1), a), {})).sort((a, b) => b[1] - a[1]);
+const byGeo = count((d) => d.geo_level);
+const byTopic = count((d) => d.topic);
+const bySource = count((d) => d.source_short || d.source);
+---
+<Base lang="en" alt="/" title="Chilean economic and social data for researchers" description="Dato País: over 450 economic and social time series for Chile (national, regional and municipal) from official sources, free to download as CSV/JSON, with an open API, citations and a Zenodo DOI.">
+  <article class="wrap prose">
+    <p class="eyebrow">Dato País in English</p>
+    <h1>Chilean economic and social data, ready for research</h1>
+    <p class="lede muted">{datasets.length} time series for Chile from official sources (INE, Central Bank, World Bank, IMF and others), at the national, regional and municipal level. Every series is free to download as CSV or JSON, documented, and comes with its source, license and a ready-made citation.</p>
+    <p><a class="btn primary" href={`${base}/en/data`}>Browse the data catalog →</a> &nbsp; <a class="btn" href={`${base}/en/api`}>API and bulk download</a></p>
+
+    <h2>What you will find</h2>
+    <div class="cols">
+      <div><h3>Geography</h3><ul>{byGeo.map(([k, n]) => <li>{GEO[k] ?? k}: <b>{n}</b> series</li>)}</ul>
+        <p class="small muted">Regions and municipalities use the official INE codes (CUT), so the data can be merged with census and survey microdata.</p></div>
+      <div><h3>Topics</h3><ul class="two">{byTopic.map(([k, n]) => <li>{TOPICS[k] ?? k} <span class="muted">({n})</span></li>)}</ul></div>
+    </div>
+    <h3>Main sources</h3>
+    <p>{bySource.map(([k, n], i) => <>{i > 0 && ' · '}{SRC_EN[k] ?? k} <span class="muted">({n})</span></>)}</p>
+
+    <h2>Quick start</h2>
+    <ul>
+      <li><b>One series:</b> every series has a stable URL, e.g. <code class="url">https://datopais.cl/data/series/bcch-imacec.csv</code> (monthly economic activity index). The first three lines of each CSV are comments with the source, citation and license.</li>
+      <li><b>Everything at once:</b> the full database (all CSV files, catalog and a sources-and-licenses table) is archived monthly on Zenodo: <a href="https://doi.org/10.5281/zenodo.24929455" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24929455</a>.</li>
+      <li><b>From code or an AI assistant:</b> no API key, no rate limit; there is also an MCP server for Claude, ChatGPT and other assistants. See <a href={`${base}/en/api`}>API and bulk download</a>.</li>
+      <li><b>Charts and maps:</b> each series page has an interactive chart, regional and municipal maps, a territory comparator and scatter plots. These pages are in Spanish, but the controls are simple; the catalog links to each one.</li>
+    </ul>
+
+    <h2>How to cite</h2>
+    <p>Always cite the original source of each series (the citation is included in the CSV header and on each series page). To cite the database as a whole:</p>
+    <p class="cite">Mella, N. (2026). <i>Dato País: base de datos de indicadores económicos y sociales de Chile</i> [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24929455</p>
+    <p class="small muted">The DOI above always resolves to the latest version; each monthly version on Zenodo also has its own DOI, so you can cite the exact data you used.</p>
+
+    <h2>Principles</h2>
+    <ul>
+      <li>Figures are never altered: the site collects, documents and visualizes them. Series computed here (per-capita rates, aggregations) say so in their methodological notes.</li>
+      <li>Data are updated daily from the sources that offer an API; each file states when it was retrieved.</li>
+      <li>Each series keeps the license of the institution that produced it (for example CC BY-SA 4.0 for INE).</li>
+    </ul>
+
+    <h2>A few notes on Chilean data</h2>
+    <ul>
+      <li><b>UF (Unidad de Fomento)</b> is an inflation-indexed unit of account used for mortgages, rents and many contracts; its daily value is in the catalog.</li>
+      <li><b>Imacec</b> is the Central Bank's monthly economic activity index, a monthly proxy for GDP.</li>
+      <li><b>ENE</b> is INE's national employment survey (rolling quarters); <b>CASEN</b> is the household socioeconomic survey used for poverty measurement.</li>
+      <li>Monetary values are in Chilean pesos (CLP) unless stated otherwise; check whether a series is nominal, real (chained) or in US$.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Built by Nicolás Mella. Questions, errors or data requests: <a href="mailto:nmellas@fen.uchile.cl">nmellas@fen.uchile.cl</a>.</p>
+  </article>
+</Base>
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px}
+.two{columns:2;column-gap:24px}
+.cite{background:var(--card);border-left:3px solid var(--accent);padding:10px 12px}
+.small{font-size:.82rem}
+@media (max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.two{columns:1}}
+</style>

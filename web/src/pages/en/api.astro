@@ -1,0 +1,89 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadCatalog } from '../../lib/catalog';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const root = (Astro.site?.href ?? 'https://datopais.cl/').replace(/\/$/, '') + base;
+const py = `import pandas as pd
+
+def series(i):
+    # CSV: the first 3 lines are comments with source, citation and license
+    return pd.read_csv(f"${root}/data/series/{i}.csv", skiprows=3,
+                       dtype={"region_code": str, "comuna_code": str})
+
+imacec = series("bcch-imacec")                      # national, monthly
+unemp = series("ene-desocupacion-regional")         # by region
+poverty = series("casen-pobreza-ingresos-comunal")  # by municipality
+
+# Catalog with metadata for every series
+cat = pd.read_json("${root}/data/catalog.json")
+cat = pd.json_normalize(cat["datasets"])`;
+const r = `library(readr)
+s <- read_csv("${root}/data/series/bcch-imacec.csv", skip = 3)
+
+library(jsonlite)
+cat <- fromJSON("${root}/data/catalog.json")$datasets
+head(cat[, c("id", "title", "unit", "frequency", "geo_level")])`;
+const stata = `import delimited "${root}/data/series/ene-desocupacion-regional.csv", ///
+    varnames(4) rowrange(5) stringcols(_all) clear
+destring value, replace`;
+---
+<Base lang="en" alt="/api" title="API, bulk download and AI access" description="Programmatic access to all Dato País series: static JSON and CSV files with stable URLs, no API key, a monthly Zenodo archive and an MCP server for AI assistants.">
+  <article class="wrap prose">
+    <p class="eyebrow">For researchers</p>
+    <h1>API, bulk download and AI access</h1>
+    <p class="lede muted">All {datasets.length} series are published as static JSON and CSV files with stable URLs. No key, no sign-up, no rate limit. Every file carries its source, citation and license.</p>
+
+    <h2>Endpoints</h2>
+    <table>
+      <thead><tr><th>Resource</th><th>URL</th></tr></thead>
+      <tbody>
+        <tr><td>Catalog with metadata</td><td><code class="url">{root}/data/catalog.json</code></td></tr>
+        <tr><td>Series as JSON</td><td><code class="url">{root}/data/series/&#123;id&#125;.json</code></td></tr>
+        <tr><td>Series as CSV</td><td><code class="url">{root}/data/series/&#123;id&#125;.csv</code></td></tr>
+        <tr><td>International comparison (other countries, OECD, Latin America, world), when available</td><td><code class="url">{root}/data/compare/&#123;id&#125;.json</code></td></tr>
+        <tr><td>Release calendar (INE and Central Bank)</td><td><code class="url">{root}/data/calendario.json</code></td></tr>
+        <tr><td>Plain-text index for AI (llms.txt)</td><td><a href={`${base}/llms.txt`}><code class="url">{root}/llms.txt</code></a></td></tr>
+      </tbody>
+    </table>
+    <p>Series IDs are listed in the <a href={`${base}/en/data`}>data catalog</a>. Format of a JSON series:</p>
+    <pre>{`{ "meta": { "id", "title", "unit", "frequency", "source", "citation", "license", "notes", ... },
+  "data": [ { "date": "2026-10", "value": 8.4, "region_code": "13", "region": "Metropolitana" }, ... ] }`}</pre>
+    <ul>
+      <li><strong>Dates:</strong> daily <code>YYYY-MM-DD</code>, monthly <code>YYYY-MM</code>, quarterly <code>YYYY-Qn</code>, annual <code>YYYY</code>.</li>
+      <li><strong>Geography:</strong> <code>region_code</code> runs from 01 to 16; <code>comuna_code</code> is INE's 5-digit CUT code. Read them as text to keep the leading zero.</li>
+      <li><strong>CSV:</strong> the first 3 lines are comments (<code>#</code>) with source, citation and license. Use <code>skiprows=3</code> in pandas or <code>skip = 3</code> in R.</li>
+      <li><strong>Metadata language:</strong> titles, units and notes inside the files are in Spanish; the <a href={`${base}/en/data`}>catalog</a> shows English titles and units.</li>
+      <li><strong>Updates:</strong> daily at 10:00 UTC for sources with an API. The <code>updated</code> field gives the retrieval date.</li>
+    </ul>
+
+    <h2>Examples</h2>
+    <p>Python (pandas):</p>
+    <pre>{py}</pre>
+    <p>R:</p>
+    <pre>{r}</pre>
+    <p>Stata:</p>
+    <pre>{stata}</pre>
+
+    <h2>Full database on Zenodo</h2>
+    <p>All series in one ZIP file (CSV files, catalog and a table of sources and licenses), archived on Zenodo with DOI <a href="https://doi.org/10.5281/zenodo.24929455" target="_blank" rel="noopener">10.5281/zenodo.24929455</a>. That DOI always points to the latest version; a new version is published every month, and each version also has its own DOI so you can cite the exact data you used.</p>
+
+    <h2>Connect your AI assistant (MCP)</h2>
+    <p>Remote MCP server, no installation or key needed: <code class="url">https://mcp.datopais.cl/mcp</code> <button class="btn copy small" type="button" data-copy="https://mcp.datopais.cl/mcp">Copy</button></p>
+    <ul>
+      <li><b>Claude (web, desktop or mobile):</b> Settings → Connectors → <i>Add custom connector</i>. Name: Dato País. URL: the one above.</li>
+      <li><b>Claude Code:</b> <code>claude mcp add --transport http datopais https://mcp.datopais.cl/mcp</code></li>
+      <li><b>ChatGPT and other MCP clients:</b> add a remote MCP server with that URL (HTTP transport, no authentication).</li>
+    </ul>
+    <p>Tools: <code>buscar_series</code> (search), <code>describir_serie</code> (describe) and <code>obtener_serie</code> (get data, with date, region and municipality filters). Tool names and metadata are in Spanish, but you can ask in English: «compare unemployment in Biobío and Valparaíso since 2018» works. Every answer includes the citation, license and a link to the series page.</p>
+    <p>Any AI with web access can also read <code>{root}/llms.txt</code>, a plain-text index of every series with its URL.</p>
+
+    <h2>Terms</h2>
+    <p>Data keep the license of their source (shown in each file and in the Zenodo sources table). Always cite the original source. The code and design of this site are not free to reuse.</p>
+  </article>
+</Base>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy').forEach((b) => b.addEventListener('click', async () => {
+    await navigator.clipboard.writeText(b.dataset.copy!); const o = b.textContent; b.textContent = 'Copied ✓'; setTimeout(() => (b.textContent = o), 1400);
+  }));
+</script>

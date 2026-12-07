@@ -6,7 +6,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const count = (f: (d: (typeof datasets)[0]) => string) => Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[f(d)] = (a[f(d)] ?? 0) + 1), a), {})).sort((a, b) => b[1] - a[1]);
 const topics = count((d) => d.topic), levels = count((d) => d.geo_level), sources = count((d) => d.source_short ?? d.source), freqs = count((d) => d.frequency);
 ---
-<Base title="Catálogo de datos">
+<Base alt="/en/data" title="Catálogo de datos">
   <section class="wrap cat" id="cat" data-base={base}>
     <header class="cat-head">
       <p class="eyebrow">Catálogo</p>
