@@ -36,8 +36,8 @@ details>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:c
 details>summary::-webkit-details-marker{display:none}
 details>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin-right:2px}
 details[open]>summary::before{transform:rotate(45deg)}
-.mfull{display:inline-flex;margin-top:20px}
-.mact{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
+.mfull{display:inline-flex;margin-top:36px}
+.mact{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--rule)}
 .mcite{font-size:.8rem;background:var(--card);border-left:3px solid var(--accent);padding:8px 10px;margin:10px 0 4px;color:var(--ink-2)}
 .msrc{font-size:.78rem;color:var(--ink-3)}
 

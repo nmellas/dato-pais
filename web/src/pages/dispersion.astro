@@ -1,0 +1,160 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+import { regionProfiles } from '../lib/profiles';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const series = datasets.filter((d) => d.geo_level === 'region' || d.geo_level === 'comuna')
+  .map((d) => ({ id: d.id, t: d.title, g: d.geo_level, u: d.unit, j: d.files.json }))
+  .sort((a, b) => a.t.localeCompare(b.t, 'es'));
+const regNames = Object.fromEntries([...regionProfiles().values()].map((p) => [p.cut, p.name]));
+---
+<Base title="Relacionar dos indicadores" description="Gráfico de dispersión entre dos indicadores de las regiones o comunas de Chile: pobreza y escolaridad, ingresos y desempleo, y más, con correlación y descarga.">
+  <article class="wrap page">
+    <p class="eyebrow">Herramientas · <a href={`${base}/comparar`}>Comparar territorios</a> · Relacionar indicadores</p>
+    <h1>Relacionar dos indicadores</h1>
+    <p class="muted lede">Cada punto es una región o comuna. Elige qué va en cada eje y el año: verás si se mueven juntos, la correlación y los casos que se alejan de la tendencia.</p>
+    <div class="ctl">
+      <label>Nivel <select id="lvl"><option value="comuna">Comunas</option><option value="region">Regiones</option></select></label>
+      <label class="grow">Eje horizontal (X) <select id="sx"></select></label>
+      <label class="grow">Eje vertical (Y) <select id="sy"></select></label>
+    </div>
+    <div class="ctl">
+      <label>Año <select id="yr"></select></label>
+      <label id="fwrap">Región <select id="freg"><option value="">Todas</option>{Object.entries(regNames).sort((a, b) => a[1].localeCompare(b[1], 'es')).map(([c, n]) => <option value={c}>{n}</option>)}</select></label>
+      <label class="chk"><input type="checkbox" id="lx" /> X logarítmico</label>
+      <label class="chk"><input type="checkbox" id="ly" /> Y logarítmico</label>
+    </div>
+    <p id="stat" class="stat"></p>
+    <div id="chart" class="plot"></div>
+    <div class="acts">
+      <button class="btn primary" id="dl" type="button">Descargar datos (CSV)</button>
+      <button class="btn" id="share" type="button">Copiar enlace</button>
+    </div>
+    <p class="small muted">Si una serie no tiene datos para el año elegido se usa el dato más cercano anterior, hasta 2 años antes (se indica en la tabla del archivo). Correlación no implica causalidad.</p>
+  </article>
+</Base>
+<style>
+.page{padding-top:40px}.lede{max-width:68ch}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;align-items:end}.ctl label{display:grid;gap:4px;font-size:.85rem}.ctl .grow{flex:1;min-width:260px}
+.ctl select{width:100%}
+.ctl .chk{display:flex;align-items:center;gap:6px;padding-bottom:8px}
+.ctl label[hidden]{display:none}
+.stat{font-size:.9rem;margin:18px 0 6px;min-height:1.4em}
+#chart{border-top:1px solid var(--ink);padding-top:12px;min-height:320px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+</style>
+<script define:vars={{ series, base, regNames }}>
+window.__disp = { series, base, regNames };
+</script>
+<script>
+  import * as Plot from '@observablehq/plot';
+  import { regionColor } from '../lib/regionColors';
+  import { yTickFor } from '../lib/chartUtil';
+  const { series, base, regNames } = (window as any).__disp;
+  const $ = (id: string) => document.getElementById(id) as any;
+  const q = new URLSearchParams(location.search);
+  const cache: Record<string, Promise<any>> = {};
+  const get = (s: any) => (cache[s.id] ??= fetch(`${base}/data/${s.j}`).then((r) => r.json()));
+  const DEF = { comuna: ['censo2024-escolaridad-18mas-comuna', 'casen-pobreza-ingresos-comunal'], region: ['ene-desocupacion-regional', 'ene-informalidad-regional'] };
+  let lvl: 'region' | 'comuna' = q.get('nivel') === 'region' ? 'region' : 'comuna';
+  let last: any[] = [];
+  const yearOf = (d: string) => String(d).slice(0, 4);
+  function fill(keepX?: string | null, keepY?: string | null) {
+    const list = series.filter((s: any) => s.g === lvl);
+    const opts = list.map((s: any) => `<option value="${s.id}">${s.t}</option>`).join('');
+    $('sx').innerHTML = opts; $('sy').innerHTML = opts;
+    const has = (id?: string | null) => !!id && list.some((s: any) => s.id === id);
+    const d = DEF[lvl].map((id) => (has(id) ? id : null));
+    $('sx').value = has(keepX) ? keepX : d[0] ?? list[0]?.id;
+    $('sy').value = has(keepY) ? keepY : d[1] ?? list[1]?.id;
+    $('fwrap').hidden = lvl !== 'comuna';
+  }
+  // Valor por territorio para el año pedido; si falta, el más cercano anterior (≤ 2 años)
+  function byYear(data: any[], key: string, year: string) {
+    const best = new Map<string, any>();
+    for (const r of data) {
+      if (r.value == null) continue;
+      const y = yearOf(r.date);
+      if (y > year || +year - +y > 2) continue;
+      const cur = best.get(r[key]);
+      if (!cur || r.date > cur.date) best.set(r[key], r);
+    }
+    return best;
+  }
+  function pearson(xs: number[], ys: number[]) {
+    const n = xs.length; if (n < 3) return null;
+    const mx = xs.reduce((a, b) => a + b, 0) / n, my = ys.reduce((a, b) => a + b, 0) / n;
+    let sxy = 0, sxx = 0, syy = 0;
+    for (let i = 0; i < n; i++) { const dx = xs[i] - mx, dy = ys[i] - my; sxy += dx * dy; sxx += dx * dx; syy += dy * dy; }
+    return sxx && syy ? sxy / Math.sqrt(sxx * syy) : null;
+  }
+  let yearsKey = '';
+  async function draw() {
+    const sx = series.find((s: any) => s.id === $('sx').value), sy = series.find((s: any) => s.id === $('sy').value);
+    if (!sx || !sy) return;
+    const [dx, dy] = await Promise.all([get(sx), get(sy)]);
+    const key = lvl === 'region' ? 'region_code' : 'comuna_code';
+    // Años con datos en ambas (permitiendo el desfase de 2 años)
+    const yx = new Set(dx.data.map((r: any) => yearOf(r.date))), yy = [...new Set(dy.data.map((r: any) => yearOf(r.date)))] as string[];
+    const years = yy.filter((y) => [0, 1, 2].some((k) => yx.has(String(+y - k)))).sort();
+    const k = sx.id + '|' + sy.id;
+    if (k !== yearsKey) {
+      yearsKey = k;
+      const want = $('yr').value || q.get('anio');
+      $('yr').innerHTML = years.map((y) => `<option>${y}</option>`).join('');
+      $('yr').value = years.includes(want) ? want : years.at(-1) ?? '';
+    }
+    const year = $('yr').value;
+    const u = new URL(location.href);
+    u.searchParams.set('nivel', lvl); u.searchParams.set('x', sx.id); u.searchParams.set('y', sy.id); u.searchParams.set('anio', year);
+    history.replaceState(null, '', u);
+    const mx = byYear(dx.data, key, year), my = byYear(dy.data, key, year);
+    const reg = $('freg').value;
+    const lx = $('lx').checked, ly = $('ly').checked;
+    const pts = [...my].filter(([c]) => mx.has(c)).map(([c, ry]) => {
+      const rx = mx.get(c);
+      const rc = lvl === 'region' ? c : ry.region_code ?? rx.region_code;
+      return { code: c, name: lvl === 'region' ? regNames[c] ?? ry.region ?? c : ry.comuna ?? rx.comuna ?? c, rc, region: regNames[rc] ?? '', x: rx.value, y: ry.value, dx: rx.date, dy: ry.date };
+    }).filter((p) => (!reg || p.rc === reg) && (!lx || p.x > 0) && (!ly || p.y > 0));
+    last = pts;
+    $('dl').disabled = !pts.length;
+    const el = $('chart'), width = el.clientWidth || 800;
+    if (pts.length < 2) { el.innerHTML = '<p class="small muted">No hay suficientes territorios con datos de ambas series para ese año.</p>'; $('stat').textContent = ''; return; }
+    const tx = (v: number) => (lx ? Math.log(v) : v), ty = (v: number) => (ly ? Math.log(v) : v);
+    const r = pearson(pts.map((p) => tx(p.x)), pts.map((p) => ty(p.y)));
+    const strength = r == null ? '' : Math.abs(r) >= 0.7 ? 'fuerte' : Math.abs(r) >= 0.4 ? 'moderada' : Math.abs(r) >= 0.2 ? 'débil' : 'casi nula';
+    $('stat').innerHTML = `<b>${pts.length}</b> ${lvl === 'region' ? 'regiones' : 'comunas'} · año ${year} · correlación de Pearson <b>r = ${r == null ? '—' : r.toLocaleString('es-CL', { maximumFractionDigits: 2 })}</b>${strength ? ` (${r! > 0 ? 'positiva' : 'negativa'} ${strength})` : ''}${lx || ly ? ', calculada sobre los ejes logarítmicos' : ''}`;
+    const labels = pts.length <= 40 ? pts : [...pts].sort((a, b) => b.y - a.y).filter((_, i, arr) => i < 4 || i >= arr.length - 4);
+    el.replaceChildren(Plot.plot({
+      width, height: Math.min(560, Math.max(320, width * 0.62)), marginLeft: /pesos/.test(sy.u) ? 84 : 60, marginBottom: 44,
+      style: { background: 'transparent', color: 'var(--ink-2)' },
+      x: { label: `${sx.t} (${sx.u}) →`, type: lx ? 'log' : 'linear', grid: true, tickFormat: lx ? undefined : yTickFor(sx.u) },
+      y: { label: `↑ ${sy.t} (${sy.u})`, type: ly ? 'log' : 'linear', grid: true, tickFormat: ly ? undefined : yTickFor(sy.u) },
+      marks: [
+        Plot.linearRegressionY(pts, { x: 'x', y: 'y', stroke: 'var(--ink-3)', strokeOpacity: 0.7, fill: 'var(--ink-3)', fillOpacity: 0.08 }),
+        Plot.dot(pts, { x: 'x', y: 'y', r: lvl === 'region' ? 6 : 4, fill: (p: any) => regionColor(p.rc), fillOpacity: 0.85, stroke: 'var(--paper)', strokeWidth: 0.8 }),
+        Plot.text(labels, { x: 'x', y: 'y', text: 'name', dy: -9, fontSize: 10.5, fill: 'var(--ink-2)', stroke: 'var(--paper)', strokeWidth: 3, paintOrder: 'stroke' }),
+        Plot.tip(pts, Plot.pointer({ x: 'x', y: 'y', title: (p: any) => `${p.name}${lvl === 'comuna' ? ' (' + p.region + ')' : ''}\nX: ${p.x.toLocaleString('es-CL')} (${p.dx})\nY: ${p.y.toLocaleString('es-CL')} (${p.dy})` })),
+      ],
+    }));
+  }
+  $('lvl').value = lvl;
+  fill(q.get('x'), q.get('y'));
+  $('lvl').addEventListener('change', () => { lvl = $('lvl').value; yearsKey = ''; fill(); draw(); });
+  ['sx', 'sy', 'yr', 'freg', 'lx', 'ly'].forEach((id) => $(id).addEventListener('change', draw));
+  $('dl').addEventListener('click', () => {
+    const sx = $('sx').selectedOptions[0].text, sy = $('sy').selectedOptions[0].text;
+    const qq = (v: string) => `"${String(v).replace(/"/g, '""')}"`;
+    const code = lvl === 'region' ? 'region_code' : 'comuna_code';
+    const lines = [`# X: ${$('sx').value} (${sx}). Y: ${$('sy').value} (${sy}). Año ${$('yr').value}. Cita cada fuente desde su ficha en datopais.cl/datos/. Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
+      [code, lvl, 'region_code', 'x', 'periodo_x', 'y', 'periodo_y'].join(','),
+      ...last.map((p) => [p.code, qq(p.name), p.rc, p.x, p.dx, p.y, p.dy].join(','))];
+    const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-dispersion-${$('sx').value}-${$('sy').value}-${$('yr').value}.csv` });
+    a.click(); URL.revokeObjectURL(a.href);
+  });
+  $('share').addEventListener('click', async () => { await navigator.clipboard.writeText(location.href); $('share').textContent = 'Enlace copiado ✓'; setTimeout(() => ($('share').textContent = 'Copiar enlace'), 1500); });
+  let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });
+  draw();
+</script>

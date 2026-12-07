@@ -14,7 +14,7 @@ const terr = {
 ---
 <Base title="Comparador de territorios" description="Compara regiones o comunas de Chile lado a lado en cualquier indicador oficial: desempleo, pobreza, población, ingresos y más.">
   <article class="wrap page">
-    <p class="eyebrow">Herramientas</p>
+    <p class="eyebrow">Herramientas · Comparar territorios · <a href={`${base}/dispersion`}>Relacionar dos indicadores</a></p>
     <h1>Comparador de territorios</h1>
     <p class="muted lede">Elige un indicador y hasta 8 regiones o comunas para verlas lado a lado en el tiempo.</p>
     <div class="ctl">
@@ -29,7 +29,12 @@ const terr = {
     <div class="head"><p class="small muted" id="unit"></p><span class="range small" id="range">Desde <select id="y0" aria-label="Año inicial"></select> hasta <select id="y1" aria-label="Año final"></select></span></div>
     <div id="chart" class="plot"></div>
     <div id="tbl"></div>
-    <p class="small"><button class="btn copy" id="share">Copiar enlace a esta comparación</button> <a id="src" href="#">Ver la serie completa →</a></p>
+    <div class="acts">
+      <button class="btn primary" id="dl" type="button">Descargar datos (CSV)</button>
+      <button class="btn" id="share" type="button">Copiar enlace a esta comparación</button>
+      <a id="src" href="#">Ver la serie completa →</a>
+    </div>
+    <p class="small muted" id="dlinfo">El archivo incluye solo la serie, los territorios y los años elegidos, con la cita de la fuente en la primera línea.</p>
   </article>
 </Base>
 <style>
@@ -41,6 +46,7 @@ const terr = {
 .chips{display:flex;flex-wrap:wrap;gap:8px;min-height:30px}
 .chips :global(button){border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:14px;padding:3px 10px 3px 8px;font:inherit;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .chips :global(i){width:10px;height:10px;border-radius:50%;display:inline-block}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
 #chart{border-top:1px solid var(--ink);padding-top:12px;min-height:200px}
 </style>
 <script define:vars={{ series, terr, base }}>
@@ -58,6 +64,7 @@ window.__cmp = { series, terr, base };
   const cache: Record<string, any> = {};
   let yr: [string, string] | null = q.get('desde') ? [q.get('desde')!, q.get('hasta') ?? '9999'] : null;
   let lastSer = '';
+  let current: { s: any; meta: any; rows: any[]; key: string; y0: string; y1: string } | null = null;
   const nameOf = (c: string) => (terr[lvl].find((x: string[]) => x[0] === c) ?? [c, c])[1];
   function fillSeries(keep?: string) {
     const list = series.filter((s: any) => s.g === lvl);
@@ -89,6 +96,8 @@ window.__cmp = { series, terr, base };
     history.replaceState(null, '', u);
     const inR = (d: string) => { const y = String(d).slice(0, 4); return y >= y0 && y <= y1; };
     const rows = data.filter((r: any) => r.value != null && chosen.includes(r[key]) && inR(r.date)).map((r: any) => ({ ...r, d: toDate(r.date), k: nameOf(r[key]), i: chosen.indexOf(r[key]) }));
+    current = { s, meta: cache[s.id].meta, rows, key, y0, y1 };
+    $('dl').disabled = !rows.length;
     $('unit').textContent = s.u;
     const el = $('chart'), width = el.clientWidth || 800;
     if (!rows.length) { el.innerHTML = '<p class="small muted">Sin datos para los territorios elegidos.</p>'; $('tbl').innerHTML = ''; return; }
@@ -122,6 +131,22 @@ window.__cmp = { series, terr, base };
     $('add').value = '';
   });
   $('chips').addEventListener('click', (e: any) => { const b = e.target.closest('button'); if (b) { chosen = chosen.filter((c) => c !== b.dataset.c); draw(); } });
+  $('dl').addEventListener('click', () => {
+    if (!current || !current.rows.length) return;
+    const { s, meta, rows, key, y0, y1 } = current;
+    const q = (v: string) => `"${String(v).replace(/"/g, '""')}"`;
+    const sorted = [...rows].sort((a, b) => a.i - b.i || (a.date < b.date ? -1 : 1));
+    const lines = [
+      `# ${meta.id}: ${meta.citation} Licencia: ${meta.license ?? 'ver fuente'}`.replace(/[\r\n]+/g, ' '),
+      `# ${s.t} (${s.u}). Territorios: ${chosen.map(nameOf).join('; ')}. Años ${y0}-${y1}. Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
+      ['date', key, lvl === 'region' ? 'region' : 'comuna', 'value'].join(','),
+      ...sorted.map((r: any) => [r.date, r[key], q(r.k), r.value].join(',')),
+    ];
+    const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-comparacion-${s.id}-${y0}-${y1}.csv` });
+    a.click(); URL.revokeObjectURL(a.href);
+    $('dlinfo').textContent = `Listo: ${sorted.length} filas de ${chosen.length} territorios (${y0}-${y1}).`;
+  });
   $('share').addEventListener('click', async () => { await navigator.clipboard.writeText(location.href); $('share').textContent = 'Enlace copiado ✓'; setTimeout(() => ($('share').textContent = 'Copiar enlace a esta comparación'), 1500); });
   let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });
   draw();

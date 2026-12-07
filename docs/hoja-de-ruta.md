@@ -39,6 +39,8 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Descarga combinada rediseñada: filtros por tema y fuente, chips de series elegidas y enlace desde el catálogo y cada serie.
 - Población total de Chile (INE, base Censo 2024, 2002-2050).
 - Las páginas llevan su CSS incluido y el despliegue conserva los scripts anteriores 14 días (evita páginas sin estilo tras publicar).
+- Comparador: descarga en CSV de la serie, territorios y años elegidos.
+- /dispersion: dos indicadores regionales o comunales en un gráfico de dispersión, con correlación, recta de tendencia, escala logarítmica y descarga.
 
 ## Siguiente (en este orden)
 
@@ -55,7 +57,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 ### Interfaz
 10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
 11. **Doble eje:** dos series distintas en un mismo gráfico.
-12. **Dispersión entre comunas:** elegir dos series comunales y graficar una contra otra.
 
 ### Difusión
 16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.
