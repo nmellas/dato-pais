@@ -16,7 +16,7 @@ export function GET() {
     ['Mapa regional', '/regiones', 'map', '16 regiones, ranking y evolución', 'mapa regiones regional territorio comparar regiones coropletico'],
     ['Gran Santiago, comuna por comuna', '/comunas', 'map', 'Mapa comunal (Gran Santiago y resto de Chile)', 'mapa comunas comunal santiago gran santiago municipios barrios'],
     ['Catálogo de datos', '/datos', 'list', 'Todas las series con filtros', 'catalogo lista todas las series descargar datasets bases de datos'],
-    ['Fuentes y método', '/fuentes', 'book', 'Origen de los datos, licencias y método', 'fuentes metodologia licencias citar como citar origen'],
+    ['Acerca y fuentes', '/fuentes', 'book', 'Qué es Dato País, origen de los datos, licencias y método', 'acerca de quienes somos contacto fuentes metodologia licencias citar como citar origen'],
   ];
   for (const [t, u, ic, sub, tags] of pages) out.push({ k: 'pagina', t, u: base + u, ic, sub, g: norm(tags) });
 

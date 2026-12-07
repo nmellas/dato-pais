@@ -1,15 +1,33 @@
 ---
 import Base from '../layouts/Base.astro';
 import { loadCatalog } from '../lib/catalog';
+import Subscribe from '../components/Subscribe.astro';
 const { datasets } = loadCatalog();
 const bySource = new Map<string, typeof datasets>();
 for (const d of datasets) { const k = d.source; bySource.set(k, [...(bySource.get(k) ?? []), d]); }
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sources = bySource.size;
 ---
-<Base title="Fuentes y método">
+<Base title="Acerca y fuentes" description="Qué es Dato País, quién lo hace, de dónde vienen los datos y sus licencias.">
   <article class="wrap prose">
-    <p class="eyebrow">Fuentes y método</p>
-    <h1>De dónde vienen los datos</h1>
+    <p class="eyebrow">Acerca y fuentes</p>
+    <h1>Datos de Chile en un solo lugar</h1>
+    <p class="lede muted">Dato País reúne {datasets.length} series económicas y sociales de {sources} fuentes oficiales, a nivel nacional, regional y comunal, con su cita y su licencia.</p>
+    <h2>Para qué sirve</h2>
+    <p>Los datos públicos de Chile están repartidos entre el Banco Central, el INE, ministerios, superintendencias y organismos internacionales, cada uno con su formato. Este sitio los ordena en un catálogo único: se buscan, se grafican, se comparan en mapas y se descargan en el mismo formato.</p>
+    <h2>Para investigadores</h2>
+    <ul>
+      <li>Cada serie trae el código para cargarla en Python, R o Stata, y la cita lista en texto o BibTeX.</li>
+      <li>La <a href={`${base}/descargar`}>descarga combinada</a> arma un panel con varias series alineadas, con variación anual, base 100, valores reales o en dólares.</li>
+      <li>La <a href={`${base}/api`}>API</a> no pide clave, y el servidor MCP conecta asistentes de IA a todo el catálogo.</li>
+      <li>El <a href={`${base}/calendario`}>calendario</a> muestra cuándo salen los próximos datos del INE y el Banco Central.</li>
+      <li>Para enterarte de datos nuevos, suscríbete al <a href={`${base}/feed.xml`}>RSS</a>.</li>
+    </ul>
+    <Subscribe />
+    <h2>Quién lo hace</h2>
+    <p>Desarrollado por Nicolás Mella. Comentarios, errores y sugerencias de datos: <a href="mailto:nmellas@fen.uchile.cl">nmellas@fen.uchile.cl</a>.</p>
+
+    <h2 id="fuentes">De dónde vienen los datos</h2>
     <p class="lede muted">Este sitio no produce estadísticas: las reúne desde los organismos que las producen, sin modificar las cifras, y documenta exactamente de dónde salió cada una.</p>
 
     <h2>Principios</h2>
