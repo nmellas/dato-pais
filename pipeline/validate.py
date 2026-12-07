@@ -25,10 +25,14 @@ def main():
         if n > 1:
             out[i].append(("ERROR", f"id duplicado en el catálogo ({n} veces)"))
     titles = collections.Counter((d["title"].lower(), d["geo_level"]) for d in cat["datasets"])
+    tsv = os.path.join(ROOT, "web", "src", "data", "en-titles.tsv")
+    en = {l.split("\t")[0] for l in open(tsv, encoding="utf-8") if "\t" in l} if os.path.exists(tsv) else None
 
     for meta in cat["datasets"]:
         i = meta["id"]
         a = out[i].append
+        if en is not None and i not in en:
+            a(("AVISO", "sin título en inglés: agregar una línea en web/src/data/en-titles.tsv (si no, /en/data lo muestra en español)"))
         for k in REQ:
             if not meta.get(k):
                 a(("ERROR", f"falta el campo de metadatos '{k}'"))
