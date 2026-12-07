@@ -8,7 +8,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
 const en = lang === 'en';
 const altHref = alt ?? (en ? '/' : '/en/');
-const navEs = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/comparar', 'Comparar'], ['/api', 'API'], ['/acerca', 'Acerca de'] ];
+const navEs = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/comuna/', 'Mi comuna'], ['/datos', 'Catálogo'], ['/comparar', 'Comparar'], ['/api', 'API'], ['/acerca', 'Acerca de'] ];
 const navEn = [ ['/en/', 'Home'], ['/en/data', 'Data catalog'], ['/en/api', 'API & downloads'], ['/regiones', 'Maps (ES)'] ];
 const nav = en ? navEn : navEs;
 ---
@@ -84,9 +84,10 @@ nav a{color:var(--ink-2);text-decoration:none;font-size:.9rem;padding:4px 0;bord
 nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:var(--accent-2)}
 .foot{border-top:1px solid var(--rule);margin-top:96px;padding:36px 0 56px;font-size:.85rem;color:var(--ink-2)}
 .foot p{max-width:62ch}
-@media (max-width:1100px){.brand-sub{display:none} nav{gap:16px}}
+@media (max-width:1100px){.brand-sub{display:none} nav{gap:14px}}
+@media (max-width:1060px) and (min-width:961px){nav{gap:11px} nav a{font-size:.84rem} .qs.search-label,.qs kbd{display:none}}
 .menu-btn{display:none;align-items:center;gap:6px;font:500 .85rem var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;cursor:pointer;margin-left:auto}
-@media (max-width:820px){
+@media (max-width:960px){
   .bar{height:56px;gap:8px;padding:0 16px}
   .menu-btn{display:inline-flex}
   nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:50;flex-direction:column;gap:0;margin:0;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 12px 24px rgba(0,0,0,.12);padding:6px 16px 12px}
@@ -100,6 +101,6 @@ nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:
   nav .mob a,nav .mob button{padding:12px 4px;font:400 1rem var(--sans);color:var(--ink);text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);cursor:pointer;text-decoration:none}
   nav .mob button{border-bottom:0}
 }
-@media (min-width:821px){nav .mob{display:none}}
+@media (min-width:961px){nav .mob{display:none}}
 @media (max-width:420px){.tools{margin-left:0}.qs:not(.sq){font-size:0;gap:0;padding:7px 9px}.qs:not(.sq) svg{width:16px;height:16px}}
 </style>

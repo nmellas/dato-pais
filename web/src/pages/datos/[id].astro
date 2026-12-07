@@ -1,4 +1,5 @@
 ---
+import { explain } from '../../lib/explain';
 import Base from '../../layouts/Base.astro';
 import Subscribe from '../../components/Subscribe.astro';
 import { loadCatalog, loadSeries, fmt, FREQ, GEO, TOPICS, type Dataset } from '../../lib/catalog';
@@ -36,6 +37,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
     <a class="back" href={`${base}/datos`}>← Catálogo</a>
     <p class="eyebrow">{TOPICS[d.topic] ?? d.topic} · {GEO[d.geo_level]} · {FREQ[d.frequency] ?? d.frequency}</p>
     <h1>{d.title}</h1>
+    {explain(d.id) && <p class="why">{explain(d.id)}</p>}
     {d.description && <p class="muted lede">{d.description}</p>}
 
     <div class="grid">
@@ -276,6 +278,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 <style>
 .page{padding-top:40px} .back{font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:22px}
 .lede{max-width:65ch;font-size:1.05rem}
+.why{max-width:65ch;font-size:1.12rem;color:var(--ink);margin:-4px 0 10px}
 .cmpbox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 0 4px}
 .cchips{display:contents}
 .cchips :global(button){display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--card);color:var(--ink-2);border-radius:14px;padding:3px 10px;font:inherit;font-size:.8rem;cursor:pointer}
@@ -299,7 +302,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .small{font-size:.8rem} .url{font-size:.72rem;word-break:break-all}
 .range{display:inline-flex;gap:6px;align-items:center;margin-left:auto}.range select{font:inherit;padding:3px 28px 3px 8px;background-position:right 8px center}
 .embed-credit{display:none}
-:global(html.embed) :global(header.top),:global(html.embed) :global(footer.foot),:global(html.embed) aside,:global(html.embed) .back,:global(html.embed) .tscroll,:global(html.embed) h3,:global(html.embed) .notes,:global(html.embed) .lede,:global(html.embed) .eyebrow,:global(html.embed) .dual{display:none}
+:global(html.embed) :global(header.top),:global(html.embed) :global(footer.foot),:global(html.embed) aside,:global(html.embed) .back,:global(html.embed) .tscroll,:global(html.embed) h3,:global(html.embed) .notes,:global(html.embed) .lede,:global(html.embed) .why,:global(html.embed) .eyebrow,:global(html.embed) .dual{display:none}
 :global(html.embed) .page{padding-top:12px}:global(html.embed) .grid{display:block;margin-top:8px}:global(html.embed) h1{font-size:1.4rem;margin:0}
 :global(html.embed) .embed-credit{display:block;font-size:.78rem;color:var(--ink-2);margin:6px 0 0}
 :global(html.embed) :global(#spot-dialog){display:none}

@@ -51,6 +51,12 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Carpeta local «linea grafica» (fuera del repositorio): colores en formato #RRGGBB, tipografías, imagotipo PNG en alta resolución y mapas genéricos de Chile y Santiago, con `generar.py` para rehacerlos.
 - Comparación internacional por país: 28 países (12 de América Latina y 16 de la OCDE) en las series del Banco Mundial y del FMI, con selector de países en el gráfico (?paises=PER,MEX).
 
+## Hecho (2026-12-07)
+- Explicación de una línea por serie (`web/src/data/explicaciones.tsv`, generada por `pipeline/manual/explicaciones_gen.py`; `validate.py` avisa si falta). Se muestra en la página de cada serie y en las fichas comunales.
+- Página `/comuna/` (buscador y lista por región) y "Mi comuna" en el menú; fichas comunales legibles en celular y con botón para descargar todos sus indicadores (`/descargar?todas=comuna&com=<CUT>`).
+- Inicio: accesos a "Ficha de tu comuna" y "Arma tu panel". En celular, idioma y modo oscuro van dentro del menú y no se muestran las categorías.
+- Guía de arquitectura para el autor: `docs/guia-arquitectura.md`.
+
 ## Siguiente (en este orden)
 
 ### Investigadores

@@ -174,6 +174,10 @@ $('sel').addEventListener('click', (e) => { const b = e.target.closest('button')
   (p.get('tema') ?? '').split(',').filter(Boolean).forEach((t) => fTopic.add(t));
   (p.get('fuente') ?? '').split(',').filter(Boolean).forEach((s) => fSrc.add(s));
   if (p.get('q')) $('q').value = p.get('q');
+  const todas = p.get('todas');
+  if (todas === 'comuna' || todas === 'region') { $('geo').value = todas + ':*'; $('comwrap').hidden = todas !== 'comuna'; list.filter((d) => d.g === todas).forEach((d) => chosen.add(d.id)); }
+  const cut = p.get('com'); const cn = cut && comunas.find(([c]) => c === cut);
+  if (cn) { $('geo').value = 'comuna:*'; $('comwrap').hidden = false; $('com').value = cn[1]; }
 }
 const cache = {};
 const get = async (id) => (cache[id] ??= fetch(`${base}/data/series/${id}.json`).then((r) => r.json()));

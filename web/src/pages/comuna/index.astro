@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import { comunaProfiles } from '../../lib/profiles';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const all = [...comunaProfiles().values()].sort((a, b) => a.name.localeCompare(b.name, 'es'));
+const regions = [...new Map(all.map((p) => [p.regionCode, p.region])).entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const list = all.map((p) => ({ c: p.cut, n: p.name, r: p.region }));
+---
+<Base title="Ficha de tu comuna" description={`Busca cualquiera de las ${all.length} comunas de Chile y ve todos sus indicadores oficiales: población, pobreza, educación, salud, empresas y finanzas municipales.`}>
+  <article class="wrap page">
+    <p class="eyebrow">Fichas comunales</p>
+    <h1>Ficha de tu comuna</h1>
+    <p class="lede muted">Población, pobreza, educación, salud, empresas y finanzas municipales de cada una de las {all.length} comunas, con su posición frente al resto del país.</p>
+    <form id="f" class="find" role="search">
+      <input id="q" list="cl" placeholder="Escribe tu comuna: Puente Alto, Temuco, Arica…" autocomplete="off" aria-label="Comuna" />
+      <datalist id="cl">{list.map((x) => <option value={x.n}>{x.r}</option>)}</datalist>
+      <button class="btn primary" type="submit">Ver ficha</button>
+    </form>
+    <p id="msg" class="small muted" aria-live="polite"></p>
+    {regions.map(([rc, rn]) => (
+      <section class="reg">
+        <h2><a href={`${base}/region/${rc}/`}>{rn}</a></h2>
+        <p class="cl">{all.filter((p) => p.regionCode === rc).map((p) => <a href={`${base}/comuna/${p.cut}/`}>{p.name}</a>)}</p>
+      </section>
+    ))}
+  </article>
+</Base>
+<script define:vars={{ list, base }}>
+const norm = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().trim();
+const go = () => {
+  const v = norm(document.getElementById('q').value);
+  if (!v) return;
+  const hit = list.find((x) => norm(x.n) === v) ?? list.filter((x) => norm(x.n).startsWith(v)).at(0) ?? list.filter((x) => norm(x.n).includes(v)).at(0);
+  if (hit) location.href = `${base}/comuna/${hit.c}/`;
+  else document.getElementById('msg').textContent = 'No encontré esa comuna. Revisa cómo se escribe o elígela de la lista.';
+};
+document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); go(); });
+document.getElementById('q').addEventListener('change', (e) => { if (list.some((x) => x.n === e.target.value)) go(); });
+</script>
+<style>
+.page{padding-top:40px}.lede{max-width:65ch}
+.find{display:flex;gap:8px;max-width:620px;margin:22px 0 6px}.find input{flex:1;font-size:1.05rem;padding:.6em .8em}
+.reg{border-top:1px solid var(--rule);padding:14px 0 6px}
+.reg h2{font-size:1rem;margin:0 0 8px}.reg h2 a{color:var(--ink);text-decoration:none}.reg h2 a:hover{text-decoration:underline}
+.cl{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.92rem;margin:0}
+.small{font-size:.85rem}
+</style>

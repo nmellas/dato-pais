@@ -27,12 +27,16 @@ def main():
     titles = collections.Counter((d["title"].lower(), d["geo_level"]) for d in cat["datasets"])
     tsv = os.path.join(ROOT, "web", "src", "data", "en-titles.tsv")
     en = {l.split("\t")[0] for l in open(tsv, encoding="utf-8") if "\t" in l} if os.path.exists(tsv) else None
+    tsv2 = os.path.join(ROOT, "web", "src", "data", "explicaciones.tsv")
+    ex = {l.split("\t")[0] for l in open(tsv2, encoding="utf-8") if "\t" in l} if os.path.exists(tsv2) else None
 
     for meta in cat["datasets"]:
         i = meta["id"]
         a = out[i].append
         if en is not None and i not in en:
             a(("AVISO", "sin título en inglés: agregar una línea en web/src/data/en-titles.tsv (si no, /en/data lo muestra en español)"))
+        if ex is not None and i not in ex:
+            a(("AVISO", "sin explicación de una línea: agregarla en pipeline/manual/explicaciones_gen.py y correr ese script"))
         for k in REQ:
             if not meta.get(k):
                 a(("ERROR", f"falta el campo de metadatos '{k}'"))
