@@ -61,9 +61,12 @@ const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.u
           <select id="freq"><option value="">Original (sin agregar)</option><option value="M">Mensual</option><option value="Q">Trimestral</option><option value="A">Anual</option></select></label>
         <label>Transformación
           <select id="tr"><option value="">Nivel (sin cambios)</option><option value="yoy">Variación % en 12 meses</option><option value="b100">Índice base 100 (primer período común)</option><option value="real">Real (deflactado por IPC, pesos del último período)</option><option value="usd">En dólares (dólar observado promedio)</option></select></label>
+        <label>Desde <select id="y0"><option value="">Primer año disponible</option></select></label>
+        <label>Hasta <select id="y1"><option value="">Último año disponible</option></select></label>
         <label>Archivo
           <select id="fmt"><option value="csv">CSV (coma)</option><option value="xls">CSV para Excel (punto y coma, coma decimal)</option></select></label>
       </div>
+      <div class="pv"><div class="pvhead"><b>Vista previa</b> <span id="pvinfo" class="small muted">Elige al menos una serie.</span></div><div id="pv" class="pvtable"></div></div>
       <button id="go" class="btn primary big" disabled>Descargar</button>
       <p id="msg" class="small muted"></p>
     </section>
@@ -108,6 +111,13 @@ const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.u
 .chips{display:contents}
 .chips :global(button){border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:14px;padding:3px 10px;font:inherit;font-size:.8rem;cursor:pointer;max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chips :global(button:hover){border-color:var(--accent-2)}
+.pv{margin-top:16px;border:1px solid var(--rule);border-radius:8px;background:var(--card);overflow:hidden}
+.pvhead{padding:8px 12px;border-bottom:1px solid var(--rule);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pvtable{overflow:auto;max-height:340px}
+.pvtable :global(table){font-size:.8rem;white-space:nowrap}
+.pvtable :global(th){position:sticky;top:0;background:var(--card);max-width:220px;overflow:hidden;text-overflow:ellipsis;text-transform:none;letter-spacing:0;font-size:.72rem}
+.pvtable :global(td){font-family:var(--mono)}
+.pvtable :global(tr.gap td){text-align:center;color:var(--ink-3)}
 .big{font-size:1rem;padding:.6em 1.4em;margin-top:14px}
 .notes{margin-top:24px}
 @media (max-width:760px){.pick{grid-template-columns:minmax(0,1fr)}.facets details{margin-bottom:6px}.facets details:not([open]){padding:6px 10px}.opts{height:360px}}
@@ -143,6 +153,7 @@ function render() {
   $('nsel').textContent = chosen.size;
   $('none').hidden = !chosen.size;
   $('go').disabled = !chosen.size;
+  schedulePreview();
   $('go').textContent = chosen.size ? `Descargar ${chosen.size} serie${chosen.size > 1 ? 's' : ''}` : 'Descargar';
 }
 $('q').addEventListener('input', render);
@@ -194,62 +205,100 @@ function shift(k, n) {
   if (/^\d{4}-\d{2}-\d{2}$/.test(k)) return `${+k.slice(0, 4) - 1}${k.slice(4)}`;
   return null;
 }
-$('go').addEventListener('click', async () => {
+async function build() {
   const f = $('freq').value, tr = $('tr').value, xls = $('fmt').value === 'xls';
-  if ((tr === 'real' || tr === 'usd') && !f) { $('msg').textContent = 'Para valores reales o en dólares elige una frecuencia de salida (mensual o menor).'; return; }
-  $('msg').textContent = 'Descargando…';
-  try {
-    const ids = [...chosen];
-    const series = await Promise.all(ids.map(get));
-    let defl = null;
-    if (tr === 'real') { const m = agg((await get('ipc-general-indice')).data, f, 'M'); const last = [...m.keys()].sort().at(-1); defl = new Map([...m].map(([k, v]) => [k, m.get(last) / v])); }
-    if (tr === 'usd') { const m = agg((await get('dolar-observado')).data, f, 'D'); defl = new Map([...m].map(([k, v]) => [k, 1 / v])); }
-    const [lvl, sel0] = $('geo').value.split(':');
-    let sel = sel0;
-    if (lvl === 'comuna') { const v = $('com').value.trim().toLowerCase(); sel = v ? comByName.get(v) : '*'; if (!sel) throw new Error('no reconozco esa comuna; elígela de la lista'); }
-    const codeKey = lvl === 'region' ? 'region_code' : lvl === 'comuna' ? 'comuna_code' : null;
-    const nameKey = lvl === 'region' ? 'region' : 'comuna';
-    const names = new Map();
-    const transform = (rows, src) => {
-      let m = agg(rows, f, src);
-      if (defl) m = new Map([...m].filter(([k]) => defl.has(k)).map(([k, v]) => [k, v * defl.get(k)]));
-      if (tr === 'yoy') m = new Map([...m].map(([k, v]) => { const p = m.get(shift(k, lagOf(k) ?? 0)); return [k, p ? (v / p - 1) * 100 : null]; }).filter(([, v]) => v != null));
-      return m;
-    };
-    // cols[i]: Map(unidad → Map(fecha → valor))
-    const cols = series.map((s) => {
-      const groups = new Map();
-      for (const r of s.data) {
-        const u = codeKey ? r[codeKey] : '_';
-        if (codeKey && sel !== '*' && u !== sel) continue;
-        if (codeKey) names.set(u, r[nameKey]);
-        (groups.get(u) ?? groups.set(u, []).get(u)).push(r);
-      }
-      return new Map([...groups].map(([u, rows]) => [u, transform(rows, s.meta.frequency)]));
-    });
-    if (tr === 'b100') {
-      const units = new Set(cols.flatMap((c) => [...c.keys()]));
-      for (const u of units) {
-        const ms = cols.map((c) => c.get(u)).filter(Boolean);
-        const common = [...(ms[0]?.keys() ?? [])].sort().find((k) => ms.every((m) => m.get(k)));
-        if (!common) continue;
-        cols.forEach((c) => { const m = c.get(u); if (m) { const b0 = m.get(common); c.set(u, new Map([...m].map(([k, v]) => [k, v / b0 * 100]))); } });
-      }
+  if ((tr === 'real' || tr === 'usd') && !f) throw new Error('para valores reales o en dólares elige una frecuencia de salida (mensual o menor)');
+  const y0 = $('y0').value || '0000', y1 = $('y1').value || '9999';
+  const inYears = (k) => { const y = String(k).slice(0, 4); return y >= y0 && y <= y1; };
+  const ids = [...chosen];
+  const series = await Promise.all(ids.map(get));
+  let defl = null;
+  if (tr === 'real') { const m = agg((await get('ipc-general-indice')).data, f, 'M'); const last = [...m.keys()].sort().at(-1); defl = new Map([...m].map(([k, v]) => [k, m.get(last) / v])); }
+  if (tr === 'usd') { const m = agg((await get('dolar-observado')).data, f, 'D'); defl = new Map([...m].map(([k, v]) => [k, 1 / v])); }
+  const [lvl, sel0] = $('geo').value.split(':');
+  let sel = sel0;
+  if (lvl === 'comuna') { const v = $('com').value.trim().toLowerCase(); sel = v ? comByName.get(v) : '*'; if (!sel) throw new Error('no reconozco esa comuna; elígela de la lista'); }
+  const codeKey = lvl === 'region' ? 'region_code' : lvl === 'comuna' ? 'comuna_code' : null;
+  const nameKey = lvl === 'region' ? 'region' : 'comuna';
+  const names = new Map();
+  const allYears = new Set();
+  const transform = (rows, src) => {
+    let m = agg(rows, f, src);
+    if (defl) m = new Map([...m].filter(([k]) => defl.has(k)).map(([k, v]) => [k, v * defl.get(k)]));
+    if (tr === 'yoy') m = new Map([...m].map(([k, v]) => { const p = m.get(shift(k, lagOf(k) ?? 0)); return [k, p ? (v / p - 1) * 100 : null]; }).filter(([, v]) => v != null));
+    for (const k of m.keys()) allYears.add(String(k).slice(0, 4));
+    return new Map([...m].filter(([k]) => inYears(k)));
+  };
+  const cols = series.map((s) => {
+    const groups = new Map();
+    for (const r of s.data) {
+      const u = codeKey ? r[codeKey] : '_';
+      if (codeKey && sel !== '*' && u !== sel) continue;
+      if (codeKey) names.set(u, r[nameKey]);
+      (groups.get(u) ?? groups.set(u, []).get(u)).push(r);
     }
-    const units = [...new Set(cols.flatMap((c) => [...c.keys()]))].sort();
-    if (!units.length) throw new Error('no hay datos para ese territorio en las series elegidas');
-    const keys = [];
-    for (const u of units) for (const d of [...new Set(cols.flatMap((c) => [...(c.get(u)?.keys() ?? [])]))].sort()) keys.push([u, d]);
-    const sep = xls ? ';' : ',';
-    const num = (v) => v == null ? '' : xls ? String(+v.toFixed(6)).replace('.', ',') : String(+v.toFixed(6));
-    const head = series.map((s) => `# ${s.meta.id}: ${s.meta.citation} Licencia: ${s.meta.license ?? 'ver fuente'}`.replace(/[\r\n]+/g, ' '));
-    const trName = $('tr').selectedOptions[0].text;
-    const lines = [...head, `# Territorio: ${$('geo').selectedOptions[0].text}${lvl === 'comuna' && sel !== '*' ? ' ' + $('com').value : ''}. Transformación: ${trName}. Frecuencia: ${$('freq').selectedOptions[0].text}. Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
-      [...(codeKey ? ['date', codeKey, nameKey] : ['date']), ...ids].join(sep), ...keys.map(([u, d]) => [d, ...(codeKey ? [u, `"${names.get(u) ?? ''}"`] : []), ...cols.map((c) => num(c.get(u)?.get(d)))].join(sep))];
+    return new Map([...groups].map(([u, rows]) => [u, transform(rows, s.meta.frequency)]));
+  });
+  if (tr === 'b100') {
+    const units = new Set(cols.flatMap((c) => [...c.keys()]));
+    for (const u of units) {
+      const ms = cols.map((c) => c.get(u)).filter(Boolean);
+      const common = [...(ms[0]?.keys() ?? [])].sort().find((k) => ms.every((m) => m.get(k)));
+      if (!common) continue;
+      cols.forEach((c) => { const m = c.get(u); if (m) { const b0 = m.get(common); c.set(u, new Map([...m].map(([k, v]) => [k, v / b0 * 100]))); } });
+    }
+  }
+  const units = [...new Set(cols.flatMap((c) => [...c.keys()]))].sort();
+  const keys = [];
+  for (const u of units) for (const d of [...new Set(cols.flatMap((c) => [...(c.get(u)?.keys() ?? [])]))].sort()) keys.push([u, d]);
+  const sep = xls ? ';' : ',';
+  const num = (v) => v == null ? '' : xls ? String(+v.toFixed(6)).replace('.', ',') : String(+v.toFixed(6));
+  const header = [...(codeKey ? ['date', codeKey, nameKey] : ['date']), ...ids];
+  const rowOf = ([u, d]) => [d, ...(codeKey ? [u, names.get(u) ?? ''] : []), ...cols.map((c) => c.get(u)?.get(d))];
+  return { ids, series, lvl, sel, codeKey, keys, units, header, rowOf, sep, num, years: [...allYears].sort() };
+}
+function fillYears(years) {
+  for (const [id, first] of [['y0', 'Primer año disponible'], ['y1', 'Último año disponible']]) {
+    const cur = $(id).value;
+    $(id).innerHTML = `<option value="">${first}</option>` + years.map((y) => `<option>${y}</option>`).join('');
+    if (years.includes(cur)) $(id).value = cur;
+  }
+}
+let pvTimer, pvSeq = 0;
+function schedulePreview() { clearTimeout(pvTimer); pvTimer = setTimeout(preview, 250); }
+async function preview() {
+  const seq = ++pvSeq;
+  if (!chosen.size) { $('pv').innerHTML = ''; $('pvinfo').textContent = 'Elige al menos una serie.'; return; }
+  $('pvinfo').textContent = 'Calculando…';
+  try {
+    const b = await build();
+    if (seq !== pvSeq) return;
+    fillYears(b.years);
+    if (!b.keys.length) { $('pv').innerHTML = ''; $('pvinfo').textContent = 'Sin datos para ese territorio, años o transformación.'; return; }
+    const fmtv = (v) => typeof v === 'number' ? v.toLocaleString('es-CL', { maximumFractionDigits: 3 }) : (v ?? '');
+    const titles = b.header.map((h) => byId.get(h)?.t ?? h);
+    const show = b.keys.length > 14 ? [...b.keys.slice(0, 10), null, ...b.keys.slice(-3)] : b.keys;
+    $('pv').innerHTML = `<table><thead><tr>${b.header.map((h, i) => `<th title="${esc(titles[i])}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${show.map((k) => k
+      ? `<tr>${b.rowOf(k).map((v) => `<td>${esc(fmtv(v))}</td>`).join('')}</tr>`
+      : `<tr class="gap"><td colspan="${b.header.length}">… ${b.keys.length - 13} filas más …</td></tr>`).join('')}</tbody></table>`;
+    const span = `${b.keys[0][1]} a ${b.keys.at(-1)[1]}`;
+    $('pvinfo').textContent = `${b.keys.length.toLocaleString('es-CL')} filas × ${b.header.length} columnas${b.units.length > 1 ? ` · ${b.units.length} territorios` : ` · ${span}`}`;
+  } catch (e) { if (seq === pvSeq) { $('pv').innerHTML = ''; $('pvinfo').textContent = 'Error: ' + e.message; } }
+}
+['freq', 'tr', 'y0', 'y1', 'com'].forEach((id) => $(id).addEventListener('change', schedulePreview));
+$('go').addEventListener('click', async () => {
+  $('msg').textContent = 'Preparando archivo…';
+  try {
+    const b = await build();
+    if (!b.keys.length) throw new Error('no hay datos para ese territorio, años o transformación');
+    const head = b.series.map((s) => `# ${s.meta.id}: ${s.meta.citation} Licencia: ${s.meta.license ?? 'ver fuente'}`.replace(/[\r\n]+/g, ' '));
+    const yrs = $('y0').value || $('y1').value ? ` Años: ${$('y0').value || 'inicio'}-${$('y1').value || 'fin'}.` : '';
+    const lines = [...head, `# Territorio: ${$('geo').selectedOptions[0].text}${b.lvl === 'comuna' && b.sel !== '*' ? ' ' + $('com').value : ''}. Transformación: ${$('tr').selectedOptions[0].text}. Frecuencia: ${$('freq').selectedOptions[0].text}.${yrs} Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
+      b.header.join(b.sep), ...b.keys.map((k) => b.rowOf(k).map((v, i) => typeof v === 'number' || v == null && i >= (b.codeKey ? 3 : 1) ? b.num(v) : b.codeKey && i === 2 ? `"${v}"` : v).join(b.sep))];
     const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-${lvl}${sel && sel !== '*' ? '-' + sel : ''}-${ids.length}series.csv` });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-${b.lvl}${b.sel && b.sel !== '*' ? '-' + b.sel : ''}-${b.ids.length}series.csv` });
     a.click(); URL.revokeObjectURL(a.href);
-    $('msg').textContent = `Listo: ${ids.length} series, ${keys.length} filas${units.length > 1 ? ` (${units.length} territorios)` : ''}. Las primeras ${head.length + 1} líneas son comentarios (#).`;
+    $('msg').textContent = `Listo: ${b.ids.length} series, ${b.keys.length} filas${b.units.length > 1 ? ` (${b.units.length} territorios)` : ''}. Las primeras ${head.length + 1} líneas son comentarios (#).`;
   } catch (e) { $('msg').textContent = 'Error: ' + e.message; }
 });
 render();

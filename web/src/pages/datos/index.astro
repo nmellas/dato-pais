@@ -10,8 +10,7 @@ const topics = count((d) => d.topic), levels = count((d) => d.geo_level), source
   <section class="wrap cat" id="cat" data-base={base}>
     <header class="cat-head">
       <p class="eyebrow">Catálogo</p>
-      <div class="cat-title"><h1>{datasets.length} series para investigar</h1>
-        <a id="dl-combo" class="btn primary dl-combo" href={`${base}/descargar`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Descargar varias series en un archivo</a></div>
+      <div class="cat-title"><h1>{datasets.length} series para investigar</h1></div>
       <div class="cat-search spot-box">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
         <input id="q" class="spot-input" type="search" autocomplete="off" placeholder="Buscar con tus palabras: paro juvenil, AFP, municipios pobres, cobre…" aria-label="Buscar series" />
@@ -19,6 +18,7 @@ const topics = count((d) => d.topic), levels = count((d) => d.geo_level), source
     </header>
     <div class="cat-body">
       <aside class="filters" aria-label="Filtros">
+        <a id="dl-combo" class="btn primary dl-combo" href={`${base}/descargar`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg><span>Descargar varias series<br><small>en un solo archivo, con filtros</small></span></a>
         <div class="fhead"><strong>Filtros</strong><button id="reset" type="button">Limpiar</button></div>
         <fieldset><legend>Tema</legend>{topics.map(([k, n]) => <label><input type="checkbox" name="p" value={k} /> {TOPICS[k] ?? k}<span>{n}</span></label>)}</fieldset>
         <fieldset><legend>Nivel geográfico</legend>{levels.map(([k, n]) => <label><input type="checkbox" name="geo" value={k} /> {GEO[k]}<span>{n}</span></label>)}</fieldset>
@@ -116,7 +116,7 @@ const topics = count((d) => d.topic), levels = count((d) => d.geo_level), source
 <style>
 .cat{padding-top:44px}
 .cat-head h1{margin-bottom:20px}
-.cat-title{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 24px}.dl-combo{margin-top:8px;padding:.6em 1em}
+.dl-combo{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 18px;padding:.7em .9em;line-height:1.25;text-align:left}.dl-combo small{font-weight:400;opacity:.8;font-size:.75rem}.dl-combo svg{flex:none}
 .cat-search{max-width:880px;background:var(--card);border:1px solid var(--rule);box-shadow:0 8px 30px rgba(0,0,0,.08)}
 .cat-search svg{color:var(--ink-3)} .cat-search:focus-within{border-color:var(--accent);box-shadow:0 8px 30px rgba(29,78,216,.15)}
 .cat-body{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;margin-top:32px}

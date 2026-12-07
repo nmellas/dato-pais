@@ -2,9 +2,9 @@
 export function renderActions(el: HTMLElement, meta: any, base: string) {
   const e = (s: string) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   el.innerHTML = `
-    <a class="mfull" href="${base}/datos/${meta.id}"><span>Ficha completa de la serie</span><small>gráfico, todas las regiones o comunas, notas y código</small><b aria-hidden="true">→</b></a>
+    <a class="btn primary mfull" href="${base}/datos/${meta.id}">Ver ficha completa de la serie →</a>
     <div class="mact">
-      <a class="btn primary" href="${base}/data/${meta.files.csv}" download>Descargar CSV</a>
+      <a class="btn" href="${base}/data/${meta.files.csv}" download>Descargar CSV</a>
       <a class="btn" href="${base}/data/${meta.files.json}" download>JSON</a>
       <button class="btn" type="button" data-cite>Copiar cita</button>
     </div>
