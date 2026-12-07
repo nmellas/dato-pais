@@ -55,7 +55,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
 ### Interfaz
-10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
 11. **Doble eje:** dos series distintas en un mismo gráfico.
 
 ### Difusión
