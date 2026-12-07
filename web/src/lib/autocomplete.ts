@@ -49,6 +49,8 @@ function enhance(input: HTMLInputElement) {
   }
 
   input.addEventListener('input', show);
+  // Si las opciones llegan después (se descargan al enfocar), actualiza la lista abierta
+  new MutationObserver(() => { if (document.activeElement === input) show(); }).observe(dl, { childList: true });
   input.addEventListener('focus', () => setTimeout(show, 0)); // deja que la página llene la lista al enfocar
   input.addEventListener('blur', hide);
   input.addEventListener('keydown', (e) => {
