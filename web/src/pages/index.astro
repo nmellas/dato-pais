@@ -68,6 +68,7 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
 .topics a{font:500 .8rem var(--sans);color:#d5d9de;text-decoration:none;border:1px solid #343941;padding:5px 10px;border-radius:3px;display:inline-flex;gap:8px}
 .topics a:hover{border-color:#9aa1ab;color:#fff} .topics span{color:#7a8089;font-family:var(--mono)}
 .topics .lvl{border-color:#4a3a33;color:#f0b8a6}
+@media (max-width:720px){.topics{display:none}}
 .board{margin-top:48px}
 .board-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
 .board-head h2{font-size:1.1rem;margin:0}

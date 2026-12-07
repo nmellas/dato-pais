@@ -41,13 +41,13 @@ const nav = en ? navEn : navEs;
       <nav id="site-nav">{nav.map(([href, label]) => {
         const active = href === '/' || href === '/en/' ? path === base + href || path === base + href.replace(/\/$/, '') : path.startsWith(base + href);
         return <a href={base + href} aria-current={active ? 'page' : undefined}>{label}</a>;
-      })}</nav>
+      })}<div class="mob"><a href={base + altHref} hreflang={en ? 'es' : 'en'} lang={en ? 'es' : 'en'}>{en ? 'Versión en español' : 'English version'}</a><button type="button" class="theme-tg">{en ? 'Dark / light mode' : 'Modo oscuro / claro'}</button></div></nav>
       {!en && <button class="qs" type="button" data-open-search aria-label="Abrir buscador"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Buscar<kbd>⌘K</kbd></button>}
       <div class="tools"><a class="qs sq lang" href={base + altHref} hreflang={en ? 'es' : 'en'} lang={en ? 'es' : 'en'} title={en ? 'Versión en español' : 'English version'} aria-label={en ? 'Ver en español' : 'View in English'}>{en ? 'ES' : 'EN'}</a><button class="qs sq theme" type="button" id="theme-btn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
     </div>
   </header>
   <main><slot /></main>
-  <script is:inline>(()=>{const b=document.getElementById('menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')};b.addEventListener('click',e=>{e.stopPropagation();set(!n.classList.contains('open'))});document.addEventListener('click',e=>{if(!n.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})();document.getElementById('theme-btn')?.addEventListener('click',()=>{const r=document.documentElement;const dark=r.dataset.theme==='dark';const n=dark?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}});</script>
+  <script is:inline>(()=>{const b=document.getElementById('menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;const set=o=>{n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')};b.addEventListener('click',e=>{e.stopPropagation();set(!n.classList.contains('open'))});document.addEventListener('click',e=>{if(!n.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})();document.querySelectorAll('#theme-btn,.theme-tg').forEach(b=>b.addEventListener('click',()=>{const r=document.documentElement;const dark=r.dataset.theme==='dark';const n=dark?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}}));</script>
   <dialog id="spot-dialog" class="spot-dialog" aria-label="Buscador"><Spotlight variant="modal" /></dialog>
   <footer class="foot">
     {en ? <div class="wrap">
@@ -65,7 +65,7 @@ const nav = en ? navEn : navEs;
 </body>
 </html>
 <style>
-.top{border-bottom:1px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:20}
+.top{border-bottom:1px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:60}
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:24px}
 .brand{display:flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font:400 1rem var(--mono);letter-spacing:-.02em}
 .brand b{font-weight:600}
@@ -95,6 +95,11 @@ nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:
   nav a:last-child{border-bottom:0}
   nav a[aria-current]{border-color:var(--rule);color:var(--accent-2);font-weight:600}
   .qs kbd,.qs.search-label{display:none}
+  .tools{display:none}
+  nav .mob{display:flex;flex-direction:column;border-top:1px solid var(--rule);margin-top:4px}
+  nav .mob a,nav .mob button{padding:12px 4px;font:400 1rem var(--sans);color:var(--ink);text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);cursor:pointer;text-decoration:none}
+  nav .mob button{border-bottom:0}
 }
+@media (min-width:821px){nav .mob{display:none}}
 @media (max-width:420px){.tools{margin-left:0}.qs:not(.sq){font-size:0;gap:0;padding:7px 9px}.qs:not(.sq) svg{width:16px;height:16px}}
 </style>
