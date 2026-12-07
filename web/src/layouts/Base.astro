@@ -3,7 +3,7 @@ import '../styles/global.css';
 import '../styles/spotlight.css';
 import Spotlight from '../components/Spotlight.astro';
 interface Props { title: string; description?: string }
-const { title, description = 'Datos económicos de Chile de fuentes oficiales, con mapas, descargas y citas.' } = Astro.props;
+const { title, description = 'Datos económicos de Chile con su fuente: más de 400 series nacionales, regionales y comunales para investigar, descargar y citar.' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
 const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes y método'] ];
@@ -14,11 +14,10 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>{title} · Dato País</title>
   <meta name="description" content={description} />
-  <meta name="description" content="Datos económicos de Chile con su fuente: series nacionales, regionales y comunales para investigar, descargar y citar." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Dato País" />
   <meta property="og:title" content={`${title} · Dato País`} />
-  <meta property="og:description" content="Datos económicos de Chile con su fuente: más de 400 series nacionales, regionales y comunales para investigar, descargar y citar." />
+  <meta property="og:description" content={description} />
   <meta property="og:image" content={new URL(`${base}/og.png`, Astro.site).href} />
   <meta property="og:image:width" content="2400" /><meta property="og:image:height" content="1254" />
   <meta name="twitter:card" content="summary_large_image" />
