@@ -52,12 +52,12 @@ function frame(head: Head, w: number, inner: string, h: number, legend?: Legend)
   y += 14;
   out += `<g transform="translate(${pad},${y})">${inner}</g>`; y += h + 18;
   out += `<line x1="${pad}" x2="${W - pad}" y1="${y}" y2="${y}" stroke="${LIGHT.rule}"/>`; y += 8;
-  // Imagotipo a la izquierda (cuadrado = separación = 0,625 × tamaño de letra, como en el encabezado del sitio); fuente a la derecha
-  const fs = 22, sq = fs * 0.625, logoW = sq * 2 + fs * 0.6 * 9;
+  // Imagotipo a la izquierda (cuadrado = 0,625 y separación = 0,375 × tamaño de letra, como en el encabezado del sitio); fuente a la derecha
+  const fs = 22, sq = fs * 0.625, gap = fs * 0.375, logoW = sq + gap + fs * 0.6 * 9;
   y += 6;
   out += `<rect x="${pad}" y="${y + fs * 0.72 - sq}" width="${sq}" height="${sq}" fill="${LIGHT['accent-2']}"/>`;
-  out += `<text x="${pad + sq * 2}" y="${y + fs * 0.78}" font-size="${fs}" font-weight="600" letter-spacing="${-0.02 * fs}" font-family="${LIGHT.mono}" fill="${LIGHT.ink}">Dato País</text>`;
-  out += `<text x="${pad + sq * 2}" y="${y + fs * 0.78 + 16}" font-size="11" font-family="${LIGHT.mono}" fill="${LIGHT['ink-3']}">datopais.cl</text>`;
+  out += `<text x="${pad + sq + gap}" y="${y + fs * 0.78}" font-size="${fs}" font-weight="600" letter-spacing="${-0.02 * fs}" font-family="${LIGHT.mono}" fill="${LIGHT.ink}">Dato País</text>`;
+  out += `<text x="${pad + sq + gap}" y="${y + fs * 0.78 + 16}" font-size="11" font-family="${LIGHT.mono}" fill="${LIGHT['ink-3']}">datopais.cl</text>`;
   const fl = wrap('Fuente: ' + head.source, w - logoW - 40, 12);
   fl.forEach((l, i) => { out += `<text x="${W - pad}" y="${y + 13 + i * 15}" font-size="12" text-anchor="end" fill="${LIGHT['ink-3']}">${esc(l)}</text>`; });
   y += Math.max(fs + 20, fl.length * 15) + pad - 10;
