@@ -69,10 +69,11 @@ const nav = en ? navEn : navEs;
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px;gap:24px}
 .brand{display:flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font:400 1rem var(--mono);letter-spacing:-.02em}
 .brand b{font-weight:600}
-.brand-sub{color:var(--muted,#6b7280);font-size:.78rem;margin-left:6px}
+.brand-sub{color:var(--muted,#6b7280);font-size:.78rem;margin-left:6px;white-space:nowrap}
+.brand{white-space:nowrap}
 @media (max-width:720px){.brand-sub{display:none}}
 .mark{width:10px;height:10px;background:var(--accent-2);display:inline-block}
-nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
+nav{display:flex;gap:22px;flex-wrap:nowrap;margin-left:auto}
 .qs{display:inline-flex;align-items:center;gap:7px;font:500 .82rem var(--sans);color:var(--ink-2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 8px 6px 10px;cursor:pointer;transition:.15s}
 .tools{display:flex;gap:8px;margin-left:8px}
 .qs.sq{width:33px;height:31px;padding:0;justify-content:center;flex:none}
@@ -80,11 +81,12 @@ nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
 .qs:hover{border-color:var(--ink);color:var(--ink)}
 .qs kbd{font:500 .68rem var(--mono);color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;padding:0 5px}
 .credit{font-size:.75rem;color:var(--ink-3)} .credit a{color:var(--ink-3)}
-nav a{color:var(--ink-2);text-decoration:none;font-size:.9rem;padding:4px 0;border-bottom:2px solid transparent}
+nav a{white-space:nowrap;color:var(--ink-2);text-decoration:none;font-size:.9rem;padding:4px 0;border-bottom:2px solid transparent}
 nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:var(--accent-2)}
 .foot{border-top:1px solid var(--rule);margin-top:96px;padding:36px 0 56px;font-size:.85rem;color:var(--ink-2)}
 .foot p{max-width:62ch}
-@media (max-width:1100px){.brand-sub{display:none} nav{gap:14px}}
+@media (max-width:1440px){.brand-sub{display:none}}
+@media (max-width:1200px){nav{gap:14px}}
 @media (max-width:1060px) and (min-width:961px){nav{gap:11px} nav a{font-size:.84rem} .qs.search-label,.qs kbd{display:none}}
 .menu-btn{display:none;align-items:center;gap:6px;font:500 .85rem var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;cursor:pointer;margin-left:auto}
 @media (max-width:960px){
