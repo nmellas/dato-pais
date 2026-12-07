@@ -139,6 +139,8 @@ E = {
 'censo2024-asistencia-neta-media-comuna': 'Qué parte de los jóvenes en edad de media asiste al nivel que le corresponde; mide rezago y deserción.',
 'censo2024-asistencia-neta-superior-comuna': 'Qué parte de los jóvenes de 18 a 24 años asiste a la educación superior.',
 # Encuestas y registros comunales
+'icvu-puntaje-comunal': 'Puntaje de 0 a 100 de calidad de vida urbana en comunas de ciudades grandes (UC y CChC); sirve para ordenar comunas dentro de un año.',
+'icvu-nivel-comunal': 'Nivel de calidad de vida urbana de la comuna, de 1 (bajo) a 4 (alto), según el ICVU de la UC y la CChC.',
 'casen-pobreza-ingresos-comunal': 'Porcentaje de personas con ingresos bajo la línea de pobreza, estimado por comuna; el dato social más buscado.',
 'casen-pobreza-multidimensional-comunal': 'Porcentaje de personas con carencias en educación, salud, trabajo, vivienda o redes, más allá del ingreso.',
 'enusc-victimizacion-violenta-comuna': 'Porcentaje de hogares que sufrió un delito violento en el año, estimado por comuna.',

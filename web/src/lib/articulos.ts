@@ -30,6 +30,11 @@ const F = {
   rioverde: { src: W('9/9e/Chile_(3),_Patagonia,_Road_Y-50_towards_Rio_Verde.JPG'), page: 'https://commons.wikimedia.org/wiki/File:Chile_(3),_Patagonia,_Road_Y-50_towards_Rio_Verde.JPG', author: 'Vincent van Zeijst', lic: 'CC BY-SA 3.0', place: 'Camino a Río Verde, Magallanes', alt: 'Camino rural hacia Río Verde en la Patagonia' },
   curepto: { src: W('5/5b/Plaza_de_Armas_de_Curepto.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Curepto.jpg', author: 'TomasVial', lic: 'CC BY-SA 4.0', place: 'Plaza de Armas de Curepto, Maule', alt: 'Plaza de Armas de Curepto' },
   altohospicio: { src: W('8/85/Desde_el_aire,_Alto_Hospicio._Iquique._I_región..jpg'), page: 'https://commons.wikimedia.org/wiki/File:Desde_el_aire,_Alto_Hospicio._Iquique._I_regi%C3%B3n..jpg', author: 'Paodurang', lic: 'CC BY-SA 3.0', place: 'Alto Hospicio desde el aire', alt: 'Vista aérea de Alto Hospicio' },
+  concon: { src: W('6/6b/Concón_desde_Ritoque.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Conc%C3%B3n_desde_Ritoque.jpg', author: 'Tomaso2702', lic: 'CC BY-SA 4.0', place: 'Concón desde Ritoque, Valparaíso', alt: 'Vista de Concón y su costa desde Ritoque' },
+  rengo: { src: W('b/b6/Plaza_de_Armas_de_Rengo_2.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Rengo_2.jpg', author: 'Benjaminpvera', lic: 'CC BY-SA 4.0', place: 'Plaza de Armas de Rengo, O’Higgins', alt: 'Plaza de Armas de Rengo' },
+  providencia: { src: W('8/8f/Dos_Providencias,_Providencia,_Santiago_20230930.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Dos_Providencias,_Providencia,_Santiago_20230930.jpg', author: 'Carlos Figueroa Rojas', lic: 'CC BY-SA 4.0', place: 'Providencia, Santiago', alt: 'Calle de Providencia con edificios y árboles' },
+  concepcion: { src: W('4/40/Plaza_de_la_Independencia_de_Concepción.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Plaza_de_la_Independencia_de_Concepci%C3%B3n.jpg', author: 'TomasVial', lic: 'CC BY-SA 4.0', place: 'Plaza de la Independencia, Concepción', alt: 'Plaza de la Independencia en Concepción' },
+  cerronavia: { src: W('5/53/Parque_La_Hondonada_Cerro_Navia.jpg'), page: 'https://commons.wikimedia.org/wiki/File:Parque_La_Hondonada_Cerro_Navia.jpg', author: 'Cris.tbl', lic: 'CC BY 4.0', place: 'Parque La Hondonada, Cerro Navia', alt: 'Parque La Hondonada en Cerro Navia' },
 } satisfies Record<string, Foto>;
 
 // ---------- utilidades ----------
@@ -205,9 +210,50 @@ function envejecimiento(): Articulo {
   };
 }
 
+// ---------- 6. Calidad de vida urbana (ICVU) ----------
+function calidadVida(): Articulo {
+  const N = snap('icvu-nivel-comunal'), N0 = snap('icvu-nivel-comunal', '2015'), P = snap('icvu-puntaje-comunal');
+  const LV = ['', 'bajo', 'medio bajo', 'medio alto', 'alto'];
+  const byName = (x: { name: string }, y: { name: string }) => x.name.localeCompare(y.name, 'es');
+  const lvl = (k: number) => N.rows.filter((r) => r.value === k).sort(byName);
+  const altos = lvl(4), bajos = lvl(1);
+  const link = (r: { code: string; name: string }) => `<a href="${com(r.code)}">${r.name}</a>`;
+  const list = (rs: { code: string; name: string }[]) => rs.map(link).join(', ');
+  const delta = N.rows.filter((r) => N0.map.has(r.code)).map((r) => ({ ...r, d: r.value - N0.map.get(r.code)! }));
+  const up = delta.filter((r) => r.d > 0).sort((x, y) => y.d - x.d || byName(x, y)), down = delta.filter((r) => r.d < 0).sort((x, y) => x.d - y.d || byName(x, y));
+  const chg = (r: { code: string; value: number }) => `${LV[N0.map.get(r.code)!]} → ${LV[r.value]}`;
+  const top = sortDesc(P).slice(0, 10), bot = sortDesc(P).slice(-5).reverse();
+  const pob = snap('casen-pobreza-ingresos-comunal'), esc = snap('censo2024-escolaridad-18mas-comuna'), hac = snap('censo2024-pct-hacinamiento-comuna');
+  const avg = (s: Snap, g: { code: string }[]) => mean(g.map((r) => s.map.get(r.code)).filter((v): v is number => v != null));
+  const rm = (g: { code: string }[]) => g.filter((r) => r.code.startsWith('13')).length;
+  return {
+    slug: 'calidad-de-vida-urbana', updated: N.date,
+    kicker: 'Calidad de vida', title: 'Dónde se vive mejor en Chile: el ranking de calidad de vida urbana',
+    summary: `${altos.length} comunas alcanzan el nivel alto del Índice de Calidad de Vida Urbana ${N.date} y ${bajos.length} quedan en el bajo. Quiénes son, qué las separa y cuáles subieron en una década.`,
+    hero: F.concon, series: ['icvu-nivel-comunal', 'icvu-puntaje-comunal', 'casen-pobreza-ingresos-comunal', 'censo2024-escolaridad-18mas-comuna', 'censo2024-pct-hacinamiento-comuna'],
+    blocks: [
+      { t: 'p', html: `Cada año, el Instituto de Estudios Urbanos de la Universidad Católica y la Cámara Chilena de la Construcción publican el ${a('icvu-nivel-comunal', 'Índice de Calidad de Vida Urbana (ICVU)')}. Evalúa las ${N.rows.length} comunas de las ciudades de más de 50 mil habitantes en seis dimensiones: condiciones laborales, ambiente de negocios, condiciones socioculturales, conectividad y movilidad, salud y medio ambiente, y vivienda y entorno. Desde 2022 clasifica a cada comuna en cuatro niveles: alto, medio alto, medio bajo y bajo.` },
+      { t: 'stats', items: [{ v: `${altos.length}`, label: `comunas en nivel alto (${N.date})` }, { v: `${bajos.length}`, label: 'comunas en nivel bajo' }, { v: `${up.length}`, label: `comunas subieron de nivel desde ${N0.date}` }] },
+      { t: 'h2', text: `Las comunas de nivel alto en ${N.date}` },
+      { t: 'p', html: `En la edición ${N.date} llegan al nivel alto ${list(altos)}. ${rm(altos)} están en la Región Metropolitana, la mayoría en el oriente y el centro de Santiago, y ${altos.length - rm(altos)} en regiones: ${list(altos.filter((r) => !r.code.startsWith('13')))}.` },
+      { t: 'fotos', items: [F.providencia, F.concepcion] },
+      { t: 'p', html: `Los informes ya no publican el puntaje exacto, pero sí lo hicieron hasta 2021. Ese año, el ranking por ${a('icvu-puntaje-comunal', 'puntaje')} lo encabezaba ${top[0].name}, con ${n(top[0].value)} puntos de 100. En el extremo opuesto estaban ${bot.map((r) => `${r.name} (${n(r.value)})`).join(', ')}.` },
+      { t: 'bars', title: `ICVU ${P.date}: las 10 comunas con mayor puntaje`, unit: 'puntaje de 0 a 100 · en otro color, comunas fuera de la Región Metropolitana', series: ['icvu-puntaje-comunal'], ref: { label: 'Mediana', value: median([...P.map.values()]) }, rows: top.map((r) => ({ label: r.name, value: r.value, href: com(r.code), hl: !r.code.startsWith('13') })) },
+      { t: 'h2', text: 'Qué separa a las comunas de nivel alto y bajo' },
+      { t: 'p', html: `Las ${bajos.length} comunas de nivel bajo incluyen ${list(bajos.slice(0, 12))}${bajos.length > 12 ? ' y otras' : ''}. ${rm(bajos)} de ellas son comunas periféricas del Gran Santiago; las demás, ciudades intermedias y comunas de áreas metropolitanas de regiones.` },
+      { t: 'p', html: `Otros datos del sitio muestran la misma brecha. En las comunas de nivel alto, la ${a('casen-pobreza-ingresos-comunal', 'pobreza por ingresos')} promedia ${n(avg(pob, altos))}%, frente a ${n(avg(pob, bajos))}% en las de nivel bajo. Sus adultos tienen ${n(avg(esc, altos))} años de ${a('censo2024-escolaridad-18mas-comuna', 'escolaridad')}, contra ${n(avg(esc, bajos))}, y el ${a('censo2024-pct-hacinamiento-comuna', 'hacinamiento')} es de ${n(avg(hac, altos))}% frente a ${n(avg(hac, bajos))}%. Ingresos, educación y vivienda se refuerzan entre sí, y el índice los captura juntos.` },
+      { t: 'stats', items: [{ v: `${n(avg(pob, bajos))}%`, label: `pobreza promedio, nivel bajo (alto: ${n(avg(pob, altos))}%)` }, { v: n(avg(esc, bajos)), label: `años de escolaridad, nivel bajo (alto: ${n(avg(esc, altos))})` }, { v: `${n(avg(hac, bajos))}%`, label: `hacinamiento, nivel bajo (alto: ${n(avg(hac, altos))}%)` }] },
+      { t: 'h2', text: 'Quién subió y quién bajó en diez años' },
+      { t: 'p', html: `El informe ${N.date} compara cada comuna con su nivel de ${N0.date}. ${up.length} comunas mejoraron, entre ellas ${up.slice(0, 6).map((r) => `${link(r)} (${chg(r)})`).join(', ')}. ${down.length} empeoraron, como ${down.slice(0, 5).map((r) => `${link(r)} (${chg(r)})`).join(', ')}. El resto mantuvo su nivel.` },
+      { t: 'fotos', items: [F.rengo, F.cerronavia] },
+      { t: 'p', html: `<small>El ICVU se publica en informes PDF; Dato País transcribió sus tablas a dos series: ${a('icvu-puntaje-comunal', 'puntaje')} (2018, 2019 y 2021) y ${a('icvu-nivel-comunal', 'nivel')} (2015 y 2021 a 2025). Las variables cambian entre ediciones, así que los puntajes de años distintos no son estrictamente comparables. El índice no mide la satisfacción de las personas sino condiciones objetivas de cada comuna.</small>` },
+    ],
+  };
+}
+
 let cache: Articulo[] | null = null;
 export function articulos(): Articulo[] {
-  return (cache ??= [pobreza(), desempleo(), riqueza(), municipal(), envejecimiento()]);
+  return (cache ??= [calidadVida(), pobreza(), desempleo(), riqueza(), municipal(), envejecimiento()]);
 }
 export const sourceTitle = (id: string) => ds(id)?.title ?? id;
 export const sourceInst = (id: string) => ds(id)?.source_short ?? ds(id)?.source ?? '';

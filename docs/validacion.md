@@ -1,6 +1,6 @@
 # Validación de series (2026-12-07)
 
-455 series revisadas · 107 con alertas · 0 errores, 109 avisos, 9 info
+457 series revisadas · 109 con alertas · 0 errores, 116 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -99,6 +99,15 @@
   - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 2.678e+07→4.843e+07)
 - **hacienda-deuda-neta-gc-pib**
   - AVISO: porcentaje negativo (mín -19.3)
+- **icvu-nivel-comunal**
+  - AVISO: sin título en inglés: agregar una línea en web/src/data/en-titles.tsv (si no, /en/data lo muestra en español)
+  - AVISO: sin explicación de una línea: agregarla en pipeline/manual/explicaciones_gen.py y correr ese script
+  - AVISO: solo 99 comunas en 2025
+- **icvu-puntaje-comunal**
+  - AVISO: sin título en inglés: agregar una línea en web/src/data/en-titles.tsv (si no, /en/data lo muestra en español)
+  - AVISO: sin explicación de una línea: agregarla en pipeline/manual/explicaciones_gen.py y correr ese script
+  - AVISO: serie detenida: último dato 2021 (5 años)
+  - AVISO: solo 99 comunas en 2021
 - **ine-pct-0-14-proyectada-comuna**
   - AVISO: serie detenida: último dato 2017 (9 años)
 - **ine-pct-65mas-proyectada-comuna**

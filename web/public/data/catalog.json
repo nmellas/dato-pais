@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:54:10Z",
+ "generated": "2026-12-07T23:31:56Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -5330,6 +5330,52 @@
     "csv": "series/icl-variacion-12m.csv"
    },
    "notes": "Índice de Remuneraciones (IR) e Índice de Costo Laboral (ICL), base anual 2023=100, series empalmadas por el INE con las bases anteriores (IR-ICMO 2016=100 y 2009=100); el empalme altera niveles pasados respecto a lo publicado en su época. Estado P = provisional (últimos meses). El ICL reemplazó al Índice de Costo de la Mano de Obra (ICMO)."
+  },
+  {
+   "id": "icvu-nivel-comunal",
+   "title": "Índice de Calidad de Vida Urbana, nivel (ICVU)",
+   "description": "Nivel de calidad de vida urbana de cada comuna según el ICVU: 1 = Bajo, 2 = Medio bajo, 3 = Medio alto, 4 = Alto. Cubre las ~99 comunas de ciudades de más de 50 mil habitantes y resume seis dimensiones: condiciones laborales, ambiente de negocios, condiciones socioculturales, conectividad y movilidad, salud y medio ambiente, y vivienda y entorno.",
+   "topic": "vivienda",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "Nivel (1 = Bajo, 4 = Alto)",
+   "source": "Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción",
+   "source_short": "ICVU UC-CChC",
+   "source_url": "https://estudiosurbanos.uc.cl/",
+   "api_url": "https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf",
+   "license": "Informes públicos del Instituto de Estudios Urbanos y Territoriales UC; sin licencia explícita: citar la fuente",
+   "citation": "Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-07.",
+   "last_observation": "2025",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/icvu-nivel-comunal.json",
+    "csv": "series/icvu-nivel-comunal.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Desde 2022 el ICVU se publica en cuatro niveles en lugar de puntaje. 2021 corresponde al nivel recalculado en el informe 2022 y 2015 al que informa el ICVU 2025 para comparar una década. Los cortes entre niveles se definen en cada edición. Valores transcritos de los informes PDF: 2018: https://estudiosurbanos.uc.cl/wp-content/uploads/2020/01/Arturo-Orellana_ICVU_2018-1.pdf 2019: https://estudiosurbanos.uc.cl/wp-content/uploads/2021/06/ICVU-2019-Resumen-Ejecutivo.pdf 2021: https://estudiosurbanos.uc.cl/wp-content/uploads/2022/06/Informe-Ejecutivo-ICVU-2021-1.pdf 2022: https://estudiosurbanos.uc.cl/wp-content/uploads/2023/05/Informe-Ejecutivo-ICVU-2022-1.pdf 2023: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/261024_ICVU.pdf 2024: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/Informe-ICVU-2024-1.pdf 2025: https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf"
+  },
+  {
+   "id": "icvu-puntaje-comunal",
+   "title": "Índice de Calidad de Vida Urbana, puntaje (ICVU)",
+   "description": "Puntaje de 0 a 100 del Índice de Calidad de Vida Urbana para las ~99 comunas de ciudades de más de 50 mil habitantes. Combina seis dimensiones: condiciones laborales, ambiente de negocios, condiciones socioculturales, conectividad y movilidad, salud y medio ambiente, y vivienda y entorno. Más alto es mejor. Años con puntaje publicado: 2018, 2019 y 2021.",
+   "topic": "vivienda",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "Puntaje 0-100",
+   "source": "Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción",
+   "source_short": "ICVU UC-CChC",
+   "source_url": "https://estudiosurbanos.uc.cl/",
+   "api_url": "https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf",
+   "license": "Informes públicos del Instituto de Estudios Urbanos y Territoriales UC; sin licencia explícita: citar la fuente",
+   "citation": "Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-07.",
+   "last_observation": "2021",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/icvu-puntaje-comunal.json",
+    "csv": "series/icvu-puntaje-comunal.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Las variables y sus pesos cambian entre ediciones: el puntaje sirve para ordenar comunas dentro de un año más que para medir cambios entre años. 2018 cubre 93 comunas. Desde 2022 los informes publican solo el nivel (ver icvu-nivel-comunal). Valores transcritos de los informes PDF: 2018: https://estudiosurbanos.uc.cl/wp-content/uploads/2020/01/Arturo-Orellana_ICVU_2018-1.pdf 2019: https://estudiosurbanos.uc.cl/wp-content/uploads/2021/06/ICVU-2019-Resumen-Ejecutivo.pdf 2021: https://estudiosurbanos.uc.cl/wp-content/uploads/2022/06/Informe-Ejecutivo-ICVU-2021-1.pdf 2022: https://estudiosurbanos.uc.cl/wp-content/uploads/2023/05/Informe-Ejecutivo-ICVU-2022-1.pdf 2023: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/261024_ICVU.pdf 2024: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/Informe-ICVU-2024-1.pdf 2025: https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf"
   },
   {
    "id": "importaciones-energia-netas-bm",

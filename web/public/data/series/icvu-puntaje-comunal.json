@@ -1,0 +1,2064 @@
+{
+ "meta": {
+  "id": "icvu-puntaje-comunal",
+  "title": "Índice de Calidad de Vida Urbana, puntaje (ICVU)",
+  "description": "Puntaje de 0 a 100 del Índice de Calidad de Vida Urbana para las ~99 comunas de ciudades de más de 50 mil habitantes. Combina seis dimensiones: condiciones laborales, ambiente de negocios, condiciones socioculturales, conectividad y movilidad, salud y medio ambiente, y vivienda y entorno. Más alto es mejor. Años con puntaje publicado: 2018, 2019 y 2021.",
+  "topic": "vivienda",
+  "geo_level": "comuna",
+  "frequency": "A",
+  "unit": "Puntaje 0-100",
+  "source": "Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción",
+  "source_short": "ICVU UC-CChC",
+  "source_url": "https://estudiosurbanos.uc.cl/",
+  "api_url": "https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf",
+  "license": "Informes públicos del Instituto de Estudios Urbanos y Territoriales UC; sin licencia explícita: citar la fuente",
+  "citation": "Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-07.",
+  "last_observation": "2021",
+  "updated": "2026-12-07",
+  "files": {
+   "json": "series/icvu-puntaje-comunal.json",
+   "csv": "series/icvu-puntaje-comunal.csv"
+  },
+  "comuna_code_system": "CUT-5",
+  "notes": "Las variables y sus pesos cambian entre ediciones: el puntaje sirve para ordenar comunas dentro de un año más que para medir cambios entre años. 2018 cubre 93 comunas. Desde 2022 los informes publican solo el nivel (ver icvu-nivel-comunal). Valores transcritos de los informes PDF: 2018: https://estudiosurbanos.uc.cl/wp-content/uploads/2020/01/Arturo-Orellana_ICVU_2018-1.pdf 2019: https://estudiosurbanos.uc.cl/wp-content/uploads/2021/06/ICVU-2019-Resumen-Ejecutivo.pdf 2021: https://estudiosurbanos.uc.cl/wp-content/uploads/2022/06/Informe-Ejecutivo-ICVU-2021-1.pdf 2022: https://estudiosurbanos.uc.cl/wp-content/uploads/2023/05/Informe-Ejecutivo-ICVU-2022-1.pdf 2023: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/261024_ICVU.pdf 2024: https://estudiosurbanos.uc.cl/wp-content/uploads/2025/06/Informe-ICVU-2024-1.pdf 2025: https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf"
+ },
+ "data": [
+  {
+   "date": "2018",
+   "value": 50.59,
+   "comuna_code": "01101",
+   "comuna": "Iquique",
+   "region_code": "01"
+  },
+  {
+   "date": "2019",
+   "value": 58.06,
+   "comuna_code": "01101",
+   "comuna": "Iquique",
+   "region_code": "01"
+  },
+  {
+   "date": "2021",
+   "value": 51.74,
+   "comuna_code": "01101",
+   "comuna": "Iquique",
+   "region_code": "01"
+  },
+  {
+   "date": "2018",
+   "value": 40.24,
+   "comuna_code": "01107",
+   "comuna": "Alto Hospicio",
+   "region_code": "01"
+  },
+  {
+   "date": "2019",
+   "value": 44.89,
+   "comuna_code": "01107",
+   "comuna": "Alto Hospicio",
+   "region_code": "01"
+  },
+  {
+   "date": "2021",
+   "value": 44.23,
+   "comuna_code": "01107",
+   "comuna": "Alto Hospicio",
+   "region_code": "01"
+  },
+  {
+   "date": "2018",
+   "value": 45.96,
+   "comuna_code": "02101",
+   "comuna": "Antofagasta",
+   "region_code": "02"
+  },
+  {
+   "date": "2019",
+   "value": 59.29,
+   "comuna_code": "02101",
+   "comuna": "Antofagasta",
+   "region_code": "02"
+  },
+  {
+   "date": "2021",
+   "value": 51.14,
+   "comuna_code": "02101",
+   "comuna": "Antofagasta",
+   "region_code": "02"
+  },
+  {
+   "date": "2018",
+   "value": 48.2,
+   "comuna_code": "02201",
+   "comuna": "Calama",
+   "region_code": "02"
+  },
+  {
+   "date": "2019",
+   "value": 57.37,
+   "comuna_code": "02201",
+   "comuna": "Calama",
+   "region_code": "02"
+  },
+  {
+   "date": "2021",
+   "value": 52.97,
+   "comuna_code": "02201",
+   "comuna": "Calama",
+   "region_code": "02"
+  },
+  {
+   "date": "2018",
+   "value": 48.6,
+   "comuna_code": "03101",
+   "comuna": "Copiapó",
+   "region_code": "03"
+  },
+  {
+   "date": "2019",
+   "value": 54.6,
+   "comuna_code": "03101",
+   "comuna": "Copiapó",
+   "region_code": "03"
+  },
+  {
+   "date": "2021",
+   "value": 47.09,
+   "comuna_code": "03101",
+   "comuna": "Copiapó",
+   "region_code": "03"
+  },
+  {
+   "date": "2018",
+   "value": 40.9,
+   "comuna_code": "03301",
+   "comuna": "Vallenar",
+   "region_code": "03"
+  },
+  {
+   "date": "2019",
+   "value": 41.06,
+   "comuna_code": "03301",
+   "comuna": "Vallenar",
+   "region_code": "03"
+  },
+  {
+   "date": "2021",
+   "value": 42.87,
+   "comuna_code": "03301",
+   "comuna": "Vallenar",
+   "region_code": "03"
+  },
+  {
+   "date": "2018",
+   "value": 47.13,
+   "comuna_code": "04101",
+   "comuna": "La Serena",
+   "region_code": "04"
+  },
+  {
+   "date": "2019",
+   "value": 56.32,
+   "comuna_code": "04101",
+   "comuna": "La Serena",
+   "region_code": "04"
+  },
+  {
+   "date": "2021",
+   "value": 54.01,
+   "comuna_code": "04101",
+   "comuna": "La Serena",
+   "region_code": "04"
+  },
+  {
+   "date": "2018",
+   "value": 44.7,
+   "comuna_code": "04102",
+   "comuna": "Coquimbo",
+   "region_code": "04"
+  },
+  {
+   "date": "2019",
+   "value": 56.26,
+   "comuna_code": "04102",
+   "comuna": "Coquimbo",
+   "region_code": "04"
+  },
+  {
+   "date": "2021",
+   "value": 50.62,
+   "comuna_code": "04102",
+   "comuna": "Coquimbo",
+   "region_code": "04"
+  },
+  {
+   "date": "2018",
+   "value": 38.9,
+   "comuna_code": "04301",
+   "comuna": "Ovalle",
+   "region_code": "04"
+  },
+  {
+   "date": "2019",
+   "value": 46.53,
+   "comuna_code": "04301",
+   "comuna": "Ovalle",
+   "region_code": "04"
+  },
+  {
+   "date": "2021",
+   "value": 42.65,
+   "comuna_code": "04301",
+   "comuna": "Ovalle",
+   "region_code": "04"
+  },
+  {
+   "date": "2018",
+   "value": 40.86,
+   "comuna_code": "05101",
+   "comuna": "Valparaíso",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 57.08,
+   "comuna_code": "05101",
+   "comuna": "Valparaíso",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 47.03,
+   "comuna_code": "05101",
+   "comuna": "Valparaíso",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 48.43,
+   "comuna_code": "05103",
+   "comuna": "Concón",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 64.45,
+   "comuna_code": "05103",
+   "comuna": "Concón",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 61.68,
+   "comuna_code": "05103",
+   "comuna": "Concón",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 52.25,
+   "comuna_code": "05109",
+   "comuna": "Viña del Mar",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 61.36,
+   "comuna_code": "05109",
+   "comuna": "Viña del Mar",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 51.21,
+   "comuna_code": "05109",
+   "comuna": "Viña del Mar",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 50.6,
+   "comuna_code": "05301",
+   "comuna": "Los Andes",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 55.07,
+   "comuna_code": "05301",
+   "comuna": "Los Andes",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 50.62,
+   "comuna_code": "05301",
+   "comuna": "Los Andes",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 41.4,
+   "comuna_code": "05501",
+   "comuna": "Quillota",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 54.63,
+   "comuna_code": "05501",
+   "comuna": "Quillota",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 49.47,
+   "comuna_code": "05501",
+   "comuna": "Quillota",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 43.3,
+   "comuna_code": "05502",
+   "comuna": "Calera",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 54.25,
+   "comuna_code": "05502",
+   "comuna": "Calera",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 47.35,
+   "comuna_code": "05502",
+   "comuna": "Calera",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 41.3,
+   "comuna_code": "05601",
+   "comuna": "San Antonio",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 54.66,
+   "comuna_code": "05601",
+   "comuna": "San Antonio",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 48.44,
+   "comuna_code": "05601",
+   "comuna": "San Antonio",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 44.9,
+   "comuna_code": "05701",
+   "comuna": "San Felipe",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 48.52,
+   "comuna_code": "05701",
+   "comuna": "San Felipe",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 47.66,
+   "comuna_code": "05701",
+   "comuna": "San Felipe",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 46.83,
+   "comuna_code": "05801",
+   "comuna": "Quilpué",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 54.94,
+   "comuna_code": "05801",
+   "comuna": "Quilpué",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 50.98,
+   "comuna_code": "05801",
+   "comuna": "Quilpué",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 47.5,
+   "comuna_code": "05802",
+   "comuna": "Limache",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 44.92,
+   "comuna_code": "05802",
+   "comuna": "Limache",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 48.7,
+   "comuna_code": "05804",
+   "comuna": "Villa Alemana",
+   "region_code": "05"
+  },
+  {
+   "date": "2019",
+   "value": 54.18,
+   "comuna_code": "05804",
+   "comuna": "Villa Alemana",
+   "region_code": "05"
+  },
+  {
+   "date": "2021",
+   "value": 49.06,
+   "comuna_code": "05804",
+   "comuna": "Villa Alemana",
+   "region_code": "05"
+  },
+  {
+   "date": "2018",
+   "value": 47.91,
+   "comuna_code": "06101",
+   "comuna": "Rancagua",
+   "region_code": "06"
+  },
+  {
+   "date": "2019",
+   "value": 56.64,
+   "comuna_code": "06101",
+   "comuna": "Rancagua",
+   "region_code": "06"
+  },
+  {
+   "date": "2021",
+   "value": 53.16,
+   "comuna_code": "06101",
+   "comuna": "Rancagua",
+   "region_code": "06"
+  },
+  {
+   "date": "2018",
+   "value": 51.61,
+   "comuna_code": "06108",
+   "comuna": "Machalí",
+   "region_code": "06"
+  },
+  {
+   "date": "2019",
+   "value": 61.6,
+   "comuna_code": "06108",
+   "comuna": "Machalí",
+   "region_code": "06"
+  },
+  {
+   "date": "2021",
+   "value": 53.11,
+   "comuna_code": "06108",
+   "comuna": "Machalí",
+   "region_code": "06"
+  },
+  {
+   "date": "2018",
+   "value": 42.6,
+   "comuna_code": "06115",
+   "comuna": "Rengo",
+   "region_code": "06"
+  },
+  {
+   "date": "2019",
+   "value": 52.64,
+   "comuna_code": "06115",
+   "comuna": "Rengo",
+   "region_code": "06"
+  },
+  {
+   "date": "2021",
+   "value": 47.21,
+   "comuna_code": "06115",
+   "comuna": "Rengo",
+   "region_code": "06"
+  },
+  {
+   "date": "2019",
+   "value": 48.38,
+   "comuna_code": "06117",
+   "comuna": "San Vicente",
+   "region_code": "06"
+  },
+  {
+   "date": "2021",
+   "value": 46.96,
+   "comuna_code": "06117",
+   "comuna": "San Vicente",
+   "region_code": "06"
+  },
+  {
+   "date": "2018",
+   "value": 44.1,
+   "comuna_code": "06301",
+   "comuna": "San Fernando",
+   "region_code": "06"
+  },
+  {
+   "date": "2019",
+   "value": 51.06,
+   "comuna_code": "06301",
+   "comuna": "San Fernando",
+   "region_code": "06"
+  },
+  {
+   "date": "2021",
+   "value": 45.23,
+   "comuna_code": "06301",
+   "comuna": "San Fernando",
+   "region_code": "06"
+  },
+  {
+   "date": "2018",
+   "value": 51.4,
+   "comuna_code": "07101",
+   "comuna": "Talca",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 56.38,
+   "comuna_code": "07101",
+   "comuna": "Talca",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 51.7,
+   "comuna_code": "07101",
+   "comuna": "Talca",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 51.53,
+   "comuna_code": "07102",
+   "comuna": "Constitución",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 44.77,
+   "comuna_code": "07102",
+   "comuna": "Constitución",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 39.36,
+   "comuna_code": "07105",
+   "comuna": "Maule",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 41.9,
+   "comuna_code": "07105",
+   "comuna": "Maule",
+   "region_code": "07"
+  },
+  {
+   "date": "2018",
+   "value": 48.4,
+   "comuna_code": "07301",
+   "comuna": "Curicó",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 54.77,
+   "comuna_code": "07301",
+   "comuna": "Curicó",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 49.86,
+   "comuna_code": "07301",
+   "comuna": "Curicó",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 45.79,
+   "comuna_code": "07304",
+   "comuna": "Molina",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 41.6,
+   "comuna_code": "07304",
+   "comuna": "Molina",
+   "region_code": "07"
+  },
+  {
+   "date": "2018",
+   "value": 42.3,
+   "comuna_code": "07401",
+   "comuna": "Linares",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 43.61,
+   "comuna_code": "07401",
+   "comuna": "Linares",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 46.16,
+   "comuna_code": "07401",
+   "comuna": "Linares",
+   "region_code": "07"
+  },
+  {
+   "date": "2019",
+   "value": 38.11,
+   "comuna_code": "07406",
+   "comuna": "San Javier",
+   "region_code": "07"
+  },
+  {
+   "date": "2021",
+   "value": 43.29,
+   "comuna_code": "07406",
+   "comuna": "San Javier",
+   "region_code": "07"
+  },
+  {
+   "date": "2018",
+   "value": 51.89,
+   "comuna_code": "08101",
+   "comuna": "Concepción",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 60.39,
+   "comuna_code": "08101",
+   "comuna": "Concepción",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 56.58,
+   "comuna_code": "08101",
+   "comuna": "Concepción",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 40.99,
+   "comuna_code": "08102",
+   "comuna": "Coronel",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 52.42,
+   "comuna_code": "08102",
+   "comuna": "Coronel",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 50.28,
+   "comuna_code": "08102",
+   "comuna": "Coronel",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 46.56,
+   "comuna_code": "08103",
+   "comuna": "Chiguayante",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 55.73,
+   "comuna_code": "08103",
+   "comuna": "Chiguayante",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 51.5,
+   "comuna_code": "08103",
+   "comuna": "Chiguayante",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 41.91,
+   "comuna_code": "08106",
+   "comuna": "Lota",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 47.1,
+   "comuna_code": "08106",
+   "comuna": "Lota",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 43.24,
+   "comuna_code": "08106",
+   "comuna": "Lota",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 44.25,
+   "comuna_code": "08107",
+   "comuna": "Penco",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 48.65,
+   "comuna_code": "08107",
+   "comuna": "Penco",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 44.41,
+   "comuna_code": "08107",
+   "comuna": "Penco",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 47.88,
+   "comuna_code": "08108",
+   "comuna": "San Pedro de la Paz",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 57.43,
+   "comuna_code": "08108",
+   "comuna": "San Pedro de la Paz",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 53.59,
+   "comuna_code": "08108",
+   "comuna": "San Pedro de la Paz",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 48.53,
+   "comuna_code": "08110",
+   "comuna": "Talcahuano",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 61.48,
+   "comuna_code": "08110",
+   "comuna": "Talcahuano",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 51.68,
+   "comuna_code": "08110",
+   "comuna": "Talcahuano",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 40.24,
+   "comuna_code": "08111",
+   "comuna": "Tomé",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 51.5,
+   "comuna_code": "08111",
+   "comuna": "Tomé",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 45.86,
+   "comuna_code": "08111",
+   "comuna": "Tomé",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 45.31,
+   "comuna_code": "08112",
+   "comuna": "Hualpén",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 57.08,
+   "comuna_code": "08112",
+   "comuna": "Hualpén",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 51.84,
+   "comuna_code": "08112",
+   "comuna": "Hualpén",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 44.6,
+   "comuna_code": "08301",
+   "comuna": "Los Angeles",
+   "region_code": "08"
+  },
+  {
+   "date": "2019",
+   "value": 51.59,
+   "comuna_code": "08301",
+   "comuna": "Los Angeles",
+   "region_code": "08"
+  },
+  {
+   "date": "2021",
+   "value": 48.13,
+   "comuna_code": "08301",
+   "comuna": "Los Angeles",
+   "region_code": "08"
+  },
+  {
+   "date": "2018",
+   "value": 47.46,
+   "comuna_code": "09101",
+   "comuna": "Temuco",
+   "region_code": "09"
+  },
+  {
+   "date": "2019",
+   "value": 53.62,
+   "comuna_code": "09101",
+   "comuna": "Temuco",
+   "region_code": "09"
+  },
+  {
+   "date": "2021",
+   "value": 52.07,
+   "comuna_code": "09101",
+   "comuna": "Temuco",
+   "region_code": "09"
+  },
+  {
+   "date": "2018",
+   "value": 35.06,
+   "comuna_code": "09112",
+   "comuna": "Padre Las Casas",
+   "region_code": "09"
+  },
+  {
+   "date": "2019",
+   "value": 47.46,
+   "comuna_code": "09112",
+   "comuna": "Padre Las Casas",
+   "region_code": "09"
+  },
+  {
+   "date": "2021",
+   "value": 45.85,
+   "comuna_code": "09112",
+   "comuna": "Padre Las Casas",
+   "region_code": "09"
+  },
+  {
+   "date": "2018",
+   "value": 41.0,
+   "comuna_code": "09120",
+   "comuna": "Villarrica",
+   "region_code": "09"
+  },
+  {
+   "date": "2019",
+   "value": 43.31,
+   "comuna_code": "09120",
+   "comuna": "Villarrica",
+   "region_code": "09"
+  },
+  {
+   "date": "2021",
+   "value": 46.79,
+   "comuna_code": "09120",
+   "comuna": "Villarrica",
+   "region_code": "09"
+  },
+  {
+   "date": "2018",
+   "value": 43.2,
+   "comuna_code": "09201",
+   "comuna": "Angol",
+   "region_code": "09"
+  },
+  {
+   "date": "2019",
+   "value": 39.41,
+   "comuna_code": "09201",
+   "comuna": "Angol",
+   "region_code": "09"
+  },
+  {
+   "date": "2021",
+   "value": 45.93,
+   "comuna_code": "09201",
+   "comuna": "Angol",
+   "region_code": "09"
+  },
+  {
+   "date": "2018",
+   "value": 48.09,
+   "comuna_code": "10101",
+   "comuna": "Puerto Montt",
+   "region_code": "10"
+  },
+  {
+   "date": "2019",
+   "value": 56.52,
+   "comuna_code": "10101",
+   "comuna": "Puerto Montt",
+   "region_code": "10"
+  },
+  {
+   "date": "2021",
+   "value": 49.9,
+   "comuna_code": "10101",
+   "comuna": "Puerto Montt",
+   "region_code": "10"
+  },
+  {
+   "date": "2018",
+   "value": 48.18,
+   "comuna_code": "10109",
+   "comuna": "Puerto Varas",
+   "region_code": "10"
+  },
+  {
+   "date": "2019",
+   "value": 58.18,
+   "comuna_code": "10109",
+   "comuna": "Puerto Varas",
+   "region_code": "10"
+  },
+  {
+   "date": "2021",
+   "value": 52.79,
+   "comuna_code": "10109",
+   "comuna": "Puerto Varas",
+   "region_code": "10"
+  },
+  {
+   "date": "2018",
+   "value": 48.7,
+   "comuna_code": "10201",
+   "comuna": "Castro",
+   "region_code": "10"
+  },
+  {
+   "date": "2019",
+   "value": 48.76,
+   "comuna_code": "10201",
+   "comuna": "Castro",
+   "region_code": "10"
+  },
+  {
+   "date": "2021",
+   "value": 47.39,
+   "comuna_code": "10201",
+   "comuna": "Castro",
+   "region_code": "10"
+  },
+  {
+   "date": "2018",
+   "value": 44.3,
+   "comuna_code": "10301",
+   "comuna": "Osorno",
+   "region_code": "10"
+  },
+  {
+   "date": "2019",
+   "value": 55.67,
+   "comuna_code": "10301",
+   "comuna": "Osorno",
+   "region_code": "10"
+  },
+  {
+   "date": "2021",
+   "value": 47.19,
+   "comuna_code": "10301",
+   "comuna": "Osorno",
+   "region_code": "10"
+  },
+  {
+   "date": "2018",
+   "value": 56.5,
+   "comuna_code": "11101",
+   "comuna": "Coyhaique",
+   "region_code": "11"
+  },
+  {
+   "date": "2019",
+   "value": 52.98,
+   "comuna_code": "11101",
+   "comuna": "Coyhaique",
+   "region_code": "11"
+  },
+  {
+   "date": "2021",
+   "value": 52.05,
+   "comuna_code": "11101",
+   "comuna": "Coyhaique",
+   "region_code": "11"
+  },
+  {
+   "date": "2018",
+   "value": 56.9,
+   "comuna_code": "12101",
+   "comuna": "Punta Arenas",
+   "region_code": "12"
+  },
+  {
+   "date": "2019",
+   "value": 61.79,
+   "comuna_code": "12101",
+   "comuna": "Punta Arenas",
+   "region_code": "12"
+  },
+  {
+   "date": "2021",
+   "value": 55.09,
+   "comuna_code": "12101",
+   "comuna": "Punta Arenas",
+   "region_code": "12"
+  },
+  {
+   "date": "2018",
+   "value": 58.55,
+   "comuna_code": "13101",
+   "comuna": "Santiago",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 59.27,
+   "comuna_code": "13101",
+   "comuna": "Santiago",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 61.68,
+   "comuna_code": "13101",
+   "comuna": "Santiago",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 45.32,
+   "comuna_code": "13102",
+   "comuna": "Cerrillos",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 47.82,
+   "comuna_code": "13102",
+   "comuna": "Cerrillos",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 46.83,
+   "comuna_code": "13102",
+   "comuna": "Cerrillos",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 36.33,
+   "comuna_code": "13103",
+   "comuna": "Cerro Navia",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 42.42,
+   "comuna_code": "13103",
+   "comuna": "Cerro Navia",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 41.01,
+   "comuna_code": "13103",
+   "comuna": "Cerro Navia",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 40.54,
+   "comuna_code": "13104",
+   "comuna": "Conchalí",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 46.52,
+   "comuna_code": "13104",
+   "comuna": "Conchalí",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 43.85,
+   "comuna_code": "13104",
+   "comuna": "Conchalí",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 38.43,
+   "comuna_code": "13105",
+   "comuna": "El Bosque",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 48.54,
+   "comuna_code": "13105",
+   "comuna": "El Bosque",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 43.47,
+   "comuna_code": "13105",
+   "comuna": "El Bosque",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 48.17,
+   "comuna_code": "13106",
+   "comuna": "Estación Central",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 49.96,
+   "comuna_code": "13106",
+   "comuna": "Estación Central",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 53.67,
+   "comuna_code": "13106",
+   "comuna": "Estación Central",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 42.74,
+   "comuna_code": "13107",
+   "comuna": "Huechuraba",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 55.7,
+   "comuna_code": "13107",
+   "comuna": "Huechuraba",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 52.09,
+   "comuna_code": "13107",
+   "comuna": "Huechuraba",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 42.66,
+   "comuna_code": "13108",
+   "comuna": "Independencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 49.51,
+   "comuna_code": "13108",
+   "comuna": "Independencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 52.13,
+   "comuna_code": "13108",
+   "comuna": "Independencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 42.09,
+   "comuna_code": "13109",
+   "comuna": "La Cisterna",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.63,
+   "comuna_code": "13109",
+   "comuna": "La Cisterna",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 53.39,
+   "comuna_code": "13109",
+   "comuna": "La Cisterna",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 48.34,
+   "comuna_code": "13110",
+   "comuna": "La Florida",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 57.23,
+   "comuna_code": "13110",
+   "comuna": "La Florida",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 51.06,
+   "comuna_code": "13110",
+   "comuna": "La Florida",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 45.1,
+   "comuna_code": "13111",
+   "comuna": "La Granja",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.97,
+   "comuna_code": "13111",
+   "comuna": "La Granja",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 43.82,
+   "comuna_code": "13111",
+   "comuna": "La Granja",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 31.14,
+   "comuna_code": "13112",
+   "comuna": "La Pintana",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 38.08,
+   "comuna_code": "13112",
+   "comuna": "La Pintana",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 38.98,
+   "comuna_code": "13112",
+   "comuna": "La Pintana",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 60.23,
+   "comuna_code": "13113",
+   "comuna": "La Reina",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 70.45,
+   "comuna_code": "13113",
+   "comuna": "La Reina",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 59.79,
+   "comuna_code": "13113",
+   "comuna": "La Reina",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 70.86,
+   "comuna_code": "13114",
+   "comuna": "Las Condes",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 74.54,
+   "comuna_code": "13114",
+   "comuna": "Las Condes",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 72.76,
+   "comuna_code": "13114",
+   "comuna": "Las Condes",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 63.44,
+   "comuna_code": "13115",
+   "comuna": "Lo Barnechea",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 69.09,
+   "comuna_code": "13115",
+   "comuna": "Lo Barnechea",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 62.41,
+   "comuna_code": "13115",
+   "comuna": "Lo Barnechea",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 39.09,
+   "comuna_code": "13116",
+   "comuna": "Lo Espejo",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 38.82,
+   "comuna_code": "13116",
+   "comuna": "Lo Espejo",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 39.7,
+   "comuna_code": "13116",
+   "comuna": "Lo Espejo",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 42.03,
+   "comuna_code": "13117",
+   "comuna": "Lo Prado",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 46.9,
+   "comuna_code": "13117",
+   "comuna": "Lo Prado",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 45.34,
+   "comuna_code": "13117",
+   "comuna": "Lo Prado",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 50.19,
+   "comuna_code": "13118",
+   "comuna": "Macul",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 61.92,
+   "comuna_code": "13118",
+   "comuna": "Macul",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 57.48,
+   "comuna_code": "13118",
+   "comuna": "Macul",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 48.36,
+   "comuna_code": "13119",
+   "comuna": "Maipú",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 55.87,
+   "comuna_code": "13119",
+   "comuna": "Maipú",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 53.15,
+   "comuna_code": "13119",
+   "comuna": "Maipú",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 59.89,
+   "comuna_code": "13120",
+   "comuna": "Ñuñoa",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 66.28,
+   "comuna_code": "13120",
+   "comuna": "Ñuñoa",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 68.25,
+   "comuna_code": "13120",
+   "comuna": "Ñuñoa",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 34.24,
+   "comuna_code": "13121",
+   "comuna": "Pedro Aguirre Cerda",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 47.74,
+   "comuna_code": "13121",
+   "comuna": "Pedro Aguirre Cerda",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 46.43,
+   "comuna_code": "13121",
+   "comuna": "Pedro Aguirre Cerda",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 46.16,
+   "comuna_code": "13122",
+   "comuna": "Peñalolén",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 54.28,
+   "comuna_code": "13122",
+   "comuna": "Peñalolén",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 49.09,
+   "comuna_code": "13122",
+   "comuna": "Peñalolén",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 71.4,
+   "comuna_code": "13123",
+   "comuna": "Providencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 68.79,
+   "comuna_code": "13123",
+   "comuna": "Providencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 76.27,
+   "comuna_code": "13123",
+   "comuna": "Providencia",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 41.77,
+   "comuna_code": "13124",
+   "comuna": "Pudahuel",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.11,
+   "comuna_code": "13124",
+   "comuna": "Pudahuel",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 49.15,
+   "comuna_code": "13124",
+   "comuna": "Pudahuel",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 46.18,
+   "comuna_code": "13125",
+   "comuna": "Quilicura",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 55.86,
+   "comuna_code": "13125",
+   "comuna": "Quilicura",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 56.23,
+   "comuna_code": "13125",
+   "comuna": "Quilicura",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 44.76,
+   "comuna_code": "13126",
+   "comuna": "Quinta Normal",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 45.93,
+   "comuna_code": "13126",
+   "comuna": "Quinta Normal",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 48.68,
+   "comuna_code": "13126",
+   "comuna": "Quinta Normal",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 39.27,
+   "comuna_code": "13127",
+   "comuna": "Recoleta",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.62,
+   "comuna_code": "13127",
+   "comuna": "Recoleta",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 45.54,
+   "comuna_code": "13127",
+   "comuna": "Recoleta",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 39.57,
+   "comuna_code": "13128",
+   "comuna": "Renca",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 46.7,
+   "comuna_code": "13128",
+   "comuna": "Renca",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 47.33,
+   "comuna_code": "13128",
+   "comuna": "Renca",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 46.58,
+   "comuna_code": "13129",
+   "comuna": "San Joaquín",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.88,
+   "comuna_code": "13129",
+   "comuna": "San Joaquín",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 50.73,
+   "comuna_code": "13129",
+   "comuna": "San Joaquín",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 60.81,
+   "comuna_code": "13130",
+   "comuna": "San Miguel",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 58.53,
+   "comuna_code": "13130",
+   "comuna": "San Miguel",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 56.47,
+   "comuna_code": "13130",
+   "comuna": "San Miguel",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 36.8,
+   "comuna_code": "13131",
+   "comuna": "San Ramón",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 41.13,
+   "comuna_code": "13131",
+   "comuna": "San Ramón",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 41.98,
+   "comuna_code": "13131",
+   "comuna": "San Ramón",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 65.43,
+   "comuna_code": "13132",
+   "comuna": "Vitacura",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 75.59,
+   "comuna_code": "13132",
+   "comuna": "Vitacura",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 78.09,
+   "comuna_code": "13132",
+   "comuna": "Vitacura",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 40.6,
+   "comuna_code": "13201",
+   "comuna": "Puente Alto",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 48.6,
+   "comuna_code": "13201",
+   "comuna": "Puente Alto",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 44.92,
+   "comuna_code": "13201",
+   "comuna": "Puente Alto",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 39.18,
+   "comuna_code": "13301",
+   "comuna": "Colina",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 53.72,
+   "comuna_code": "13301",
+   "comuna": "Colina",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 51.49,
+   "comuna_code": "13301",
+   "comuna": "Colina",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 44.7,
+   "comuna_code": "13302",
+   "comuna": "Lampa",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.23,
+   "comuna_code": "13302",
+   "comuna": "Lampa",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 49.58,
+   "comuna_code": "13302",
+   "comuna": "Lampa",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 39.31,
+   "comuna_code": "13401",
+   "comuna": "San Bernardo",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 51.0,
+   "comuna_code": "13401",
+   "comuna": "San Bernardo",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 43.62,
+   "comuna_code": "13401",
+   "comuna": "San Bernardo",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 35.81,
+   "comuna_code": "13402",
+   "comuna": "Buin",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 46.47,
+   "comuna_code": "13402",
+   "comuna": "Buin",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 46.93,
+   "comuna_code": "13402",
+   "comuna": "Buin",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 33.55,
+   "comuna_code": "13404",
+   "comuna": "Paine",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 47.19,
+   "comuna_code": "13404",
+   "comuna": "Paine",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 45.06,
+   "comuna_code": "13404",
+   "comuna": "Paine",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 36.5,
+   "comuna_code": "13501",
+   "comuna": "Melipilla",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 47.31,
+   "comuna_code": "13501",
+   "comuna": "Melipilla",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 44.73,
+   "comuna_code": "13501",
+   "comuna": "Melipilla",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 31.67,
+   "comuna_code": "13601",
+   "comuna": "Talagante",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 50.57,
+   "comuna_code": "13601",
+   "comuna": "Talagante",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 45.95,
+   "comuna_code": "13601",
+   "comuna": "Talagante",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 40.99,
+   "comuna_code": "13604",
+   "comuna": "Padre Hurtado",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 48.43,
+   "comuna_code": "13604",
+   "comuna": "Padre Hurtado",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 49.38,
+   "comuna_code": "13604",
+   "comuna": "Padre Hurtado",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 32.55,
+   "comuna_code": "13605",
+   "comuna": "Peñaflor",
+   "region_code": "13"
+  },
+  {
+   "date": "2019",
+   "value": 55.09,
+   "comuna_code": "13605",
+   "comuna": "Peñaflor",
+   "region_code": "13"
+  },
+  {
+   "date": "2021",
+   "value": 46.47,
+   "comuna_code": "13605",
+   "comuna": "Peñaflor",
+   "region_code": "13"
+  },
+  {
+   "date": "2018",
+   "value": 55.9,
+   "comuna_code": "14101",
+   "comuna": "Valdivia",
+   "region_code": "14"
+  },
+  {
+   "date": "2019",
+   "value": 59.75,
+   "comuna_code": "14101",
+   "comuna": "Valdivia",
+   "region_code": "14"
+  },
+  {
+   "date": "2021",
+   "value": 51.57,
+   "comuna_code": "14101",
+   "comuna": "Valdivia",
+   "region_code": "14"
+  },
+  {
+   "date": "2018",
+   "value": 45.3,
+   "comuna_code": "15101",
+   "comuna": "Arica",
+   "region_code": "15"
+  },
+  {
+   "date": "2019",
+   "value": 51.16,
+   "comuna_code": "15101",
+   "comuna": "Arica",
+   "region_code": "15"
+  },
+  {
+   "date": "2021",
+   "value": 48.12,
+   "comuna_code": "15101",
+   "comuna": "Arica",
+   "region_code": "15"
+  },
+  {
+   "date": "2018",
+   "value": 43.09,
+   "comuna_code": "16101",
+   "comuna": "Chillán",
+   "region_code": "16"
+  },
+  {
+   "date": "2019",
+   "value": 49.85,
+   "comuna_code": "16101",
+   "comuna": "Chillán",
+   "region_code": "16"
+  },
+  {
+   "date": "2021",
+   "value": 50.77,
+   "comuna_code": "16101",
+   "comuna": "Chillán",
+   "region_code": "16"
+  },
+  {
+   "date": "2018",
+   "value": 43.67,
+   "comuna_code": "16103",
+   "comuna": "Chillán Viejo",
+   "region_code": "16"
+  },
+  {
+   "date": "2019",
+   "value": 53.74,
+   "comuna_code": "16103",
+   "comuna": "Chillán Viejo",
+   "region_code": "16"
+  },
+  {
+   "date": "2021",
+   "value": 46.12,
+   "comuna_code": "16103",
+   "comuna": "Chillán Viejo",
+   "region_code": "16"
+  },
+  {
+   "date": "2018",
+   "value": 44.0,
+   "comuna_code": "16301",
+   "comuna": "San Carlos",
+   "region_code": "16"
+  },
+  {
+   "date": "2019",
+   "value": 42.91,
+   "comuna_code": "16301",
+   "comuna": "San Carlos",
+   "region_code": "16"
+  },
+  {
+   "date": "2021",
+   "value": 45.13,
+   "comuna_code": "16301",
+   "comuna": "San Carlos",
+   "region_code": "16"
+  }
+ ]
+}

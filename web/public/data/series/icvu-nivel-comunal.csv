@@ -1,0 +1,598 @@
+﻿# fuente: Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (https://estudiosurbanos.uc.cl/)
+# cita: Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-07.
+# licencia: Informes públicos del Instituto de Estudios Urbanos y Territoriales UC; sin licencia explícita: citar la fuente
+date,value,comuna_code,comuna,region_code
+2015,2.0,01101,Iquique,01
+2021,3.0,01101,Iquique,01
+2022,2.0,01101,Iquique,01
+2023,3.0,01101,Iquique,01
+2024,3.0,01101,Iquique,01
+2025,2.0,01101,Iquique,01
+2015,1.0,01107,Alto Hospicio,01
+2021,1.0,01107,Alto Hospicio,01
+2022,1.0,01107,Alto Hospicio,01
+2023,1.0,01107,Alto Hospicio,01
+2024,1.0,01107,Alto Hospicio,01
+2025,1.0,01107,Alto Hospicio,01
+2015,3.0,02101,Antofagasta,02
+2021,3.0,02101,Antofagasta,02
+2022,3.0,02101,Antofagasta,02
+2023,3.0,02101,Antofagasta,02
+2024,2.0,02101,Antofagasta,02
+2025,2.0,02101,Antofagasta,02
+2015,2.0,02201,Calama,02
+2021,3.0,02201,Calama,02
+2022,2.0,02201,Calama,02
+2023,2.0,02201,Calama,02
+2024,1.0,02201,Calama,02
+2025,2.0,02201,Calama,02
+2015,3.0,03101,Copiapó,03
+2021,1.0,03101,Copiapó,03
+2022,2.0,03101,Copiapó,03
+2023,2.0,03101,Copiapó,03
+2024,2.0,03101,Copiapó,03
+2025,2.0,03101,Copiapó,03
+2015,2.0,03301,Vallenar,03
+2021,1.0,03301,Vallenar,03
+2022,1.0,03301,Vallenar,03
+2023,1.0,03301,Vallenar,03
+2024,1.0,03301,Vallenar,03
+2025,1.0,03301,Vallenar,03
+2015,2.0,04101,La Serena,04
+2021,4.0,04101,La Serena,04
+2022,3.0,04101,La Serena,04
+2023,4.0,04101,La Serena,04
+2024,2.0,04101,La Serena,04
+2025,2.0,04101,La Serena,04
+2015,2.0,04102,Coquimbo,04
+2021,2.0,04102,Coquimbo,04
+2022,2.0,04102,Coquimbo,04
+2023,2.0,04102,Coquimbo,04
+2024,2.0,04102,Coquimbo,04
+2025,1.0,04102,Coquimbo,04
+2015,1.0,04301,Ovalle,04
+2021,1.0,04301,Ovalle,04
+2022,1.0,04301,Ovalle,04
+2023,1.0,04301,Ovalle,04
+2024,1.0,04301,Ovalle,04
+2025,1.0,04301,Ovalle,04
+2015,1.0,05101,Valparaíso,05
+2021,1.0,05101,Valparaíso,05
+2022,1.0,05101,Valparaíso,05
+2023,1.0,05101,Valparaíso,05
+2024,3.0,05101,Valparaíso,05
+2025,2.0,05101,Valparaíso,05
+2015,3.0,05103,Concón,05
+2021,4.0,05103,Concón,05
+2022,4.0,05103,Concón,05
+2023,4.0,05103,Concón,05
+2024,3.0,05103,Concón,05
+2025,4.0,05103,Concón,05
+2015,3.0,05109,Viña del Mar,05
+2021,3.0,05109,Viña del Mar,05
+2022,2.0,05109,Viña del Mar,05
+2023,2.0,05109,Viña del Mar,05
+2024,4.0,05109,Viña del Mar,05
+2025,3.0,05109,Viña del Mar,05
+2015,2.0,05301,Los Andes,05
+2021,2.0,05301,Los Andes,05
+2022,2.0,05301,Los Andes,05
+2023,2.0,05301,Los Andes,05
+2024,1.0,05301,Los Andes,05
+2025,2.0,05301,Los Andes,05
+2015,2.0,05501,Quillota,05
+2021,2.0,05501,Quillota,05
+2022,3.0,05501,Quillota,05
+2023,3.0,05501,Quillota,05
+2024,2.0,05501,Quillota,05
+2025,1.0,05501,Quillota,05
+2015,2.0,05502,Calera,05
+2021,1.0,05502,Calera,05
+2022,2.0,05502,Calera,05
+2023,1.0,05502,Calera,05
+2024,2.0,05502,Calera,05
+2025,2.0,05502,Calera,05
+2015,1.0,05601,San Antonio,05
+2021,2.0,05601,San Antonio,05
+2022,2.0,05601,San Antonio,05
+2023,2.0,05601,San Antonio,05
+2024,4.0,05601,San Antonio,05
+2025,1.0,05601,San Antonio,05
+2015,2.0,05701,San Felipe,05
+2021,2.0,05701,San Felipe,05
+2022,1.0,05701,San Felipe,05
+2023,1.0,05701,San Felipe,05
+2024,3.0,05701,San Felipe,05
+2025,2.0,05701,San Felipe,05
+2015,2.0,05801,Quilpué,05
+2021,3.0,05801,Quilpué,05
+2022,3.0,05801,Quilpué,05
+2023,2.0,05801,Quilpué,05
+2024,2.0,05801,Quilpué,05
+2025,2.0,05801,Quilpué,05
+2015,2.0,05802,Limache,05
+2021,1.0,05802,Limache,05
+2022,1.0,05802,Limache,05
+2023,1.0,05802,Limache,05
+2024,1.0,05802,Limache,05
+2025,1.0,05802,Limache,05
+2015,2.0,05804,Villa Alemana,05
+2021,2.0,05804,Villa Alemana,05
+2022,2.0,05804,Villa Alemana,05
+2023,2.0,05804,Villa Alemana,05
+2024,3.0,05804,Villa Alemana,05
+2025,2.0,05804,Villa Alemana,05
+2015,3.0,06101,Rancagua,06
+2021,3.0,06101,Rancagua,06
+2022,4.0,06101,Rancagua,06
+2023,3.0,06101,Rancagua,06
+2024,2.0,06101,Rancagua,06
+2025,3.0,06101,Rancagua,06
+2015,4.0,06108,Machalí,06
+2021,3.0,06108,Machalí,06
+2022,4.0,06108,Machalí,06
+2023,3.0,06108,Machalí,06
+2024,1.0,06108,Machalí,06
+2025,4.0,06108,Machalí,06
+2015,1.0,06115,Rengo,06
+2021,1.0,06115,Rengo,06
+2022,1.0,06115,Rengo,06
+2023,2.0,06115,Rengo,06
+2024,3.0,06115,Rengo,06
+2025,3.0,06115,Rengo,06
+2015,2.0,06117,San Vicente,06
+2021,1.0,06117,San Vicente,06
+2022,1.0,06117,San Vicente,06
+2023,4.0,06117,San Vicente,06
+2024,1.0,06117,San Vicente,06
+2025,1.0,06117,San Vicente,06
+2015,1.0,06301,San Fernando,06
+2021,1.0,06301,San Fernando,06
+2022,1.0,06301,San Fernando,06
+2023,2.0,06301,San Fernando,06
+2024,2.0,06301,San Fernando,06
+2025,1.0,06301,San Fernando,06
+2015,2.0,07101,Talca,07
+2021,3.0,07101,Talca,07
+2022,2.0,07101,Talca,07
+2023,3.0,07101,Talca,07
+2024,3.0,07101,Talca,07
+2025,2.0,07101,Talca,07
+2015,1.0,07102,Constitución,07
+2021,1.0,07102,Constitución,07
+2022,1.0,07102,Constitución,07
+2023,1.0,07102,Constitución,07
+2024,1.0,07102,Constitución,07
+2025,1.0,07102,Constitución,07
+2015,1.0,07105,Maule,07
+2021,1.0,07105,Maule,07
+2022,1.0,07105,Maule,07
+2023,1.0,07105,Maule,07
+2024,1.0,07105,Maule,07
+2025,2.0,07105,Maule,07
+2015,2.0,07301,Curicó,07
+2021,2.0,07301,Curicó,07
+2022,3.0,07301,Curicó,07
+2023,3.0,07301,Curicó,07
+2024,1.0,07301,Curicó,07
+2025,2.0,07301,Curicó,07
+2015,2.0,07304,Molina,07
+2021,1.0,07304,Molina,07
+2022,1.0,07304,Molina,07
+2023,1.0,07304,Molina,07
+2024,1.0,07304,Molina,07
+2025,1.0,07304,Molina,07
+2015,1.0,07401,Linares,07
+2021,1.0,07401,Linares,07
+2022,2.0,07401,Linares,07
+2023,2.0,07401,Linares,07
+2024,1.0,07401,Linares,07
+2025,1.0,07401,Linares,07
+2015,1.0,07406,San Javier,07
+2021,1.0,07406,San Javier,07
+2022,1.0,07406,San Javier,07
+2023,1.0,07406,San Javier,07
+2024,1.0,07406,San Javier,07
+2025,1.0,07406,San Javier,07
+2015,3.0,08101,Concepción,08
+2021,4.0,08101,Concepción,08
+2022,4.0,08101,Concepción,08
+2023,4.0,08101,Concepción,08
+2024,4.0,08101,Concepción,08
+2025,4.0,08101,Concepción,08
+2015,2.0,08102,Coronel,08
+2021,2.0,08102,Coronel,08
+2022,3.0,08102,Coronel,08
+2023,2.0,08102,Coronel,08
+2024,1.0,08102,Coronel,08
+2025,2.0,08102,Coronel,08
+2015,2.0,08103,Chiguayante,08
+2021,3.0,08103,Chiguayante,08
+2022,4.0,08103,Chiguayante,08
+2023,3.0,08103,Chiguayante,08
+2024,2.0,08103,Chiguayante,08
+2025,3.0,08103,Chiguayante,08
+2015,1.0,08106,Lota,08
+2021,1.0,08106,Lota,08
+2022,1.0,08106,Lota,08
+2023,1.0,08106,Lota,08
+2024,2.0,08106,Lota,08
+2025,1.0,08106,Lota,08
+2015,2.0,08107,Penco,08
+2021,1.0,08107,Penco,08
+2022,2.0,08107,Penco,08
+2023,1.0,08107,Penco,08
+2024,2.0,08107,Penco,08
+2025,1.0,08107,Penco,08
+2015,4.0,08108,San Pedro de la Paz,08
+2021,3.0,08108,San Pedro de la Paz,08
+2022,4.0,08108,San Pedro de la Paz,08
+2023,4.0,08108,San Pedro de la Paz,08
+2024,2.0,08108,San Pedro de la Paz,08
+2025,3.0,08108,San Pedro de la Paz,08
+2015,2.0,08110,Talcahuano,08
+2021,3.0,08110,Talcahuano,08
+2022,3.0,08110,Talcahuano,08
+2023,4.0,08110,Talcahuano,08
+2024,2.0,08110,Talcahuano,08
+2025,2.0,08110,Talcahuano,08
+2015,1.0,08111,Tomé,08
+2021,1.0,08111,Tomé,08
+2022,1.0,08111,Tomé,08
+2023,1.0,08111,Tomé,08
+2024,1.0,08111,Tomé,08
+2025,1.0,08111,Tomé,08
+2015,2.0,08112,Hualpén,08
+2021,3.0,08112,Hualpén,08
+2022,3.0,08112,Hualpén,08
+2023,2.0,08112,Hualpén,08
+2024,3.0,08112,Hualpén,08
+2025,2.0,08112,Hualpén,08
+2015,2.0,08301,Los Angeles,08
+2021,2.0,08301,Los Angeles,08
+2022,2.0,08301,Los Angeles,08
+2023,2.0,08301,Los Angeles,08
+2024,1.0,08301,Los Angeles,08
+2025,1.0,08301,Los Angeles,08
+2015,2.0,09101,Temuco,09
+2021,3.0,09101,Temuco,09
+2022,3.0,09101,Temuco,09
+2023,2.0,09101,Temuco,09
+2024,3.0,09101,Temuco,09
+2025,2.0,09101,Temuco,09
+2015,2.0,09112,Padre Las Casas,09
+2021,1.0,09112,Padre Las Casas,09
+2022,1.0,09112,Padre Las Casas,09
+2023,1.0,09112,Padre Las Casas,09
+2024,1.0,09112,Padre Las Casas,09
+2025,1.0,09112,Padre Las Casas,09
+2015,1.0,09120,Villarrica,09
+2021,1.0,09120,Villarrica,09
+2022,1.0,09120,Villarrica,09
+2023,1.0,09120,Villarrica,09
+2024,1.0,09120,Villarrica,09
+2025,1.0,09120,Villarrica,09
+2015,2.0,09201,Angol,09
+2021,1.0,09201,Angol,09
+2022,1.0,09201,Angol,09
+2023,1.0,09201,Angol,09
+2024,1.0,09201,Angol,09
+2025,1.0,09201,Angol,09
+2015,1.0,10101,Puerto Montt,10
+2021,2.0,10101,Puerto Montt,10
+2022,3.0,10101,Puerto Montt,10
+2023,2.0,10101,Puerto Montt,10
+2024,1.0,10101,Puerto Montt,10
+2025,1.0,10101,Puerto Montt,10
+2015,4.0,10109,Puerto Varas,10
+2021,3.0,10109,Puerto Varas,10
+2022,4.0,10109,Puerto Varas,10
+2023,4.0,10109,Puerto Varas,10
+2024,4.0,10109,Puerto Varas,10
+2025,2.0,10109,Puerto Varas,10
+2015,1.0,10201,Castro,10
+2021,1.0,10201,Castro,10
+2022,2.0,10201,Castro,10
+2023,1.0,10201,Castro,10
+2024,2.0,10201,Castro,10
+2025,1.0,10201,Castro,10
+2015,1.0,10301,Osorno,10
+2021,1.0,10301,Osorno,10
+2022,2.0,10301,Osorno,10
+2023,1.0,10301,Osorno,10
+2024,2.0,10301,Osorno,10
+2025,1.0,10301,Osorno,10
+2015,1.0,11101,Coyhaique,11
+2021,3.0,11101,Coyhaique,11
+2022,4.0,11101,Coyhaique,11
+2023,4.0,11101,Coyhaique,11
+2024,3.0,11101,Coyhaique,11
+2025,3.0,11101,Coyhaique,11
+2015,4.0,12101,Punta Arenas,12
+2021,4.0,12101,Punta Arenas,12
+2022,4.0,12101,Punta Arenas,12
+2023,4.0,12101,Punta Arenas,12
+2024,2.0,12101,Punta Arenas,12
+2025,4.0,12101,Punta Arenas,12
+2015,4.0,13101,Santiago,13
+2021,4.0,13101,Santiago,13
+2022,4.0,13101,Santiago,13
+2023,3.0,13101,Santiago,13
+2024,4.0,13101,Santiago,13
+2025,4.0,13101,Santiago,13
+2015,2.0,13102,Cerrillos,13
+2021,1.0,13102,Cerrillos,13
+2022,1.0,13102,Cerrillos,13
+2023,2.0,13102,Cerrillos,13
+2024,2.0,13102,Cerrillos,13
+2025,2.0,13102,Cerrillos,13
+2015,1.0,13103,Cerro Navia,13
+2021,1.0,13103,Cerro Navia,13
+2022,1.0,13103,Cerro Navia,13
+2023,1.0,13103,Cerro Navia,13
+2024,2.0,13103,Cerro Navia,13
+2025,1.0,13103,Cerro Navia,13
+2015,1.0,13104,Conchalí,13
+2021,1.0,13104,Conchalí,13
+2022,1.0,13104,Conchalí,13
+2023,1.0,13104,Conchalí,13
+2024,3.0,13104,Conchalí,13
+2025,1.0,13104,Conchalí,13
+2015,1.0,13105,El Bosque,13
+2021,1.0,13105,El Bosque,13
+2022,1.0,13105,El Bosque,13
+2023,1.0,13105,El Bosque,13
+2024,3.0,13105,El Bosque,13
+2025,1.0,13105,El Bosque,13
+2015,2.0,13106,Estación Central,13
+2021,3.0,13106,Estación Central,13
+2022,3.0,13106,Estación Central,13
+2023,2.0,13106,Estación Central,13
+2024,1.0,13106,Estación Central,13
+2025,3.0,13106,Estación Central,13
+2015,3.0,13107,Huechuraba,13
+2021,3.0,13107,Huechuraba,13
+2022,2.0,13107,Huechuraba,13
+2023,4.0,13107,Huechuraba,13
+2024,4.0,13107,Huechuraba,13
+2025,4.0,13107,Huechuraba,13
+2015,2.0,13108,Independencia,13
+2021,3.0,13108,Independencia,13
+2022,2.0,13108,Independencia,13
+2023,3.0,13108,Independencia,13
+2024,4.0,13108,Independencia,13
+2025,3.0,13108,Independencia,13
+2015,2.0,13109,La Cisterna,13
+2021,3.0,13109,La Cisterna,13
+2022,3.0,13109,La Cisterna,13
+2023,3.0,13109,La Cisterna,13
+2024,4.0,13109,La Cisterna,13
+2025,3.0,13109,La Cisterna,13
+2015,2.0,13110,La Florida,13
+2021,3.0,13110,La Florida,13
+2022,3.0,13110,La Florida,13
+2023,4.0,13110,La Florida,13
+2024,3.0,13110,La Florida,13
+2025,2.0,13110,La Florida,13
+2015,1.0,13111,La Granja,13
+2021,1.0,13111,La Granja,13
+2022,1.0,13111,La Granja,13
+2023,1.0,13111,La Granja,13
+2024,1.0,13111,La Granja,13
+2025,1.0,13111,La Granja,13
+2015,1.0,13112,La Pintana,13
+2021,1.0,13112,La Pintana,13
+2022,1.0,13112,La Pintana,13
+2023,1.0,13112,La Pintana,13
+2024,1.0,13112,La Pintana,13
+2025,1.0,13112,La Pintana,13
+2015,4.0,13113,La Reina,13
+2021,4.0,13113,La Reina,13
+2022,4.0,13113,La Reina,13
+2023,4.0,13113,La Reina,13
+2024,3.0,13113,La Reina,13
+2025,4.0,13113,La Reina,13
+2015,4.0,13114,Las Condes,13
+2021,4.0,13114,Las Condes,13
+2022,4.0,13114,Las Condes,13
+2023,4.0,13114,Las Condes,13
+2024,4.0,13114,Las Condes,13
+2025,4.0,13114,Las Condes,13
+2015,4.0,13115,Lo Barnechea,13
+2021,4.0,13115,Lo Barnechea,13
+2022,4.0,13115,Lo Barnechea,13
+2023,4.0,13115,Lo Barnechea,13
+2024,3.0,13115,Lo Barnechea,13
+2025,4.0,13115,Lo Barnechea,13
+2015,1.0,13116,Lo Espejo,13
+2021,1.0,13116,Lo Espejo,13
+2022,1.0,13116,Lo Espejo,13
+2023,1.0,13116,Lo Espejo,13
+2024,1.0,13116,Lo Espejo,13
+2025,1.0,13116,Lo Espejo,13
+2015,1.0,13117,Lo Prado,13
+2021,1.0,13117,Lo Prado,13
+2022,1.0,13117,Lo Prado,13
+2023,1.0,13117,Lo Prado,13
+2024,2.0,13117,Lo Prado,13
+2025,1.0,13117,Lo Prado,13
+2015,2.0,13118,Macul,13
+2021,4.0,13118,Macul,13
+2022,4.0,13118,Macul,13
+2023,4.0,13118,Macul,13
+2024,4.0,13118,Macul,13
+2025,2.0,13118,Macul,13
+2015,3.0,13119,Maipú,13
+2021,3.0,13119,Maipú,13
+2022,3.0,13119,Maipú,13
+2023,3.0,13119,Maipú,13
+2024,1.0,13119,Maipú,13
+2025,3.0,13119,Maipú,13
+2015,4.0,13120,Ñuñoa,13
+2021,4.0,13120,Ñuñoa,13
+2022,4.0,13120,Ñuñoa,13
+2023,4.0,13120,Ñuñoa,13
+2024,4.0,13120,Ñuñoa,13
+2025,4.0,13120,Ñuñoa,13
+2015,1.0,13121,Pedro Aguirre Cerda,13
+2021,1.0,13121,Pedro Aguirre Cerda,13
+2022,1.0,13121,Pedro Aguirre Cerda,13
+2023,1.0,13121,Pedro Aguirre Cerda,13
+2024,3.0,13121,Pedro Aguirre Cerda,13
+2025,1.0,13121,Pedro Aguirre Cerda,13
+2015,2.0,13122,Peñalolén,13
+2021,2.0,13122,Peñalolén,13
+2022,3.0,13122,Peñalolén,13
+2023,3.0,13122,Peñalolén,13
+2024,2.0,13122,Peñalolén,13
+2025,3.0,13122,Peñalolén,13
+2015,4.0,13123,Providencia,13
+2021,4.0,13123,Providencia,13
+2022,4.0,13123,Providencia,13
+2023,4.0,13123,Providencia,13
+2024,4.0,13123,Providencia,13
+2025,4.0,13123,Providencia,13
+2015,2.0,13124,Pudahuel,13
+2021,2.0,13124,Pudahuel,13
+2022,3.0,13124,Pudahuel,13
+2023,2.0,13124,Pudahuel,13
+2024,2.0,13124,Pudahuel,13
+2025,2.0,13124,Pudahuel,13
+2015,2.0,13125,Quilicura,13
+2021,4.0,13125,Quilicura,13
+2022,4.0,13125,Quilicura,13
+2023,3.0,13125,Quilicura,13
+2024,3.0,13125,Quilicura,13
+2025,2.0,13125,Quilicura,13
+2015,2.0,13126,Quinta Normal,13
+2021,2.0,13126,Quinta Normal,13
+2022,1.0,13126,Quinta Normal,13
+2023,1.0,13126,Quinta Normal,13
+2024,4.0,13126,Quinta Normal,13
+2025,2.0,13126,Quinta Normal,13
+2015,2.0,13127,Recoleta,13
+2021,1.0,13127,Recoleta,13
+2022,1.0,13127,Recoleta,13
+2023,2.0,13127,Recoleta,13
+2024,4.0,13127,Recoleta,13
+2025,3.0,13127,Recoleta,13
+2015,2.0,13128,Renca,13
+2021,1.0,13128,Renca,13
+2022,2.0,13128,Renca,13
+2023,2.0,13128,Renca,13
+2024,1.0,13128,Renca,13
+2025,2.0,13128,Renca,13
+2015,2.0,13129,San Joaquín,13
+2021,2.0,13129,San Joaquín,13
+2022,3.0,13129,San Joaquín,13
+2023,3.0,13129,San Joaquín,13
+2024,2.0,13129,San Joaquín,13
+2025,2.0,13129,San Joaquín,13
+2015,4.0,13130,San Miguel,13
+2021,4.0,13130,San Miguel,13
+2022,4.0,13130,San Miguel,13
+2023,4.0,13130,San Miguel,13
+2024,4.0,13130,San Miguel,13
+2025,4.0,13130,San Miguel,13
+2015,1.0,13131,San Ramón,13
+2021,1.0,13131,San Ramón,13
+2022,1.0,13131,San Ramón,13
+2023,1.0,13131,San Ramón,13
+2024,1.0,13131,San Ramón,13
+2025,1.0,13131,San Ramón,13
+2015,4.0,13132,Vitacura,13
+2021,4.0,13132,Vitacura,13
+2022,4.0,13132,Vitacura,13
+2023,4.0,13132,Vitacura,13
+2024,1.0,13132,Vitacura,13
+2025,4.0,13132,Vitacura,13
+2015,2.0,13201,Puente Alto,13
+2021,1.0,13201,Puente Alto,13
+2022,1.0,13201,Puente Alto,13
+2023,2.0,13201,Puente Alto,13
+2024,2.0,13201,Puente Alto,13
+2025,2.0,13201,Puente Alto,13
+2015,3.0,13301,Colina,13
+2021,3.0,13301,Colina,13
+2022,2.0,13301,Colina,13
+2023,2.0,13301,Colina,13
+2024,1.0,13301,Colina,13
+2025,3.0,13301,Colina,13
+2015,2.0,13302,Lampa,13
+2021,2.0,13302,Lampa,13
+2022,2.0,13302,Lampa,13
+2023,1.0,13302,Lampa,13
+2024,1.0,13302,Lampa,13
+2025,2.0,13302,Lampa,13
+2015,1.0,13401,San Bernardo,13
+2021,1.0,13401,San Bernardo,13
+2022,1.0,13401,San Bernardo,13
+2023,1.0,13401,San Bernardo,13
+2024,2.0,13401,San Bernardo,13
+2025,2.0,13401,San Bernardo,13
+2015,3.0,13402,Buin,13
+2021,1.0,13402,Buin,13
+2022,1.0,13402,Buin,13
+2023,2.0,13402,Buin,13
+2024,1.0,13402,Buin,13
+2025,2.0,13402,Buin,13
+2015,1.0,13404,Paine,13
+2021,1.0,13404,Paine,13
+2022,1.0,13404,Paine,13
+2023,1.0,13404,Paine,13
+2024,1.0,13404,Paine,13
+2025,1.0,13404,Paine,13
+2015,1.0,13501,Melipilla,13
+2021,1.0,13501,Melipilla,13
+2022,1.0,13501,Melipilla,13
+2023,1.0,13501,Melipilla,13
+2024,3.0,13501,Melipilla,13
+2025,1.0,13501,Melipilla,13
+2015,2.0,13601,Talagante,13
+2021,1.0,13601,Talagante,13
+2022,1.0,13601,Talagante,13
+2023,1.0,13601,Talagante,13
+2024,1.0,13601,Talagante,13
+2025,1.0,13601,Talagante,13
+2015,1.0,13604,Padre Hurtado,13
+2021,2.0,13604,Padre Hurtado,13
+2022,1.0,13604,Padre Hurtado,13
+2023,1.0,13604,Padre Hurtado,13
+2024,1.0,13604,Padre Hurtado,13
+2025,1.0,13604,Padre Hurtado,13
+2015,2.0,13605,Peñaflor,13
+2021,1.0,13605,Peñaflor,13
+2022,2.0,13605,Peñaflor,13
+2023,1.0,13605,Peñaflor,13
+2024,1.0,13605,Peñaflor,13
+2025,2.0,13605,Peñaflor,13
+2015,3.0,14101,Valdivia,14
+2021,3.0,14101,Valdivia,14
+2022,2.0,14101,Valdivia,14
+2023,2.0,14101,Valdivia,14
+2024,4.0,14101,Valdivia,14
+2025,3.0,14101,Valdivia,14
+2015,2.0,15101,Arica,15
+2021,2.0,15101,Arica,15
+2022,2.0,15101,Arica,15
+2023,2.0,15101,Arica,15
+2024,3.0,15101,Arica,15
+2025,1.0,15101,Arica,15
+2015,2.0,16101,Chillán,16
+2021,2.0,16101,Chillán,16
+2022,3.0,16101,Chillán,16
+2023,2.0,16101,Chillán,16
+2024,3.0,16101,Chillán,16
+2025,2.0,16101,Chillán,16
+2015,3.0,16103,Chillán Viejo,16
+2021,1.0,16103,Chillán Viejo,16
+2022,1.0,16103,Chillán Viejo,16
+2023,1.0,16103,Chillán Viejo,16
+2024,2.0,16103,Chillán Viejo,16
+2025,1.0,16103,Chillán Viejo,16
+2015,1.0,16301,San Carlos,16
+2021,1.0,16301,San Carlos,16
+2022,1.0,16301,San Carlos,16
+2023,1.0,16301,San Carlos,16
+2024,1.0,16301,San Carlos,16
+2025,1.0,16301,San Carlos,16

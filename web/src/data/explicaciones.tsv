@@ -238,6 +238,8 @@ hacienda-deuda-neta-gc-musd	Deuda del Gobierno Central menos sus activos financi
 hacienda-deuda-neta-gc-pib	Deuda neta de activos como % del PIB; negativa significa que el Estado tiene más ahorros que deudas.
 icl-indice	Evolución de lo que cuesta a las empresas cada hora de trabajo (sueldos y otros costos).
 icl-variacion-12m	Cuánto subió en un año el costo por hora de trabajo para las empresas.
+icvu-nivel-comunal	Nivel de calidad de vida urbana de la comuna, de 1 (bajo) a 4 (alto), según el ICVU de la UC y la CChC.
+icvu-puntaje-comunal	Puntaje de 0 a 100 de calidad de vida urbana en comunas de ciudades grandes (UC y CChC); sirve para ordenar comunas dentro de un año.
 importaciones-energia-netas-bm	Qué parte de la energía que usa el país se importa; mide la dependencia energética. Comparable entre países (Banco Mundial).
 importaciones-pib-bm	Importaciones como % del PIB. Comparable entre países (Banco Mundial).
 indice-desempeno-logistico-bm	Calidad de puertos, aduanas y transporte de carga, de 1 a 5. Comparable entre países (Banco Mundial).
