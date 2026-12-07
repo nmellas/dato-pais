@@ -52,11 +52,15 @@ function frame(head: Head, w: number, inner: string, h: number, legend?: Legend)
   y += 14;
   out += `<g transform="translate(${pad},${y})">${inner}</g>`; y += h + 18;
   out += `<line x1="${pad}" x2="${W - pad}" y1="${y}" y2="${y}" stroke="${LIGHT.rule}"/>`; y += 8;
-  const brand = 'Dato País · datopais.cl';
-  const fl = wrap('Fuente: ' + head.source, w - brand.length * 7.5 - 24, 12);
-  out += textBlock(fl, pad, y, 12, `fill="${LIGHT['ink-3']}"`);
-  out += `<text x="${W - pad}" y="${y + 13}" font-size="13" font-weight="700" text-anchor="end" fill="${LIGHT.ink}"><tspan fill="${LIGHT['accent-2']}">■</tspan> ${brand}</text>`;
-  y += Math.max(1, fl.length) * 15 + pad - 6;
+  // Imagotipo a la izquierda (cuadrado = separación = 0,625 × tamaño de letra, como en el encabezado del sitio); fuente a la derecha
+  const fs = 22, sq = fs * 0.625, logoW = sq * 2 + fs * 0.6 * 9;
+  y += 6;
+  out += `<rect x="${pad}" y="${y + fs * 0.72 - sq}" width="${sq}" height="${sq}" fill="${LIGHT['accent-2']}"/>`;
+  out += `<text x="${pad + sq * 2}" y="${y + fs * 0.78}" font-size="${fs}" font-weight="600" letter-spacing="${-0.02 * fs}" font-family="${LIGHT.mono}" fill="${LIGHT.ink}">Dato País</text>`;
+  out += `<text x="${pad + sq * 2}" y="${y + fs * 0.78 + 16}" font-size="11" font-family="${LIGHT.mono}" fill="${LIGHT['ink-3']}">datopais.cl</text>`;
+  const fl = wrap('Fuente: ' + head.source, w - logoW - 40, 12);
+  fl.forEach((l, i) => { out += `<text x="${W - pad}" y="${y + 13 + i * 15}" font-size="12" text-anchor="end" fill="${LIGHT['ink-3']}">${esc(l)}</text>`; });
+  y += Math.max(fs + 20, fl.length * 15) + pad - 10;
   return { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${Math.round(y)}" viewBox="0 0 ${W} ${Math.round(y)}" font-family="${FONT}">${out}</svg>`, W, H: Math.round(y) };
 }
 

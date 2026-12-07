@@ -46,7 +46,7 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - MCP remoto en línea: https://mcp.datopais.cl/mcp (Cloudflare Worker en `mcp-worker/`, se publica solo al cambiar esa carpeta). Instrucciones en /api y en /llms.txt.
 - Descargar imagen (PNG) en mapas, series, comparador y dispersión: título, fuente y marca; en mapas se elige entre solo el mapa o el mapa con más altos y más bajos, y la paleta de colores.
 - SINIM ampliado: gasto municipal total, gasto por habitante, inversión y aporte a educación (12 series municipales por comuna, 2001-2025).
-- Zenodo: script `pipeline/zenodo.py` y flujo mensual «Archivar datos en Zenodo»; falta que el usuario cree el token (docs/tutorial-zenodo.md).
+- Zenodo: base completa archivada cada mes (`pipeline/zenodo.py`, flujo «Archivar datos en Zenodo»); DOI general 10.5281/zenodo.24929455, citado en Acerca de, /api, cada ficha y /llms.txt.
 - Comparación internacional por país: 28 países (12 de América Latina y 16 de la OCDE) en las series del Banco Mundial y del FMI, con selector de países en el gráfico (?paises=PER,MEX).
 
 ## Siguiente (en este orden)
