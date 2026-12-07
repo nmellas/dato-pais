@@ -1,5 +1,6 @@
 ---
 import { explain } from '../../lib/explain';
+import { NORTE_A_SUR, regionColor as rColor, regionShort } from '../../lib/regionColors';
 import Base from '../../layouts/Base.astro';
 import Subscribe from '../../components/Subscribe.astro';
 import { loadCatalog, loadSeries, fmt, FREQ, GEO, TOPICS, type Dataset } from '../../lib/catalog';
@@ -10,6 +11,8 @@ const { d } = Astro.props as { d: Dataset };
 const rows = loadSeries(d);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const isRegional = d.geo_level === 'region';
+const regNames = new Map(rows.filter((r) => r.region_code).map((r) => [r.region_code!, r.region ?? r.region_code!]));
+const regChips = NORTE_A_SUR.filter((c) => regNames.has(c)).map((c) => ({ c, n: regionShort(regNames.get(c)), full: regNames.get(c)!, color: rColor(c) }));
 const isComunal = d.geo_level === 'comuna';
 const lastDate = rows.filter((r) => r.value != null).at(-1)?.date;
 const table = isRegional || isComunal
@@ -47,6 +50,10 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <span class="range small">Desde <select id="y0" aria-label="Año inicial"></select> hasta <select id="y1" aria-label="Año final"></select></span>
           {isRegional && <select id="reg" aria-label="Región"><option value="">Todas las regiones</option>{[...new Map(rows.map((r) => [r.region_code, r.region])).entries()].sort().map(([c, n]) => <option value={c}>{n}</option>)}</select>}
         </div>
+        {isRegional && regChips.length > 1 && <div class="regchips" id="regchips" role="group" aria-label="Regiones visibles en el gráfico">
+          {regChips.map((r) => <button type="button" data-c={r.c} aria-pressed="true" title={`Mostrar u ocultar ${r.full}`} style={`--rc:${r.color}`}>{r.n}</button>)}
+          <span class="rc-acts"><button type="button" class="link" data-act="all">Todas</button> · <button type="button" class="link" data-act="none">Ninguna</button></span>
+        </div>}
         <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit} data-title={d.title} data-source={d.source} data-id={d.id} data-compare={(d as any).compare ? `${base}/data/${(d as any).compare}` : ''}></div>
         {!isRegional && !isComunal && <div class="dual" id="dual" data-catalog={`${base}/data/catalog.json`} data-self={d.id} data-title={d.title}>
           <label for="s2">Comparar con otra serie (eje derecho)</label>
@@ -136,6 +143,21 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
   if (years.includes(init.get('desde') ?? '')) y0.value = init.get('desde')!;
   if (years.includes(init.get('hasta') ?? '')) y1.value = init.get('hasta')!;
   const reg = document.getElementById('reg') as HTMLSelectElement | null;
+  // Regiones ocultas (botones bajo el encabezado): el eje se ajusta a las visibles. Se guarda en ?ocultar=13,05
+  const hidden = new Set((init.get('ocultar') ?? '').split(',').filter(Boolean));
+  const chips = document.getElementById('regchips');
+  const syncChips = () => chips?.querySelectorAll<HTMLButtonElement>('button[data-c]').forEach((b) => b.setAttribute('aria-pressed', String(!hidden.has(b.dataset.c!))));
+  chips?.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button'); if (!b) return;
+    const codes = [...chips.querySelectorAll<HTMLButtonElement>('button[data-c]')].map((x) => x.dataset.c!);
+    if (b.dataset.act === 'all') hidden.clear();
+    else if (b.dataset.act === 'none') codes.forEach((c) => hidden.add(c));
+    else if (b.dataset.c) hidden.has(b.dataset.c) ? hidden.delete(b.dataset.c) : hidden.add(b.dataset.c);
+    syncChips();
+    const u = new URL(location.href); hidden.size ? u.searchParams.set('ocultar', [...hidden].join(',')) : u.searchParams.delete('ocultar'); history.replaceState(null, '', u);
+    draw();
+  });
+  syncChips();
   const CMP_COLORS = ['#e4572e', '#2a9d8f', '#8f958c'];
   type Pt = { date: string; value: number };
   let cmp: Record<string, Pt[]> | null = null;
@@ -226,6 +248,9 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
       el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear', tickFormat: yTick }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
       return;
     } else if (regional) {
+      const vis = data.filter((r) => !hidden.has(r.region_code ?? ''));
+      if (!vis.length) { el.innerHTML = '<p class="muted small" style="padding:40px 0;text-align:center">Elige al menos una región para ver el gráfico.</p>'; return; }
+      data.splice(0, data.length, ...vis);
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r) => (!sel ? regionColor(r.region_code) : 'var(--rule)'), strokeWidth: 1.3, strokeOpacity: sel ? 1 : 0.85 }));
       if (sel) marks.push(Plot.lineY(data.filter((r) => r.region_code === sel), { x: 'd', y: 'value', stroke: regionColor(sel), strokeWidth: 2.6 }));
       marks.push(Plot.tip(data, Plot.pointer({ x: 'd', y: 'value', title: (r) => `${r.region}\n${r.date}: ${r.value.toLocaleString('es-CL')}` })));
@@ -291,6 +316,13 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .dual{margin:14px 0 4px;font-size:.88rem}.dual label{display:block;color:var(--ink-2);margin-bottom:4px}
 .dualrow{display:flex;gap:8px;max-width:560px}.dualrow input{flex:1;min-width:0}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:32px}
+.regchips{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 10px;align-items:center}
+.regchips button[data-c]{font:500 .76rem var(--sans);padding:3px 9px 3px 7px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+.regchips button[data-c]::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--rc)}
+.regchips button[aria-pressed=false]{color:var(--ink-3);background:transparent;text-decoration:line-through;opacity:.7}
+.regchips button[aria-pressed=false]::before{background:transparent;border:1px solid var(--ink-3)}
+.regchips .rc-acts{font-size:.76rem;color:var(--ink-3);margin-left:4px}
+.regchips .link{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font:inherit;text-decoration:underline}
 .chart-head{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.85rem}
 #chart{min-height:300px;border-top:1px solid var(--ink);padding-top:12px}
 .tscroll{max-height:520px;overflow:auto}
