@@ -44,6 +44,7 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Arriendos: IPC del grupo Arriendo (índice y variación en 12 meses, desde 2024).
 - Doble eje: en cada serie nacional se puede agregar otra serie en el eje derecho (también por URL ?con=id).
 - MCP remoto en línea: https://mcp.datopais.cl/mcp (Cloudflare Worker en `mcp-worker/`, se publica solo al cambiar esa carpeta). Instrucciones en /api y en /llms.txt.
+- Comparación internacional por país: 28 países (12 de América Latina y 16 de la OCDE) en las series del Banco Mundial y del FMI, con selector de países en el gráfico (?paises=PER,MEX).
 
 ## Siguiente (en este orden)
 

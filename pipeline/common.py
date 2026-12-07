@@ -188,3 +188,25 @@ def rebuild_catalog():
     _atomic_write(CATALOG_PATH, json.dumps({"generated": gen, "datasets": datasets}, ensure_ascii=False, indent=1) + "\n")
     log(f"catalog.json: {len(datasets)} datasets")
     return datasets
+
+
+# Países para comparar con Chile (Banco Mundial y FMI). g = grupo: latam u ocde.
+COMPARE_COUNTRIES = {
+    "ARG": ("Argentina", "latam"), "BOL": ("Bolivia", "latam"), "BRA": ("Brasil", "latam"), "COL": ("Colombia", "latam"),
+    "CRI": ("Costa Rica", "latam"), "ECU": ("Ecuador", "latam"), "MEX": ("México", "latam"), "PAN": ("Panamá", "latam"),
+    "PER": ("Perú", "latam"), "PRY": ("Paraguay", "latam"), "URY": ("Uruguay", "latam"), "DOM": ("República Dominicana", "latam"),
+    "USA": ("Estados Unidos", "ocde"), "CAN": ("Canadá", "ocde"), "ESP": ("España", "ocde"), "PRT": ("Portugal", "ocde"),
+    "FRA": ("Francia", "ocde"), "DEU": ("Alemania", "ocde"), "ITA": ("Italia", "ocde"), "GBR": ("Reino Unido", "ocde"),
+    "NOR": ("Noruega", "ocde"), "SWE": ("Suecia", "ocde"), "NLD": ("Países Bajos", "ocde"), "AUS": ("Australia", "ocde"),
+    "NZL": ("Nueva Zelanda", "ocde"), "JPN": ("Japón", "ocde"), "KOR": ("Corea del Sur", "ocde"), "POL": ("Polonia", "ocde"),
+}
+
+
+def compare_paises(obs_by_iso):
+    """{iso3: [(fecha, valor)]} -> {iso3: {"n": nombre, "g": grupo, "s": [{date, value}]}} solo con países con datos."""
+    out = {}
+    for iso, (name, grp) in COMPARE_COUNTRIES.items():
+        rows = sorted(({"date": str(d), "value": v} for d, v in obs_by_iso.get(iso, []) if v is not None), key=lambda r: r["date"])
+        if rows:
+            out[iso] = {"n": name, "g": grp, "s": rows}
+    return out

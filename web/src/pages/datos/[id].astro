@@ -52,7 +52,12 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <datalist id="s2list"></datalist>
           <p class="small" id="s2leg" hidden></p>
         </div>}
-        {(d as any).compare && <p class="note" id="cmpnote"><label><input type="checkbox" id="cmp" checked /> Comparar con OCDE, América Latina y el mundo</label> <span id="cmpleg"></span></p>}
+        {(d as any).compare && <div class="cmpbox" id="cmpnote">
+          <span class="small" style="color:var(--accent);font-weight:600">━ Chile</span> <span class="small muted">vs.</span>
+          <span id="cmpagg" class="cchips"></span>
+          <select id="cmpadd" aria-label="Agregar país"><option value="">+ Agregar país</option></select>
+          <span id="cmpc" class="cchips"></span>
+        </div>}
         <p class="embed-credit">Fuente: {d.source} · <a href={`${site}/datos/${d.id}/`} target="_blank" rel="noopener">Ver en Dato País</a></p>
         {d.projection_from && <p class="note">La zona sombreada corresponde a proyecciones de la fuente, desde {d.projection_from}.</p>}
         {isRegional && <p class="note"><a href={`${base}/regiones?serie=${d.id}`}>Ver en el mapa regional →</a></p>}
@@ -127,14 +132,42 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
   if (years.includes(init.get('hasta') ?? '')) y1.value = init.get('hasta')!;
   const reg = document.getElementById('reg') as HTMLSelectElement | null;
   const CMP_COLORS = ['#e4572e', '#2a9d8f', '#8f958c'];
-  let cmp: Record<string, { date: string; value: number }[]> | null = null;
-  const cmpBox = document.getElementById('cmp') as HTMLInputElement | null;
-  if (el.dataset.compare) fetch(el.dataset.compare).then((r) => r.json()).then((j) => {
-    cmp = j.series;
-    document.getElementById('cmpleg')!.innerHTML = '<span style="color:var(--accent)">━ Chile</span> ' + Object.keys(cmp!).map((k, i) => `<span style="color:${CMP_COLORS[i]}">━ ${k}</span>`).join(' ');
+  type Pt = { date: string; value: number };
+  let cmp: Record<string, Pt[]> | null = null;
+  let paises: Record<string, { n: string; g: string; s: Pt[] }> = {};
+  const aggOn = new Set<string>();
+  let chosenC: string[] = (init.get('paises') ?? '').split(',').filter(Boolean);
+  const PC = ['#7c3aed', '#059669', '#d97706', '#db2777', '#0891b2', '#65a30d'];
+  const cmpBox = { get checked() { return !!activeCmp().length; }, set checked(v: boolean) { if (!v) { aggOn.clear(); chosenC = []; renderCmp(); } } };
+  function activeCmp(): { k: string; rows: Pt[]; color: string; dash: boolean }[] {
+    if (!cmp) return [];
+    const out = Object.entries(cmp).filter(([k]) => aggOn.has(k)).map(([k, rows]) => ({ k, rows, color: CMP_COLORS[Object.keys(cmp!).indexOf(k)], dash: true }));
+    chosenC.forEach((iso, i) => { const p = paises[iso]; if (p) out.push({ k: p.n, rows: p.s, color: PC[i % PC.length], dash: false }); });
+    return out;
+  }
+  function renderCmp() {
+    if (!cmp) return;
+    document.getElementById('cmpagg')!.innerHTML = Object.keys(cmp).map((k, i) => `<button type="button" data-agg="${k}" class="${aggOn.has(k) ? 'on' : ''}" style="--c:${CMP_COLORS[i]}"><i></i>${k}</button>`).join('');
+    document.getElementById('cmpc')!.innerHTML = chosenC.filter((iso) => paises[iso]).map((iso, i) => `<button type="button" data-iso="${iso}" class="on" style="--c:${PC[i % PC.length]}" title="Quitar"><i></i>${paises[iso].n} ✕</button>`).join('');
+    const sel = document.getElementById('cmpadd') as HTMLSelectElement;
+    const opt = (g: string) => Object.entries(paises).filter(([iso, p]) => p.g === g && !chosenC.includes(iso)).sort((a, b) => a[1].n.localeCompare(b[1].n, 'es')).map(([iso, p]) => `<option value="${iso}">${p.n}</option>`).join('');
+    sel.innerHTML = `<option value="">+ Agregar país</option><optgroup label="América Latina">${opt('latam')}</optgroup><optgroup label="OCDE">${opt('ocde')}</optgroup>`;
+    sel.disabled = chosenC.length >= 6 || !Object.keys(paises).length;
+    const u = new URL(location.href); chosenC.length ? u.searchParams.set('paises', chosenC.join(',')) : u.searchParams.delete('paises'); history.replaceState(null, '', u);
     draw();
+  }
+  document.getElementById('cmpnote')?.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button'); if (!b) return;
+    if (b.dataset.agg) { aggOn.has(b.dataset.agg) ? aggOn.delete(b.dataset.agg) : aggOn.add(b.dataset.agg); }
+    if (b.dataset.iso) chosenC = chosenC.filter((x) => x !== b.dataset.iso);
+    renderCmp();
+  });
+  document.getElementById('cmpadd')?.addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v && !chosenC.includes(v)) chosenC.push(v); renderCmp(); });
+  if (el.dataset.compare) fetch(el.dataset.compare).then((r) => r.json()).then((j) => {
+    cmp = j.series ?? {}; paises = j.paises ?? {};
+    if (!chosenC.length) Object.keys(cmp!).forEach((k) => aggOn.add(k));
+    renderCmp();
   }).catch(() => document.getElementById('cmpnote')?.remove());
-  cmpBox?.addEventListener('change', () => draw());
   // Segunda serie en eje derecho (solo series nacionales)
   const dual = document.getElementById('dual');
   const s2in = document.getElementById('s2') as HTMLInputElement | null;
@@ -191,9 +224,10 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
       marks.push(Plot.tip(data, Plot.pointer({ x: 'd', y: 'value', title: (r) => `${r.region}\n${r.date}: ${r.value.toLocaleString('es-CL')}` })));
     } else {
       marks.push(Plot.areaY(data, { x: 'd', y: 'value', fill: 'var(--accent)', fillOpacity: 0.06 }));
-      if (cmp && cmpBox?.checked) Object.entries(cmp).forEach(([k, rows], i) => {
+      const act = s2 ? [] : activeCmp();
+      act.forEach(({ k, rows, color, dash }) => {
         const cd = rows.filter((r) => r.date.slice(0, 4) >= a && r.date.slice(0, 4) <= b).map((r) => ({ ...r, d: toDate(r.date), k }));
-        marks.push(Plot.lineY(cd, { x: 'd', y: 'value', stroke: CMP_COLORS[i], strokeWidth: 1.4, strokeDasharray: '4,3' }));
+        marks.push(Plot.lineY(cd, { x: 'd', y: 'value', stroke: color, strokeWidth: dash ? 1.4 : 1.6, strokeDasharray: dash ? '4,3' : undefined }));
       });
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: 'var(--accent)', strokeWidth: 1.8 }));
       if (s2) {
@@ -213,8 +247,8 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         }
       }
       marks.push(Plot.ruleX(data, Plot.pointerX({ x: 'd', stroke: '#e4572e', strokeOpacity: 0.5 })));
-      const on = cmp && cmpBox?.checked;
-      const extra = (date: string) => on ? Object.entries(cmp!).map(([k, rows]) => { const v = rows.find((x) => x.date === date)?.value; return v == null ? '' : `\n${k}: ${v.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`; }).join('') : '';
+      const on = act.length > 0;
+      const extra = (date: string) => on ? act.map(({ k, rows }) => { const v = rows.find((x) => x.date === date)?.value; return v == null ? '' : `\n${k}: ${v.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`; }).join('') : '';
       const s2v = (date: string) => { if (!s2) return ''; const hit = s2.data.find((x) => x.date === date) ?? s2.data.filter((x) => x.date.startsWith(date.slice(0, 4))).at(-1); return hit ? `\n${s2.t}: ${hit.value.toLocaleString('es-CL')} (${hit.date})` : ''; };
       marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}${on ? '\nChile' : ''}: ${r.value.toLocaleString('es-CL')}${extra(String(r.date))}${s2v(String(r.date))}` })));
     }
@@ -230,6 +264,15 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 <style>
 .page{padding-top:40px} .back{font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:22px}
 .lede{max-width:65ch;font-size:1.05rem}
+.cmpbox{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 0 4px}
+.cchips{display:contents}
+.cchips :global(button){display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--card);color:var(--ink-2);border-radius:14px;padding:3px 10px;font:inherit;font-size:.8rem;cursor:pointer}
+.cchips :global(button i){width:14px;height:0;border-top:2px dashed var(--c)}
+#cmpc :global(button i){border-top-style:solid;border-top-width:3px}
+.cchips :global(button.on){border-color:var(--c);color:var(--ink)}
+.cchips :global(button:not(.on)){opacity:.55}
+#cmpadd{font-size:.8rem;padding:3px 28px 3px 10px;border-radius:14px;background-position:right 9px center;width:auto}
+#s2x[hidden]{display:none}
 .dual{margin:14px 0 4px;font-size:.88rem}.dual label{display:block;color:var(--ink-2);margin-bottom:4px}
 .dualrow{display:flex;gap:8px;max-width:560px}.dualrow input{flex:1;min-width:0}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:32px}

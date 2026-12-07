@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:53:03Z",
+ "generated": "2026-12-07T10:12:13Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -100,17 +100,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGCB_G01_PGDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGCB_G01_PGDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGCB_G01_PGDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGCB_G01_PGDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGCB_G01_PGDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/balance-ajustado-ciclo-fmi.json",
     "csv": "series/balance-ajustado-ciclo-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/balance-ajustado-ciclo-fmi.json"
   },
   {
    "id": "balance-gobierno-central-pib-bm",
@@ -146,17 +147,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, GGXCNL_NGDP. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, GGXCNL_NGDP. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/balance-gobierno-general-fmi.json",
     "csv": "series/balance-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/balance-gobierno-general-fmi.json"
   },
   {
    "id": "balance-primario-ajustado-ciclo-fmi",
@@ -169,17 +171,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGCBP_G01_PGDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGCBP_G01_PGDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGCBP_G01_PGDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGCBP_G01_PGDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGCBP_G01_PGDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/balance-primario-ajustado-ciclo-fmi.json",
     "csv": "series/balance-primario-ajustado-ciclo-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/balance-primario-ajustado-ciclo-fmi.json"
   },
   {
    "id": "balance-primario-gobierno-general-fmi",
@@ -192,17 +195,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXONLB_G01_GDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXONLB_G01_GDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXONLB_G01_GDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGXONLB_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGXONLB_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/balance-primario-gobierno-general-fmi.json",
     "csv": "series/balance-primario-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/balance-primario-gobierno-general-fmi.json"
   },
   {
    "id": "banda-ancha-fija-bm",
@@ -2787,17 +2791,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/BCA_NGDPD@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, BCA_NGDPD. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, BCA_NGDPD. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/cuenta-corriente-pib-fmi.json",
     "csv": "series/cuenta-corriente-pib-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/cuenta-corriente-pib-fmi.json"
   },
   {
    "id": "cuenta-corriente-usd-fmi",
@@ -2810,17 +2815,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/BCA@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/BCA/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/BCA",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, BCA. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, BCA. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/cuenta-corriente-usd-fmi.json",
     "csv": "series/cuenta-corriente-usd-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/cuenta-corriente-usd-fmi.json"
   },
   {
    "id": "densidad-poblacional-region",
@@ -2990,17 +2996,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/LUR@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/LUR/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/LUR",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, LUR. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, LUR. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/desempleo-fmi.json",
     "csv": "series/desempleo-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/desempleo-fmi.json"
   },
   {
    "id": "desempleo-juvenil-bm",
@@ -3146,17 +3153,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, GGXWDG_NGDP. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, GGXWDG_NGDP. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/deuda-bruta-gobierno-general-fmi.json",
     "csv": "series/deuda-bruta-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/deuda-bruta-gobierno-general-fmi.json"
   },
   {
    "id": "deuda-empresas-no-financieras-pib-fmi",
@@ -3169,16 +3177,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/NFC_ALL@GDD/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/NFC_ALL/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/NFC_ALL",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, NFC_ALL. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, NFC_ALL. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/deuda-empresas-no-financieras-pib-fmi.json",
     "csv": "series/deuda-empresas-no-financieras-pib-fmi.csv"
    },
-   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile."
+   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile.",
+   "compare": "compare/deuda-empresas-no-financieras-pib-fmi.json"
   },
   {
    "id": "deuda-externa-pib-cepal",
@@ -3212,16 +3221,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/HH_ALL@GDD/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/HH_ALL/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/HH_ALL",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, HH_ALL. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, HH_ALL. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/deuda-hogares-pib-fmi.json",
     "csv": "series/deuda-hogares-pib-fmi.csv"
    },
-   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile."
+   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile.",
+   "compare": "compare/deuda-hogares-pib-fmi.json"
   },
   {
    "id": "deuda-neta-gobierno-general-fmi",
@@ -3234,17 +3244,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXWDN_G01_GDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXWDN_G01_GDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGXWDN_G01_GDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGXWDN_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGXWDN_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/deuda-neta-gobierno-general-fmi.json",
     "csv": "series/deuda-neta-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/deuda-neta-gobierno-general-fmi.json"
   },
   {
    "id": "deuda-privada-pib-fmi",
@@ -3257,16 +3268,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/Privatedebt_all@GDD/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/Privatedebt_all/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/Privatedebt_all",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, Privatedebt_all. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (GDD), Chile, Privatedebt_all. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/deuda-privada-pib-fmi.json",
     "csv": "series/deuda-privada-pib-fmi.csv"
    },
-   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile."
+   "notes": "Global Debt Database del FMI; cobertura y definición pueden diferir de las estadísticas del Banco Central de Chile.",
+   "compare": "compare/deuda-privada-pib-fmi.json"
   },
   {
    "id": "deuda-publica-gobierno-central-pib-cepal",
@@ -4840,17 +4852,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/PPPEX@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPEX/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPEX",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPEX. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPEX. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/factor-conversion-ppa-fmi.json",
     "csv": "series/factor-conversion-ppa-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/factor-conversion-ppa-fmi.json"
   },
   {
    "id": "fecundidad-bm",
@@ -4953,17 +4966,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/G_X_G01_GDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/G_X_G01_GDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/G_X_G01_GDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, G_X_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, G_X_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-gobierno-general-fmi.json",
     "csv": "series/gasto-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/gasto-gobierno-general-fmi.json"
   },
   {
    "id": "gasto-id-pib-bm",
@@ -5646,17 +5660,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/PCPIEPCH@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/PCPIEPCH/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/PCPIEPCH",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PCPIEPCH. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PCPIEPCH. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/inflacion-fin-de-periodo-fmi.json",
     "csv": "series/inflacion-fin-de-periodo-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/inflacion-fin-de-periodo-fmi.json"
   },
   {
    "id": "inflacion-fmi",
@@ -5669,17 +5684,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PCPIPCH. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PCPIPCH. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/inflacion-fmi.json",
     "csv": "series/inflacion-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/inflacion-fmi.json"
   },
   {
    "id": "inflacion-ipc",
@@ -5869,17 +5885,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGR_G01_GDP_PT@FM/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGR_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (FM), Chile, GGR_G01_GDP_PT. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingresos-gobierno-general-fmi.json",
     "csv": "series/ingresos-gobierno-general-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/ingresos-gobierno-general-fmi.json"
   },
   {
    "id": "ingresos-recursos-naturales-pib-cepal",
@@ -7463,17 +7480,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDP_RPCH. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDP_RPCH. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-crecimiento-real.json",
     "csv": "series/pib-crecimiento-real.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/pib-crecimiento-real.json"
   },
   {
    "id": "pib-per-capita-ppa-fmi",
@@ -7486,17 +7504,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/PPPPC@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPPC/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPPC",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPPC. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPPC. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-per-capita-ppa-fmi.json",
     "csv": "series/pib-per-capita-ppa-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/pib-per-capita-ppa-fmi.json"
   },
   {
    "id": "pib-per-capita-ppa",
@@ -7553,17 +7572,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDPDPC/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDPDPC",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDPDPC. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDPDPC. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-per-capita-usd-fmi.json",
     "csv": "series/pib-per-capita-usd-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/pib-per-capita-usd-fmi.json"
   },
   {
    "id": "pib-por-habitante-cepal",
@@ -7597,17 +7617,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/PPPGDP@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPGDP/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/PPPGDP",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPGDP. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, PPPGDP. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-ppa-fmi.json",
     "csv": "series/pib-ppa-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/pib-ppa-fmi.json"
   },
   {
    "id": "pib-regional-corriente",
@@ -7752,17 +7773,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/NGDPD@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDPD/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/NGDPD",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDPD. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, NGDPD. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-usd-fmi.json",
     "csv": "series/pib-usd-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/pib-usd-fmi.json"
   },
   {
    "id": "poblacion-65-mas-bm",
@@ -7821,17 +7843,18 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/LP@WEO/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/LP/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/LP",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, LP. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). World Economic Outlook Database, Chile, LP. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2031",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/poblacion-fmi.json",
     "csv": "series/poblacion-fmi.csv"
    },
    "projection_from": "2026",
-   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor."
+   "notes": "Los años desde projection_from son estimaciones o proyecciones del FMI; el FMI puede revisar toda la serie en cada edición del WEO/Fiscal Monitor.",
+   "compare": "compare/poblacion-fmi.json"
   },
   {
    "id": "poblacion-region",
@@ -8419,16 +8442,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/Reserves_STD@ARA/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_STD/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_STD",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_STD. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_STD. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2026",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/reservas-sobre-deuda-corto-plazo-fmi.json",
     "csv": "series/reservas-sobre-deuda-corto-plazo-fmi.csv"
    },
-   "projection_from": "2026"
+   "projection_from": "2026",
+   "compare": "compare/reservas-sobre-deuda-corto-plazo-fmi.json"
   },
   {
    "id": "reservas-sobre-dinero-amplio-fmi",
@@ -8441,16 +8465,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/Reserves_M2@ARA/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_M2/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_M2",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_M2. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_M2. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2026",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/reservas-sobre-dinero-amplio-fmi.json",
     "csv": "series/reservas-sobre-dinero-amplio-fmi.csv"
    },
-   "projection_from": "2026"
+   "projection_from": "2026",
+   "compare": "compare/reservas-sobre-dinero-amplio-fmi.json"
   },
   {
    "id": "reservas-sobre-importaciones-fmi",
@@ -8463,16 +8488,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/Reserves_M@ARA/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_M/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_M",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_M. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_M. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2026",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/reservas-sobre-importaciones-fmi.json",
     "csv": "series/reservas-sobre-importaciones-fmi.csv"
    },
-   "projection_from": "2026"
+   "projection_from": "2026",
+   "compare": "compare/reservas-sobre-importaciones-fmi.json"
   },
   {
    "id": "reservas-sobre-metrica-ara-fmi",
@@ -8485,16 +8511,17 @@
    "source": "Fondo Monetario Internacional",
    "source_short": "FMI",
    "source_url": "https://www.imf.org/external/datamapper/Reserves_ARA@ARA/CHL",
-   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_ARA/CHL",
+   "api_url": "https://www.imf.org/external/datamapper/api/v1/Reserves_ARA",
    "license": "Términos del FMI para datos estadísticos: se permite descargar, copiar, adaptar, publicar y distribuir con atribución («Fuente: Fondo Monetario Internacional» y la base de datos indicada en la cita); el reuso comercial requiere permiso del FMI (https://www.imf.org/en/About/copyright-and-terms).",
-   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_ARA. IMF DataMapper. Consultado el 2026-12-06.",
+   "citation": "International Monetary Fund (2026). IMF DataMapper (ARA), Chile, Reserves_ARA. IMF DataMapper. Consultado el 2026-12-07.",
    "last_observation": "2026",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/reservas-sobre-metrica-ara-fmi.json",
     "csv": "series/reservas-sobre-metrica-ara-fmi.csv"
    },
-   "projection_from": "2026"
+   "projection_from": "2026",
+   "compare": "compare/reservas-sobre-metrica-ara-fmi.json"
   },
   {
    "id": "salario-medio-real-cepal",

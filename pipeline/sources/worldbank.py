@@ -14,7 +14,7 @@ NAME = "worldbank"
 BASE = "https://api.worldbank.org/v2/country/CHL/indicator/{code}?format=json&per_page=200"
 MAX_THREADS = 6
 # Comparación internacional: misma consulta con agregados del Banco Mundial
-MULTI = "https://api.worldbank.org/v2/country/CHL;OED;LCN;WLD/indicator/{code}?format=json&per_page=1000"
+MULTI = "https://api.worldbank.org/v2/country/CHL;OED;LCN;WLD;" + ";".join(c.COMPARE_COUNTRIES) + "/indicator/{code}?format=json&per_page=20000"
 AGG = {"OED": "OCDE (miembros)", "LCN": "América Latina y el Caribe", "WLD": "Mundo"}
 
 # Indicadores originales (id sin sufijo): (id, código, título, topic, unidad, descripción)
@@ -167,6 +167,10 @@ def run():
             rows = [{"date": o["date"], "value": o["value"]} for o in obs if o.get("countryiso3code") == "CHL"]
             comp = {AGG[k]: sorted(({"date": o["date"], "value": o["value"]} for o in obs if o.get("countryiso3code") == k), key=lambda r: r["date"]) for k in AGG}
             comp = {k: v for k, v in comp.items() if v}
+            byiso = {}
+            for o in obs:
+                byiso.setdefault(o.get("countryiso3code"), []).append((o["date"], o["value"]))
+            paises = c.compare_paises(byiso)
             if not rows or max(r["date"] for r in rows) < str(min_year):
                 c.log(f"AVISO [{NAME}] {code} sin datos recientes; se omite")
                 continue
@@ -187,7 +191,7 @@ def run():
             if comp:
                 os.makedirs(os.path.join(c.DATA_DIR, "compare"), exist_ok=True)
                 with open(os.path.join(c.DATA_DIR, "compare", f"{id_}.json"), "w", encoding="utf-8") as f:
-                    json.dump({"id": id_, "fuente": "Banco Mundial, World Development Indicators (agregados regionales)", "series": comp},
+                    json.dump({"id": id_, "fuente": "Banco Mundial, World Development Indicators", "series": comp, "paises": paises},
                               f, ensure_ascii=False, separators=(",", ":"))
             ok += 1
         except Exception as e:

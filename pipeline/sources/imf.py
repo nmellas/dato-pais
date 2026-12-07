@@ -4,10 +4,13 @@ Los códigos se verificaron con la API (`/api/v1/indicators` y `/api/v1/<código
 Bases usadas: WEO (Perspectivas de la Economía Mundial), FPP (Fiscal Policy Papers,
 histórico), FM (Fiscal Monitor), GDD (Global Debt Database) y ARA (reservas)."""
 import datetime
+import json
+import os
 from .. import common as c
 
 NAME = "imf"
-BASE = "https://www.imf.org/external/datamapper/api/v1/{code}/CHL"
+BASE = "https://www.imf.org/external/datamapper/api/v1/{code}"  # todos los países (para comparar)
+IMF_AGG = {"WEOWORLD": "Mundo", "ADVEC": "Economías avanzadas", "OEMDC": "Emergentes y en desarrollo"}
 
 # (id, código, título, topic, descripción, unidad, base)
 INDICATORS = [
@@ -74,7 +77,8 @@ def run():
         try:
             url = BASE.format(code=code)
             payload = c.http_json(url)
-            vals = payload["values"][code]["CHL"]
+            allv = payload["values"][code]
+            vals = allv["CHL"]
             rows = [{"date": str(y), "value": v} for y, v in vals.items() if v is not None]
             # DataMapper no marca qué años son proyección. Por convención del WEO,
             # el año en curso y los siguientes son estimaciones o proyecciones del FMI.
@@ -92,6 +96,14 @@ def run():
                 c.citation("International Monetary Fund", f"{'World Economic Outlook Database' if base == 'WEO' else 'IMF DataMapper (' + base + ')'}, Chile, {code}",
                            "IMF DataMapper"),
                 extra=extra or None)
+            comp = {name: sorted(({"date": str(y), "value": v} for y, v in allv.get(k, {}).items() if v is not None), key=lambda r: r["date"]) for k, name in IMF_AGG.items()}
+            comp = {k: v for k, v in comp.items() if v}
+            paises = c.compare_paises({iso: list(allv.get(iso, {}).items()) for iso in c.COMPARE_COUNTRIES})
+            if comp or paises:
+                meta["compare"] = f"compare/{id_}.json"
+                os.makedirs(os.path.join(c.DATA_DIR, "compare"), exist_ok=True)
+                with open(os.path.join(c.DATA_DIR, "compare", f"{id_}.json"), "w", encoding="utf-8") as f:
+                    json.dump({"id": id_, "fuente": "FMI, DataMapper", "series": comp, "paises": paises}, f, ensure_ascii=False, separators=(",", ":"))
             c.save_dataset(meta, rows)
         except Exception as e:
             c.record_error(NAME, f"{id_}: {e}")
