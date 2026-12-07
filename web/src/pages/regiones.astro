@@ -33,6 +33,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   import * as d3 from 'd3';
   import { feature } from 'topojson-client';
   import * as Plot from '@observablehq/plot';
+  import { toDate, yTick } from '../lib/chartUtil';
   import { renderActions } from '../lib/mapActions';
   import { regionColor } from '../lib/regionColors';
   const app = document.getElementById('app')!;
@@ -124,8 +125,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     const nat = d3.mean(rows.filter((r) => r.date === date && r.value != null), (r) => r.value!);
     det.replaceChildren();
     const h = document.createElement('h3'); h.textContent = hist[0]?.region ?? ''; det.append(h);
-    det.append(Plot.plot({ width: det.clientWidth || 520, height: 200, marginLeft: 48, x: { label: null }, y: { label: null, grid: true }, style: { background: 'transparent' },
-      marks: [Plot.lineY(rows.filter((r) => r.value != null), { x: (r) => r.date, y: 'value', z: 'region', stroke: '#d5d8d2', strokeWidth: 0.8 }), Plot.lineY(hist, { x: (r) => r.date, y: 'value', stroke: regionColor(selected), strokeWidth: 2.4 }), Plot.dot(hist, { x: (r) => r.date, y: 'value', fill: regionColor(selected), r: 2.5, tip: true })] }));
+    det.append(Plot.plot({ width: det.clientWidth || 520, height: 200, marginLeft: 56, x: { label: null, type: 'time' }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent' },
+      marks: [Plot.lineY(rows.filter((r) => r.value != null), { x: (r) => toDate(r.date), y: 'value', z: 'region', stroke: '#d5d8d2', strokeWidth: 0.8 }), Plot.lineY(hist, { x: (r) => toDate(r.date), y: 'value', stroke: regionColor(selected), strokeWidth: 2.4 }), Plot.dot(hist, { x: (r) => toDate(r.date), y: 'value', fill: regionColor(selected), r: 2.5 }), Plot.tip(hist, Plot.pointerX({ x: (r) => toDate(r.date), y: 'value', title: (r) => `${r.date}: ${r.value?.toLocaleString('es-CL')}` }))] }));
     const p = document.createElement('p'); p.className = 'small muted'; p.textContent = `Promedio simple entre regiones en ${date}: ${fmt(nat)} ${meta.unit}`; det.append(p);
   }
   // Animación

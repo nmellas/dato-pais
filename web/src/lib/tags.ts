@@ -39,6 +39,7 @@ export const SOURCE_TAGS: Record<string, string[]> = {
 
 // Reglas: si el id o el título contiene el patrón, se agregan las etiquetas.
 export const RULES: [RegExp, string[]][] = [
+  [/formaci[oó]n bruta de capital|capital fijo|\bfbcf\b/, ['inversión', 'inversion', 'inversión total', 'formación bruta de capital fijo', 'FBCF', 'capital fijo', 'tasa de inversión']],
   [/pib|producto interno|gdp/, ['producto interno bruto', 'PIB', 'crecimiento económico', 'actividad', 'tamaño de la economía']],
   [/per.?c[aá]pita|por habitante/, ['per cápita', 'por persona', 'ingreso por habitante', 'nivel de vida', 'riqueza']],
   [/ppa|ppp/, ['paridad de poder de compra', 'PPA', 'PPP', 'comparación internacional']],

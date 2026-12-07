@@ -40,6 +40,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
       <section>
         <div class="chart-head">
           <span class="muted">{d.unit}</span>
+          <span class="range small">Desde <select id="y0" aria-label="Año inicial"></select> hasta <select id="y1" aria-label="Año final"></select></span>
           {isRegional && <select id="reg" aria-label="Región"><option value="">Todas las regiones</option>{[...new Map(rows.map((r) => [r.region_code, r.region])).entries()].sort().map(([c, n]) => <option value={c}>{n}</option>)}</select>}
         </div>
         <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit}></div>
@@ -92,29 +93,36 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 <script>
   import * as Plot from '@observablehq/plot';
   import { regionColor } from '../../lib/regionColors';
+  import { toDate, yTickFor } from '../../lib/chartUtil';
   const el = document.getElementById('chart')!;
+  const yTick = yTickFor(el.dataset.unit);
   const all = JSON.parse(el.dataset.rows!) as { date: string; value: number | null; region?: string; region_code?: string }[];
   const regional = el.dataset.regional === 'true';
   const comunal = el.dataset.comunal === 'true';
   const proj = el.dataset.proj;
-  const toDate = (s: string) => {
-    if (/^\d{4}$/.test(s)) return new Date(+s, 0, 1);
-    const q = s.match(/^(\d{4})-Q(\d)$/); if (q) return new Date(+q[1], (+q[2] - 1) * 3, 1);
-    return new Date(s.length === 7 ? s + '-01' : s);
-  };
+  const y0 = document.getElementById('y0') as HTMLSelectElement, y1 = document.getElementById('y1') as HTMLSelectElement;
+  const years = [...new Set(all.filter((r) => r.value != null).map((r) => String(r.date).slice(0, 4)))].sort();
+  for (const sel of [y0, y1]) sel.innerHTML = years.map((y) => `<option>${y}</option>`).join('');
+  y0.value = years[0]; y1.value = years.at(-1)!;
+  if (years.length < 2) y0.closest('.range')?.remove();
+  const init = new URLSearchParams(location.search);
+  if (years.includes(init.get('desde') ?? '')) y0.value = init.get('desde')!;
+  if (years.includes(init.get('hasta') ?? '')) y1.value = init.get('hasta')!;
   const reg = document.getElementById('reg') as HTMLSelectElement | null;
   function draw() {
     const sel = reg?.value;
-    const data = all.filter((r) => r.value != null).map((r) => ({ ...r, d: toDate(r.date) }));
+    let [a, b] = [y0.value, y1.value]; if (a > b) [a, b] = [b, a];
+    const data = all.filter((r) => r.value != null && String(r.date).slice(0, 4) >= a && String(r.date).slice(0, 4) <= b).map((r) => ({ ...r, d: toDate(r.date) }));
+    if (!data.length) return;
     const width = el.clientWidth || 700;
     const marks: Plot.Markish[] = [Plot.ruleY([0], { stroke: '#d5d8d2' })];
-    if (proj) marks.push(Plot.rectX([{ x1: toDate(proj), x2: data.at(-1)!.d }], { x1: 'x1', x2: 'x2', fill: '#e4572e', fillOpacity: 0.07 }));
+    if (proj && toDate(proj) < data.at(-1)!.d) marks.push(Plot.rectX([{ x1: toDate(proj), x2: data.at(-1)!.d }], { x1: 'x1', x2: 'x2', fill: '#e4572e', fillOpacity: 0.07 }));
     if (comunal) {
       marks.push(Plot.boxY(data, { x: 'date', y: 'value', fill: '#1d4ed8', fillOpacity: 0.15, stroke: '#111316', r: 1.2 }));
       const vs = data.map((r) => r.value as number).sort((a, b) => a - b);
       const med = vs[Math.floor(vs.length / 2)], log = vs[0] > 0 && vs.at(-1)! / med > 20;
       const ds = [...new Set(data.map((r) => r.date))], step = Math.ceil(ds.length / 10);
-      el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear' }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
+      el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear', tickFormat: yTick }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
       return;
     } else if (regional) {
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r) => (!sel ? regionColor(r.region_code) : '#dcdfd9'), strokeWidth: 1.3, strokeOpacity: sel ? 1 : 0.85 }));
@@ -123,12 +131,13 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
     } else {
       marks.push(Plot.areaY(data, { x: 'd', y: 'value', fill: '#1d4ed8', fillOpacity: 0.06 }));
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: '#1d4ed8', strokeWidth: 1.8 }));
-      marks.push(Plot.crosshairX(data, { x: 'd', y: 'value', color: '#e4572e' }));
+      marks.push(Plot.ruleX(data, Plot.pointerX({ x: 'd', stroke: '#e4572e', strokeOpacity: 0.5 })));
       marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}: ${r.value.toLocaleString('es-CL')}` })));
     }
-    el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: 52, x: { label: null }, y: { label: null, grid: true }, style: { background: 'transparent', color: '#111316' }, marks }));
+    el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: '#111316' }, marks }));
   }
   draw(); reg?.addEventListener('change', draw);
+  for (const sel of [y0, y1]) sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('desde', y0.value); u.searchParams.set('hasta', y1.value); history.replaceState(null, '', u); draw(); });
   let t: number; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150) as unknown as number; });
   document.querySelectorAll<HTMLButtonElement>('.copy').forEach((b) => b.addEventListener('click', async () => {
     await navigator.clipboard.writeText(b.dataset.copy!); const o = b.textContent; b.textContent = 'Copiado ✓'; setTimeout(() => (b.textContent = o), 1400);
@@ -138,7 +147,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .page{padding-top:40px} .back{font-size:.85rem;text-decoration:none;display:inline-block;margin-bottom:22px}
 .lede{max-width:65ch;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;margin-top:32px}
-.chart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.85rem}
+.chart-head{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.85rem}
 #chart{min-height:300px;border-top:1px solid var(--ink);padding-top:12px}
 .tscroll{max-height:520px;overflow:auto}
 .notes{background:var(--card);border-left:3px solid var(--accent-2);padding:10px 14px;margin:16px 0;font-size:.88rem}
@@ -147,6 +156,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
 .box{border-top:1px solid var(--ink);padding:14px 0 22px}
 .dl{display:flex;gap:8px;margin:8px 0}
 .small{font-size:.8rem} .url{font-size:.72rem;word-break:break-all}
+.range{display:inline-flex;gap:6px;align-items:center;margin-left:auto}.range select{font:inherit;padding:2px 4px}
 .cite{font-size:.95rem;background:var(--card);border-left:3px solid var(--accent);padding:10px 12px}
 pre{font-size:.72rem;background:var(--card);padding:10px;overflow:auto;border:1px solid var(--rule)}
 details{margin-top:12px} summary{cursor:pointer}
