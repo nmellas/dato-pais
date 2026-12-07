@@ -108,6 +108,22 @@ SERIES = [
      "Exportaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
     ("bcch-importaciones-bys", "F033.IBS.FLU.R.CLP.EP18.0.T", "Importaciones de bienes y servicios, trimestral real", "macro", "Q", "miles de millones de pesos encadenados",
      "Importaciones de bienes y servicios (PIB por el lado del gasto), volumen a precios del año anterior encadenado, series empalmadas, referencia 2018."),
+    ("bcch-ipv", "F034.IPV.FLU.BCCH.2008.0.T", "Índice de precios de vivienda (IPV), total país", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda (IPV), total país, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-casas", "F034.IPVC.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: casas", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: casas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-departamentos", "F034.IPVD.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: departamentos", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: departamentos, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-nuevas", "F034.IPVNEW.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: nuevas", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: nuevas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-usadas", "F034.IPVUSED.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: usadas", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: usadas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-zona-norte", "F034.IVPZ1.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: zona norte", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: zona norte, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-zona-centro", "F034.IPVZ2.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: zona centro", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: zona centro, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
+    ("bcch-ipv-zona-sur", "F034.IPVZ3.FLU.BCCH.2008.0.T", "Índice de precios de vivienda: zona sur", "vivienda", "Q", "índice 2008=100",
+     "Índice de precios de vivienda: zona sur, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl."),
 ]
 
 DOC_URL = "https://si3.bcentral.cl/siete"

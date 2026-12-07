@@ -5,12 +5,17 @@ observaciones en los últimos 10 años. Los ids nuevos terminan en `-bm` para ev
 choques con otras fuentes. Las descargas se hacen en paralelo (máx. 6 hilos) y la
 escritura de archivos es secuencial."""
 import datetime
+import json
+import os
 from concurrent.futures import ThreadPoolExecutor
 from .. import common as c
 
 NAME = "worldbank"
 BASE = "https://api.worldbank.org/v2/country/CHL/indicator/{code}?format=json&per_page=200"
 MAX_THREADS = 6
+# Comparación internacional: misma consulta con agregados del Banco Mundial
+MULTI = "https://api.worldbank.org/v2/country/CHL;OED;LCN;WLD/indicator/{code}?format=json&per_page=1000"
+AGG = {"OED": "OCDE (miembros)", "LCN": "América Latina y el Caribe", "WLD": "Mundo"}
 
 # Indicadores originales (id sin sufijo): (id, código, título, topic, unidad, descripción)
 BASE_INDICATORS = [
@@ -137,7 +142,7 @@ def _notes(code):
 
 def _fetch(code):
     try:
-        return c.http_json(BASE.format(code=code)), None
+        return c.http_json(MULTI.format(code=code)), None
     except Exception as e:  # se registra después, en el hilo principal
         return None, e
 
@@ -158,7 +163,10 @@ def run():
             if len(payload) < 2 or not payload[1]:
                 c.record_error(NAME, f"{id_} ({code}): sin datos para Chile")
                 continue
-            rows = [{"date": o["date"], "value": o["value"]} for o in payload[1] if o["value"] is not None]
+            obs = [o for o in payload[1] if o["value"] is not None]
+            rows = [{"date": o["date"], "value": o["value"]} for o in obs if o.get("countryiso3code") == "CHL"]
+            comp = {AGG[k]: sorted(({"date": o["date"], "value": o["value"]} for o in obs if o.get("countryiso3code") == k), key=lambda r: r["date"]) for k in AGG}
+            comp = {k: v for k, v in comp.items() if v}
             if not rows or max(r["date"] for r in rows) < str(min_year):
                 c.log(f"AVISO [{NAME}] {code} sin datos recientes; se omite")
                 continue
@@ -174,8 +182,13 @@ def run():
                 "Creative Commons Attribution 4.0 (CC BY 4.0)",
                 c.citation("World Bank", f"{ind}, Chile",
                            f"World Development Indicators, indicador {code}, última actualización {upd}. World Bank Group"),
-                extra={"notes": note} if note else None)
+                extra={**({"notes": note} if note else {}), **({"compare": f"compare/{id_}.json"} if comp else {})})
             c.save_dataset(meta, rows)
+            if comp:
+                os.makedirs(os.path.join(c.DATA_DIR, "compare"), exist_ok=True)
+                with open(os.path.join(c.DATA_DIR, "compare", f"{id_}.json"), "w", encoding="utf-8") as f:
+                    json.dump({"id": id_, "fuente": "Banco Mundial, World Development Indicators (agregados regionales)", "series": comp},
+                              f, ensure_ascii=False, separators=(",", ":"))
             ok += 1
         except Exception as e:
             c.record_error(NAME, f"{id_}: {e}")

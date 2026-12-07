@@ -12,13 +12,14 @@
   "source_url": "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Electric power consumption (kWh per capita), Chile. World Development Indicators, indicador EG.USE.ELEC.KH.PC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "citation": "World Bank (2026). Electric power consumption (kWh per capita), Chile. World Development Indicators, indicador EG.USE.ELEC.KH.PC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
   "last_observation": "2025",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/consumo-electrico-per-capita-bm.json",
    "csv": "series/consumo-electrico-per-capita-bm.csv"
-  }
+  },
+  "compare": "compare/consumo-electrico-per-capita-bm.json"
  },
  "data": [
   {

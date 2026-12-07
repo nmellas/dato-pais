@@ -22,6 +22,10 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Banner compacto en `marca/banner-compacto.png`.
 - El pipeline ignora copias de conflicto de iCloud («archivo 2.json»), que inflaban el catálogo.
 
+- Comparación internacional: 74 indicadores del Banco Mundial con OCDE, América Latina y el mundo superpuestos en el gráfico (`data/compare/{id}.json`).
+- Vivienda: índice de precios de vivienda del BCCh (total, casas, departamentos, nuevas, usadas y 3 zonas).
+- Banner compacto con el mapa de regiones de Chile.
+
 ## Siguiente (en este orden)
 
 ### Investigadores
@@ -30,9 +34,8 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 
 ### Datos
 5. **Mercado laboral regional por sexo:** ENE (INE) por región y sexo, informalidad e ingresos ESI. Usa `lib_ine`, como `ene.py`.
-6. **Vivienda:** índice de precios de vivienda del BCCh (buscar el código en bde.json) y permisos de edificación por comuna (INE).
+6. **Vivienda:** permisos de edificación por comuna (INE) y arriendos.
 7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
-8. **Comparación internacional:** Chile frente a la OCDE y América Latina con el Banco Mundial (ya conectado: agregar los agregados OED y LCN).
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
 ### Interfaz

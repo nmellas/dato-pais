@@ -1,6 +1,6 @@
 # Validación de series (2026-12-06)
 
-416 series revisadas · 100 con alertas · 0 errores, 101 avisos, 9 info
+424 series revisadas · 100 con alertas · 0 errores, 101 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)

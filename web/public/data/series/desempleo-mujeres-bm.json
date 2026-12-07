@@ -12,14 +12,15 @@
   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.TOTL.FE.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Unemployment, female (% of female labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "citation": "World Bank (2026). Unemployment, female (% of female labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
   "last_observation": "2025",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/desempleo-mujeres-bm.json",
    "csv": "series/desempleo-mujeres-bm.csv"
   },
-  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+  "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+  "compare": "compare/desempleo-mujeres-bm.json"
  },
  "data": [
   {

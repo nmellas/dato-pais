@@ -12,14 +12,15 @@
   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.DDAY?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population), Chile. World Development Indicators, indicador SI.POV.DDAY, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+  "citation": "World Bank (2026). Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population), Chile. World Development Indicators, indicador SI.POV.DDAY, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
   "last_observation": "2024",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/pobreza-3-00-usd-bm.json",
    "csv": "series/pobreza-3-00-usd-bm.csv"
   },
-  "notes": "Estimaciones del Banco Mundial a partir de encuestas de hogares (CASEN). Hay observaciones solo en los años de encuesta, no todos los años; no son directamente comparables con las cifras oficiales del Ministerio de Desarrollo Social."
+  "notes": "Estimaciones del Banco Mundial a partir de encuestas de hogares (CASEN). Hay observaciones solo en los años de encuesta, no todos los años; no son directamente comparables con las cifras oficiales del Ministerio de Desarrollo Social.",
+  "compare": "compare/pobreza-3-00-usd-bm.json"
  },
  "data": [
   {

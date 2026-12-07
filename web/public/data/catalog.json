@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:31:21Z",
+ "generated": "2026-12-07T00:38:06Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -14,13 +14,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.ACCS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Access to electricity (% of population), Chile. World Development Indicators, indicador EG.ELC.ACCS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Access to electricity (% of population), Chile. World Development Indicators, indicador EG.ELC.ACCS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/acceso-electricidad-bm.json",
     "csv": "series/acceso-electricidad-bm.csv"
-   }
+   },
+   "compare": "compare/acceso-electricidad-bm.json"
   },
   {
    "id": "agua-potable-basica-bm",
@@ -35,13 +36,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.H2O.BASW.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). People using at least basic drinking water services (% of population), Chile. World Development Indicators, indicador SH.H2O.BASW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). People using at least basic drinking water services (% of population), Chile. World Development Indicators, indicador SH.H2O.BASW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/agua-potable-basica-bm.json",
     "csv": "series/agua-potable-basica-bm.csv"
-   }
+   },
+   "compare": "compare/agua-potable-basica-bm.json"
   },
   {
    "id": "ahorro-bruto-pib-bm",
@@ -56,13 +58,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GNS.ICTR.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Gross savings (% of GDP), Chile. World Development Indicators, indicador NY.GNS.ICTR.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Gross savings (% of GDP), Chile. World Development Indicators, indicador NY.GNS.ICTR.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ahorro-bruto-pib-bm.json",
     "csv": "series/ahorro-bruto-pib-bm.csv"
-   }
+   },
+   "compare": "compare/ahorro-bruto-pib-bm.json"
   },
   {
    "id": "areas-protegidas-bm",
@@ -77,13 +80,14 @@
    "source_url": "https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/ER.PTD.TOTL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Terrestrial and marine protected areas (% of total territorial area), Chile. World Development Indicators, indicador ER.PTD.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Terrestrial and marine protected areas (% of total territorial area), Chile. World Development Indicators, indicador ER.PTD.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/areas-protegidas-bm.json",
     "csv": "series/areas-protegidas-bm.csv"
-   }
+   },
+   "compare": "compare/areas-protegidas-bm.json"
   },
   {
    "id": "balance-ajustado-ciclo-fmi",
@@ -121,14 +125,15 @@
    "source_url": "https://data.worldbank.org/indicator/GC.NLD.TOTL.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.NLD.TOTL.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Net lending (+) / net borrowing (-) (% of GDP), Chile. World Development Indicators, indicador GC.NLD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Net lending (+) / net borrowing (-) (% of GDP), Chile. World Development Indicators, indicador GC.NLD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/balance-gobierno-central-pib-bm.json",
     "csv": "series/balance-gobierno-central-pib-bm.csv"
    },
-   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural.",
+   "compare": "compare/balance-gobierno-central-pib-bm.json"
   },
   {
    "id": "balance-gobierno-general-fmi",
@@ -212,13 +217,14 @@
    "source_url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.BBND.P2?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Fixed broadband subscriptions (per 100 people), Chile. World Development Indicators, indicador IT.NET.BBND.P2, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Fixed broadband subscriptions (per 100 people), Chile. World Development Indicators, indicador IT.NET.BBND.P2, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/banda-ancha-fija-bm.json",
     "csv": "series/banda-ancha-fija-bm.csv"
-   }
+   },
+   "compare": "compare/banda-ancha-fija-bm.json"
   },
   {
    "id": "bcch-ahorro-hogares",
@@ -880,6 +886,174 @@
    }
   },
   {
+   "id": "bcch-ipv-casas",
+   "title": "Índice de precios de vivienda: casas",
+   "description": "Índice de precios de vivienda: casas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVC.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVC.FLU.BCCH.2008.0.T: Índice de precios de vivienda: casas. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-casas.json",
+    "csv": "series/bcch-ipv-casas.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-departamentos",
+   "title": "Índice de precios de vivienda: departamentos",
+   "description": "Índice de precios de vivienda: departamentos, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVD.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVD.FLU.BCCH.2008.0.T: Índice de precios de vivienda: departamentos. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-departamentos.json",
+    "csv": "series/bcch-ipv-departamentos.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-nuevas",
+   "title": "Índice de precios de vivienda: nuevas",
+   "description": "Índice de precios de vivienda: nuevas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVNEW.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVNEW.FLU.BCCH.2008.0.T: Índice de precios de vivienda: nuevas. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-nuevas.json",
+    "csv": "series/bcch-ipv-nuevas.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-usadas",
+   "title": "Índice de precios de vivienda: usadas",
+   "description": "Índice de precios de vivienda: usadas, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVUSED.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVUSED.FLU.BCCH.2008.0.T: Índice de precios de vivienda: usadas. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-usadas.json",
+    "csv": "series/bcch-ipv-usadas.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-zona-centro",
+   "title": "Índice de precios de vivienda: zona centro",
+   "description": "Índice de precios de vivienda: zona centro, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVZ2.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVZ2.FLU.BCCH.2008.0.T: Índice de precios de vivienda: zona centro. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-zona-centro.json",
+    "csv": "series/bcch-ipv-zona-centro.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-zona-norte",
+   "title": "Índice de precios de vivienda: zona norte",
+   "description": "Índice de precios de vivienda: zona norte, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IVPZ1.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IVPZ1.FLU.BCCH.2008.0.T: Índice de precios de vivienda: zona norte. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-zona-norte.json",
+    "csv": "series/bcch-ipv-zona-norte.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv-zona-sur",
+   "title": "Índice de precios de vivienda: zona sur",
+   "description": "Índice de precios de vivienda: zona sur, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPVZ3.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPVZ3.FLU.BCCH.2008.0.T: Índice de precios de vivienda: zona sur. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv-zona-sur.json",
+    "csv": "series/bcch-ipv-zona-sur.csv"
+   }
+  },
+  {
+   "id": "bcch-ipv",
+   "title": "Índice de precios de vivienda (IPV), total país",
+   "description": "Índice de precios de vivienda (IPV), total país, trimestral. El IPV del Banco Central mide la variación de precios de viviendas transadas a partir de registros administrativos de transacciones (SII); base 2008 = 100. Ver la metodología en bcentral.cl.",
+   "topic": "vivienda",
+   "geo_level": "pais",
+   "frequency": "Q",
+   "unit": "índice 2008=100",
+   "source": "Banco Central de Chile",
+   "source_short": "BCCh",
+   "source_url": "https://si3.bcentral.cl/siete",
+   "api_url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?function=GetSeries&timeseries=F034.IPV.FLU.BCCH.2008.0.T",
+   "license": "Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).",
+   "citation": "Banco Central de Chile (2026). Base de Datos Estadísticos (BDE), serie F034.IPV.FLU.BCCH.2008.0.T: Índice de precios de vivienda (IPV), total país. Banco Central de Chile. Consultado el 2026-12-07.",
+   "last_observation": "2026-Q2",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/bcch-ipv.json",
+    "csv": "series/bcch-ipv.csv"
+   }
+  },
+  {
    "id": "bcch-pib-adm-publica",
    "title": "PIB administración pública, trimestral real",
    "description": "PIB de la actividad administración pública, volumen a precios del año anterior encadenado, series empalmadas, referencia 2018 (serie original).",
@@ -1362,13 +1536,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.MED.BEDS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.MED.BEDS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Hospital beds (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.BEDS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Hospital beds (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.BEDS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2023",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/camas-hospitalarias-bm.json",
     "csv": "series/camas-hospitalarias-bm.csv"
-   }
+   },
+   "compare": "compare/camas-hospitalarias-bm.json"
   },
   {
    "id": "capacidad-ernc-region",
@@ -1429,13 +1604,14 @@
    "source_url": "https://data.worldbank.org/indicator/CM.MKT.LCAP.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/CM.MKT.LCAP.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Market capitalization of listed domestic companies (% of GDP), Chile. World Development Indicators, indicador CM.MKT.LCAP.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Market capitalization of listed domestic companies (% of GDP), Chile. World Development Indicators, indicador CM.MKT.LCAP.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/capitalizacion-bursatil-pib-bm.json",
     "csv": "series/capitalizacion-bursatil-pib-bm.csv"
-   }
+   },
+   "compare": "compare/capitalizacion-bursatil-pib-bm.json"
   },
   {
    "id": "cartera-vencida-bancos-bm",
@@ -1450,9 +1626,9 @@
    "source_url": "https://data.worldbank.org/indicator/FB.AST.NPER.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FB.AST.NPER.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Bank nonperforming loans to total gross loans (%), Chile. World Development Indicators, indicador FB.AST.NPER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Bank nonperforming loans to total gross loans (%), Chile. World Development Indicators, indicador FB.AST.NPER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/cartera-vencida-bancos-bm.json",
     "csv": "series/cartera-vencida-bancos-bm.csv"
@@ -2459,13 +2635,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Electric power consumption (kWh per capita), Chile. World Development Indicators, indicador EG.USE.ELEC.KH.PC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Electric power consumption (kWh per capita), Chile. World Development Indicators, indicador EG.USE.ELEC.KH.PC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/consumo-electrico-per-capita-bm.json",
     "csv": "series/consumo-electrico-per-capita-bm.csv"
-   }
+   },
+   "compare": "compare/consumo-electrico-per-capita-bm.json"
   },
   {
    "id": "consumo-energia-final-region",
@@ -2502,13 +2679,14 @@
    "source_url": "https://data.worldbank.org/indicator/NE.CON.GOVT.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.CON.GOVT.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). General government final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.GOVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). General government final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.GOVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/consumo-gobierno-pib-bm.json",
     "csv": "series/consumo-gobierno-pib-bm.csv"
-   }
+   },
+   "compare": "compare/consumo-gobierno-pib-bm.json"
   },
   {
    "id": "consumo-hogares-pib-bm",
@@ -2523,13 +2701,14 @@
    "source_url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.CON.PRVT.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Households and NPISHs final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.PRVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Households and NPISHs final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.PRVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/consumo-hogares-pib-bm.json",
     "csv": "series/consumo-hogares-pib-bm.csv"
-   }
+   },
+   "compare": "compare/consumo-hogares-pib-bm.json"
   },
   {
    "id": "cosecha-acuicultura-region",
@@ -2567,13 +2746,14 @@
    "source_url": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Domestic credit to private sector (% of GDP), Chile. World Development Indicators, indicador FS.AST.PRVT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Domestic credit to private sector (% of GDP), Chile. World Development Indicators, indicador FS.AST.PRVT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/credito-privado-pib-bm.json",
     "csv": "series/credito-privado-pib-bm.csv"
-   }
+   },
+   "compare": "compare/credito-privado-pib-bm.json"
   },
   {
    "id": "cuenta-corriente-pib-bm",
@@ -2588,9 +2768,9 @@
    "source_url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Current account balance (% of GDP), Chile. World Development Indicators, indicador BN.CAB.XOKA.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Current account balance (% of GDP), Chile. World Development Indicators, indicador BN.CAB.XOKA.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/cuenta-corriente-pib-bm.json",
     "csv": "series/cuenta-corriente-pib-bm.csv"
@@ -2835,14 +3015,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.1524.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.1524.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.1524.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.1524.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/desempleo-juvenil-bm.json",
     "csv": "series/desempleo-juvenil-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/desempleo-juvenil-bm.json"
   },
   {
    "id": "desempleo-mujeres-bm",
@@ -2857,14 +3038,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.FE.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.TOTL.FE.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Unemployment, female (% of female labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Unemployment, female (% of female labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/desempleo-mujeres-bm.json",
     "csv": "series/desempleo-mujeres-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/desempleo-mujeres-bm.json"
   },
   {
    "id": "desempleo",
@@ -2879,14 +3061,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Unemployment, total (% of total labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Unemployment, total (% of total labor force) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.UEM.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/desempleo.json",
     "csv": "series/desempleo.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/desempleo.json"
   },
   {
    "id": "desocupacion-cepal",
@@ -3470,13 +3653,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.ELC.FOSL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.FOSL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Electricity production from oil, gas and coal sources (% of total), Chile. World Development Indicators, indicador EG.ELC.FOSL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Electricity production from oil, gas and coal sources (% of total), Chile. World Development Indicators, indicador EG.ELC.FOSL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/electricidad-fosil-bm.json",
     "csv": "series/electricidad-fosil-bm.csv"
-   }
+   },
+   "compare": "compare/electricidad-fosil-bm.json"
   },
   {
    "id": "electricidad-renovable-bm",
@@ -3491,13 +3675,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.RNEW.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Renewable electricity output (% of total electricity output), Chile. World Development Indicators, indicador EG.ELC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Renewable electricity output (% of total electricity output), Chile. World Development Indicators, indicador EG.ELC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2021",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/electricidad-renovable-bm.json",
     "csv": "series/electricidad-renovable-bm.csv"
-   }
+   },
+   "compare": "compare/electricidad-renovable-bm.json"
   },
   {
    "id": "emisiones-co2-per-capita-bm",
@@ -3512,14 +3697,15 @@
    "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita), Chile. World Development Indicators, indicador EN.GHG.CO2.PC.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita), Chile. World Development Indicators, indicador EN.GHG.CO2.PC.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/emisiones-co2-per-capita-bm.json",
     "csv": "series/emisiones-co2-per-capita-bm.csv"
    },
-   "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS)."
+   "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS).",
+   "compare": "compare/emisiones-co2-per-capita-bm.json"
   },
   {
    "id": "emisiones-gei-per-capita-region",
@@ -3578,14 +3764,15 @@
    "source_url": "https://data.worldbank.org/indicator/EN.GHG.ALL.MT.CE.AR5?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.GHG.ALL.MT.CE.AR5?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Total greenhouse gas emissions excluding LULUCF (Mt CO2e), Chile. World Development Indicators, indicador EN.GHG.ALL.MT.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Total greenhouse gas emissions excluding LULUCF (Mt CO2e), Chile. World Development Indicators, indicador EN.GHG.ALL.MT.CE.AR5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/emisiones-gei-total-bm.json",
     "csv": "series/emisiones-gei-total-bm.csv"
    },
-   "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS)."
+   "notes": "Datos de emisiones de Climate Watch/EDGAR; excluyen uso de la tierra, cambio de uso y silvicultura (UTCUTS).",
+   "compare": "compare/emisiones-gei-total-bm.json"
   },
   {
    "id": "empleo-informal-cepal",
@@ -3622,14 +3809,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.EMP.TOTL.SP.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Employment to population ratio, 15+, total (%) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.TOTL.SP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Employment to population ratio, 15+, total (%) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.TOTL.SP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/empleo-poblacion-bm.json",
     "csv": "series/empleo-poblacion-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/empleo-poblacion-bm.json"
   },
   {
    "id": "empleo-vulnerable-bm",
@@ -3644,14 +3832,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.EMP.VULN.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.EMP.VULN.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Vulnerable employment, total (% of total employment) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.VULN.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Vulnerable employment, total (% of total employment) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.EMP.VULN.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/empleo-vulnerable-bm.json",
     "csv": "series/empleo-vulnerable-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/empleo-vulnerable-bm.json"
   },
   {
    "id": "ene-desocupacion-nacional",
@@ -3846,13 +4035,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.FEC.RNEW.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Renewable energy consumption (% of total final energy consumption), Chile. World Development Indicators, indicador EG.FEC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Renewable energy consumption (% of total final energy consumption), Chile. World Development Indicators, indicador EG.FEC.RNEW.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2021",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/energia-renovable-consumo-bm.json",
     "csv": "series/energia-renovable-consumo-bm.csv"
-   }
+   },
+   "compare": "compare/energia-renovable-consumo-bm.json"
   },
   {
    "id": "enusc-victimizacion-violenta-comuna",
@@ -3934,14 +4124,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.LE00.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Life expectancy at birth, total (years), Chile. World Development Indicators, indicador SP.DYN.LE00.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Life expectancy at birth, total (years), Chile. World Development Indicators, indicador SP.DYN.LE00.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/esperanza-vida-bm.json",
     "csv": "series/esperanza-vida-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/esperanza-vida-bm.json"
   },
   {
    "id": "esperanza-vida-hombres-bm",
@@ -3956,14 +4147,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.MA.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.LE00.MA.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Life expectancy at birth, male (years), Chile. World Development Indicators, indicador SP.DYN.LE00.MA.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Life expectancy at birth, male (years), Chile. World Development Indicators, indicador SP.DYN.LE00.MA.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/esperanza-vida-hombres-bm.json",
     "csv": "series/esperanza-vida-hombres-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/esperanza-vida-hombres-bm.json"
   },
   {
    "id": "esperanza-vida-hombres-region",
@@ -4000,14 +4192,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.LE00.FE.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Life expectancy at birth, female (years), Chile. World Development Indicators, indicador SP.DYN.LE00.FE.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Life expectancy at birth, female (years), Chile. World Development Indicators, indicador SP.DYN.LE00.FE.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/esperanza-vida-mujeres-bm.json",
     "csv": "series/esperanza-vida-mujeres-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/esperanza-vida-mujeres-bm.json"
   },
   {
    "id": "esperanza-vida-mujeres-region",
@@ -4066,13 +4259,14 @@
    "source_url": "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/TX.VAL.MMTL.ZS.UN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Ores and metals exports (% of merchandise exports), Chile. World Development Indicators, indicador TX.VAL.MMTL.ZS.UN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Ores and metals exports (% of merchandise exports), Chile. World Development Indicators, indicador TX.VAL.MMTL.ZS.UN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/exportaciones-minerales-metales-bm.json",
     "csv": "series/exportaciones-minerales-metales-bm.csv"
-   }
+   },
+   "compare": "compare/exportaciones-minerales-metales-bm.json"
   },
   {
    "id": "exportaciones-pib",
@@ -4087,13 +4281,14 @@
    "source_url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.EXP.GNFS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Exports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.EXP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Exports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.EXP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/exportaciones-pib.json",
     "csv": "series/exportaciones-pib.csv"
-   }
+   },
+   "compare": "compare/exportaciones-pib.json"
   },
   {
    "id": "exportaciones-regionales-per-capita",
@@ -4175,14 +4370,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.TFRT.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Fertility rate, total (births per woman), Chile. World Development Indicators, indicador SP.DYN.TFRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Fertility rate, total (births per woman), Chile. World Development Indicators, indicador SP.DYN.TFRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/fecundidad-bm.json",
     "csv": "series/fecundidad-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/fecundidad-bm.json"
   },
   {
    "id": "gasto-educacion-pib-bm",
@@ -4197,13 +4393,14 @@
    "source_url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Government expenditure on education, total (% of GDP), Chile. World Development Indicators, indicador SE.XPD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Government expenditure on education, total (% of GDP), Chile. World Development Indicators, indicador SE.XPD.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2022",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-educacion-pib-bm.json",
     "csv": "series/gasto-educacion-pib-bm.csv"
-   }
+   },
+   "compare": "compare/gasto-educacion-pib-bm.json"
   },
   {
    "id": "gasto-educacion-publico-pib-cepal",
@@ -4240,14 +4437,15 @@
    "source_url": "https://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.XPN.TOTL.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Expense (% of GDP), Chile. World Development Indicators, indicador GC.XPN.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Expense (% of GDP), Chile. World Development Indicators, indicador GC.XPN.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2023",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-gobierno-central-pib-bm.json",
     "csv": "series/gasto-gobierno-central-pib-bm.csv"
    },
-   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural.",
+   "compare": "compare/gasto-gobierno-central-pib-bm.json"
   },
   {
    "id": "gasto-gobierno-general-fmi",
@@ -4285,13 +4483,14 @@
    "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Research and development expenditure (% of GDP), Chile. World Development Indicators, indicador GB.XPD.RSDV.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Research and development expenditure (% of GDP), Chile. World Development Indicators, indicador GB.XPD.RSDV.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2022",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-id-pib-bm.json",
     "csv": "series/gasto-id-pib-bm.csv"
-   }
+   },
+   "compare": "compare/gasto-id-pib-bm.json"
   },
   {
    "id": "gasto-proteccion-social-pib-cepal",
@@ -4328,13 +4527,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.XPD.OOPC.CH.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Out-of-pocket expenditure (% of current health expenditure), Chile. World Development Indicators, indicador SH.XPD.OOPC.CH.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Out-of-pocket expenditure (% of current health expenditure), Chile. World Development Indicators, indicador SH.XPD.OOPC.CH.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-salud-bolsillo-bm.json",
     "csv": "series/gasto-salud-bolsillo-bm.csv"
-   }
+   },
+   "compare": "compare/gasto-salud-bolsillo-bm.json"
   },
   {
    "id": "gasto-salud-pib-bm",
@@ -4349,13 +4549,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Current health expenditure (% of GDP), Chile. World Development Indicators, indicador SH.XPD.CHEX.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Current health expenditure (% of GDP), Chile. World Development Indicators, indicador SH.XPD.CHEX.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gasto-salud-pib-bm.json",
     "csv": "series/gasto-salud-pib-bm.csv"
-   }
+   },
+   "compare": "compare/gasto-salud-pib-bm.json"
   },
   {
    "id": "gasto-salud-publico-pib-cepal",
@@ -4436,9 +4637,9 @@
    "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.GINI?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Gini index, Chile. World Development Indicators, indicador SI.POV.GINI, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Gini index, Chile. World Development Indicators, indicador SI.POV.GINI, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/gini.json",
     "csv": "series/gini.csv"
@@ -4634,13 +4835,14 @@
    "source_url": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.IMP.CONS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Energy imports, net (% of energy use), Chile. World Development Indicators, indicador EG.IMP.CONS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Energy imports, net (% of energy use), Chile. World Development Indicators, indicador EG.IMP.CONS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/importaciones-energia-netas-bm.json",
     "csv": "series/importaciones-energia-netas-bm.csv"
-   }
+   },
+   "compare": "compare/importaciones-energia-netas-bm.json"
   },
   {
    "id": "importaciones-pib-bm",
@@ -4655,13 +4857,14 @@
    "source_url": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.IMP.GNFS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Imports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.IMP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Imports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.IMP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/importaciones-pib-bm.json",
     "csv": "series/importaciones-pib-bm.csv"
-   }
+   },
+   "compare": "compare/importaciones-pib-bm.json"
   },
   {
    "id": "indice-desempeno-logistico-bm",
@@ -4676,13 +4879,14 @@
    "source_url": "https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/LP.LPI.OVRL.XQ?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Logistics performance index: Overall (1=low to 5=high), Chile. World Development Indicators, indicador LP.LPI.OVRL.XQ, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Logistics performance index: Overall (1=low to 5=high), Chile. World Development Indicators, indicador LP.LPI.OVRL.XQ, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2022",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/indice-desempeno-logistico-bm.json",
     "csv": "series/indice-desempeno-logistico-bm.csv"
-   }
+   },
+   "compare": "compare/indice-desempeno-logistico-bm.json"
   },
   {
    "id": "ine-ipega-electricidad-gas-agua",
@@ -4926,13 +5130,14 @@
    "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FP.CPI.TOTL.ZG?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Inflation, consumer prices (annual %), Chile. World Development Indicators, indicador FP.CPI.TOTL.ZG, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Inflation, consumer prices (annual %), Chile. World Development Indicators, indicador FP.CPI.TOTL.ZG, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/inflacion-ipc.json",
     "csv": "series/inflacion-ipc.csv"
-   }
+   },
+   "compare": "compare/inflacion-ipc.json"
   },
   {
    "id": "ingreso-disponible-hogares-region",
@@ -4969,13 +5174,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GNP.PCAP.CD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GNI per capita, Atlas method (current US$), Chile. World Development Indicators, indicador NY.GNP.PCAP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GNI per capita, Atlas method (current US$), Chile. World Development Indicators, indicador NY.GNP.PCAP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingreso-nacional-per-capita-atlas-bm.json",
     "csv": "series/ingreso-nacional-per-capita-atlas-bm.csv"
-   }
+   },
+   "compare": "compare/ingreso-nacional-per-capita-atlas-bm.json"
   },
   {
    "id": "ingreso-quintil-1-bm",
@@ -4990,9 +5196,9 @@
    "source_url": "https://data.worldbank.org/indicator/SI.DST.FRST.20?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.DST.FRST.20?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Income share held by lowest 20%, Chile. World Development Indicators, indicador SI.DST.FRST.20, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Income share held by lowest 20%, Chile. World Development Indicators, indicador SI.DST.FRST.20, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingreso-quintil-1-bm.json",
     "csv": "series/ingreso-quintil-1-bm.csv"
@@ -5034,9 +5240,9 @@
    "source_url": "https://data.worldbank.org/indicator/SI.DST.05TH.20?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.DST.05TH.20?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Income share held by highest 20%, Chile. World Development Indicators, indicador SI.DST.05TH.20, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Income share held by highest 20%, Chile. World Development Indicators, indicador SI.DST.05TH.20, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingreso-quintil-5-bm.json",
     "csv": "series/ingreso-quintil-5-bm.csv"
@@ -5078,14 +5284,15 @@
    "source_url": "https://data.worldbank.org/indicator/GC.REV.XGRT.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.REV.XGRT.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Revenue, excluding grants (% of GDP), Chile. World Development Indicators, indicador GC.REV.XGRT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Revenue, excluding grants (% of GDP), Chile. World Development Indicators, indicador GC.REV.XGRT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingresos-gobierno-central-pib-bm.json",
     "csv": "series/ingresos-gobierno-central-pib-bm.csv"
    },
-   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural.",
+   "compare": "compare/ingresos-gobierno-central-pib-bm.json"
   },
   {
    "id": "ingresos-gobierno-general-fmi",
@@ -5144,14 +5351,15 @@
    "source_url": "https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Tax revenue (% of GDP), Chile. World Development Indicators, indicador GC.TAX.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Tax revenue (% of GDP), Chile. World Development Indicators, indicador GC.TAX.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ingresos-tributarios-gobierno-central-pib-bm.json",
     "csv": "series/ingresos-tributarios-gobierno-central-pib-bm.csv"
    },
-   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural."
+   "notes": "Cobertura: gobierno central; no equivale al gobierno general ni al balance estructural.",
+   "compare": "compare/ingresos-tributarios-gobierno-central-pib-bm.json"
   },
   {
    "id": "ingresos-tributarios-pib-cepal",
@@ -5188,13 +5396,14 @@
    "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Foreign direct investment, net inflows (% of GDP), Chile. World Development Indicators, indicador BX.KLT.DINV.WD.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Foreign direct investment, net inflows (% of GDP), Chile. World Development Indicators, indicador BX.KLT.DINV.WD.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/inversion-extranjera-directa-pib-bm.json",
     "csv": "series/inversion-extranjera-directa-pib-bm.csv"
-   }
+   },
+   "compare": "compare/inversion-extranjera-directa-pib-bm.json"
   },
   {
    "id": "inversion-fija-pib-bm",
@@ -5209,13 +5418,14 @@
    "source_url": "https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.GDI.FTOT.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Gross fixed capital formation (% of GDP), Chile. World Development Indicators, indicador NE.GDI.FTOT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Gross fixed capital formation (% of GDP), Chile. World Development Indicators, indicador NE.GDI.FTOT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/inversion-fija-pib-bm.json",
     "csv": "series/inversion-fija-pib-bm.csv"
-   }
+   },
+   "compare": "compare/inversion-fija-pib-bm.json"
   },
   {
    "id": "investigadores-id-bm",
@@ -5230,14 +5440,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Researchers in R&D (per million people), Chile. World Development Indicators, indicador SP.POP.SCIE.RD.P6, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Researchers in R&D (per million people), Chile. World Development Indicators, indicador SP.POP.SCIE.RD.P6, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2022",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/investigadores-id-bm.json",
     "csv": "series/investigadores-id-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/investigadores-id-bm.json"
   },
   {
    "id": "ipc-division-01-alimentos-bebidas-no-alcoholicas",
@@ -5692,13 +5903,14 @@
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.NEET.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.UEM.NEET.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Share of youth not in education, employment or training, total (% of youth population), Chile. World Development Indicators, indicador SL.UEM.NEET.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Share of youth not in education, employment or training, total (% of youth population), Chile. World Development Indicators, indicador SL.UEM.NEET.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/jovenes-ni-estudian-ni-trabajan-bm.json",
     "csv": "series/jovenes-ni-estudian-ni-trabajan-bm.csv"
-   }
+   },
+   "compare": "compare/jovenes-ni-estudian-ni-trabajan-bm.json"
   },
   {
    "id": "material-particulado-pm25-bm",
@@ -5713,13 +5925,14 @@
    "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). PM2.5 air pollution, mean annual exposure (micrograms per cubic meter), Chile. World Development Indicators, indicador EN.ATM.PM25.MC.M3, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). PM2.5 air pollution, mean annual exposure (micrograms per cubic meter), Chile. World Development Indicators, indicador EN.ATM.PM25.MC.M3, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2023",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/material-particulado-pm25-bm.json",
     "csv": "series/material-particulado-pm25-bm.csv"
-   }
+   },
+   "compare": "compare/material-particulado-pm25-bm.json"
   },
   {
    "id": "matricula-15-19-region",
@@ -5778,13 +5991,14 @@
    "source_url": "https://data.worldbank.org/indicator/SE.SEC.ENRR?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.SEC.ENRR?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). School enrollment, secondary (% gross), Chile. World Development Indicators, indicador SE.SEC.ENRR, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). School enrollment, secondary (% gross), Chile. World Development Indicators, indicador SE.SEC.ENRR, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/matricula-secundaria-bm.json",
     "csv": "series/matricula-secundaria-bm.csv"
    },
+   "compare": "compare/matricula-secundaria-bm.json",
    "notes": "Tasa bruta: puede superar 100% porque incluye a estudiantes fuera del rango de edad oficial."
   },
   {
@@ -5800,13 +6014,14 @@
    "source_url": "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.TER.ENRR?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). School enrollment, tertiary (% gross), Chile. World Development Indicators, indicador SE.TER.ENRR, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). School enrollment, tertiary (% gross), Chile. World Development Indicators, indicador SE.TER.ENRR, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/matricula-terciaria-bm.json",
     "csv": "series/matricula-terciaria-bm.csv"
    },
+   "compare": "compare/matricula-terciaria-bm.json",
    "notes": "Tasa bruta: puede superar 100% porque incluye a estudiantes fuera del rango de edad oficial."
   },
   {
@@ -5822,13 +6037,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.MED.PHYS.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Physicians (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.PHYS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Physicians (per 1,000 people), Chile. World Development Indicators, indicador SH.MED.PHYS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2023",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/medicos-bm.json",
     "csv": "series/medicos-bm.csv"
-   }
+   },
+   "compare": "compare/medicos-bm.json"
   },
   {
    "id": "migracion-interna-neta-region",
@@ -5887,14 +6103,15 @@
    "source_url": "https://data.worldbank.org/indicator/SM.POP.NETM?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SM.POP.NETM?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Net migration, Chile. World Development Indicators, indicador SM.POP.NETM, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Net migration, Chile. World Development Indicators, indicador SM.POP.NETM, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/migracion-neta-bm.json",
     "csv": "series/migracion-neta-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/migracion-neta-bm.json"
   },
   {
    "id": "mineduc-establecimientos-comuna",
@@ -6001,14 +6218,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.IMRT.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Mortality rate, infant (per 1,000 live births), Chile. World Development Indicators, indicador SP.DYN.IMRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Mortality rate, infant (per 1,000 live births), Chile. World Development Indicators, indicador SP.DYN.IMRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/mortalidad-infantil-bm.json",
     "csv": "series/mortalidad-infantil-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/mortalidad-infantil-bm.json"
   },
   {
    "id": "mortalidad-materna-bm",
@@ -6023,13 +6241,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.STA.MMRT?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.STA.MMRT?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Maternal mortality ratio (modeled estimate, per 100,000 live births), Chile. World Development Indicators, indicador SH.STA.MMRT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Maternal mortality ratio (modeled estimate, per 100,000 live births), Chile. World Development Indicators, indicador SH.STA.MMRT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2023",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/mortalidad-materna-bm.json",
     "csv": "series/mortalidad-materna-bm.csv"
-   }
+   },
+   "compare": "compare/mortalidad-materna-bm.json"
   },
   {
    "id": "mortalidad-menores-5-bm",
@@ -6044,13 +6263,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.DYN.MORT?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.DYN.MORT?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Mortality rate, under-5 (per 1,000 live births), Chile. World Development Indicators, indicador SH.DYN.MORT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Mortality rate, under-5 (per 1,000 live births), Chile. World Development Indicators, indicador SH.DYN.MORT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/mortalidad-menores-5-bm.json",
     "csv": "series/mortalidad-menores-5-bm.csv"
-   }
+   },
+   "compare": "compare/mortalidad-menores-5-bm.json"
   },
   {
    "id": "mortalidad-suicidio-bm",
@@ -6065,13 +6285,14 @@
    "source_url": "https://data.worldbank.org/indicator/SH.STA.SUIC.P5?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.STA.SUIC.P5?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Suicide mortality rate (per 100,000 population), Chile. World Development Indicators, indicador SH.STA.SUIC.P5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Suicide mortality rate (per 100,000 population), Chile. World Development Indicators, indicador SH.STA.SUIC.P5, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2021",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/mortalidad-suicidio-bm.json",
     "csv": "series/mortalidad-suicidio-bm.csv"
-   }
+   },
+   "compare": "compare/mortalidad-suicidio-bm.json"
   },
   {
    "id": "mujeres-parlamento-bm",
@@ -6086,13 +6307,14 @@
    "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SG.GEN.PARL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Proportion of seats held by women in national parliaments (%), Chile. World Development Indicators, indicador SG.GEN.PARL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Proportion of seats held by women in national parliaments (%), Chile. World Development Indicators, indicador SG.GEN.PARL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/mujeres-parlamento-bm.json",
     "csv": "series/mujeres-parlamento-bm.csv"
-   }
+   },
+   "compare": "compare/mujeres-parlamento-bm.json"
   },
   {
    "id": "natalidad-bm",
@@ -6107,14 +6329,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.DYN.CBRT.IN?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Birth rate, crude (per 1,000 people), Chile. World Development Indicators, indicador SP.DYN.CBRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Birth rate, crude (per 1,000 people), Chile. World Development Indicators, indicador SP.DYN.CBRT.IN, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/natalidad-bm.json",
     "csv": "series/natalidad-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/natalidad-bm.json"
   },
   {
    "id": "nivel-educacional-0t2-region",
@@ -6481,14 +6704,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.TLF.CACT.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.TLF.CACT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.TLF.CACT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/participacion-laboral-bm.json",
     "csv": "series/participacion-laboral-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/participacion-laboral-bm.json"
   },
   {
    "id": "participacion-laboral-cepal",
@@ -6524,14 +6748,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.TLF.CACT.FE.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.TLF.CACT.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate), Chile. World Development Indicators, indicador SL.TLF.CACT.FE.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/participacion-laboral-mujeres-bm.json",
     "csv": "series/participacion-laboral-mujeres-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/participacion-laboral-mujeres-bm.json"
   },
   {
    "id": "participacion-laboral-mujeres-cepal",
@@ -6610,13 +6835,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GDP growth (annual %), Chile. World Development Indicators, indicador NY.GDP.MKTP.KD.ZG, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GDP growth (annual %), Chile. World Development Indicators, indicador NY.GDP.MKTP.KD.ZG, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-crecimiento-bm.json",
     "csv": "series/pib-crecimiento-bm.csv"
-   }
+   },
+   "compare": "compare/pib-crecimiento-bm.json"
   },
   {
    "id": "pib-crecimiento-real",
@@ -6677,13 +6903,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.PCAP.PP.KD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GDP per capita, PPP (constant 2021 international $), Chile. World Development Indicators, indicador NY.GDP.PCAP.PP.KD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GDP per capita, PPP (constant 2021 international $), Chile. World Development Indicators, indicador NY.GDP.PCAP.PP.KD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-per-capita-ppa.json",
     "csv": "series/pib-per-capita-ppa.csv"
-   }
+   },
+   "compare": "compare/pib-per-capita-ppa.json"
   },
   {
    "id": "pib-per-capita-usd-bm",
@@ -6698,13 +6925,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.PCAP.CD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GDP per capita (current US$), Chile. World Development Indicators, indicador NY.GDP.PCAP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GDP per capita (current US$), Chile. World Development Indicators, indicador NY.GDP.PCAP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-per-capita-usd-bm.json",
     "csv": "series/pib-per-capita-usd-bm.csv"
-   }
+   },
+   "compare": "compare/pib-per-capita-usd-bm.json"
   },
   {
    "id": "pib-per-capita-usd-fmi",
@@ -6896,13 +7124,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.MKTP.CD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GDP (current US$), Chile. World Development Indicators, indicador NY.GDP.MKTP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GDP (current US$), Chile. World Development Indicators, indicador NY.GDP.MKTP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pib-usd-corrientes-bm.json",
     "csv": "series/pib-usd-corrientes-bm.csv"
-   }
+   },
+   "compare": "compare/pib-usd-corrientes-bm.json"
   },
   {
    "id": "pib-usd-fmi",
@@ -6940,14 +7169,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Population ages 65 and above (% of total population), Chile. World Development Indicators, indicador SP.POP.65UP.TO.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Population ages 65 and above (% of total population), Chile. World Development Indicators, indicador SP.POP.65UP.TO.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/poblacion-65-mas-bm.json",
     "csv": "series/poblacion-65-mas-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/poblacion-65-mas-bm.json"
   },
   {
    "id": "poblacion-crecimiento-bm",
@@ -6962,14 +7192,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.POP.GROW?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.GROW?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Population growth (annual %), Chile. World Development Indicators, indicador SP.POP.GROW, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Population growth (annual %), Chile. World Development Indicators, indicador SP.POP.GROW, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/poblacion-crecimiento-bm.json",
     "csv": "series/poblacion-crecimiento-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/poblacion-crecimiento-bm.json"
   },
   {
    "id": "poblacion-fmi",
@@ -7029,14 +7260,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.TOTL?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Population, total, Chile. World Development Indicators, indicador SP.POP.TOTL, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Population, total, Chile. World Development Indicators, indicador SP.POP.TOTL, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/poblacion-total-bm.json",
     "csv": "series/poblacion-total-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/poblacion-total-bm.json"
   },
   {
    "id": "poblacion-urbana-bm",
@@ -7051,14 +7283,15 @@
    "source_url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Urban population (% of total population), Chile. World Development Indicators, indicador SP.URB.TOTL.IN.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Urban population (% of total population), Chile. World Development Indicators, indicador SP.URB.TOTL.IN.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/poblacion-urbana-bm.json",
     "csv": "series/poblacion-urbana-bm.csv"
    },
-   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones."
+   "notes": "Estimación y proyección de la División de Población de la ONU y otras fuentes; los últimos años pueden ser estimaciones.",
+   "compare": "compare/poblacion-urbana-bm.json"
   },
   {
    "id": "poblacion-y15t64-region",
@@ -7139,14 +7372,15 @@
    "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.DDAY?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population), Chile. World Development Indicators, indicador SI.POV.DDAY, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population), Chile. World Development Indicators, indicador SI.POV.DDAY, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pobreza-3-00-usd-bm.json",
     "csv": "series/pobreza-3-00-usd-bm.csv"
    },
-   "notes": "Estimaciones del Banco Mundial a partir de encuestas de hogares (CASEN). Hay observaciones solo en los años de encuesta, no todos los años; no son directamente comparables con las cifras oficiales del Ministerio de Desarrollo Social."
+   "notes": "Estimaciones del Banco Mundial a partir de encuestas de hogares (CASEN). Hay observaciones solo en los años de encuesta, no todos los años; no son directamente comparables con las cifras oficiales del Ministerio de Desarrollo Social.",
+   "compare": "compare/pobreza-3-00-usd-bm.json"
   },
   {
    "id": "pobreza-cepal",
@@ -7205,9 +7439,9 @@
    "source_url": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.NAHC?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Poverty headcount ratio at national poverty lines (% of population), Chile. World Development Indicators, indicador SI.POV.NAHC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Poverty headcount ratio at national poverty lines (% of population), Chile. World Development Indicators, indicador SI.POV.NAHC, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2022",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/pobreza-linea-nacional-bm.json",
     "csv": "series/pobreza-linea-nacional-bm.csv"
@@ -7469,14 +7703,15 @@
    "source_url": "https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). GDP per person employed (constant 2021 PPP $), Chile. World Development Indicators, indicador SL.GDP.PCAP.EM.KD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). GDP per person employed (constant 2021 PPP $), Chile. World Development Indicators, indicador SL.GDP.PCAP.EM.KD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/productividad-por-ocupado-bm.json",
     "csv": "series/productividad-por-ocupado-bm.csv"
    },
-   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE."
+   "notes": "Estimación modelada de la OIT armonizada para comparar países; puede diferir de las cifras de la ENE del INE.",
+   "compare": "compare/productividad-por-ocupado-bm.json"
   },
   {
    "id": "productividad-rtu-region",
@@ -7535,13 +7770,14 @@
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.TOTL.RT.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Total natural resources rents (% of GDP), Chile. World Development Indicators, indicador NY.GDP.TOTL.RT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Total natural resources rents (% of GDP), Chile. World Development Indicators, indicador NY.GDP.TOTL.RT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2021",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/rentas-recursos-naturales-pib-bm.json",
     "csv": "series/rentas-recursos-naturales-pib-bm.csv"
-   }
+   },
+   "compare": "compare/rentas-recursos-naturales-pib-bm.json"
   },
   {
    "id": "reservas-internacionales-bm",
@@ -7556,9 +7792,9 @@
    "source_url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/FI.RES.TOTL.CD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Total reserves (includes gold, current US$), Chile. World Development Indicators, indicador FI.RES.TOTL.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Total reserves (includes gold, current US$), Chile. World Development Indicators, indicador FI.RES.TOTL.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/reservas-internacionales-bm.json",
     "csv": "series/reservas-internacionales-bm.csv"
@@ -7707,9 +7943,9 @@
    "source_url": "https://data.worldbank.org/indicator/SE.SEC.CUAT.UP.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.SEC.CUAT.UP.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.SEC.CUAT.UP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.SEC.CUAT.UP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/secundaria-completa-poblacion-bm.json",
     "csv": "series/secundaria-completa-poblacion-bm.csv"
@@ -8297,13 +8533,14 @@
    "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/AG.LND.FRST.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Forest area (% of land area), Chile. World Development Indicators, indicador AG.LND.FRST.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Forest area (% of land area), Chile. World Development Indicators, indicador AG.LND.FRST.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/superficie-forestal-bm.json",
     "csv": "series/superficie-forestal-bm.csv"
-   }
+   },
+   "compare": "compare/superficie-forestal-bm.json"
   },
   {
    "id": "tasa-empleo-region",
@@ -8362,13 +8599,14 @@
    "source_url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/TT.PRI.MRCH.XD.WD?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Net barter terms of trade index (2015 = 100), Chile. World Development Indicators, indicador TT.PRI.MRCH.XD.WD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Net barter terms of trade index (2015 = 100), Chile. World Development Indicators, indicador TT.PRI.MRCH.XD.WD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/terminos-de-intercambio-bm.json",
     "csv": "series/terminos-de-intercambio-bm.csv"
-   }
+   },
+   "compare": "compare/terminos-de-intercambio-bm.json"
   },
   {
    "id": "tipo-de-cambio-real-efectivo-bm",
@@ -8383,9 +8621,9 @@
    "source_url": "https://data.worldbank.org/indicator/PX.REX.REER?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/PX.REX.REER?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Real effective exchange rate index (2010 = 100), Chile. World Development Indicators, indicador PX.REX.REER, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Real effective exchange rate index (2010 = 100), Chile. World Development Indicators, indicador PX.REX.REER, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/tipo-de-cambio-real-efectivo-bm.json",
     "csv": "series/tipo-de-cambio-real-efectivo-bm.csv"
@@ -8404,9 +8642,9 @@
    "source_url": "https://data.worldbank.org/indicator/SE.TER.CUAT.BA.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.TER.CUAT.BA.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.TER.CUAT.BA.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.TER.CUAT.BA.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/universitaria-completa-poblacion-bm.json",
     "csv": "series/universitaria-completa-poblacion-bm.csv"
@@ -8425,13 +8663,14 @@
    "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Individuals using the Internet (% of population), Chile. World Development Indicators, indicador IT.NET.USER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Individuals using the Internet (% of population), Chile. World Development Indicators, indicador IT.NET.USER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2024",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/usuarios-internet-bm.json",
     "csv": "series/usuarios-internet-bm.csv"
-   }
+   },
+   "compare": "compare/usuarios-internet-bm.json"
   },
   {
    "id": "vab-a-region",
@@ -8864,13 +9103,14 @@
    "source_url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.AGR.TOTL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Agriculture, forestry, and fishing, value added (% of GDP), Chile. World Development Indicators, indicador NV.AGR.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Agriculture, forestry, and fishing, value added (% of GDP), Chile. World Development Indicators, indicador NV.AGR.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/valor-agregado-agricultura-pib-bm.json",
     "csv": "series/valor-agregado-agricultura-pib-bm.csv"
-   }
+   },
+   "compare": "compare/valor-agregado-agricultura-pib-bm.json"
   },
   {
    "id": "valor-agregado-industria-pib-bm",
@@ -8885,13 +9125,14 @@
    "source_url": "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.IND.TOTL.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Industry (including construction), value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Industry (including construction), value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.TOTL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/valor-agregado-industria-pib-bm.json",
     "csv": "series/valor-agregado-industria-pib-bm.csv"
-   }
+   },
+   "compare": "compare/valor-agregado-industria-pib-bm.json"
   },
   {
    "id": "valor-agregado-manufactura-pib-bm",
@@ -8906,13 +9147,14 @@
    "source_url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.IND.MANF.ZS?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Manufacturing, value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.MANF.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Manufacturing, value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.MANF.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/valor-agregado-manufactura-pib-bm.json",
     "csv": "series/valor-agregado-manufactura-pib-bm.csv"
-   }
+   },
+   "compare": "compare/valor-agregado-manufactura-pib-bm.json"
   },
   {
    "id": "vitales-defunciones-comuna",
@@ -9042,9 +9284,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_RQ.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_RQ.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Regulatory Quality - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RQ.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Regulatory Quality - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RQ.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-calidad-regulatoria-bm.json",
     "csv": "series/wgi-calidad-regulatoria-bm.csv"
@@ -9064,9 +9306,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_CC.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_CC.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Control of Corruption - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_CC.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Control of Corruption - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_CC.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-control-corrupcion-bm.json",
     "csv": "series/wgi-control-corrupcion-bm.csv"
@@ -9086,9 +9328,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_GE.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_GE.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Government Effectiveness - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_GE.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Government Effectiveness - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_GE.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-efectividad-gobierno-bm.json",
     "csv": "series/wgi-efectividad-gobierno-bm.csv"
@@ -9108,9 +9350,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_PV.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_PV.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Political Stability - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_PV.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Political Stability - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_PV.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-estabilidad-politica-bm.json",
     "csv": "series/wgi-estabilidad-politica-bm.csv"
@@ -9130,9 +9372,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_RL.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_RL.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Rule of Law - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RL.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Rule of Law - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RL.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-estado-derecho-bm.json",
     "csv": "series/wgi-estado-derecho-bm.csv"
@@ -9152,9 +9394,9 @@
    "source_url": "https://data.worldbank.org/indicator/GOV_WGI_VA.EST?locations=CL",
    "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_VA.EST?format=json&per_page=200",
    "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "citation": "World Bank (2026). Voice and Accountability - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_VA.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-06.",
+   "citation": "World Bank (2026). Voice and Accountability - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_VA.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/wgi-voz-rendicion-cuentas-bm.json",
     "csv": "series/wgi-voz-rendicion-cuentas-bm.csv"
