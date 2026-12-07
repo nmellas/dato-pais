@@ -1,18 +1,37 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadCatalog, FREQ } from '../lib/catalog';
+import { loadCatalog, loadSeries, FREQ } from '../lib/catalog';
 const { datasets } = loadCatalog();
+const terr = (lvl: 'region' | 'comuna') => {
+  const pref = lvl === 'region' ? 'ine-poblacion-proyectada-region-base2024' : 'ine-poblacion-proyectada-comuna';
+  const d = datasets.find((x) => x.id === pref) ?? datasets.find((x) => x.geo_level === lvl);
+  const m = new Map<string, string>();
+  if (d) for (const r of loadSeries(d)) { const c = lvl === 'region' ? r.region_code : r.comuna_code; const n = lvl === 'region' ? r.region : r.comuna; if (c && n) m.set(c, n); }
+  return [...m].sort((a, b) => a[1].localeCompare(b[1], 'es'));
+};
+const regions = terr('region'), comunas = terr('comuna');
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const list = datasets.filter((d) => d.geo_level === 'pais').map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.unit, s: d.source_short ?? d.source }))
+const list = datasets.map((d) => ({ id: d.id, t: d.title, f: d.frequency, u: d.unit, s: d.source_short ?? d.source, g: d.geo_level }))
   .sort((a, b) => a.t.localeCompare(b.t, 'es'));
 ---
 <Base title="Descarga combinada" description="Descarga varias series de Chile en un solo archivo, con fechas alineadas y transformaciones: variación anual, base 100, valores reales y en dólares.">
   <article class="wrap prose">
     <p class="eyebrow">Para investigadores</p>
     <h1>Descarga combinada</h1>
-    <p class="lede muted">Elige varias series nacionales y descárgalas en un solo archivo, con las fechas alineadas. Todo se calcula en tu navegador a partir de los archivos públicos.</p>
+    <p class="lede muted">Elige varias series de Chile, una región o una comuna (o un panel de todas) y descárgalas en un solo archivo, con las fechas alineadas. Todo se calcula en tu navegador a partir de los archivos públicos.</p>
 
     <div class="box dlform">
+      <div class="row">
+        <label>Territorio
+          <select id="geo">
+            <option value="pais">Chile (series nacionales)</option>
+            <optgroup label="Regional"><option value="region:*">Todas las regiones (panel)</option>{regions.map(([c, n]) => <option value={`region:${c}`}>{n}</option>)}</optgroup>
+            <optgroup label="Comunal"><option value="comuna:*">Todas las comunas (panel)</option></optgroup>
+          </select></label>
+        <label id="comwrap" hidden>Comuna (opcional)
+          <input id="com" list="comlist" placeholder="Escribe una comuna o deja vacío para todas" autocomplete="off" />
+          <datalist id="comlist">{comunas.map(([c, n]) => <option value={n} data-c={c} />)}</datalist></label>
+      </div>
       <label>Buscar series <input id="q" type="search" placeholder="ej. imacec, desocupación, cobre" autocomplete="off" /></label>
       <div id="opts" class="opts"></div>
       <p class="small"><b>Seleccionadas:</b> <span id="sel" class="muted">ninguna</span></p>
@@ -30,7 +49,7 @@ const list = datasets.filter((d) => d.geo_level === 'pais').map((d) => ({ id: d.
     <ul class="small muted">
       <li>Al agregar a una frecuencia menor se usa el <b>promedio</b> del período. Para flujos (exportaciones, nacimientos) quizá prefieras la suma: calcúlala desde la serie original.</li>
       <li>«Real» y «En dólares» requieren frecuencia mensual o menor y tienen sentido solo para montos en pesos.</li>
-      <li>Solo series nacionales por ahora. Las regionales y comunales se descargan desde la página de cada serie o con la <a href={`${base}/api`}>API</a>.</li>
+      <li>En modo panel el archivo queda en formato largo: una fila por período y territorio, con su código (región 01-16 o CUT comunal de 5 dígitos).</li>
       <li>Cita cada fuente: el archivo incluye la cita de cada serie en las primeras líneas.</li>
     </ul>
   </article>
@@ -44,18 +63,21 @@ const list = datasets.filter((d) => d.geo_level === 'pais').map((d) => ({ id: d.
 .opts .m{margin-left:auto;color:var(--muted,#777);font-size:.8rem;white-space:nowrap}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 </style>
-<script define:vars={{ list, base, FREQ }}>
+<script define:vars={{ list, base, FREQ, comunas }}>
 const $ = (id) => document.getElementById(id);
 const chosen = new Set();
 const norm = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 function render() {
   const w = norm($('q').value).split(/\s+/).filter(Boolean);
-  const hits = list.filter((d) => chosen.has(d.id) || w.every((x) => norm(d.t + ' ' + d.id + ' ' + d.s).includes(x))).slice(0, 80);
+  const lvl = $('geo').value.split(':')[0];
+  const hits = list.filter((d) => d.g === lvl).filter((d) => chosen.has(d.id) || w.every((x) => norm(d.t + ' ' + d.id + ' ' + d.s).includes(x))).slice(0, 80);
   $('opts').innerHTML = hits.map((d) => `<label><input type="checkbox" value="${d.id}" ${chosen.has(d.id) ? 'checked' : ''}/> ${d.t} <span class="m">${FREQ[d.f] ?? d.f} · ${d.s}</span></label>`).join('');
   $('sel').textContent = chosen.size ? [...chosen].join(', ') : 'ninguna';
   $('go').disabled = !chosen.size;
 }
 $('q').addEventListener('input', render);
+const comByName = new Map(comunas.map(([c, n]) => [n.toLowerCase(), c]));
+$('geo').addEventListener('change', () => { chosen.clear(); $('comwrap').hidden = !$('geo').value.startsWith('comuna'); render(); });
 $('opts').addEventListener('change', (e) => { e.target.checked ? chosen.add(e.target.value) : chosen.delete(e.target.value); render(); });
 const cache = {};
 const get = async (id) => (cache[id] ??= fetch(`${base}/data/series/${id}.json`).then((r) => r.json()));
@@ -97,28 +119,52 @@ $('go').addEventListener('click', async () => {
     let defl = null;
     if (tr === 'real') { const m = agg((await get('ipc-general-indice')).data, f, 'M'); const last = [...m.keys()].sort().at(-1); defl = new Map([...m].map(([k, v]) => [k, m.get(last) / v])); }
     if (tr === 'usd') { const m = agg((await get('dolar-observado')).data, f, 'D'); defl = new Map([...m].map(([k, v]) => [k, 1 / v])); }
-    const cols = series.map((s) => {
-      let m = agg(s.data, f, s.meta.frequency);
+    const [lvl, sel0] = $('geo').value.split(':');
+    let sel = sel0;
+    if (lvl === 'comuna') { const v = $('com').value.trim().toLowerCase(); sel = v ? comByName.get(v) : '*'; if (!sel) throw new Error('no reconozco esa comuna; elígela de la lista'); }
+    const codeKey = lvl === 'region' ? 'region_code' : lvl === 'comuna' ? 'comuna_code' : null;
+    const nameKey = lvl === 'region' ? 'region' : 'comuna';
+    const names = new Map();
+    const transform = (rows, src) => {
+      let m = agg(rows, f, src);
       if (defl) m = new Map([...m].filter(([k]) => defl.has(k)).map(([k, v]) => [k, v * defl.get(k)]));
       if (tr === 'yoy') m = new Map([...m].map(([k, v]) => { const p = m.get(shift(k, lagOf(k) ?? 0)); return [k, p ? (v / p - 1) * 100 : null]; }).filter(([, v]) => v != null));
       return m;
+    };
+    // cols[i]: Map(unidad → Map(fecha → valor))
+    const cols = series.map((s) => {
+      const groups = new Map();
+      for (const r of s.data) {
+        const u = codeKey ? r[codeKey] : '_';
+        if (codeKey && sel !== '*' && u !== sel) continue;
+        if (codeKey) names.set(u, r[nameKey]);
+        (groups.get(u) ?? groups.set(u, []).get(u)).push(r);
+      }
+      return new Map([...groups].map(([u, rows]) => [u, transform(rows, s.meta.frequency)]));
     });
     if (tr === 'b100') {
-      const common = [...cols[0].keys()].sort().find((k) => cols.every((c) => c.get(k)));
-      if (!common) throw new Error('las series no tienen un período común');
-      cols.forEach((c, i) => { const b = c.get(common); cols[i] = new Map([...c].map(([k, v]) => [k, v / b * 100])); });
+      const units = new Set(cols.flatMap((c) => [...c.keys()]));
+      for (const u of units) {
+        const ms = cols.map((c) => c.get(u)).filter(Boolean);
+        const common = [...(ms[0]?.keys() ?? [])].sort().find((k) => ms.every((m) => m.get(k)));
+        if (!common) continue;
+        cols.forEach((c) => { const m = c.get(u); if (m) { const b0 = m.get(common); c.set(u, new Map([...m].map(([k, v]) => [k, v / b0 * 100]))); } });
+      }
     }
-    const dates = [...new Set(cols.flatMap((c) => [...c.keys()]))].sort();
+    const units = [...new Set(cols.flatMap((c) => [...c.keys()]))].sort();
+    if (!units.length) throw new Error('no hay datos para ese territorio en las series elegidas');
+    const keys = [];
+    for (const u of units) for (const d of [...new Set(cols.flatMap((c) => [...(c.get(u)?.keys() ?? [])]))].sort()) keys.push([u, d]);
     const sep = xls ? ';' : ',';
     const num = (v) => v == null ? '' : xls ? String(+v.toFixed(6)).replace('.', ',') : String(+v.toFixed(6));
     const head = series.map((s) => `# ${s.meta.id}: ${s.meta.citation} Licencia: ${s.meta.license ?? 'ver fuente'}`.replace(/[\r\n]+/g, ' '));
     const trName = $('tr').selectedOptions[0].text;
-    const lines = [...head, `# Transformación: ${trName}. Frecuencia: ${$('freq').selectedOptions[0].text}. Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
-      ['date', ...ids].join(sep), ...dates.map((d) => [d, ...cols.map((c) => num(c.get(d)))].join(sep))];
+    const lines = [...head, `# Territorio: ${$('geo').selectedOptions[0].text}${lvl === 'comuna' && sel !== '*' ? ' ' + $('com').value : ''}. Transformación: ${trName}. Frecuencia: ${$('freq').selectedOptions[0].text}. Generado en datopais.cl el ${new Date().toISOString().slice(0, 10)}.`,
+      [...(codeKey ? ['date', codeKey, nameKey] : ['date']), ...ids].join(sep), ...keys.map(([u, d]) => [d, ...(codeKey ? [u, `"${names.get(u) ?? ''}"`] : []), ...cols.map((c) => num(c.get(u)?.get(d)))].join(sep))];
     const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-${ids.length}series.csv` });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-${lvl}${sel && sel !== '*' ? '-' + sel : ''}-${ids.length}series.csv` });
     a.click(); URL.revokeObjectURL(a.href);
-    $('msg').textContent = `Listo: ${ids.length} series, ${dates.length} períodos. Las primeras ${head.length + 1} líneas son comentarios (#).`;
+    $('msg').textContent = `Listo: ${ids.length} series, ${keys.length} filas${units.length > 1 ? ` (${units.length} territorios)` : ''}. Las primeras ${head.length + 1} líneas son comentarios (#).`;
   } catch (e) { $('msg').textContent = 'Error: ' + e.message; }
 });
 render();

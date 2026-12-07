@@ -177,7 +177,7 @@ def rebuild_catalog():
     """Regenera catalog.json a partir de las metas de todos los series/*.json."""
     datasets = []
     for fn in sorted(os.listdir(SERIES_DIR)) if os.path.isdir(SERIES_DIR) else []:
-        if not fn.endswith(".json"):
+        if not fn.endswith(".json") or " " in fn:  # " 2.json": copias de conflicto de iCloud/macOS
             continue
         try:
             with open(os.path.join(SERIES_DIR, fn), encoding="utf-8") as f:

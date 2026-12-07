@@ -1,0 +1,50 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../layouts/Base.astro';
+import Subscribe from '../components/Subscribe.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const file = path.join(process.cwd(), 'public', 'data', 'calendario.json');
+const cal = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : { publicaciones: [], fuentes: {} };
+const today = new Date().toISOString().slice(0, 10);
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const fmtDay = (d: string) => cap( new Date(d + 'T12:00:00').toLocaleDateString('es-CL', { weekday: 'short', day: 'numeric', month: 'long' }));
+const byMonth = new Map<string, any[]>();
+for (const p of cal.publicaciones) { const k = p.fecha.slice(0, 7); byMonth.set(k, [...(byMonth.get(k) ?? []), p]); }
+const monthName = (k: string) => cap(new Date(k + '-15T12:00:00').toLocaleDateString('es-CL', { month: 'long', year: 'numeric' }));
+---
+<Base title="Calendario de publicaciones" description="Próximas publicaciones de estadísticas de Chile: IPC, empleo, Imacec, cuentas nacionales y más, del INE y el Banco Central.">
+  <article class="wrap prose">
+    <p class="eyebrow">Para investigadores</p>
+    <h1>Calendario de publicaciones</h1>
+    <p class="lede muted">Cuándo salen los próximos datos del INE y del Banco Central. Se actualiza todos los días.</p>
+    {[...byMonth].map(([k, ps]) => (
+      <section>
+        <h2>{monthName(k)}</h2>
+        <table class="cal">
+          <tbody>{ps.map((p: any) => (
+            <tr class={p.fecha < today ? 'past' : p.fecha === today ? 'today' : ''}>
+              <td class="d">{fmtDay(p.fecha)}<br /><span class="small muted">{p.hora}{p.estimada ? ' · estimada' : ''}</span></td>
+              <td>{p.titulo}{p.serie && <> · <a href={`${base}/datos/${p.serie}/`}>ver serie</a></>}</td>
+              <td class="small muted">{p.fuente}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </section>
+    ))}
+    <h2>Fuentes y alcance</h2>
+    <ul class="small">
+      <li><strong>INE:</strong> fechas de su <a href={cal.fuentes?.INE} target="_blank" rel="noopener">Agenda Estadística</a>, que muestra el mes en curso.</li>
+      <li><strong>Banco Central:</strong> fechas <em>estimadas</em> con su regla publicada: Imacec el primer día hábil de cada mes y Cuentas Nacionales trimestrales el 18 de marzo, mayo, agosto y noviembre (o el día hábil siguiente). Pueden moverse por feriados: confirma en su <a href={cal.fuentes?.['Banco Central']} target="_blank" rel="noopener">calendario estadístico</a>.</li>
+      <li>Actualizado el {cal.generado}. Dato País incorpora los datos nuevos en su actualización diaria (10:00 UTC), por lo que pueden aparecer aquí unas horas después de su publicación oficial.</li>
+    </ul>
+    <Subscribe />
+  </article>
+</Base>
+<style>
+.cal{width:100%;border-collapse:collapse}
+.cal td{padding:8px 10px;border-bottom:1px solid var(--line,#ddd);vertical-align:top}
+.cal .d{white-space:nowrap;width:150px;font-family:'IBM Plex Mono',monospace;font-size:.9rem}
+.cal tr.past{opacity:.45}
+.cal tr.today{background:rgba(228,87,46,.08)}
+</style>

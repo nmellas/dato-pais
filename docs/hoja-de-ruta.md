@@ -16,12 +16,15 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Gráficos con eje de tiempo real, etiquetas compactas y montos en pesos legibles ($14.925 millones); selector de años (desde/hasta, también por URL ?desde=&hasta=).
 - Buscador: «inversión» encuentra formación bruta de capital fijo.
 - /sitemap.xml, /robots.txt, /feed.xml (RSS con las series de dato más reciente) y página /acerca.
+- Formulario de suscripción por correo (follow.it) en Acerca de, Calendario y cada serie.
+- /descargar con territorio: una región, una comuna o panel de todas (formato largo con códigos).
+- /calendario: agenda del INE (mes en curso) y fechas estimadas del BCCh; también en /data/calendario.json. Fuente del pipeline: `pipeline/sources/calendario.py`.
+- Banner compacto en `marca/banner-compacto.png`.
+- El pipeline ignora copias de conflicto de iCloud («archivo 2.json»), que inflaban el catálogo.
 
 ## Siguiente (en este orden)
 
 ### Investigadores
-1. **Descarga combinada regional/comunal:** elegir región o comuna en /descargar (hoy solo series nacionales).
-2. **Calendario de publicaciones:** fechas de IPC, Imacec, ENE y Cuentas Nacionales (calendarios oficiales de INE y BCCh), en una página /calendario.
 3. **Alertas por correo:** sobre el RSS ya publicado, con un servicio externo (requiere cuenta del usuario).
 4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
 

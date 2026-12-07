@@ -6,7 +6,7 @@ interface Props { title: string; description?: string }
 const { title, description = 'Datos económicos de Chile con su fuente: más de 400 series nacionales, regionales y comunales para investigar, descargar y citar.' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
-const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes y método'], ['/acerca', 'Acerca de'] ];
+const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes'], ['/acerca', 'Acerca de'] ];
 ---
 <!doctype html>
 <html lang="es">
@@ -42,6 +42,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
   <footer class="foot">
     <div class="wrap">
       <p>Datos de fuentes oficiales: cada serie enlaza a su fuente original e incluye cómo citarla. Este sitio no altera las cifras; solo las reúne, las documenta y las visualiza.</p>
+      <p class="credit"><a href={`${base}/calendario`}>Calendario de publicaciones</a> · <a href={`${base}/descargar`}>Descarga combinada</a> · <a href={`${base}/api`}>API y acceso para IA</a> · <a href={`${base}/feed.xml`}>RSS</a></p>
       <p class="credit">Desarrollado por Nicolás Mella · <a href="mailto:nmellas@fen.uchile.cl">nmellas@fen.uchile.cl</a></p>
       <p class="credit">© 2026 Dato País. Diseño y código: todos los derechos reservados. Los datos conservan la licencia de su fuente (ver <a href={`${base}/fuentes`}>Fuentes y método</a>).</p>
     </div>
@@ -65,5 +66,6 @@ nav a{color:var(--ink-2);text-decoration:none;font-size:.9rem;padding:4px 0;bord
 nav a:hover{color:var(--ink)} nav a[aria-current]{color:var(--ink);border-color:var(--accent-2)}
 .foot{border-top:1px solid var(--rule);margin-top:96px;padding:36px 0 56px;font-size:.85rem;color:var(--ink-2)}
 .foot p{max-width:62ch}
+@media (max-width:1100px){.brand-sub{display:none} nav{gap:16px}}
 @media (max-width:720px){.bar{height:auto;flex-direction:column;align-items:flex-start;padding:12px 24px;gap:8px} nav{gap:14px}}
 </style>

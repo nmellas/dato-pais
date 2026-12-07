@@ -1,0 +1,171 @@
+{
+ "generado": "2026-12-06",
+ "fuentes": {
+  "INE": "https://www.ine.gob.cl/inicio/agendaestadistica",
+  "Banco Central": "https://www.bcentral.cl/calendario-estadistico"
+ },
+ "publicaciones": [
+  {
+   "fecha": "2026-12-01",
+   "hora": "08:30",
+   "titulo": "Imacec, período octubre 2026",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-imacec"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "08:00",
+   "titulo": "Índice de Precios al Consumidor (IPC), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ipc-general-variacion-12m"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "09:00",
+   "titulo": "Índice de Costos de Transporte (ICT), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "titulo": "Estadísticas Vitales Coyunturales, período septiembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "vitales-nacimientos-comuna"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:00",
+   "titulo": "Índices de Inventarios, período octubre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "09:00",
+   "titulo": "Tasa de Rotación Laboral (TRL), período junio 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "09:00",
+   "titulo": "Índice de Precios de Productor (IPP), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "09:00",
+   "titulo": "Empleo Nacional, período septiembre – noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ene-desocupacion-nacional"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Molienda de Trigo, período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Índices de Ventas de Servicios (IVS), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Índices de Actividad del Comercio (IAC), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Permisos de Edificación Autorizada, período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "08:30",
+   "titulo": "Imacec, período noviembre 2026",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-imacec"
+  },
+  {
+   "fecha": "2027-02-01",
+   "hora": "08:30",
+   "titulo": "Imacec, período diciembre 2026",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-imacec"
+  },
+  {
+   "fecha": "2027-03-01",
+   "hora": "08:30",
+   "titulo": "Imacec, período enero 2027",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-imacec"
+  },
+  {
+   "fecha": "2027-03-18",
+   "hora": "08:30",
+   "titulo": "Cuentas Nacionales trimestrales, 4.º trimestre 2026",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-pib-real-desest"
+  },
+  {
+   "fecha": "2027-04-01",
+   "hora": "08:30",
+   "titulo": "Imacec, período febrero 2027",
+   "fuente": "Banco Central",
+   "url": "https://www.bcentral.cl/calendario-estadistico",
+   "estimada": true,
+   "serie": "bcch-imacec"
+  }
+ ]
+}
