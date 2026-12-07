@@ -13,12 +13,16 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - /descargar: varias series nacionales alineadas, con frecuencia M/Q/A, variación 12 meses, base 100, valores reales (IPC) y en dólares; salida CSV o CSV para Excel.
 - Corrección: el pipeline descarta valores NaN o infinitos (rompían el JSON).
 
+- Gráficos con eje de tiempo real, etiquetas compactas y montos en pesos legibles ($14.925 millones); selector de años (desde/hasta, también por URL ?desde=&hasta=).
+- Buscador: «inversión» encuentra formación bruta de capital fijo.
+- /sitemap.xml, /robots.txt, /feed.xml (RSS con las series de dato más reciente) y página /acerca.
+
 ## Siguiente (en este orden)
 
 ### Investigadores
 1. **Descarga combinada regional/comunal:** elegir región o comuna en /descargar (hoy solo series nacionales).
 2. **Calendario de publicaciones:** fechas de IPC, Imacec, ENE y Cuentas Nacionales (calendarios oficiales de INE y BCCh), en una página /calendario.
-3. **Alertas por RSS:** un `feed.xml` generado en la compilación con las series cuyo último dato cambió. El correo, más adelante, con un servicio externo.
+3. **Alertas por correo:** sobre el RSS ya publicado, con un servicio externo (requiere cuenta del usuario).
 4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
 
 ### Datos
@@ -36,7 +40,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 14. **Modo oscuro** (variables CSS ya centralizadas en global.css) y revisión en el celular.
 
 ### Difusión
-15. Página «Acerca de».
 16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.
-17. SEO: sitemap (`@astrojs/sitemap`) y robots.txt.
+17. SEO: enviar el sitemap a Google Search Console (requiere que el usuario verifique el dominio).
 18. Nota mensual con los datos destacados.

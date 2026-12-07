@@ -6,7 +6,7 @@ interface Props { title: string; description?: string }
 const { title, description = 'Datos económicos de Chile con su fuente: más de 400 series nacionales, regionales y comunales para investigar, descargar y citar.' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
-const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes y método'] ];
+const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran Santiago'], ['/datos', 'Catálogo'], ['/api', 'API'], ['/fuentes', 'Fuentes y método'], ['/acerca', 'Acerca de'] ];
 ---
 <!doctype html>
 <html lang="es">
@@ -21,6 +21,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
   <meta property="og:image" content={new URL(`${base}/og.png`, Astro.site).href} />
   <meta property="og:image:width" content="2400" /><meta property="og:image:height" content="1254" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Dato País" href={`${base}/feed.xml`} />
   <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />

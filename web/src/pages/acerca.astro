@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sources = new Set(datasets.map((d) => d.source)).size;
+---
+<Base title="Acerca de" description="Qué es Dato País, quién lo hace y cómo usarlo para investigar.">
+  <article class="wrap prose">
+    <p class="eyebrow">Acerca de</p>
+    <h1>Datos de Chile en un solo lugar</h1>
+    <p class="lede muted">Dato País reúne {datasets.length} series económicas y sociales de {sources} fuentes oficiales, a nivel nacional, regional y comunal, con su cita y su licencia.</p>
+    <h2>Para qué sirve</h2>
+    <p>Los datos públicos de Chile están repartidos entre el Banco Central, el INE, ministerios, superintendencias y organismos internacionales, cada uno con su formato. Este sitio los ordena en un catálogo único: se buscan, se grafican, se comparan en mapas y se descargan en el mismo formato.</p>
+    <h2>Para investigadores</h2>
+    <ul>
+      <li>Cada serie trae el código para cargarla en Python, R o Stata, y la cita lista en texto o BibTeX.</li>
+      <li>La <a href={`${base}/descargar`}>descarga combinada</a> arma un panel con varias series alineadas, con variación anual, base 100, valores reales o en dólares.</li>
+      <li>La <a href={`${base}/api`}>API</a> no pide clave, y el servidor MCP conecta asistentes de IA a todo el catálogo.</li>
+      <li>Para enterarte de datos nuevos, suscríbete al <a href={`${base}/feed.xml`}>RSS</a>.</li>
+    </ul>
+    <h2>Quién lo hace</h2>
+    <p>Desarrollado por Nicolás Mella. Comentarios, errores y sugerencias de datos: <a href="mailto:nmellas@fen.uchile.cl">nmellas@fen.uchile.cl</a>.</p>
+    <p class="small muted">Dato País no está afiliado a ninguna de las instituciones cuyas cifras publica. Ver <a href={`${base}/fuentes`}>Fuentes y método</a>.</p>
+  </article>
+</Base>
