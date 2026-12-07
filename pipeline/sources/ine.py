@@ -165,6 +165,70 @@ def run_ene():
             c.save_dataset(meta, rows)
         except Exception as e:
             c.record_error(NAME, f"ENE {key}: {e}")
+    _ene_sexo(data, names, url, src)
+
+
+SEX_DEFS = {
+    "desocupacion": ("desocupacion", "Tasa de desocupación", "% de la fuerza de trabajo"),
+    "participacion": ("participacion", "Tasa de participación laboral", "% de la población en edad de trabajar"),
+    "ocupacion": ("ocupacion", "Tasa de ocupación", "% de la población en edad de trabajar"),
+}
+
+
+def _ene_sexo(data, names, url, src):
+    """Indicadores por sexo (hojas H y M, nacional y regionales) y brecha de participación hombres − mujeres."""
+    sheets = {}
+    for sx in ("H", "M"):
+        try:
+            sheets[(sx, None)] = _ene_parse(xl.read_sheet(data, sx))
+            for iso, cut in ENE_REGIONS.items():
+                if f"{sx}_{iso}" in names:
+                    sheets[(sx, cut)] = _ene_parse(xl.read_sheet(data, f"{sx}_{iso}"))
+        except Exception as e:
+            c.record_error(NAME, f"ENE sexo {sx}: {e}")
+    lab = {"H": ("hombres", "hombres"), "M": ("mujeres", "mujeres")}
+    for key, (slug, title, unit) in SEX_DEFS.items():
+        for sx, (word, sl) in lab.items():
+            try:
+                nat = sheets.get((sx, None), {}).get(key, [])
+                meta = _meta(f"ene-{slug}-{sl}-nacional", f"{title}, {word} (ENE, nacional)",
+                             f"{title} de {word} según la ENE, total país, trimestres móviles mensuales.",
+                             "empleo", "pais", "M", unit, src, url,
+                             f"Encuesta Nacional de Empleo (ENE), {title.lower()}, total nacional, {word}",
+                             "Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl", ENE_NOTES)
+                c.save_dataset(meta, [{"date": d, "value": v} for d, v in nat])
+                rows = [{"date": d, "value": v, "region_code": cut, "region": c.REGIONS[cut]}
+                        for (s2, cut), ser in sheets.items() if s2 == sx and cut for d, v in ser.get(key, [])]
+                meta = _meta(f"ene-{slug}-{sl}-regional", f"{title}, {word} (ENE, por región)",
+                             f"{title} de {word} según la ENE, por región, trimestres móviles mensuales.",
+                             "empleo", "region", "M", unit, src, url,
+                             f"Encuesta Nacional de Empleo (ENE), {title.lower()}, por región, {word}",
+                             "Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl", ENE_NOTES)
+                c.save_dataset(meta, rows)
+            except Exception as e:
+                c.record_error(NAME, f"ENE {key} {sx}: {e}")
+    # Brecha de participación (puntos porcentuales)
+    try:
+        def gap(cut):
+            h = dict(sheets.get(("H", cut), {}).get("participacion", []))
+            m = dict(sheets.get(("M", cut), {}).get("participacion", []))
+            return [(d, round(h[d] - m[d], 2)) for d in sorted(h) if d in m]
+        note = ENE_NOTES + " Derivada: tasa de participación de hombres menos la de mujeres (puntos porcentuales)."
+        meta = _meta("ene-brecha-participacion-nacional", "Brecha de género en participación laboral (ENE, nacional)",
+                     "Diferencia entre la tasa de participación laboral de hombres y la de mujeres, total país.",
+                     "empleo", "pais", "M", "puntos porcentuales", src, url,
+                     "Encuesta Nacional de Empleo (ENE), tasas de participación por sexo, total nacional",
+                     "Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl", note)
+        c.save_dataset(meta, [{"date": d, "value": v} for d, v in gap(None)])
+        meta = _meta("ene-brecha-participacion-regional", "Brecha de género en participación laboral (ENE, por región)",
+                     "Diferencia entre la tasa de participación laboral de hombres y la de mujeres, por región.",
+                     "empleo", "region", "M", "puntos porcentuales", src, url,
+                     "Encuesta Nacional de Empleo (ENE), tasas de participación por sexo, por región",
+                     "Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl", note)
+        c.save_dataset(meta, [{"date": d, "value": v, "region_code": cut, "region": c.REGIONS[cut]}
+                              for cut in ENE_REGIONS.values() for d, v in gap(cut)])
+    except Exception as e:
+        c.record_error(NAME, f"ENE brecha: {e}")
 
 
 # ---------------------------------------------------------------- IPC

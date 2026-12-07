@@ -1,0 +1,3204 @@
+﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion)
+# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasas de participación por sexo, por región. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.
+# licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
+date,value,region_code,region
+2010-03,24.1,01,Tarapacá
+2010-04,22.69,01,Tarapacá
+2010-05,21.79,01,Tarapacá
+2010-06,23.41,01,Tarapacá
+2010-07,25.62,01,Tarapacá
+2010-08,25.42,01,Tarapacá
+2010-09,25.71,01,Tarapacá
+2010-10,27.2,01,Tarapacá
+2010-11,26.32,01,Tarapacá
+2010-12,27.06,01,Tarapacá
+2011-01,23.28,01,Tarapacá
+2011-02,23.01,01,Tarapacá
+2011-03,23.56,01,Tarapacá
+2011-04,21.39,01,Tarapacá
+2011-05,22.99,01,Tarapacá
+2011-06,21.02,01,Tarapacá
+2011-07,21.46,01,Tarapacá
+2011-08,22.97,01,Tarapacá
+2011-09,24.26,01,Tarapacá
+2011-10,23.64,01,Tarapacá
+2011-11,23.41,01,Tarapacá
+2011-12,24.06,01,Tarapacá
+2012-01,25.27,01,Tarapacá
+2012-02,25.3,01,Tarapacá
+2012-03,24.62,01,Tarapacá
+2012-04,22.78,01,Tarapacá
+2012-05,20.99,01,Tarapacá
+2012-06,22.05,01,Tarapacá
+2012-07,22.64,01,Tarapacá
+2012-08,22.11,01,Tarapacá
+2012-09,19.12,01,Tarapacá
+2012-10,20.15,01,Tarapacá
+2012-11,20.35,01,Tarapacá
+2012-12,21.12,01,Tarapacá
+2013-01,20.86,01,Tarapacá
+2013-02,23.18,01,Tarapacá
+2013-03,23.85,01,Tarapacá
+2013-04,23.81,01,Tarapacá
+2013-05,23.05,01,Tarapacá
+2013-06,23.12,01,Tarapacá
+2013-07,23.23,01,Tarapacá
+2013-08,22.87,01,Tarapacá
+2013-09,22.76,01,Tarapacá
+2013-10,23.55,01,Tarapacá
+2013-11,24.21,01,Tarapacá
+2013-12,24.64,01,Tarapacá
+2014-01,24.57,01,Tarapacá
+2014-02,24.83,01,Tarapacá
+2014-03,26.5,01,Tarapacá
+2014-04,25.86,01,Tarapacá
+2014-05,27.21,01,Tarapacá
+2014-06,24.88,01,Tarapacá
+2014-07,26.32,01,Tarapacá
+2014-08,25.84,01,Tarapacá
+2014-09,26.98,01,Tarapacá
+2014-10,28.28,01,Tarapacá
+2014-11,28.52,01,Tarapacá
+2014-12,29.4,01,Tarapacá
+2015-01,30.49,01,Tarapacá
+2015-02,28.83,01,Tarapacá
+2015-03,27.13,01,Tarapacá
+2015-04,25.65,01,Tarapacá
+2015-05,24.09,01,Tarapacá
+2015-06,24.69,01,Tarapacá
+2015-07,23.84,01,Tarapacá
+2015-08,23.21,01,Tarapacá
+2015-09,21.47,01,Tarapacá
+2015-10,21.17,01,Tarapacá
+2015-11,19.14,01,Tarapacá
+2015-12,19.7,01,Tarapacá
+2016-01,17.64,01,Tarapacá
+2016-02,18.37,01,Tarapacá
+2016-03,17.81,01,Tarapacá
+2016-04,15.1,01,Tarapacá
+2016-05,18.89,01,Tarapacá
+2016-06,17.77,01,Tarapacá
+2016-07,22.66,01,Tarapacá
+2016-08,20.76,01,Tarapacá
+2016-09,22.24,01,Tarapacá
+2016-10,18.92,01,Tarapacá
+2016-11,19.19,01,Tarapacá
+2016-12,17.24,01,Tarapacá
+2017-01,18.41,01,Tarapacá
+2017-02,19.08,01,Tarapacá
+2017-03,21.15,01,Tarapacá
+2017-04,20.61,01,Tarapacá
+2017-05,22.88,01,Tarapacá
+2017-06,22.11,01,Tarapacá
+2017-07,24.59,01,Tarapacá
+2017-08,21.88,01,Tarapacá
+2017-09,22.56,01,Tarapacá
+2017-10,20.37,01,Tarapacá
+2017-11,21.29,01,Tarapacá
+2017-12,20.47,01,Tarapacá
+2018-01,20.18,01,Tarapacá
+2018-02,19.65,01,Tarapacá
+2018-03,21.67,01,Tarapacá
+2018-04,23.96,01,Tarapacá
+2018-05,21.02,01,Tarapacá
+2018-06,21.63,01,Tarapacá
+2018-07,17.61,01,Tarapacá
+2018-08,20.31,01,Tarapacá
+2018-09,20.05,01,Tarapacá
+2018-10,24.15,01,Tarapacá
+2018-11,23.95,01,Tarapacá
+2018-12,23.85,01,Tarapacá
+2019-01,19.52,01,Tarapacá
+2019-02,20.46,01,Tarapacá
+2019-03,20.18,01,Tarapacá
+2019-04,21.96,01,Tarapacá
+2019-05,22.79,01,Tarapacá
+2019-06,22.39,01,Tarapacá
+2019-07,21.46,01,Tarapacá
+2019-08,20.76,01,Tarapacá
+2019-09,19.98,01,Tarapacá
+2019-10,25.08,01,Tarapacá
+2019-11,23.64,01,Tarapacá
+2019-12,24.2,01,Tarapacá
+2020-01,21.53,01,Tarapacá
+2020-02,23.42,01,Tarapacá
+2020-03,23.14,01,Tarapacá
+2020-04,26.8,01,Tarapacá
+2020-05,25.46,01,Tarapacá
+2020-06,25.99,01,Tarapacá
+2020-07,20.85,01,Tarapacá
+2020-08,22.4,01,Tarapacá
+2020-09,19.94,01,Tarapacá
+2020-10,20.95,01,Tarapacá
+2020-11,20.55,01,Tarapacá
+2020-12,22.83,01,Tarapacá
+2021-01,20.65,01,Tarapacá
+2021-02,16.88,01,Tarapacá
+2021-03,16.47,01,Tarapacá
+2021-04,17.74,01,Tarapacá
+2021-05,20.09,01,Tarapacá
+2021-06,20.71,01,Tarapacá
+2021-07,21.48,01,Tarapacá
+2021-08,21.34,01,Tarapacá
+2021-09,21.66,01,Tarapacá
+2021-10,18.68,01,Tarapacá
+2021-11,16.42,01,Tarapacá
+2021-12,16.92,01,Tarapacá
+2022-01,18.55,01,Tarapacá
+2022-02,19.2,01,Tarapacá
+2022-03,18.95,01,Tarapacá
+2022-04,16.53,01,Tarapacá
+2022-05,16.07,01,Tarapacá
+2022-06,17.94,01,Tarapacá
+2022-07,16.73,01,Tarapacá
+2022-08,16.72,01,Tarapacá
+2022-09,17.74,01,Tarapacá
+2022-10,17.79,01,Tarapacá
+2022-11,17.17,01,Tarapacá
+2022-12,16.31,01,Tarapacá
+2023-01,16.91,01,Tarapacá
+2023-02,19.23,01,Tarapacá
+2023-03,17.23,01,Tarapacá
+2023-04,18.07,01,Tarapacá
+2023-05,18.38,01,Tarapacá
+2023-06,18.37,01,Tarapacá
+2023-07,19.46,01,Tarapacá
+2023-08,18.28,01,Tarapacá
+2023-09,18.93,01,Tarapacá
+2023-10,18.18,01,Tarapacá
+2023-11,17.88,01,Tarapacá
+2023-12,16.6,01,Tarapacá
+2024-01,15.14,01,Tarapacá
+2024-02,16.52,01,Tarapacá
+2024-03,18.31,01,Tarapacá
+2024-04,19.81,01,Tarapacá
+2024-05,19.42,01,Tarapacá
+2024-06,19.15,01,Tarapacá
+2024-07,18.86,01,Tarapacá
+2024-08,20.82,01,Tarapacá
+2024-09,20.54,01,Tarapacá
+2024-10,20.55,01,Tarapacá
+2024-11,20.32,01,Tarapacá
+2024-12,20.22,01,Tarapacá
+2025-01,21.68,01,Tarapacá
+2025-02,24.06,01,Tarapacá
+2025-03,25.92,01,Tarapacá
+2025-04,24.12,01,Tarapacá
+2025-05,20.52,01,Tarapacá
+2025-06,18.62,01,Tarapacá
+2025-07,19.66,01,Tarapacá
+2025-08,18.36,01,Tarapacá
+2025-09,18.23,01,Tarapacá
+2025-10,17.75,01,Tarapacá
+2025-11,18.56,01,Tarapacá
+2025-12,17.29,01,Tarapacá
+2026-01,17.33,01,Tarapacá
+2026-02,15.96,01,Tarapacá
+2026-03,16.87,01,Tarapacá
+2026-04,16.84,01,Tarapacá
+2026-05,15.32,01,Tarapacá
+2026-06,14.23,01,Tarapacá
+2026-07,12.94,01,Tarapacá
+2026-08,12.13,01,Tarapacá
+2026-09,12.28,01,Tarapacá
+2026-10,10.53,01,Tarapacá
+2010-03,34.53,02,Antofagasta
+2010-04,31.03,02,Antofagasta
+2010-05,31.14,02,Antofagasta
+2010-06,31.88,02,Antofagasta
+2010-07,33.4,02,Antofagasta
+2010-08,33.99,02,Antofagasta
+2010-09,34.41,02,Antofagasta
+2010-10,34.28,02,Antofagasta
+2010-11,33.65,02,Antofagasta
+2010-12,30.67,02,Antofagasta
+2011-01,30.38,02,Antofagasta
+2011-02,32.08,02,Antofagasta
+2011-03,31.63,02,Antofagasta
+2011-04,32.57,02,Antofagasta
+2011-05,32.22,02,Antofagasta
+2011-06,33.27,02,Antofagasta
+2011-07,34.37,02,Antofagasta
+2011-08,33.91,02,Antofagasta
+2011-09,32.74,02,Antofagasta
+2011-10,31.73,02,Antofagasta
+2011-11,31.29,02,Antofagasta
+2011-12,31.65,02,Antofagasta
+2012-01,31.69,02,Antofagasta
+2012-02,31.06,02,Antofagasta
+2012-03,30.51,02,Antofagasta
+2012-04,31.94,02,Antofagasta
+2012-05,32.73,02,Antofagasta
+2012-06,33.9,02,Antofagasta
+2012-07,34.43,02,Antofagasta
+2012-08,34.78,02,Antofagasta
+2012-09,34.9,02,Antofagasta
+2012-10,33.54,02,Antofagasta
+2012-11,34.11,02,Antofagasta
+2012-12,33.12,02,Antofagasta
+2013-01,33.8,02,Antofagasta
+2013-02,34.26,02,Antofagasta
+2013-03,33.79,02,Antofagasta
+2013-04,32.54,02,Antofagasta
+2013-05,33.67,02,Antofagasta
+2013-06,34.59,02,Antofagasta
+2013-07,35.96,02,Antofagasta
+2013-08,33.31,02,Antofagasta
+2013-09,34.48,02,Antofagasta
+2013-10,35.51,02,Antofagasta
+2013-11,35.5,02,Antofagasta
+2013-12,35.41,02,Antofagasta
+2014-01,34.68,02,Antofagasta
+2014-02,35.79,02,Antofagasta
+2014-03,35.6,02,Antofagasta
+2014-04,35.77,02,Antofagasta
+2014-05,35.92,02,Antofagasta
+2014-06,35.06,02,Antofagasta
+2014-07,33.52,02,Antofagasta
+2014-08,33.19,02,Antofagasta
+2014-09,32.47,02,Antofagasta
+2014-10,29.36,02,Antofagasta
+2014-11,29.19,02,Antofagasta
+2014-12,27.5,02,Antofagasta
+2015-01,30.9,02,Antofagasta
+2015-02,31.0,02,Antofagasta
+2015-03,31.79,02,Antofagasta
+2015-04,29.99,02,Antofagasta
+2015-05,28.62,02,Antofagasta
+2015-06,28.07,02,Antofagasta
+2015-07,28.01,02,Antofagasta
+2015-08,27.05,02,Antofagasta
+2015-09,26.49,02,Antofagasta
+2015-10,26.32,02,Antofagasta
+2015-11,25.66,02,Antofagasta
+2015-12,25.49,02,Antofagasta
+2016-01,26.04,02,Antofagasta
+2016-02,26.49,02,Antofagasta
+2016-03,28.13,02,Antofagasta
+2016-04,28.18,02,Antofagasta
+2016-05,27.15,02,Antofagasta
+2016-06,26.71,02,Antofagasta
+2016-07,26.54,02,Antofagasta
+2016-08,25.09,02,Antofagasta
+2016-09,26.89,02,Antofagasta
+2016-10,28.0,02,Antofagasta
+2016-11,29.25,02,Antofagasta
+2016-12,27.57,02,Antofagasta
+2017-01,26.17,02,Antofagasta
+2017-02,27.42,02,Antofagasta
+2017-03,28.04,02,Antofagasta
+2017-04,29.24,02,Antofagasta
+2017-05,28.37,02,Antofagasta
+2017-06,28.42,02,Antofagasta
+2017-07,27.06,02,Antofagasta
+2017-08,26.24,02,Antofagasta
+2017-09,22.44,02,Antofagasta
+2017-10,21.47,02,Antofagasta
+2017-11,20.65,02,Antofagasta
+2017-12,21.66,02,Antofagasta
+2018-01,21.88,02,Antofagasta
+2018-02,26.29,02,Antofagasta
+2018-03,25.9,02,Antofagasta
+2018-04,26.69,02,Antofagasta
+2018-05,25.31,02,Antofagasta
+2018-06,24.61,02,Antofagasta
+2018-07,25.47,02,Antofagasta
+2018-08,25.24,02,Antofagasta
+2018-09,26.14,02,Antofagasta
+2018-10,23.92,02,Antofagasta
+2018-11,21.97,02,Antofagasta
+2018-12,23.27,02,Antofagasta
+2019-01,21.17,02,Antofagasta
+2019-02,21.43,02,Antofagasta
+2019-03,23.21,02,Antofagasta
+2019-04,25.25,02,Antofagasta
+2019-05,24.33,02,Antofagasta
+2019-06,24.78,02,Antofagasta
+2019-07,22.91,02,Antofagasta
+2019-08,23.09,02,Antofagasta
+2019-09,23.52,02,Antofagasta
+2019-10,23.35,02,Antofagasta
+2019-11,23.3,02,Antofagasta
+2019-12,20.72,02,Antofagasta
+2020-01,20.84,02,Antofagasta
+2020-02,19.6,02,Antofagasta
+2020-03,19.12,02,Antofagasta
+2020-04,21.44,02,Antofagasta
+2020-05,24.33,02,Antofagasta
+2020-06,24.75,02,Antofagasta
+2020-07,22.2,02,Antofagasta
+2020-08,22.04,02,Antofagasta
+2020-09,21.06,02,Antofagasta
+2020-10,21.93,02,Antofagasta
+2020-11,23.79,02,Antofagasta
+2020-12,23.88,02,Antofagasta
+2021-01,23.56,02,Antofagasta
+2021-02,22.17,02,Antofagasta
+2021-03,23.21,02,Antofagasta
+2021-04,26.08,02,Antofagasta
+2021-05,24.79,02,Antofagasta
+2021-06,25.19,02,Antofagasta
+2021-07,24.12,02,Antofagasta
+2021-08,24.42,02,Antofagasta
+2021-09,24.32,02,Antofagasta
+2021-10,24.15,02,Antofagasta
+2021-11,24.68,02,Antofagasta
+2021-12,24.55,02,Antofagasta
+2022-01,25.07,02,Antofagasta
+2022-02,25.4,02,Antofagasta
+2022-03,24.79,02,Antofagasta
+2022-04,23.07,02,Antofagasta
+2022-05,21.85,02,Antofagasta
+2022-06,22.89,02,Antofagasta
+2022-07,23.69,02,Antofagasta
+2022-08,24.85,02,Antofagasta
+2022-09,24.79,02,Antofagasta
+2022-10,24.53,02,Antofagasta
+2022-11,25.54,02,Antofagasta
+2022-12,24.59,02,Antofagasta
+2023-01,25.08,02,Antofagasta
+2023-02,22.77,02,Antofagasta
+2023-03,22.21,02,Antofagasta
+2023-04,21.86,02,Antofagasta
+2023-05,22.56,02,Antofagasta
+2023-06,22.46,02,Antofagasta
+2023-07,21.05,02,Antofagasta
+2023-08,20.58,02,Antofagasta
+2023-09,19.89,02,Antofagasta
+2023-10,21.53,02,Antofagasta
+2023-11,21.18,02,Antofagasta
+2023-12,22.85,02,Antofagasta
+2024-01,22.66,02,Antofagasta
+2024-02,22.21,02,Antofagasta
+2024-03,21.42,02,Antofagasta
+2024-04,20.67,02,Antofagasta
+2024-05,20.74,02,Antofagasta
+2024-06,19.91,02,Antofagasta
+2024-07,20.52,02,Antofagasta
+2024-08,21.27,02,Antofagasta
+2024-09,21.43,02,Antofagasta
+2024-10,19.92,02,Antofagasta
+2024-11,19.78,02,Antofagasta
+2024-12,21.24,02,Antofagasta
+2025-01,21.82,02,Antofagasta
+2025-02,21.11,02,Antofagasta
+2025-03,22.08,02,Antofagasta
+2025-04,21.84,02,Antofagasta
+2025-05,20.49,02,Antofagasta
+2025-06,19.08,02,Antofagasta
+2025-07,19.12,02,Antofagasta
+2025-08,21.4,02,Antofagasta
+2025-09,21.92,02,Antofagasta
+2025-10,22.11,02,Antofagasta
+2025-11,20.11,02,Antofagasta
+2025-12,18.0,02,Antofagasta
+2026-01,19.29,02,Antofagasta
+2026-02,20.38,02,Antofagasta
+2026-03,21.19,02,Antofagasta
+2026-04,21.54,02,Antofagasta
+2026-05,21.12,02,Antofagasta
+2026-06,20.41,02,Antofagasta
+2026-07,19.84,02,Antofagasta
+2026-08,20.54,02,Antofagasta
+2026-09,21.3,02,Antofagasta
+2026-10,21.76,02,Antofagasta
+2010-03,37.3,03,Atacama
+2010-04,36.65,03,Atacama
+2010-05,33.97,03,Atacama
+2010-06,35.0,03,Atacama
+2010-07,34.43,03,Atacama
+2010-08,33.87,03,Atacama
+2010-09,32.73,03,Atacama
+2010-10,32.76,03,Atacama
+2010-11,34.29,03,Atacama
+2010-12,31.99,03,Atacama
+2011-01,31.11,03,Atacama
+2011-02,30.97,03,Atacama
+2011-03,32.93,03,Atacama
+2011-04,34.61,03,Atacama
+2011-05,35.25,03,Atacama
+2011-06,35.7,03,Atacama
+2011-07,33.12,03,Atacama
+2011-08,33.19,03,Atacama
+2011-09,31.27,03,Atacama
+2011-10,33.29,03,Atacama
+2011-11,29.75,03,Atacama
+2011-12,30.45,03,Atacama
+2012-01,31.19,03,Atacama
+2012-02,32.7,03,Atacama
+2012-03,33.76,03,Atacama
+2012-04,32.82,03,Atacama
+2012-05,32.66,03,Atacama
+2012-06,31.9,03,Atacama
+2012-07,32.51,03,Atacama
+2012-08,31.63,03,Atacama
+2012-09,30.88,03,Atacama
+2012-10,31.7,03,Atacama
+2012-11,32.72,03,Atacama
+2012-12,31.72,03,Atacama
+2013-01,31.02,03,Atacama
+2013-02,30.69,03,Atacama
+2013-03,31.82,03,Atacama
+2013-04,29.66,03,Atacama
+2013-05,30.05,03,Atacama
+2013-06,29.69,03,Atacama
+2013-07,28.85,03,Atacama
+2013-08,27.47,03,Atacama
+2013-09,26.49,03,Atacama
+2013-10,26.15,03,Atacama
+2013-11,26.73,03,Atacama
+2013-12,26.65,03,Atacama
+2014-01,26.56,03,Atacama
+2014-02,27.04,03,Atacama
+2014-03,28.33,03,Atacama
+2014-04,27.23,03,Atacama
+2014-05,25.39,03,Atacama
+2014-06,26.4,03,Atacama
+2014-07,29.05,03,Atacama
+2014-08,29.81,03,Atacama
+2014-09,28.1,03,Atacama
+2014-10,28.31,03,Atacama
+2014-11,26.91,03,Atacama
+2014-12,26.54,03,Atacama
+2015-01,27.0,03,Atacama
+2015-02,26.95,03,Atacama
+2015-03,29.18,03,Atacama
+2015-04,25.75,03,Atacama
+2015-05,28.46,03,Atacama
+2015-06,26.96,03,Atacama
+2015-07,26.2,03,Atacama
+2015-08,24.02,03,Atacama
+2015-09,24.8,03,Atacama
+2015-10,26.43,03,Atacama
+2015-11,26.68,03,Atacama
+2015-12,27.59,03,Atacama
+2016-01,27.4,03,Atacama
+2016-02,29.35,03,Atacama
+2016-03,25.84,03,Atacama
+2016-04,25.59,03,Atacama
+2016-05,23.76,03,Atacama
+2016-06,24.48,03,Atacama
+2016-07,23.05,03,Atacama
+2016-08,23.66,03,Atacama
+2016-09,22.73,03,Atacama
+2016-10,24.34,03,Atacama
+2016-11,26.79,03,Atacama
+2016-12,28.04,03,Atacama
+2017-01,26.61,03,Atacama
+2017-02,27.36,03,Atacama
+2017-03,26.33,03,Atacama
+2017-04,26.44,03,Atacama
+2017-05,25.87,03,Atacama
+2017-06,27.08,03,Atacama
+2017-07,27.49,03,Atacama
+2017-08,26.14,03,Atacama
+2017-09,25.27,03,Atacama
+2017-10,25.33,03,Atacama
+2017-11,24.73,03,Atacama
+2017-12,25.39,03,Atacama
+2018-01,26.14,03,Atacama
+2018-02,26.78,03,Atacama
+2018-03,26.81,03,Atacama
+2018-04,24.74,03,Atacama
+2018-05,24.46,03,Atacama
+2018-06,23.51,03,Atacama
+2018-07,23.97,03,Atacama
+2018-08,23.5,03,Atacama
+2018-09,22.22,03,Atacama
+2018-10,21.27,03,Atacama
+2018-11,20.75,03,Atacama
+2018-12,20.06,03,Atacama
+2019-01,21.22,03,Atacama
+2019-02,21.45,03,Atacama
+2019-03,21.6,03,Atacama
+2019-04,21.94,03,Atacama
+2019-05,21.58,03,Atacama
+2019-06,21.52,03,Atacama
+2019-07,20.44,03,Atacama
+2019-08,20.01,03,Atacama
+2019-09,18.14,03,Atacama
+2019-10,19.85,03,Atacama
+2019-11,21.14,03,Atacama
+2019-12,21.99,03,Atacama
+2020-01,25.41,03,Atacama
+2020-02,25.84,03,Atacama
+2020-03,27.0,03,Atacama
+2020-04,26.72,03,Atacama
+2020-05,26.38,03,Atacama
+2020-06,26.03,03,Atacama
+2020-07,28.3,03,Atacama
+2020-08,26.63,03,Atacama
+2020-09,27.11,03,Atacama
+2020-10,24.76,03,Atacama
+2020-11,28.05,03,Atacama
+2020-12,26.49,03,Atacama
+2021-01,24.41,03,Atacama
+2021-02,23.41,03,Atacama
+2021-03,24.83,03,Atacama
+2021-04,26.27,03,Atacama
+2021-05,24.22,03,Atacama
+2021-06,24.7,03,Atacama
+2021-07,23.71,03,Atacama
+2021-08,25.11,03,Atacama
+2021-09,24.54,03,Atacama
+2021-10,23.6,03,Atacama
+2021-11,25.48,03,Atacama
+2021-12,25.81,03,Atacama
+2022-01,25.79,03,Atacama
+2022-02,24.25,03,Atacama
+2022-03,24.23,03,Atacama
+2022-04,23.52,03,Atacama
+2022-05,22.94,03,Atacama
+2022-06,22.75,03,Atacama
+2022-07,23.42,03,Atacama
+2022-08,22.6,03,Atacama
+2022-09,21.56,03,Atacama
+2022-10,20.56,03,Atacama
+2022-11,18.96,03,Atacama
+2022-12,18.96,03,Atacama
+2023-01,18.77,03,Atacama
+2023-02,19.39,03,Atacama
+2023-03,19.83,03,Atacama
+2023-04,19.0,03,Atacama
+2023-05,19.03,03,Atacama
+2023-06,19.35,03,Atacama
+2023-07,19.54,03,Atacama
+2023-08,20.63,03,Atacama
+2023-09,20.88,03,Atacama
+2023-10,20.2,03,Atacama
+2023-11,19.02,03,Atacama
+2023-12,17.99,03,Atacama
+2024-01,19.94,03,Atacama
+2024-02,21.19,03,Atacama
+2024-03,21.21,03,Atacama
+2024-04,20.59,03,Atacama
+2024-05,20.54,03,Atacama
+2024-06,20.57,03,Atacama
+2024-07,23.74,03,Atacama
+2024-08,22.49,03,Atacama
+2024-09,21.98,03,Atacama
+2024-10,19.41,03,Atacama
+2024-11,19.31,03,Atacama
+2024-12,18.81,03,Atacama
+2025-01,21.58,03,Atacama
+2025-02,21.92,03,Atacama
+2025-03,21.78,03,Atacama
+2025-04,18.07,03,Atacama
+2025-05,18.77,03,Atacama
+2025-06,19.52,03,Atacama
+2025-07,20.2,03,Atacama
+2025-08,20.94,03,Atacama
+2025-09,20.17,03,Atacama
+2025-10,22.51,03,Atacama
+2025-11,19.28,03,Atacama
+2025-12,18.47,03,Atacama
+2026-01,15.68,03,Atacama
+2026-02,18.28,03,Atacama
+2026-03,19.32,03,Atacama
+2026-04,19.43,03,Atacama
+2026-05,18.06,03,Atacama
+2026-06,17.81,03,Atacama
+2026-07,18.73,03,Atacama
+2026-08,19.32,03,Atacama
+2026-09,19.42,03,Atacama
+2026-10,19.23,03,Atacama
+2010-03,31.26,04,Coquimbo
+2010-04,32.3,04,Coquimbo
+2010-05,32.01,04,Coquimbo
+2010-06,30.99,04,Coquimbo
+2010-07,30.52,04,Coquimbo
+2010-08,29.67,04,Coquimbo
+2010-09,30.7,04,Coquimbo
+2010-10,31.93,04,Coquimbo
+2010-11,31.99,04,Coquimbo
+2010-12,32.81,04,Coquimbo
+2011-01,31.76,04,Coquimbo
+2011-02,30.94,04,Coquimbo
+2011-03,28.91,04,Coquimbo
+2011-04,26.32,04,Coquimbo
+2011-05,26.26,04,Coquimbo
+2011-06,27.31,04,Coquimbo
+2011-07,27.92,04,Coquimbo
+2011-08,28.24,04,Coquimbo
+2011-09,27.88,04,Coquimbo
+2011-10,27.56,04,Coquimbo
+2011-11,29.17,04,Coquimbo
+2011-12,29.64,04,Coquimbo
+2012-01,29.66,04,Coquimbo
+2012-02,29.16,04,Coquimbo
+2012-03,28.64,04,Coquimbo
+2012-04,28.78,04,Coquimbo
+2012-05,27.89,04,Coquimbo
+2012-06,28.69,04,Coquimbo
+2012-07,30.37,04,Coquimbo
+2012-08,29.59,04,Coquimbo
+2012-09,28.3,04,Coquimbo
+2012-10,29.06,04,Coquimbo
+2012-11,28.33,04,Coquimbo
+2012-12,29.26,04,Coquimbo
+2013-01,27.94,04,Coquimbo
+2013-02,28.39,04,Coquimbo
+2013-03,28.76,04,Coquimbo
+2013-04,28.31,04,Coquimbo
+2013-05,27.95,04,Coquimbo
+2013-06,28.63,04,Coquimbo
+2013-07,28.62,04,Coquimbo
+2013-08,27.37,04,Coquimbo
+2013-09,26.3,04,Coquimbo
+2013-10,25.61,04,Coquimbo
+2013-11,26.27,04,Coquimbo
+2013-12,26.65,04,Coquimbo
+2014-01,26.68,04,Coquimbo
+2014-02,26.34,04,Coquimbo
+2014-03,26.48,04,Coquimbo
+2014-04,26.39,04,Coquimbo
+2014-05,26.55,04,Coquimbo
+2014-06,27.41,04,Coquimbo
+2014-07,26.32,04,Coquimbo
+2014-08,26.2,04,Coquimbo
+2014-09,26.15,04,Coquimbo
+2014-10,26.88,04,Coquimbo
+2014-11,26.89,04,Coquimbo
+2014-12,25.32,04,Coquimbo
+2015-01,26.19,04,Coquimbo
+2015-02,27.69,04,Coquimbo
+2015-03,29.31,04,Coquimbo
+2015-04,30.1,04,Coquimbo
+2015-05,29.16,04,Coquimbo
+2015-06,28.95,04,Coquimbo
+2015-07,27.33,04,Coquimbo
+2015-08,24.29,04,Coquimbo
+2015-09,23.79,04,Coquimbo
+2015-10,24.1,04,Coquimbo
+2015-11,25.39,04,Coquimbo
+2015-12,24.96,04,Coquimbo
+2016-01,25.52,04,Coquimbo
+2016-02,25.86,04,Coquimbo
+2016-03,25.34,04,Coquimbo
+2016-04,25.32,04,Coquimbo
+2016-05,24.23,04,Coquimbo
+2016-06,25.05,04,Coquimbo
+2016-07,23.36,04,Coquimbo
+2016-08,23.97,04,Coquimbo
+2016-09,23.08,04,Coquimbo
+2016-10,22.05,04,Coquimbo
+2016-11,21.76,04,Coquimbo
+2016-12,21.48,04,Coquimbo
+2017-01,22.33,04,Coquimbo
+2017-02,24.29,04,Coquimbo
+2017-03,24.11,04,Coquimbo
+2017-04,22.54,04,Coquimbo
+2017-05,22.55,04,Coquimbo
+2017-06,22.63,04,Coquimbo
+2017-07,22.81,04,Coquimbo
+2017-08,24.34,04,Coquimbo
+2017-09,23.57,04,Coquimbo
+2017-10,23.71,04,Coquimbo
+2017-11,23.2,04,Coquimbo
+2017-12,24.3,04,Coquimbo
+2018-01,25.87,04,Coquimbo
+2018-02,26.12,04,Coquimbo
+2018-03,25.58,04,Coquimbo
+2018-04,23.72,04,Coquimbo
+2018-05,21.91,04,Coquimbo
+2018-06,21.62,04,Coquimbo
+2018-07,22.08,04,Coquimbo
+2018-08,21.71,04,Coquimbo
+2018-09,21.72,04,Coquimbo
+2018-10,22.44,04,Coquimbo
+2018-11,22.68,04,Coquimbo
+2018-12,22.26,04,Coquimbo
+2019-01,23.72,04,Coquimbo
+2019-02,24.15,04,Coquimbo
+2019-03,23.43,04,Coquimbo
+2019-04,22.42,04,Coquimbo
+2019-05,21.05,04,Coquimbo
+2019-06,23.67,04,Coquimbo
+2019-07,24.49,04,Coquimbo
+2019-08,24.29,04,Coquimbo
+2019-09,23.25,04,Coquimbo
+2019-10,21.68,04,Coquimbo
+2019-11,23.08,04,Coquimbo
+2019-12,23.38,04,Coquimbo
+2020-01,22.1,04,Coquimbo
+2020-02,21.19,04,Coquimbo
+2020-03,20.67,04,Coquimbo
+2020-04,23.02,04,Coquimbo
+2020-05,26.65,04,Coquimbo
+2020-06,26.48,04,Coquimbo
+2020-07,23.42,04,Coquimbo
+2020-08,20.56,04,Coquimbo
+2020-09,21.4,04,Coquimbo
+2020-10,22.8,04,Coquimbo
+2020-11,21.55,04,Coquimbo
+2020-12,22.39,04,Coquimbo
+2021-01,24.67,04,Coquimbo
+2021-02,25.36,04,Coquimbo
+2021-03,24.75,04,Coquimbo
+2021-04,24.25,04,Coquimbo
+2021-05,24.1,04,Coquimbo
+2021-06,24.11,04,Coquimbo
+2021-07,24.77,04,Coquimbo
+2021-08,25.12,04,Coquimbo
+2021-09,25.24,04,Coquimbo
+2021-10,24.37,04,Coquimbo
+2021-11,25.15,04,Coquimbo
+2021-12,23.72,04,Coquimbo
+2022-01,23.78,04,Coquimbo
+2022-02,22.7,04,Coquimbo
+2022-03,22.63,04,Coquimbo
+2022-04,22.61,04,Coquimbo
+2022-05,22.51,04,Coquimbo
+2022-06,23.01,04,Coquimbo
+2022-07,22.94,04,Coquimbo
+2022-08,25.14,04,Coquimbo
+2022-09,25.72,04,Coquimbo
+2022-10,26.13,04,Coquimbo
+2022-11,24.78,04,Coquimbo
+2022-12,23.5,04,Coquimbo
+2023-01,22.94,04,Coquimbo
+2023-02,23.79,04,Coquimbo
+2023-03,21.9,04,Coquimbo
+2023-04,21.99,04,Coquimbo
+2023-05,21.87,04,Coquimbo
+2023-06,22.82,04,Coquimbo
+2023-07,22.19,04,Coquimbo
+2023-08,20.78,04,Coquimbo
+2023-09,20.35,04,Coquimbo
+2023-10,21.47,04,Coquimbo
+2023-11,22.91,04,Coquimbo
+2023-12,23.1,04,Coquimbo
+2024-01,21.46,04,Coquimbo
+2024-02,21.36,04,Coquimbo
+2024-03,20.97,04,Coquimbo
+2024-04,21.55,04,Coquimbo
+2024-05,21.86,04,Coquimbo
+2024-06,22.82,04,Coquimbo
+2024-07,22.01,04,Coquimbo
+2024-08,22.63,04,Coquimbo
+2024-09,22.72,04,Coquimbo
+2024-10,25.07,04,Coquimbo
+2024-11,22.4,04,Coquimbo
+2024-12,21.78,04,Coquimbo
+2025-01,21.71,04,Coquimbo
+2025-02,23.02,04,Coquimbo
+2025-03,22.09,04,Coquimbo
+2025-04,21.61,04,Coquimbo
+2025-05,21.05,04,Coquimbo
+2025-06,21.31,04,Coquimbo
+2025-07,20.9,04,Coquimbo
+2025-08,20.0,04,Coquimbo
+2025-09,20.92,04,Coquimbo
+2025-10,20.25,04,Coquimbo
+2025-11,21.59,04,Coquimbo
+2025-12,20.75,04,Coquimbo
+2026-01,20.83,04,Coquimbo
+2026-02,19.05,04,Coquimbo
+2026-03,19.94,04,Coquimbo
+2026-04,18.47,04,Coquimbo
+2026-05,18.35,04,Coquimbo
+2026-06,17.86,04,Coquimbo
+2026-07,19.4,04,Coquimbo
+2026-08,19.85,04,Coquimbo
+2026-09,20.29,04,Coquimbo
+2026-10,18.16,04,Coquimbo
+2010-03,26.3,05,Valparaíso
+2010-04,26.44,05,Valparaíso
+2010-05,27.49,05,Valparaíso
+2010-06,27.93,05,Valparaíso
+2010-07,27.52,05,Valparaíso
+2010-08,25.96,05,Valparaíso
+2010-09,25.03,05,Valparaíso
+2010-10,24.86,05,Valparaíso
+2010-11,24.48,05,Valparaíso
+2010-12,25.05,05,Valparaíso
+2011-01,24.5,05,Valparaíso
+2011-02,26.27,05,Valparaíso
+2011-03,26.86,05,Valparaíso
+2011-04,27.58,05,Valparaíso
+2011-05,26.35,05,Valparaíso
+2011-06,25.59,05,Valparaíso
+2011-07,25.43,05,Valparaíso
+2011-08,25.09,05,Valparaíso
+2011-09,24.62,05,Valparaíso
+2011-10,22.88,05,Valparaíso
+2011-11,23.7,05,Valparaíso
+2011-12,23.78,05,Valparaíso
+2012-01,25.29,05,Valparaíso
+2012-02,25.22,05,Valparaíso
+2012-03,24.79,05,Valparaíso
+2012-04,23.06,05,Valparaíso
+2012-05,23.69,05,Valparaíso
+2012-06,23.91,05,Valparaíso
+2012-07,24.2,05,Valparaíso
+2012-08,23.39,05,Valparaíso
+2012-09,22.98,05,Valparaíso
+2012-10,23.51,05,Valparaíso
+2012-11,23.61,05,Valparaíso
+2012-12,23.79,05,Valparaíso
+2013-01,24.48,05,Valparaíso
+2013-02,24.24,05,Valparaíso
+2013-03,23.2,05,Valparaíso
+2013-04,22.86,05,Valparaíso
+2013-05,22.7,05,Valparaíso
+2013-06,23.1,05,Valparaíso
+2013-07,22.64,05,Valparaíso
+2013-08,22.71,05,Valparaíso
+2013-09,23.12,05,Valparaíso
+2013-10,23.26,05,Valparaíso
+2013-11,22.36,05,Valparaíso
+2013-12,22.29,05,Valparaíso
+2014-01,23.68,05,Valparaíso
+2014-02,23.5,05,Valparaíso
+2014-03,23.5,05,Valparaíso
+2014-04,22.79,05,Valparaíso
+2014-05,23.15,05,Valparaíso
+2014-06,23.79,05,Valparaíso
+2014-07,24.27,05,Valparaíso
+2014-08,24.59,05,Valparaíso
+2014-09,24.33,05,Valparaíso
+2014-10,25.38,05,Valparaíso
+2014-11,25.81,05,Valparaíso
+2014-12,25.78,05,Valparaíso
+2015-01,25.4,05,Valparaíso
+2015-02,24.44,05,Valparaíso
+2015-03,23.76,05,Valparaíso
+2015-04,23.73,05,Valparaíso
+2015-05,22.52,05,Valparaíso
+2015-06,22.67,05,Valparaíso
+2015-07,22.69,05,Valparaíso
+2015-08,23.75,05,Valparaíso
+2015-09,23.02,05,Valparaíso
+2015-10,22.9,05,Valparaíso
+2015-11,22.87,05,Valparaíso
+2015-12,23.71,05,Valparaíso
+2016-01,22.84,05,Valparaíso
+2016-02,22.74,05,Valparaíso
+2016-03,22.41,05,Valparaíso
+2016-04,22.93,05,Valparaíso
+2016-05,24.45,05,Valparaíso
+2016-06,25.18,05,Valparaíso
+2016-07,23.39,05,Valparaíso
+2016-08,22.95,05,Valparaíso
+2016-09,21.56,05,Valparaíso
+2016-10,22.04,05,Valparaíso
+2016-11,21.34,05,Valparaíso
+2016-12,21.59,05,Valparaíso
+2017-01,21.47,05,Valparaíso
+2017-02,21.21,05,Valparaíso
+2017-03,22.01,05,Valparaíso
+2017-04,22.9,05,Valparaíso
+2017-05,23.17,05,Valparaíso
+2017-06,23.02,05,Valparaíso
+2017-07,23.09,05,Valparaíso
+2017-08,22.61,05,Valparaíso
+2017-09,22.64,05,Valparaíso
+2017-10,22.21,05,Valparaíso
+2017-11,21.63,05,Valparaíso
+2017-12,20.69,05,Valparaíso
+2018-01,21.28,05,Valparaíso
+2018-02,22.2,05,Valparaíso
+2018-03,21.6,05,Valparaíso
+2018-04,22.45,05,Valparaíso
+2018-05,22.89,05,Valparaíso
+2018-06,23.98,05,Valparaíso
+2018-07,23.46,05,Valparaíso
+2018-08,23.08,05,Valparaíso
+2018-09,21.88,05,Valparaíso
+2018-10,21.42,05,Valparaíso
+2018-11,21.13,05,Valparaíso
+2018-12,21.05,05,Valparaíso
+2019-01,20.94,05,Valparaíso
+2019-02,22.02,05,Valparaíso
+2019-03,22.23,05,Valparaíso
+2019-04,21.79,05,Valparaíso
+2019-05,20.36,05,Valparaíso
+2019-06,20.48,05,Valparaíso
+2019-07,20.34,05,Valparaíso
+2019-08,20.94,05,Valparaíso
+2019-09,20.47,05,Valparaíso
+2019-10,20.23,05,Valparaíso
+2019-11,22.05,05,Valparaíso
+2019-12,22.88,05,Valparaíso
+2020-01,23.86,05,Valparaíso
+2020-02,22.7,05,Valparaíso
+2020-03,22.83,05,Valparaíso
+2020-04,23.09,05,Valparaíso
+2020-05,22.45,05,Valparaíso
+2020-06,21.43,05,Valparaíso
+2020-07,20.61,05,Valparaíso
+2020-08,20.3,05,Valparaíso
+2020-09,20.76,05,Valparaíso
+2020-10,21.42,05,Valparaíso
+2020-11,21.05,05,Valparaíso
+2020-12,22.34,05,Valparaíso
+2021-01,21.08,05,Valparaíso
+2021-02,21.81,05,Valparaíso
+2021-03,21.44,05,Valparaíso
+2021-04,20.8,05,Valparaíso
+2021-05,21.9,05,Valparaíso
+2021-06,21.15,05,Valparaíso
+2021-07,22.14,05,Valparaíso
+2021-08,21.42,05,Valparaíso
+2021-09,21.16,05,Valparaíso
+2021-10,20.33,05,Valparaíso
+2021-11,21.3,05,Valparaíso
+2021-12,21.48,05,Valparaíso
+2022-01,22.04,05,Valparaíso
+2022-02,21.05,05,Valparaíso
+2022-03,21.12,05,Valparaíso
+2022-04,21.91,05,Valparaíso
+2022-05,22.37,05,Valparaíso
+2022-06,21.33,05,Valparaíso
+2022-07,19.79,05,Valparaíso
+2022-08,18.84,05,Valparaíso
+2022-09,19.37,05,Valparaíso
+2022-10,18.48,05,Valparaíso
+2022-11,17.23,05,Valparaíso
+2022-12,17.95,05,Valparaíso
+2023-01,19.22,05,Valparaíso
+2023-02,18.81,05,Valparaíso
+2023-03,19.04,05,Valparaíso
+2023-04,17.43,05,Valparaíso
+2023-05,17.16,05,Valparaíso
+2023-06,15.91,05,Valparaíso
+2023-07,16.69,05,Valparaíso
+2023-08,17.18,05,Valparaíso
+2023-09,17.34,05,Valparaíso
+2023-10,17.23,05,Valparaíso
+2023-11,17.06,05,Valparaíso
+2023-12,17.02,05,Valparaíso
+2024-01,17.69,05,Valparaíso
+2024-02,19.42,05,Valparaíso
+2024-03,19.22,05,Valparaíso
+2024-04,18.52,05,Valparaíso
+2024-05,16.91,05,Valparaíso
+2024-06,16.58,05,Valparaíso
+2024-07,16.07,05,Valparaíso
+2024-08,16.6,05,Valparaíso
+2024-09,17.57,05,Valparaíso
+2024-10,18.45,05,Valparaíso
+2024-11,18.37,05,Valparaíso
+2024-12,18.37,05,Valparaíso
+2025-01,17.92,05,Valparaíso
+2025-02,18.41,05,Valparaíso
+2025-03,18.44,05,Valparaíso
+2025-04,18.2,05,Valparaíso
+2025-05,17.27,05,Valparaíso
+2025-06,17.0,05,Valparaíso
+2025-07,16.36,05,Valparaíso
+2025-08,16.2,05,Valparaíso
+2025-09,16.48,05,Valparaíso
+2025-10,16.61,05,Valparaíso
+2025-11,17.34,05,Valparaíso
+2025-12,17.49,05,Valparaíso
+2026-01,17.08,05,Valparaíso
+2026-02,17.81,05,Valparaíso
+2026-03,17.4,05,Valparaíso
+2026-04,17.22,05,Valparaíso
+2026-05,16.84,05,Valparaíso
+2026-06,16.41,05,Valparaíso
+2026-07,15.66,05,Valparaíso
+2026-08,15.63,05,Valparaíso
+2026-09,15.46,05,Valparaíso
+2026-10,16.45,05,Valparaíso
+2010-03,32.12,06,Libertador General Bernardo O'Higgins
+2010-04,31.08,06,Libertador General Bernardo O'Higgins
+2010-05,32.13,06,Libertador General Bernardo O'Higgins
+2010-06,33.06,06,Libertador General Bernardo O'Higgins
+2010-07,34.06,06,Libertador General Bernardo O'Higgins
+2010-08,31.48,06,Libertador General Bernardo O'Higgins
+2010-09,30.27,06,Libertador General Bernardo O'Higgins
+2010-10,29.56,06,Libertador General Bernardo O'Higgins
+2010-11,29.59,06,Libertador General Bernardo O'Higgins
+2010-12,28.65,06,Libertador General Bernardo O'Higgins
+2011-01,29.24,06,Libertador General Bernardo O'Higgins
+2011-02,29.92,06,Libertador General Bernardo O'Higgins
+2011-03,29.92,06,Libertador General Bernardo O'Higgins
+2011-04,29.02,06,Libertador General Bernardo O'Higgins
+2011-05,27.49,06,Libertador General Bernardo O'Higgins
+2011-06,27.37,06,Libertador General Bernardo O'Higgins
+2011-07,28.12,06,Libertador General Bernardo O'Higgins
+2011-08,28.66,06,Libertador General Bernardo O'Higgins
+2011-09,27.97,06,Libertador General Bernardo O'Higgins
+2011-10,29.23,06,Libertador General Bernardo O'Higgins
+2011-11,28.61,06,Libertador General Bernardo O'Higgins
+2011-12,28.38,06,Libertador General Bernardo O'Higgins
+2012-01,28.55,06,Libertador General Bernardo O'Higgins
+2012-02,28.72,06,Libertador General Bernardo O'Higgins
+2012-03,27.72,06,Libertador General Bernardo O'Higgins
+2012-04,27.77,06,Libertador General Bernardo O'Higgins
+2012-05,26.69,06,Libertador General Bernardo O'Higgins
+2012-06,27.41,06,Libertador General Bernardo O'Higgins
+2012-07,26.04,06,Libertador General Bernardo O'Higgins
+2012-08,27.04,06,Libertador General Bernardo O'Higgins
+2012-09,28.22,06,Libertador General Bernardo O'Higgins
+2012-10,29.64,06,Libertador General Bernardo O'Higgins
+2012-11,29.39,06,Libertador General Bernardo O'Higgins
+2012-12,29.84,06,Libertador General Bernardo O'Higgins
+2013-01,29.54,06,Libertador General Bernardo O'Higgins
+2013-02,31.42,06,Libertador General Bernardo O'Higgins
+2013-03,31.31,06,Libertador General Bernardo O'Higgins
+2013-04,30.59,06,Libertador General Bernardo O'Higgins
+2013-05,27.96,06,Libertador General Bernardo O'Higgins
+2013-06,26.77,06,Libertador General Bernardo O'Higgins
+2013-07,27.22,06,Libertador General Bernardo O'Higgins
+2013-08,26.46,06,Libertador General Bernardo O'Higgins
+2013-09,26.62,06,Libertador General Bernardo O'Higgins
+2013-10,26.53,06,Libertador General Bernardo O'Higgins
+2013-11,28.65,06,Libertador General Bernardo O'Higgins
+2013-12,28.96,06,Libertador General Bernardo O'Higgins
+2014-01,30.3,06,Libertador General Bernardo O'Higgins
+2014-02,28.04,06,Libertador General Bernardo O'Higgins
+2014-03,27.67,06,Libertador General Bernardo O'Higgins
+2014-04,26.77,06,Libertador General Bernardo O'Higgins
+2014-05,27.84,06,Libertador General Bernardo O'Higgins
+2014-06,27.51,06,Libertador General Bernardo O'Higgins
+2014-07,28.28,06,Libertador General Bernardo O'Higgins
+2014-08,29.87,06,Libertador General Bernardo O'Higgins
+2014-09,29.31,06,Libertador General Bernardo O'Higgins
+2014-10,28.31,06,Libertador General Bernardo O'Higgins
+2014-11,25.03,06,Libertador General Bernardo O'Higgins
+2014-12,24.54,06,Libertador General Bernardo O'Higgins
+2015-01,26.28,06,Libertador General Bernardo O'Higgins
+2015-02,28.49,06,Libertador General Bernardo O'Higgins
+2015-03,28.61,06,Libertador General Bernardo O'Higgins
+2015-04,26.77,06,Libertador General Bernardo O'Higgins
+2015-05,27.05,06,Libertador General Bernardo O'Higgins
+2015-06,27.82,06,Libertador General Bernardo O'Higgins
+2015-07,28.02,06,Libertador General Bernardo O'Higgins
+2015-08,29.79,06,Libertador General Bernardo O'Higgins
+2015-09,29.67,06,Libertador General Bernardo O'Higgins
+2015-10,29.62,06,Libertador General Bernardo O'Higgins
+2015-11,26.55,06,Libertador General Bernardo O'Higgins
+2015-12,27.28,06,Libertador General Bernardo O'Higgins
+2016-01,25.9,06,Libertador General Bernardo O'Higgins
+2016-02,26.95,06,Libertador General Bernardo O'Higgins
+2016-03,26.77,06,Libertador General Bernardo O'Higgins
+2016-04,26.31,06,Libertador General Bernardo O'Higgins
+2016-05,24.38,06,Libertador General Bernardo O'Higgins
+2016-06,25.1,06,Libertador General Bernardo O'Higgins
+2016-07,26.13,06,Libertador General Bernardo O'Higgins
+2016-08,27.47,06,Libertador General Bernardo O'Higgins
+2016-09,26.71,06,Libertador General Bernardo O'Higgins
+2016-10,25.24,06,Libertador General Bernardo O'Higgins
+2016-11,25.95,06,Libertador General Bernardo O'Higgins
+2016-12,24.36,06,Libertador General Bernardo O'Higgins
+2017-01,25.25,06,Libertador General Bernardo O'Higgins
+2017-02,24.89,06,Libertador General Bernardo O'Higgins
+2017-03,26.27,06,Libertador General Bernardo O'Higgins
+2017-04,25.63,06,Libertador General Bernardo O'Higgins
+2017-05,24.22,06,Libertador General Bernardo O'Higgins
+2017-06,24.72,06,Libertador General Bernardo O'Higgins
+2017-07,24.57,06,Libertador General Bernardo O'Higgins
+2017-08,24.9,06,Libertador General Bernardo O'Higgins
+2017-09,24.41,06,Libertador General Bernardo O'Higgins
+2017-10,24.56,06,Libertador General Bernardo O'Higgins
+2017-11,25.63,06,Libertador General Bernardo O'Higgins
+2017-12,25.1,06,Libertador General Bernardo O'Higgins
+2018-01,24.63,06,Libertador General Bernardo O'Higgins
+2018-02,23.76,06,Libertador General Bernardo O'Higgins
+2018-03,23.78,06,Libertador General Bernardo O'Higgins
+2018-04,23.61,06,Libertador General Bernardo O'Higgins
+2018-05,24.05,06,Libertador General Bernardo O'Higgins
+2018-06,24.26,06,Libertador General Bernardo O'Higgins
+2018-07,24.89,06,Libertador General Bernardo O'Higgins
+2018-08,25.91,06,Libertador General Bernardo O'Higgins
+2018-09,25.59,06,Libertador General Bernardo O'Higgins
+2018-10,25.48,06,Libertador General Bernardo O'Higgins
+2018-11,25.07,06,Libertador General Bernardo O'Higgins
+2018-12,25.32,06,Libertador General Bernardo O'Higgins
+2019-01,25.07,06,Libertador General Bernardo O'Higgins
+2019-02,25.67,06,Libertador General Bernardo O'Higgins
+2019-03,24.93,06,Libertador General Bernardo O'Higgins
+2019-04,26.41,06,Libertador General Bernardo O'Higgins
+2019-05,26.59,06,Libertador General Bernardo O'Higgins
+2019-06,27.32,06,Libertador General Bernardo O'Higgins
+2019-07,27.4,06,Libertador General Bernardo O'Higgins
+2019-08,26.76,06,Libertador General Bernardo O'Higgins
+2019-09,26.19,06,Libertador General Bernardo O'Higgins
+2019-10,25.79,06,Libertador General Bernardo O'Higgins
+2019-11,24.2,06,Libertador General Bernardo O'Higgins
+2019-12,25.81,06,Libertador General Bernardo O'Higgins
+2020-01,24.15,06,Libertador General Bernardo O'Higgins
+2020-02,24.29,06,Libertador General Bernardo O'Higgins
+2020-03,23.72,06,Libertador General Bernardo O'Higgins
+2020-04,24.06,06,Libertador General Bernardo O'Higgins
+2020-05,23.85,06,Libertador General Bernardo O'Higgins
+2020-06,22.67,06,Libertador General Bernardo O'Higgins
+2020-07,23.23,06,Libertador General Bernardo O'Higgins
+2020-08,21.26,06,Libertador General Bernardo O'Higgins
+2020-09,23.22,06,Libertador General Bernardo O'Higgins
+2020-10,24.51,06,Libertador General Bernardo O'Higgins
+2020-11,27.94,06,Libertador General Bernardo O'Higgins
+2020-12,26.3,06,Libertador General Bernardo O'Higgins
+2021-01,28.0,06,Libertador General Bernardo O'Higgins
+2021-02,25.47,06,Libertador General Bernardo O'Higgins
+2021-03,25.97,06,Libertador General Bernardo O'Higgins
+2021-04,25.7,06,Libertador General Bernardo O'Higgins
+2021-05,26.2,06,Libertador General Bernardo O'Higgins
+2021-06,26.27,06,Libertador General Bernardo O'Higgins
+2021-07,25.92,06,Libertador General Bernardo O'Higgins
+2021-08,26.65,06,Libertador General Bernardo O'Higgins
+2021-09,25.37,06,Libertador General Bernardo O'Higgins
+2021-10,25.7,06,Libertador General Bernardo O'Higgins
+2021-11,26.48,06,Libertador General Bernardo O'Higgins
+2021-12,26.84,06,Libertador General Bernardo O'Higgins
+2022-01,26.04,06,Libertador General Bernardo O'Higgins
+2022-02,25.99,06,Libertador General Bernardo O'Higgins
+2022-03,25.93,06,Libertador General Bernardo O'Higgins
+2022-04,25.52,06,Libertador General Bernardo O'Higgins
+2022-05,23.52,06,Libertador General Bernardo O'Higgins
+2022-06,22.33,06,Libertador General Bernardo O'Higgins
+2022-07,22.28,06,Libertador General Bernardo O'Higgins
+2022-08,23.33,06,Libertador General Bernardo O'Higgins
+2022-09,23.17,06,Libertador General Bernardo O'Higgins
+2022-10,23.01,06,Libertador General Bernardo O'Higgins
+2022-11,21.77,06,Libertador General Bernardo O'Higgins
+2022-12,22.38,06,Libertador General Bernardo O'Higgins
+2023-01,23.27,06,Libertador General Bernardo O'Higgins
+2023-02,24.06,06,Libertador General Bernardo O'Higgins
+2023-03,24.17,06,Libertador General Bernardo O'Higgins
+2023-04,24.59,06,Libertador General Bernardo O'Higgins
+2023-05,25.87,06,Libertador General Bernardo O'Higgins
+2023-06,24.04,06,Libertador General Bernardo O'Higgins
+2023-07,22.96,06,Libertador General Bernardo O'Higgins
+2023-08,22.37,06,Libertador General Bernardo O'Higgins
+2023-09,23.47,06,Libertador General Bernardo O'Higgins
+2023-10,24.05,06,Libertador General Bernardo O'Higgins
+2023-11,23.36,06,Libertador General Bernardo O'Higgins
+2023-12,22.55,06,Libertador General Bernardo O'Higgins
+2024-01,22.25,06,Libertador General Bernardo O'Higgins
+2024-02,21.09,06,Libertador General Bernardo O'Higgins
+2024-03,21.51,06,Libertador General Bernardo O'Higgins
+2024-04,21.01,06,Libertador General Bernardo O'Higgins
+2024-05,21.71,06,Libertador General Bernardo O'Higgins
+2024-06,21.54,06,Libertador General Bernardo O'Higgins
+2024-07,21.94,06,Libertador General Bernardo O'Higgins
+2024-08,19.71,06,Libertador General Bernardo O'Higgins
+2024-09,21.18,06,Libertador General Bernardo O'Higgins
+2024-10,20.11,06,Libertador General Bernardo O'Higgins
+2024-11,22.46,06,Libertador General Bernardo O'Higgins
+2024-12,21.91,06,Libertador General Bernardo O'Higgins
+2025-01,21.15,06,Libertador General Bernardo O'Higgins
+2025-02,21.33,06,Libertador General Bernardo O'Higgins
+2025-03,20.1,06,Libertador General Bernardo O'Higgins
+2025-04,21.43,06,Libertador General Bernardo O'Higgins
+2025-05,19.91,06,Libertador General Bernardo O'Higgins
+2025-06,20.31,06,Libertador General Bernardo O'Higgins
+2025-07,18.48,06,Libertador General Bernardo O'Higgins
+2025-08,19.6,06,Libertador General Bernardo O'Higgins
+2025-09,19.84,06,Libertador General Bernardo O'Higgins
+2025-10,20.39,06,Libertador General Bernardo O'Higgins
+2025-11,19.18,06,Libertador General Bernardo O'Higgins
+2025-12,19.14,06,Libertador General Bernardo O'Higgins
+2026-01,18.39,06,Libertador General Bernardo O'Higgins
+2026-02,18.91,06,Libertador General Bernardo O'Higgins
+2026-03,19.7,06,Libertador General Bernardo O'Higgins
+2026-04,19.68,06,Libertador General Bernardo O'Higgins
+2026-05,19.9,06,Libertador General Bernardo O'Higgins
+2026-06,19.3,06,Libertador General Bernardo O'Higgins
+2026-07,20.19,06,Libertador General Bernardo O'Higgins
+2026-08,19.59,06,Libertador General Bernardo O'Higgins
+2026-09,18.96,06,Libertador General Bernardo O'Higgins
+2026-10,18.4,06,Libertador General Bernardo O'Higgins
+2010-03,30.26,07,Maule
+2010-04,30.99,07,Maule
+2010-05,32.23,07,Maule
+2010-06,32.77,07,Maule
+2010-07,31.89,07,Maule
+2010-08,32.44,07,Maule
+2010-09,33.6,07,Maule
+2010-10,33.71,07,Maule
+2010-11,33.07,07,Maule
+2010-12,30.06,07,Maule
+2011-01,29.32,07,Maule
+2011-02,29.04,07,Maule
+2011-03,29.96,07,Maule
+2011-04,29.65,07,Maule
+2011-05,29.15,07,Maule
+2011-06,29.87,07,Maule
+2011-07,31.2,07,Maule
+2011-08,30.62,07,Maule
+2011-09,31.13,07,Maule
+2011-10,29.85,07,Maule
+2011-11,30.46,07,Maule
+2011-12,29.27,07,Maule
+2012-01,30.7,07,Maule
+2012-02,30.14,07,Maule
+2012-03,29.79,07,Maule
+2012-04,27.67,07,Maule
+2012-05,28.12,07,Maule
+2012-06,28.69,07,Maule
+2012-07,29.77,07,Maule
+2012-08,30.21,07,Maule
+2012-09,29.02,07,Maule
+2012-10,28.36,07,Maule
+2012-11,27.93,07,Maule
+2012-12,28.15,07,Maule
+2013-01,27.62,07,Maule
+2013-02,26.1,07,Maule
+2013-03,25.11,07,Maule
+2013-04,25.33,07,Maule
+2013-05,26.13,07,Maule
+2013-06,25.55,07,Maule
+2013-07,26.28,07,Maule
+2013-08,26.02,07,Maule
+2013-09,27.52,07,Maule
+2013-10,28.49,07,Maule
+2013-11,28.51,07,Maule
+2013-12,28.23,07,Maule
+2014-01,27.53,07,Maule
+2014-02,27.46,07,Maule
+2014-03,27.73,07,Maule
+2014-04,27.51,07,Maule
+2014-05,26.55,07,Maule
+2014-06,27.53,07,Maule
+2014-07,26.74,07,Maule
+2014-08,28.74,07,Maule
+2014-09,27.88,07,Maule
+2014-10,28.72,07,Maule
+2014-11,28.08,07,Maule
+2014-12,26.9,07,Maule
+2015-01,26.05,07,Maule
+2015-02,26.31,07,Maule
+2015-03,27.67,07,Maule
+2015-04,27.77,07,Maule
+2015-05,26.73,07,Maule
+2015-06,26.61,07,Maule
+2015-07,26.39,07,Maule
+2015-08,28.03,07,Maule
+2015-09,29.52,07,Maule
+2015-10,28.5,07,Maule
+2015-11,27.68,07,Maule
+2015-12,25.36,07,Maule
+2016-01,26.22,07,Maule
+2016-02,26.74,07,Maule
+2016-03,27.88,07,Maule
+2016-04,26.47,07,Maule
+2016-05,25.27,07,Maule
+2016-06,25.02,07,Maule
+2016-07,25.79,07,Maule
+2016-08,26.65,07,Maule
+2016-09,25.86,07,Maule
+2016-10,25.84,07,Maule
+2016-11,25.35,07,Maule
+2016-12,25.02,07,Maule
+2017-01,25.43,07,Maule
+2017-02,24.94,07,Maule
+2017-03,25.64,07,Maule
+2017-04,25.27,07,Maule
+2017-05,24.55,07,Maule
+2017-06,25.13,07,Maule
+2017-07,25.7,07,Maule
+2017-08,26.82,07,Maule
+2017-09,26.85,07,Maule
+2017-10,26.98,07,Maule
+2017-11,27.84,07,Maule
+2017-12,26.29,07,Maule
+2018-01,25.87,07,Maule
+2018-02,24.37,07,Maule
+2018-03,25.14,07,Maule
+2018-04,24.82,07,Maule
+2018-05,24.68,07,Maule
+2018-06,25.35,07,Maule
+2018-07,25.88,07,Maule
+2018-08,25.89,07,Maule
+2018-09,25.69,07,Maule
+2018-10,25.44,07,Maule
+2018-11,24.67,07,Maule
+2018-12,23.84,07,Maule
+2019-01,24.42,07,Maule
+2019-02,24.1,07,Maule
+2019-03,23.67,07,Maule
+2019-04,23.51,07,Maule
+2019-05,23.62,07,Maule
+2019-06,24.51,07,Maule
+2019-07,24.46,07,Maule
+2019-08,23.99,07,Maule
+2019-09,24.77,07,Maule
+2019-10,23.98,07,Maule
+2019-11,23.0,07,Maule
+2019-12,22.62,07,Maule
+2020-01,22.59,07,Maule
+2020-02,24.83,07,Maule
+2020-03,23.83,07,Maule
+2020-04,24.67,07,Maule
+2020-05,23.75,07,Maule
+2020-06,23.57,07,Maule
+2020-07,22.74,07,Maule
+2020-08,24.44,07,Maule
+2020-09,25.94,07,Maule
+2020-10,27.06,07,Maule
+2020-11,27.89,07,Maule
+2020-12,28.78,07,Maule
+2021-01,27.83,07,Maule
+2021-02,27.48,07,Maule
+2021-03,26.67,07,Maule
+2021-04,26.97,07,Maule
+2021-05,25.42,07,Maule
+2021-06,25.4,07,Maule
+2021-07,25.27,07,Maule
+2021-08,25.68,07,Maule
+2021-09,25.99,07,Maule
+2021-10,25.32,07,Maule
+2021-11,25.62,07,Maule
+2021-12,23.87,07,Maule
+2022-01,24.66,07,Maule
+2022-02,22.7,07,Maule
+2022-03,23.69,07,Maule
+2022-04,23.46,07,Maule
+2022-05,22.29,07,Maule
+2022-06,22.12,07,Maule
+2022-07,21.78,07,Maule
+2022-08,22.0,07,Maule
+2022-09,21.64,07,Maule
+2022-10,21.15,07,Maule
+2022-11,21.16,07,Maule
+2022-12,21.05,07,Maule
+2023-01,20.96,07,Maule
+2023-02,21.74,07,Maule
+2023-03,21.01,07,Maule
+2023-04,21.38,07,Maule
+2023-05,21.35,07,Maule
+2023-06,22.08,07,Maule
+2023-07,20.76,07,Maule
+2023-08,20.38,07,Maule
+2023-09,20.59,07,Maule
+2023-10,20.04,07,Maule
+2023-11,20.47,07,Maule
+2023-12,20.22,07,Maule
+2024-01,20.64,07,Maule
+2024-02,21.09,07,Maule
+2024-03,20.19,07,Maule
+2024-04,21.13,07,Maule
+2024-05,19.65,07,Maule
+2024-06,20.13,07,Maule
+2024-07,20.2,07,Maule
+2024-08,19.37,07,Maule
+2024-09,19.15,07,Maule
+2024-10,18.68,07,Maule
+2024-11,19.95,07,Maule
+2024-12,20.42,07,Maule
+2025-01,22.05,07,Maule
+2025-02,21.2,07,Maule
+2025-03,21.5,07,Maule
+2025-04,21.08,07,Maule
+2025-05,20.4,07,Maule
+2025-06,19.97,07,Maule
+2025-07,19.69,07,Maule
+2025-08,20.18,07,Maule
+2025-09,19.99,07,Maule
+2025-10,19.73,07,Maule
+2025-11,20.71,07,Maule
+2025-12,20.04,07,Maule
+2026-01,20.52,07,Maule
+2026-02,20.51,07,Maule
+2026-03,20.99,07,Maule
+2026-04,21.19,07,Maule
+2026-05,20.1,07,Maule
+2026-06,20.23,07,Maule
+2026-07,19.26,07,Maule
+2026-08,20.17,07,Maule
+2026-09,20.03,07,Maule
+2026-10,20.79,07,Maule
+2010-03,30.78,08,Biobío
+2010-04,31.8,08,Biobío
+2010-05,29.85,08,Biobío
+2010-06,28.56,08,Biobío
+2010-07,27.23,08,Biobío
+2010-08,27.42,08,Biobío
+2010-09,27.78,08,Biobío
+2010-10,27.95,08,Biobío
+2010-11,27.16,08,Biobío
+2010-12,26.32,08,Biobío
+2011-01,26.07,08,Biobío
+2011-02,28.34,08,Biobío
+2011-03,28.71,08,Biobío
+2011-04,27.66,08,Biobío
+2011-05,25.38,08,Biobío
+2011-06,25.45,08,Biobío
+2011-07,26.67,08,Biobío
+2011-08,26.52,08,Biobío
+2011-09,26.49,08,Biobío
+2011-10,25.48,08,Biobío
+2011-11,24.82,08,Biobío
+2011-12,23.71,08,Biobío
+2012-01,24.5,08,Biobío
+2012-02,25.47,08,Biobío
+2012-03,26.34,08,Biobío
+2012-04,25.87,08,Biobío
+2012-05,25.35,08,Biobío
+2012-06,25.87,08,Biobío
+2012-07,26.63,08,Biobío
+2012-08,26.76,08,Biobío
+2012-09,27.87,08,Biobío
+2012-10,26.8,08,Biobío
+2012-11,27.89,08,Biobío
+2012-12,27.2,08,Biobío
+2013-01,26.75,08,Biobío
+2013-02,25.99,08,Biobío
+2013-03,25.89,08,Biobío
+2013-04,26.09,08,Biobío
+2013-05,26.69,08,Biobío
+2013-06,26.61,08,Biobío
+2013-07,26.75,08,Biobío
+2013-08,26.78,08,Biobío
+2013-09,27.15,08,Biobío
+2013-10,26.31,08,Biobío
+2013-11,25.76,08,Biobío
+2013-12,25.23,08,Biobío
+2014-01,25.69,08,Biobío
+2014-02,26.44,08,Biobío
+2014-03,25.43,08,Biobío
+2014-04,25.42,08,Biobío
+2014-05,25.27,08,Biobío
+2014-06,25.33,08,Biobío
+2014-07,24.56,08,Biobío
+2014-08,23.6,08,Biobío
+2014-09,23.09,08,Biobío
+2014-10,24.53,08,Biobío
+2014-11,24.95,08,Biobío
+2014-12,25.74,08,Biobío
+2015-01,26.11,08,Biobío
+2015-02,25.33,08,Biobío
+2015-03,25.62,08,Biobío
+2015-04,25.2,08,Biobío
+2015-05,24.56,08,Biobío
+2015-06,23.84,08,Biobío
+2015-07,24.16,08,Biobío
+2015-08,23.33,08,Biobío
+2015-09,22.75,08,Biobío
+2015-10,22.66,08,Biobío
+2015-11,23.81,08,Biobío
+2015-12,23.46,08,Biobío
+2016-01,23.54,08,Biobío
+2016-02,24.42,08,Biobío
+2016-03,25.22,08,Biobío
+2016-04,24.81,08,Biobío
+2016-05,24.11,08,Biobío
+2016-06,23.76,08,Biobío
+2016-07,23.89,08,Biobío
+2016-08,23.98,08,Biobío
+2016-09,23.12,08,Biobío
+2016-10,23.03,08,Biobío
+2016-11,22.34,08,Biobío
+2016-12,23.27,08,Biobío
+2017-01,22.91,08,Biobío
+2017-02,23.49,08,Biobío
+2017-03,24.04,08,Biobío
+2017-04,24.27,08,Biobío
+2017-05,23.59,08,Biobío
+2017-06,22.82,08,Biobío
+2017-07,22.96,08,Biobío
+2017-08,23.47,08,Biobío
+2017-09,23.1,08,Biobío
+2017-10,23.36,08,Biobío
+2017-11,23.79,08,Biobío
+2017-12,24.24,08,Biobío
+2018-01,22.93,08,Biobío
+2018-02,22.7,08,Biobío
+2018-03,22.85,08,Biobío
+2018-04,22.74,08,Biobío
+2018-05,22.93,08,Biobío
+2018-06,21.52,08,Biobío
+2018-07,22.22,08,Biobío
+2018-08,20.95,08,Biobío
+2018-09,20.33,08,Biobío
+2018-10,19.78,08,Biobío
+2018-11,19.98,08,Biobío
+2018-12,21.3,08,Biobío
+2019-01,21.6,08,Biobío
+2019-02,22.02,08,Biobío
+2019-03,21.47,08,Biobío
+2019-04,20.49,08,Biobío
+2019-05,20.94,08,Biobío
+2019-06,21.62,08,Biobío
+2019-07,21.62,08,Biobío
+2019-08,21.55,08,Biobío
+2019-09,20.47,08,Biobío
+2019-10,20.59,08,Biobío
+2019-11,20.37,08,Biobío
+2019-12,19.99,08,Biobío
+2020-01,21.02,08,Biobío
+2020-02,21.25,08,Biobío
+2020-03,21.4,08,Biobío
+2020-04,21.39,08,Biobío
+2020-05,23.48,08,Biobío
+2020-06,24.35,08,Biobío
+2020-07,24.48,08,Biobío
+2020-08,23.42,08,Biobío
+2020-09,23.32,08,Biobío
+2020-10,24.07,08,Biobío
+2020-11,23.33,08,Biobío
+2020-12,24.12,08,Biobío
+2021-01,23.1,08,Biobío
+2021-02,23.69,08,Biobío
+2021-03,24.13,08,Biobío
+2021-04,25.08,08,Biobío
+2021-05,23.88,08,Biobío
+2021-06,23.56,08,Biobío
+2021-07,21.98,08,Biobío
+2021-08,22.52,08,Biobío
+2021-09,21.2,08,Biobío
+2021-10,22.62,08,Biobío
+2021-11,22.52,08,Biobío
+2021-12,22.62,08,Biobío
+2022-01,21.65,08,Biobío
+2022-02,21.04,08,Biobío
+2022-03,21.35,08,Biobío
+2022-04,21.08,08,Biobío
+2022-05,20.34,08,Biobío
+2022-06,19.33,08,Biobío
+2022-07,19.44,08,Biobío
+2022-08,18.78,08,Biobío
+2022-09,18.94,08,Biobío
+2022-10,19.06,08,Biobío
+2022-11,18.79,08,Biobío
+2022-12,18.76,08,Biobío
+2023-01,18.62,08,Biobío
+2023-02,20.18,08,Biobío
+2023-03,21.61,08,Biobío
+2023-04,21.76,08,Biobío
+2023-05,20.35,08,Biobío
+2023-06,19.25,08,Biobío
+2023-07,18.74,08,Biobío
+2023-08,19.03,08,Biobío
+2023-09,18.42,08,Biobío
+2023-10,19.41,08,Biobío
+2023-11,19.5,08,Biobío
+2023-12,19.72,08,Biobío
+2024-01,19.4,08,Biobío
+2024-02,19.97,08,Biobío
+2024-03,20.79,08,Biobío
+2024-04,20.53,08,Biobío
+2024-05,19.94,08,Biobío
+2024-06,19.75,08,Biobío
+2024-07,19.16,08,Biobío
+2024-08,19.65,08,Biobío
+2024-09,19.36,08,Biobío
+2024-10,19.71,08,Biobío
+2024-11,18.64,08,Biobío
+2024-12,19.54,08,Biobío
+2025-01,20.0,08,Biobío
+2025-02,20.98,08,Biobío
+2025-03,21.4,08,Biobío
+2025-04,20.57,08,Biobío
+2025-05,18.92,08,Biobío
+2025-06,18.4,08,Biobío
+2025-07,18.37,08,Biobío
+2025-08,19.54,08,Biobío
+2025-09,19.72,08,Biobío
+2025-10,19.66,08,Biobío
+2025-11,18.91,08,Biobío
+2025-12,19.25,08,Biobío
+2026-01,18.44,08,Biobío
+2026-02,19.33,08,Biobío
+2026-03,18.54,08,Biobío
+2026-04,19.46,08,Biobío
+2026-05,18.43,08,Biobío
+2026-06,17.81,08,Biobío
+2026-07,17.04,08,Biobío
+2026-08,16.82,08,Biobío
+2026-09,16.79,08,Biobío
+2026-10,16.83,08,Biobío
+2010-03,31.04,09,La Araucanía
+2010-04,29.24,09,La Araucanía
+2010-05,30.15,09,La Araucanía
+2010-06,29.71,09,La Araucanía
+2010-07,27.4,09,La Araucanía
+2010-08,27.35,09,La Araucanía
+2010-09,25.68,09,La Araucanía
+2010-10,27.63,09,La Araucanía
+2010-11,27.54,09,La Araucanía
+2010-12,29.07,09,La Araucanía
+2011-01,30.9,09,La Araucanía
+2011-02,29.65,09,La Araucanía
+2011-03,29.01,09,La Araucanía
+2011-04,28.41,09,La Araucanía
+2011-05,27.94,09,La Araucanía
+2011-06,29.0,09,La Araucanía
+2011-07,28.49,09,La Araucanía
+2011-08,28.36,09,La Araucanía
+2011-09,27.04,09,La Araucanía
+2011-10,26.9,09,La Araucanía
+2011-11,26.05,09,La Araucanía
+2011-12,26.97,09,La Araucanía
+2012-01,27.49,09,La Araucanía
+2012-02,29.01,09,La Araucanía
+2012-03,28.46,09,La Araucanía
+2012-04,27.65,09,La Araucanía
+2012-05,27.73,09,La Araucanía
+2012-06,25.51,09,La Araucanía
+2012-07,25.85,09,La Araucanía
+2012-08,24.17,09,La Araucanía
+2012-09,24.91,09,La Araucanía
+2012-10,23.6,09,La Araucanía
+2012-11,25.33,09,La Araucanía
+2012-12,27.56,09,La Araucanía
+2013-01,29.49,09,La Araucanía
+2013-02,29.2,09,La Araucanía
+2013-03,28.51,09,La Araucanía
+2013-04,26.83,09,La Araucanía
+2013-05,25.27,09,La Araucanía
+2013-06,23.53,09,La Araucanía
+2013-07,24.19,09,La Araucanía
+2013-08,26.7,09,La Araucanía
+2013-09,26.9,09,La Araucanía
+2013-10,26.42,09,La Araucanía
+2013-11,25.86,09,La Araucanía
+2013-12,27.16,09,La Araucanía
+2014-01,26.38,09,La Araucanía
+2014-02,24.67,09,La Araucanía
+2014-03,24.87,09,La Araucanía
+2014-04,25.8,09,La Araucanía
+2014-05,25.28,09,La Araucanía
+2014-06,25.42,09,La Araucanía
+2014-07,25.77,09,La Araucanía
+2014-08,25.56,09,La Araucanía
+2014-09,24.1,09,La Araucanía
+2014-10,22.83,09,La Araucanía
+2014-11,22.71,09,La Araucanía
+2014-12,23.28,09,La Araucanía
+2015-01,24.29,09,La Araucanía
+2015-02,26.27,09,La Araucanía
+2015-03,27.4,09,La Araucanía
+2015-04,26.43,09,La Araucanía
+2015-05,25.75,09,La Araucanía
+2015-06,25.43,09,La Araucanía
+2015-07,26.17,09,La Araucanía
+2015-08,26.05,09,La Araucanía
+2015-09,26.39,09,La Araucanía
+2015-10,25.69,09,La Araucanía
+2015-11,25.46,09,La Araucanía
+2015-12,24.03,09,La Araucanía
+2016-01,24.13,09,La Araucanía
+2016-02,26.62,09,La Araucanía
+2016-03,26.13,09,La Araucanía
+2016-04,26.61,09,La Araucanía
+2016-05,24.4,09,La Araucanía
+2016-06,26.14,09,La Araucanía
+2016-07,25.84,09,La Araucanía
+2016-08,24.68,09,La Araucanía
+2016-09,23.54,09,La Araucanía
+2016-10,23.41,09,La Araucanía
+2016-11,23.31,09,La Araucanía
+2016-12,23.38,09,La Araucanía
+2017-01,22.34,09,La Araucanía
+2017-02,22.12,09,La Araucanía
+2017-03,20.36,09,La Araucanía
+2017-04,19.47,09,La Araucanía
+2017-05,20.5,09,La Araucanía
+2017-06,21.22,09,La Araucanía
+2017-07,21.1,09,La Araucanía
+2017-08,20.56,09,La Araucanía
+2017-09,21.57,09,La Araucanía
+2017-10,24.86,09,La Araucanía
+2017-11,25.12,09,La Araucanía
+2017-12,23.59,09,La Araucanía
+2018-01,22.99,09,La Araucanía
+2018-02,22.42,09,La Araucanía
+2018-03,22.62,09,La Araucanía
+2018-04,22.16,09,La Araucanía
+2018-05,22.37,09,La Araucanía
+2018-06,22.15,09,La Araucanía
+2018-07,22.62,09,La Araucanía
+2018-08,23.06,09,La Araucanía
+2018-09,22.68,09,La Araucanía
+2018-10,23.24,09,La Araucanía
+2018-11,24.07,09,La Araucanía
+2018-12,25.07,09,La Araucanía
+2019-01,24.26,09,La Araucanía
+2019-02,23.69,09,La Araucanía
+2019-03,22.92,09,La Araucanía
+2019-04,21.7,09,La Araucanía
+2019-05,22.2,09,La Araucanía
+2019-06,21.81,09,La Araucanía
+2019-07,22.88,09,La Araucanía
+2019-08,22.01,09,La Araucanía
+2019-09,23.21,09,La Araucanía
+2019-10,22.94,09,La Araucanía
+2019-11,22.52,09,La Araucanía
+2019-12,21.7,09,La Araucanía
+2020-01,21.57,09,La Araucanía
+2020-02,21.93,09,La Araucanía
+2020-03,21.71,09,La Araucanía
+2020-04,17.79,09,La Araucanía
+2020-05,16.7,09,La Araucanía
+2020-06,17.06,09,La Araucanía
+2020-07,19.74,09,La Araucanía
+2020-08,20.17,09,La Araucanía
+2020-09,19.57,09,La Araucanía
+2020-10,21.76,09,La Araucanía
+2020-11,20.8,09,La Araucanía
+2020-12,21.16,09,La Araucanía
+2021-01,20.74,09,La Araucanía
+2021-02,22.46,09,La Araucanía
+2021-03,21.41,09,La Araucanía
+2021-04,21.79,09,La Araucanía
+2021-05,20.6,09,La Araucanía
+2021-06,21.39,09,La Araucanía
+2021-07,20.27,09,La Araucanía
+2021-08,21.84,09,La Araucanía
+2021-09,21.64,09,La Araucanía
+2021-10,21.57,09,La Araucanía
+2021-11,19.78,09,La Araucanía
+2021-12,21.26,09,La Araucanía
+2022-01,20.09,09,La Araucanía
+2022-02,22.79,09,La Araucanía
+2022-03,21.67,09,La Araucanía
+2022-04,21.54,09,La Araucanía
+2022-05,20.65,09,La Araucanía
+2022-06,19.68,09,La Araucanía
+2022-07,20.49,09,La Araucanía
+2022-08,19.37,09,La Araucanía
+2022-09,19.57,09,La Araucanía
+2022-10,18.45,09,La Araucanía
+2022-11,18.93,09,La Araucanía
+2022-12,18.38,09,La Araucanía
+2023-01,19.11,09,La Araucanía
+2023-02,18.71,09,La Araucanía
+2023-03,19.89,09,La Araucanía
+2023-04,20.35,09,La Araucanía
+2023-05,18.78,09,La Araucanía
+2023-06,17.57,09,La Araucanía
+2023-07,17.44,09,La Araucanía
+2023-08,17.33,09,La Araucanía
+2023-09,18.37,09,La Araucanía
+2023-10,18.37,09,La Araucanía
+2023-11,19.08,09,La Araucanía
+2023-12,20.12,09,La Araucanía
+2024-01,20.21,09,La Araucanía
+2024-02,20.55,09,La Araucanía
+2024-03,20.14,09,La Araucanía
+2024-04,19.85,09,La Araucanía
+2024-05,18.17,09,La Araucanía
+2024-06,18.35,09,La Araucanía
+2024-07,18.53,09,La Araucanía
+2024-08,19.54,09,La Araucanía
+2024-09,18.16,09,La Araucanía
+2024-10,19.37,09,La Araucanía
+2024-11,18.46,09,La Araucanía
+2024-12,17.83,09,La Araucanía
+2025-01,17.79,09,La Araucanía
+2025-02,17.87,09,La Araucanía
+2025-03,18.98,09,La Araucanía
+2025-04,18.78,09,La Araucanía
+2025-05,18.94,09,La Araucanía
+2025-06,20.11,09,La Araucanía
+2025-07,21.58,09,La Araucanía
+2025-08,21.54,09,La Araucanía
+2025-09,19.59,09,La Araucanía
+2025-10,18.9,09,La Araucanía
+2025-11,19.53,09,La Araucanía
+2025-12,18.33,09,La Araucanía
+2026-01,17.21,09,La Araucanía
+2026-02,17.5,09,La Araucanía
+2026-03,18.31,09,La Araucanía
+2026-04,17.05,09,La Araucanía
+2026-05,15.25,09,La Araucanía
+2026-06,14.53,09,La Araucanía
+2026-07,14.96,09,La Araucanía
+2026-08,14.88,09,La Araucanía
+2026-09,15.24,09,La Araucanía
+2026-10,14.94,09,La Araucanía
+2010-03,29.41,10,Los Lagos
+2010-04,29.22,10,Los Lagos
+2010-05,29.99,10,Los Lagos
+2010-06,31.22,10,Los Lagos
+2010-07,30.97,10,Los Lagos
+2010-08,30.46,10,Los Lagos
+2010-09,29.58,10,Los Lagos
+2010-10,29.7,10,Los Lagos
+2010-11,29.53,10,Los Lagos
+2010-12,30.08,10,Los Lagos
+2011-01,31.85,10,Los Lagos
+2011-02,32.74,10,Los Lagos
+2011-03,30.65,10,Los Lagos
+2011-04,29.52,10,Los Lagos
+2011-05,28.61,10,Los Lagos
+2011-06,30.1,10,Los Lagos
+2011-07,30.35,10,Los Lagos
+2011-08,28.59,10,Los Lagos
+2011-09,28.08,10,Los Lagos
+2011-10,28.24,10,Los Lagos
+2011-11,28.89,10,Los Lagos
+2011-12,27.62,10,Los Lagos
+2012-01,28.3,10,Los Lagos
+2012-02,29.68,10,Los Lagos
+2012-03,30.3,10,Los Lagos
+2012-04,29.82,10,Los Lagos
+2012-05,30.32,10,Los Lagos
+2012-06,29.26,10,Los Lagos
+2012-07,27.84,10,Los Lagos
+2012-08,27.22,10,Los Lagos
+2012-09,26.58,10,Los Lagos
+2012-10,27.77,10,Los Lagos
+2012-11,26.96,10,Los Lagos
+2012-12,27.04,10,Los Lagos
+2013-01,27.18,10,Los Lagos
+2013-02,29.27,10,Los Lagos
+2013-03,30.73,10,Los Lagos
+2013-04,29.87,10,Los Lagos
+2013-05,26.53,10,Los Lagos
+2013-06,26.22,10,Los Lagos
+2013-07,27.19,10,Los Lagos
+2013-08,29.15,10,Los Lagos
+2013-09,28.51,10,Los Lagos
+2013-10,29.11,10,Los Lagos
+2013-11,28.64,10,Los Lagos
+2013-12,29.22,10,Los Lagos
+2014-01,28.81,10,Los Lagos
+2014-02,28.5,10,Los Lagos
+2014-03,27.96,10,Los Lagos
+2014-04,27.73,10,Los Lagos
+2014-05,26.72,10,Los Lagos
+2014-06,25.1,10,Los Lagos
+2014-07,25.53,10,Los Lagos
+2014-08,24.01,10,Los Lagos
+2014-09,24.17,10,Los Lagos
+2014-10,22.95,10,Los Lagos
+2014-11,23.5,10,Los Lagos
+2014-12,24.87,10,Los Lagos
+2015-01,25.07,10,Los Lagos
+2015-02,26.66,10,Los Lagos
+2015-03,26.74,10,Los Lagos
+2015-04,25.01,10,Los Lagos
+2015-05,25.83,10,Los Lagos
+2015-06,25.34,10,Los Lagos
+2015-07,25.99,10,Los Lagos
+2015-08,24.97,10,Los Lagos
+2015-09,25.41,10,Los Lagos
+2015-10,25.0,10,Los Lagos
+2015-11,25.12,10,Los Lagos
+2015-12,25.69,10,Los Lagos
+2016-01,24.51,10,Los Lagos
+2016-02,24.11,10,Los Lagos
+2016-03,23.83,10,Los Lagos
+2016-04,24.28,10,Los Lagos
+2016-05,23.7,10,Los Lagos
+2016-06,23.94,10,Los Lagos
+2016-07,23.84,10,Los Lagos
+2016-08,23.69,10,Los Lagos
+2016-09,23.65,10,Los Lagos
+2016-10,25.01,10,Los Lagos
+2016-11,26.45,10,Los Lagos
+2016-12,26.0,10,Los Lagos
+2017-01,25.83,10,Los Lagos
+2017-02,26.58,10,Los Lagos
+2017-03,28.3,10,Los Lagos
+2017-04,27.94,10,Los Lagos
+2017-05,26.85,10,Los Lagos
+2017-06,26.43,10,Los Lagos
+2017-07,27.07,10,Los Lagos
+2017-08,26.84,10,Los Lagos
+2017-09,26.23,10,Los Lagos
+2017-10,25.88,10,Los Lagos
+2017-11,26.23,10,Los Lagos
+2017-12,26.81,10,Los Lagos
+2018-01,26.56,10,Los Lagos
+2018-02,26.03,10,Los Lagos
+2018-03,25.2,10,Los Lagos
+2018-04,25.48,10,Los Lagos
+2018-05,25.86,10,Los Lagos
+2018-06,26.31,10,Los Lagos
+2018-07,26.65,10,Los Lagos
+2018-08,26.77,10,Los Lagos
+2018-09,27.59,10,Los Lagos
+2018-10,25.88,10,Los Lagos
+2018-11,25.28,10,Los Lagos
+2018-12,24.37,10,Los Lagos
+2019-01,25.56,10,Los Lagos
+2019-02,25.14,10,Los Lagos
+2019-03,25.05,10,Los Lagos
+2019-04,25.26,10,Los Lagos
+2019-05,25.22,10,Los Lagos
+2019-06,23.69,10,Los Lagos
+2019-07,23.31,10,Los Lagos
+2019-08,23.39,10,Los Lagos
+2019-09,23.68,10,Los Lagos
+2019-10,23.71,10,Los Lagos
+2019-11,23.0,10,Los Lagos
+2019-12,23.9,10,Los Lagos
+2020-01,25.29,10,Los Lagos
+2020-02,25.93,10,Los Lagos
+2020-03,26.51,10,Los Lagos
+2020-04,24.7,10,Los Lagos
+2020-05,23.15,10,Los Lagos
+2020-06,22.14,10,Los Lagos
+2020-07,23.81,10,Los Lagos
+2020-08,22.12,10,Los Lagos
+2020-09,21.94,10,Los Lagos
+2020-10,19.43,10,Los Lagos
+2020-11,20.36,10,Los Lagos
+2020-12,19.42,10,Los Lagos
+2021-01,21.98,10,Los Lagos
+2021-02,21.22,10,Los Lagos
+2021-03,22.14,10,Los Lagos
+2021-04,21.31,10,Los Lagos
+2021-05,22.43,10,Los Lagos
+2021-06,21.87,10,Los Lagos
+2021-07,21.67,10,Los Lagos
+2021-08,22.1,10,Los Lagos
+2021-09,21.29,10,Los Lagos
+2021-10,21.4,10,Los Lagos
+2021-11,21.43,10,Los Lagos
+2021-12,23.52,10,Los Lagos
+2022-01,23.69,10,Los Lagos
+2022-02,23.07,10,Los Lagos
+2022-03,22.18,10,Los Lagos
+2022-04,20.43,10,Los Lagos
+2022-05,20.95,10,Los Lagos
+2022-06,21.44,10,Los Lagos
+2022-07,22.55,10,Los Lagos
+2022-08,21.93,10,Los Lagos
+2022-09,21.6,10,Los Lagos
+2022-10,20.02,10,Los Lagos
+2022-11,19.92,10,Los Lagos
+2022-12,17.7,10,Los Lagos
+2023-01,20.82,10,Los Lagos
+2023-02,19.82,10,Los Lagos
+2023-03,20.47,10,Los Lagos
+2023-04,17.36,10,Los Lagos
+2023-05,17.22,10,Los Lagos
+2023-06,16.27,10,Los Lagos
+2023-07,16.28,10,Los Lagos
+2023-08,16.87,10,Los Lagos
+2023-09,16.88,10,Los Lagos
+2023-10,18.8,10,Los Lagos
+2023-11,19.49,10,Los Lagos
+2023-12,22.4,10,Los Lagos
+2024-01,22.12,10,Los Lagos
+2024-02,21.15,10,Los Lagos
+2024-03,21.15,10,Los Lagos
+2024-04,21.37,10,Los Lagos
+2024-05,21.27,10,Los Lagos
+2024-06,19.21,10,Los Lagos
+2024-07,19.44,10,Los Lagos
+2024-08,18.7,10,Los Lagos
+2024-09,18.82,10,Los Lagos
+2024-10,18.13,10,Los Lagos
+2024-11,19.14,10,Los Lagos
+2024-12,20.22,10,Los Lagos
+2025-01,20.4,10,Los Lagos
+2025-02,19.81,10,Los Lagos
+2025-03,19.81,10,Los Lagos
+2025-04,19.99,10,Los Lagos
+2025-05,19.75,10,Los Lagos
+2025-06,19.21,10,Los Lagos
+2025-07,16.89,10,Los Lagos
+2025-08,17.37,10,Los Lagos
+2025-09,16.32,10,Los Lagos
+2025-10,17.79,10,Los Lagos
+2025-11,18.15,10,Los Lagos
+2025-12,19.08,10,Los Lagos
+2026-01,18.39,10,Los Lagos
+2026-02,17.88,10,Los Lagos
+2026-03,17.79,10,Los Lagos
+2026-04,18.64,10,Los Lagos
+2026-05,17.97,10,Los Lagos
+2026-06,17.68,10,Los Lagos
+2026-07,16.67,10,Los Lagos
+2026-08,18.41,10,Los Lagos
+2026-09,17.77,10,Los Lagos
+2026-10,16.85,10,Los Lagos
+2010-03,27.61,11,Aysén del General Carlos Ibáñez del Campo
+2010-04,28.41,11,Aysén del General Carlos Ibáñez del Campo
+2010-05,26.23,11,Aysén del General Carlos Ibáñez del Campo
+2010-06,24.97,11,Aysén del General Carlos Ibáñez del Campo
+2010-07,22.51,11,Aysén del General Carlos Ibáñez del Campo
+2010-08,21.65,11,Aysén del General Carlos Ibáñez del Campo
+2010-09,22.52,11,Aysén del General Carlos Ibáñez del Campo
+2010-10,23.32,11,Aysén del General Carlos Ibáñez del Campo
+2010-11,23.41,11,Aysén del General Carlos Ibáñez del Campo
+2010-12,24.65,11,Aysén del General Carlos Ibáñez del Campo
+2011-01,23.69,11,Aysén del General Carlos Ibáñez del Campo
+2011-02,25.08,11,Aysén del General Carlos Ibáñez del Campo
+2011-03,24.9,11,Aysén del General Carlos Ibáñez del Campo
+2011-04,24.95,11,Aysén del General Carlos Ibáñez del Campo
+2011-05,23.78,11,Aysén del General Carlos Ibáñez del Campo
+2011-06,22.28,11,Aysén del General Carlos Ibáñez del Campo
+2011-07,20.94,11,Aysén del General Carlos Ibáñez del Campo
+2011-08,19.99,11,Aysén del General Carlos Ibáñez del Campo
+2011-09,16.48,11,Aysén del General Carlos Ibáñez del Campo
+2011-10,17.02,11,Aysén del General Carlos Ibáñez del Campo
+2011-11,16.69,11,Aysén del General Carlos Ibáñez del Campo
+2011-12,19.14,11,Aysén del General Carlos Ibáñez del Campo
+2012-01,20.76,11,Aysén del General Carlos Ibáñez del Campo
+2012-02,20.93,11,Aysén del General Carlos Ibáñez del Campo
+2012-03,19.69,11,Aysén del General Carlos Ibáñez del Campo
+2012-04,19.15,11,Aysén del General Carlos Ibáñez del Campo
+2012-05,18.67,11,Aysén del General Carlos Ibáñez del Campo
+2012-06,19.98,11,Aysén del General Carlos Ibáñez del Campo
+2012-07,20.43,11,Aysén del General Carlos Ibáñez del Campo
+2012-08,20.13,11,Aysén del General Carlos Ibáñez del Campo
+2012-09,21.28,11,Aysén del General Carlos Ibáñez del Campo
+2012-10,21.8,11,Aysén del General Carlos Ibáñez del Campo
+2012-11,22.01,11,Aysén del General Carlos Ibáñez del Campo
+2012-12,20.5,11,Aysén del General Carlos Ibáñez del Campo
+2013-01,21.14,11,Aysén del General Carlos Ibáñez del Campo
+2013-02,22.19,11,Aysén del General Carlos Ibáñez del Campo
+2013-03,22.57,11,Aysén del General Carlos Ibáñez del Campo
+2013-04,19.24,11,Aysén del General Carlos Ibáñez del Campo
+2013-05,18.79,11,Aysén del General Carlos Ibáñez del Campo
+2013-06,19.84,11,Aysén del General Carlos Ibáñez del Campo
+2013-07,20.77,11,Aysén del General Carlos Ibáñez del Campo
+2013-08,19.56,11,Aysén del General Carlos Ibáñez del Campo
+2013-09,19.64,11,Aysén del General Carlos Ibáñez del Campo
+2013-10,19.68,11,Aysén del General Carlos Ibáñez del Campo
+2013-11,17.84,11,Aysén del General Carlos Ibáñez del Campo
+2013-12,18.33,11,Aysén del General Carlos Ibáñez del Campo
+2014-01,18.88,11,Aysén del General Carlos Ibáñez del Campo
+2014-02,19.87,11,Aysén del General Carlos Ibáñez del Campo
+2014-03,19.11,11,Aysén del General Carlos Ibáñez del Campo
+2014-04,19.01,11,Aysén del General Carlos Ibáñez del Campo
+2014-05,19.42,11,Aysén del General Carlos Ibáñez del Campo
+2014-06,20.4,11,Aysén del General Carlos Ibáñez del Campo
+2014-07,20.45,11,Aysén del General Carlos Ibáñez del Campo
+2014-08,19.63,11,Aysén del General Carlos Ibáñez del Campo
+2014-09,17.54,11,Aysén del General Carlos Ibáñez del Campo
+2014-10,15.39,11,Aysén del General Carlos Ibáñez del Campo
+2014-11,15.5,11,Aysén del General Carlos Ibáñez del Campo
+2014-12,16.5,11,Aysén del General Carlos Ibáñez del Campo
+2015-01,17.71,11,Aysén del General Carlos Ibáñez del Campo
+2015-02,19.11,11,Aysén del General Carlos Ibáñez del Campo
+2015-03,20.28,11,Aysén del General Carlos Ibáñez del Campo
+2015-04,19.12,11,Aysén del General Carlos Ibáñez del Campo
+2015-05,20.22,11,Aysén del General Carlos Ibáñez del Campo
+2015-06,19.09,11,Aysén del General Carlos Ibáñez del Campo
+2015-07,21.04,11,Aysén del General Carlos Ibáñez del Campo
+2015-08,18.01,11,Aysén del General Carlos Ibáñez del Campo
+2015-09,19.02,11,Aysén del General Carlos Ibáñez del Campo
+2015-10,18.0,11,Aysén del General Carlos Ibáñez del Campo
+2015-11,19.88,11,Aysén del General Carlos Ibáñez del Campo
+2015-12,19.37,11,Aysén del General Carlos Ibáñez del Campo
+2016-01,18.54,11,Aysén del General Carlos Ibáñez del Campo
+2016-02,17.29,11,Aysén del General Carlos Ibáñez del Campo
+2016-03,15.86,11,Aysén del General Carlos Ibáñez del Campo
+2016-04,16.26,11,Aysén del General Carlos Ibáñez del Campo
+2016-05,16.24,11,Aysén del General Carlos Ibáñez del Campo
+2016-06,15.22,11,Aysén del General Carlos Ibáñez del Campo
+2016-07,14.56,11,Aysén del General Carlos Ibáñez del Campo
+2016-08,15.47,11,Aysén del General Carlos Ibáñez del Campo
+2016-09,15.06,11,Aysén del General Carlos Ibáñez del Campo
+2016-10,17.29,11,Aysén del General Carlos Ibáñez del Campo
+2016-11,18.2,11,Aysén del General Carlos Ibáñez del Campo
+2016-12,20.97,11,Aysén del General Carlos Ibáñez del Campo
+2017-01,17.44,11,Aysén del General Carlos Ibáñez del Campo
+2017-02,14.22,11,Aysén del General Carlos Ibáñez del Campo
+2017-03,13.25,11,Aysén del General Carlos Ibáñez del Campo
+2017-04,14.32,11,Aysén del General Carlos Ibáñez del Campo
+2017-05,18.11,11,Aysén del General Carlos Ibáñez del Campo
+2017-06,18.91,11,Aysén del General Carlos Ibáñez del Campo
+2017-07,17.64,11,Aysén del General Carlos Ibáñez del Campo
+2017-08,15.77,11,Aysén del General Carlos Ibáñez del Campo
+2017-09,14.48,11,Aysén del General Carlos Ibáñez del Campo
+2017-10,15.69,11,Aysén del General Carlos Ibáñez del Campo
+2017-11,14.87,11,Aysén del General Carlos Ibáñez del Campo
+2017-12,13.48,11,Aysén del General Carlos Ibáñez del Campo
+2018-01,13.58,11,Aysén del General Carlos Ibáñez del Campo
+2018-02,14.5,11,Aysén del General Carlos Ibáñez del Campo
+2018-03,13.52,11,Aysén del General Carlos Ibáñez del Campo
+2018-04,14.78,11,Aysén del General Carlos Ibáñez del Campo
+2018-05,14.78,11,Aysén del General Carlos Ibáñez del Campo
+2018-06,16.03,11,Aysén del General Carlos Ibáñez del Campo
+2018-07,14.37,11,Aysén del General Carlos Ibáñez del Campo
+2018-08,13.36,11,Aysén del General Carlos Ibáñez del Campo
+2018-09,15.14,11,Aysén del General Carlos Ibáñez del Campo
+2018-10,14.16,11,Aysén del General Carlos Ibáñez del Campo
+2018-11,17.02,11,Aysén del General Carlos Ibáñez del Campo
+2018-12,16.92,11,Aysén del General Carlos Ibáñez del Campo
+2019-01,17.34,11,Aysén del General Carlos Ibáñez del Campo
+2019-02,17.22,11,Aysén del General Carlos Ibáñez del Campo
+2019-03,18.75,11,Aysén del General Carlos Ibáñez del Campo
+2019-04,19.43,11,Aysén del General Carlos Ibáñez del Campo
+2019-05,17.51,11,Aysén del General Carlos Ibáñez del Campo
+2019-06,17.81,11,Aysén del General Carlos Ibáñez del Campo
+2019-07,15.05,11,Aysén del General Carlos Ibáñez del Campo
+2019-08,14.14,11,Aysén del General Carlos Ibáñez del Campo
+2019-09,14.37,11,Aysén del General Carlos Ibáñez del Campo
+2019-10,15.6,11,Aysén del General Carlos Ibáñez del Campo
+2019-11,16.53,11,Aysén del General Carlos Ibáñez del Campo
+2019-12,14.65,11,Aysén del General Carlos Ibáñez del Campo
+2020-01,15.59,11,Aysén del General Carlos Ibáñez del Campo
+2020-02,18.2,11,Aysén del General Carlos Ibáñez del Campo
+2020-03,18.45,11,Aysén del General Carlos Ibáñez del Campo
+2020-04,17.3,11,Aysén del General Carlos Ibáñez del Campo
+2020-05,15.48,11,Aysén del General Carlos Ibáñez del Campo
+2020-06,18.41,11,Aysén del General Carlos Ibáñez del Campo
+2020-07,17.76,11,Aysén del General Carlos Ibáñez del Campo
+2020-08,16.07,11,Aysén del General Carlos Ibáñez del Campo
+2020-09,14.43,11,Aysén del General Carlos Ibáñez del Campo
+2020-10,16.44,11,Aysén del General Carlos Ibáñez del Campo
+2020-11,18.08,11,Aysén del General Carlos Ibáñez del Campo
+2020-12,18.14,11,Aysén del General Carlos Ibáñez del Campo
+2021-01,23.12,11,Aysén del General Carlos Ibáñez del Campo
+2021-02,24.58,11,Aysén del General Carlos Ibáñez del Campo
+2021-03,24.24,11,Aysén del General Carlos Ibáñez del Campo
+2021-04,20.17,11,Aysén del General Carlos Ibáñez del Campo
+2021-05,18.81,11,Aysén del General Carlos Ibáñez del Campo
+2021-06,17.48,11,Aysén del General Carlos Ibáñez del Campo
+2021-07,17.22,11,Aysén del General Carlos Ibáñez del Campo
+2021-08,15.25,11,Aysén del General Carlos Ibáñez del Campo
+2021-09,15.33,11,Aysén del General Carlos Ibáñez del Campo
+2021-10,15.11,11,Aysén del General Carlos Ibáñez del Campo
+2021-11,16.16,11,Aysén del General Carlos Ibáñez del Campo
+2021-12,14.96,11,Aysén del General Carlos Ibáñez del Campo
+2022-01,15.88,11,Aysén del General Carlos Ibáñez del Campo
+2022-02,15.5,11,Aysén del General Carlos Ibáñez del Campo
+2022-03,16.04,11,Aysén del General Carlos Ibáñez del Campo
+2022-04,15.63,11,Aysén del General Carlos Ibáñez del Campo
+2022-05,14.73,11,Aysén del General Carlos Ibáñez del Campo
+2022-06,15.43,11,Aysén del General Carlos Ibáñez del Campo
+2022-07,14.84,11,Aysén del General Carlos Ibáñez del Campo
+2022-08,16.02,11,Aysén del General Carlos Ibáñez del Campo
+2022-09,15.38,11,Aysén del General Carlos Ibáñez del Campo
+2022-10,15.24,11,Aysén del General Carlos Ibáñez del Campo
+2022-11,12.31,11,Aysén del General Carlos Ibáñez del Campo
+2022-12,12.5,11,Aysén del General Carlos Ibáñez del Campo
+2023-01,13.88,11,Aysén del General Carlos Ibáñez del Campo
+2023-02,14.87,11,Aysén del General Carlos Ibáñez del Campo
+2023-03,15.06,11,Aysén del General Carlos Ibáñez del Campo
+2023-04,13.23,11,Aysén del General Carlos Ibáñez del Campo
+2023-05,14.38,11,Aysén del General Carlos Ibáñez del Campo
+2023-06,13.07,11,Aysén del General Carlos Ibáñez del Campo
+2023-07,13.55,11,Aysén del General Carlos Ibáñez del Campo
+2023-08,10.56,11,Aysén del General Carlos Ibáñez del Campo
+2023-09,10.11,11,Aysén del General Carlos Ibáñez del Campo
+2023-10,9.14,11,Aysén del General Carlos Ibáñez del Campo
+2023-11,11.17,11,Aysén del General Carlos Ibáñez del Campo
+2023-12,13.16,11,Aysén del General Carlos Ibáñez del Campo
+2024-01,15.42,11,Aysén del General Carlos Ibáñez del Campo
+2024-02,13.96,11,Aysén del General Carlos Ibáñez del Campo
+2024-03,13.8,11,Aysén del General Carlos Ibáñez del Campo
+2024-04,13.1,11,Aysén del General Carlos Ibáñez del Campo
+2024-05,13.45,11,Aysén del General Carlos Ibáñez del Campo
+2024-06,13.33,11,Aysén del General Carlos Ibáñez del Campo
+2024-07,11.23,11,Aysén del General Carlos Ibáñez del Campo
+2024-08,11.71,11,Aysén del General Carlos Ibáñez del Campo
+2024-09,11.97,11,Aysén del General Carlos Ibáñez del Campo
+2024-10,13.5,11,Aysén del General Carlos Ibáñez del Campo
+2024-11,14.53,11,Aysén del General Carlos Ibáñez del Campo
+2024-12,13.98,11,Aysén del General Carlos Ibáñez del Campo
+2025-01,13.24,11,Aysén del General Carlos Ibáñez del Campo
+2025-02,14.68,11,Aysén del General Carlos Ibáñez del Campo
+2025-03,15.28,11,Aysén del General Carlos Ibáñez del Campo
+2025-04,15.35,11,Aysén del General Carlos Ibáñez del Campo
+2025-05,12.64,11,Aysén del General Carlos Ibáñez del Campo
+2025-06,12.57,11,Aysén del General Carlos Ibáñez del Campo
+2025-07,12.09,11,Aysén del General Carlos Ibáñez del Campo
+2025-08,14.48,11,Aysén del General Carlos Ibáñez del Campo
+2025-09,14.53,11,Aysén del General Carlos Ibáñez del Campo
+2025-10,12.87,11,Aysén del General Carlos Ibáñez del Campo
+2025-11,12.95,11,Aysén del General Carlos Ibáñez del Campo
+2025-12,14.21,11,Aysén del General Carlos Ibáñez del Campo
+2026-01,14.25,11,Aysén del General Carlos Ibáñez del Campo
+2026-02,15.79,11,Aysén del General Carlos Ibáñez del Campo
+2026-03,14.4,11,Aysén del General Carlos Ibáñez del Campo
+2026-04,16.82,11,Aysén del General Carlos Ibáñez del Campo
+2026-05,13.29,11,Aysén del General Carlos Ibáñez del Campo
+2026-06,11.62,11,Aysén del General Carlos Ibáñez del Campo
+2026-07,11.85,11,Aysén del General Carlos Ibáñez del Campo
+2026-08,12.28,11,Aysén del General Carlos Ibáñez del Campo
+2026-09,14.51,11,Aysén del General Carlos Ibáñez del Campo
+2026-10,13.7,11,Aysén del General Carlos Ibáñez del Campo
+2010-03,31.3,12,Magallanes y de la Antártica Chilena
+2010-04,32.95,12,Magallanes y de la Antártica Chilena
+2010-05,30.19,12,Magallanes y de la Antártica Chilena
+2010-06,26.5,12,Magallanes y de la Antártica Chilena
+2010-07,25.06,12,Magallanes y de la Antártica Chilena
+2010-08,24.91,12,Magallanes y de la Antártica Chilena
+2010-09,24.26,12,Magallanes y de la Antártica Chilena
+2010-10,21.69,12,Magallanes y de la Antártica Chilena
+2010-11,19.0,12,Magallanes y de la Antártica Chilena
+2010-12,20.46,12,Magallanes y de la Antártica Chilena
+2011-01,21.69,12,Magallanes y de la Antártica Chilena
+2011-02,24.09,12,Magallanes y de la Antártica Chilena
+2011-03,23.95,12,Magallanes y de la Antártica Chilena
+2011-04,22.47,12,Magallanes y de la Antártica Chilena
+2011-05,22.73,12,Magallanes y de la Antártica Chilena
+2011-06,21.43,12,Magallanes y de la Antártica Chilena
+2011-07,24.01,12,Magallanes y de la Antártica Chilena
+2011-08,25.91,12,Magallanes y de la Antártica Chilena
+2011-09,25.62,12,Magallanes y de la Antártica Chilena
+2011-10,24.16,12,Magallanes y de la Antártica Chilena
+2011-11,21.36,12,Magallanes y de la Antártica Chilena
+2011-12,21.34,12,Magallanes y de la Antártica Chilena
+2012-01,23.08,12,Magallanes y de la Antártica Chilena
+2012-02,26.0,12,Magallanes y de la Antártica Chilena
+2012-03,27.21,12,Magallanes y de la Antártica Chilena
+2012-04,27.14,12,Magallanes y de la Antártica Chilena
+2012-05,29.03,12,Magallanes y de la Antártica Chilena
+2012-06,29.21,12,Magallanes y de la Antártica Chilena
+2012-07,27.51,12,Magallanes y de la Antártica Chilena
+2012-08,24.85,12,Magallanes y de la Antártica Chilena
+2012-09,21.83,12,Magallanes y de la Antártica Chilena
+2012-10,23.03,12,Magallanes y de la Antártica Chilena
+2012-11,23.69,12,Magallanes y de la Antártica Chilena
+2012-12,25.21,12,Magallanes y de la Antártica Chilena
+2013-01,23.87,12,Magallanes y de la Antártica Chilena
+2013-02,24.42,12,Magallanes y de la Antártica Chilena
+2013-03,24.23,12,Magallanes y de la Antártica Chilena
+2013-04,24.54,12,Magallanes y de la Antártica Chilena
+2013-05,24.34,12,Magallanes y de la Antártica Chilena
+2013-06,26.19,12,Magallanes y de la Antártica Chilena
+2013-07,28.1,12,Magallanes y de la Antártica Chilena
+2013-08,25.86,12,Magallanes y de la Antártica Chilena
+2013-09,27.74,12,Magallanes y de la Antártica Chilena
+2013-10,28.74,12,Magallanes y de la Antártica Chilena
+2013-11,29.68,12,Magallanes y de la Antártica Chilena
+2013-12,27.0,12,Magallanes y de la Antártica Chilena
+2014-01,27.33,12,Magallanes y de la Antártica Chilena
+2014-02,28.59,12,Magallanes y de la Antártica Chilena
+2014-03,31.4,12,Magallanes y de la Antártica Chilena
+2014-04,30.62,12,Magallanes y de la Antártica Chilena
+2014-05,26.72,12,Magallanes y de la Antártica Chilena
+2014-06,25.48,12,Magallanes y de la Antártica Chilena
+2014-07,26.23,12,Magallanes y de la Antártica Chilena
+2014-08,26.57,12,Magallanes y de la Antártica Chilena
+2014-09,27.35,12,Magallanes y de la Antártica Chilena
+2014-10,26.47,12,Magallanes y de la Antártica Chilena
+2014-11,25.23,12,Magallanes y de la Antártica Chilena
+2014-12,23.95,12,Magallanes y de la Antártica Chilena
+2015-01,21.7,12,Magallanes y de la Antártica Chilena
+2015-02,22.88,12,Magallanes y de la Antártica Chilena
+2015-03,24.84,12,Magallanes y de la Antártica Chilena
+2015-04,26.28,12,Magallanes y de la Antártica Chilena
+2015-05,26.03,12,Magallanes y de la Antártica Chilena
+2015-06,24.28,12,Magallanes y de la Antártica Chilena
+2015-07,23.39,12,Magallanes y de la Antártica Chilena
+2015-08,25.08,12,Magallanes y de la Antártica Chilena
+2015-09,25.01,12,Magallanes y de la Antártica Chilena
+2015-10,23.5,12,Magallanes y de la Antártica Chilena
+2015-11,22.04,12,Magallanes y de la Antártica Chilena
+2015-12,21.69,12,Magallanes y de la Antártica Chilena
+2016-01,22.16,12,Magallanes y de la Antártica Chilena
+2016-02,24.67,12,Magallanes y de la Antártica Chilena
+2016-03,24.71,12,Magallanes y de la Antártica Chilena
+2016-04,23.88,12,Magallanes y de la Antártica Chilena
+2016-05,24.74,12,Magallanes y de la Antártica Chilena
+2016-06,25.25,12,Magallanes y de la Antártica Chilena
+2016-07,25.71,12,Magallanes y de la Antártica Chilena
+2016-08,23.19,12,Magallanes y de la Antártica Chilena
+2016-09,24.83,12,Magallanes y de la Antártica Chilena
+2016-10,23.86,12,Magallanes y de la Antártica Chilena
+2016-11,26.91,12,Magallanes y de la Antártica Chilena
+2016-12,27.66,12,Magallanes y de la Antártica Chilena
+2017-01,30.53,12,Magallanes y de la Antártica Chilena
+2017-02,29.61,12,Magallanes y de la Antártica Chilena
+2017-03,25.37,12,Magallanes y de la Antártica Chilena
+2017-04,26.2,12,Magallanes y de la Antártica Chilena
+2017-05,24.54,12,Magallanes y de la Antártica Chilena
+2017-06,23.94,12,Magallanes y de la Antártica Chilena
+2017-07,20.93,12,Magallanes y de la Antártica Chilena
+2017-08,16.81,12,Magallanes y de la Antártica Chilena
+2017-09,18.33,12,Magallanes y de la Antártica Chilena
+2017-10,16.71,12,Magallanes y de la Antártica Chilena
+2017-11,18.41,12,Magallanes y de la Antártica Chilena
+2017-12,17.46,12,Magallanes y de la Antártica Chilena
+2018-01,18.65,12,Magallanes y de la Antártica Chilena
+2018-02,19.54,12,Magallanes y de la Antártica Chilena
+2018-03,19.58,12,Magallanes y de la Antártica Chilena
+2018-04,17.76,12,Magallanes y de la Antártica Chilena
+2018-05,16.94,12,Magallanes y de la Antártica Chilena
+2018-06,15.28,12,Magallanes y de la Antártica Chilena
+2018-07,15.46,12,Magallanes y de la Antártica Chilena
+2018-08,14.19,12,Magallanes y de la Antártica Chilena
+2018-09,13.16,12,Magallanes y de la Antártica Chilena
+2018-10,13.38,12,Magallanes y de la Antártica Chilena
+2018-11,16.63,12,Magallanes y de la Antártica Chilena
+2018-12,19.21,12,Magallanes y de la Antártica Chilena
+2019-01,19.69,12,Magallanes y de la Antártica Chilena
+2019-02,21.34,12,Magallanes y de la Antártica Chilena
+2019-03,22.24,12,Magallanes y de la Antártica Chilena
+2019-04,22.72,12,Magallanes y de la Antártica Chilena
+2019-05,21.34,12,Magallanes y de la Antártica Chilena
+2019-06,19.52,12,Magallanes y de la Antártica Chilena
+2019-07,19.5,12,Magallanes y de la Antártica Chilena
+2019-08,19.71,12,Magallanes y de la Antártica Chilena
+2019-09,19.63,12,Magallanes y de la Antártica Chilena
+2019-10,18.89,12,Magallanes y de la Antártica Chilena
+2019-11,19.74,12,Magallanes y de la Antártica Chilena
+2019-12,20.71,12,Magallanes y de la Antártica Chilena
+2020-01,22.81,12,Magallanes y de la Antártica Chilena
+2020-02,18.69,12,Magallanes y de la Antártica Chilena
+2020-03,19.12,12,Magallanes y de la Antártica Chilena
+2020-04,17.48,12,Magallanes y de la Antártica Chilena
+2020-05,17.17,12,Magallanes y de la Antártica Chilena
+2020-06,16.57,12,Magallanes y de la Antártica Chilena
+2020-07,17.26,12,Magallanes y de la Antártica Chilena
+2020-08,17.15,12,Magallanes y de la Antártica Chilena
+2020-09,16.94,12,Magallanes y de la Antártica Chilena
+2020-10,18.73,12,Magallanes y de la Antártica Chilena
+2020-11,20.69,12,Magallanes y de la Antártica Chilena
+2020-12,19.76,12,Magallanes y de la Antártica Chilena
+2021-01,19.7,12,Magallanes y de la Antártica Chilena
+2021-02,20.31,12,Magallanes y de la Antártica Chilena
+2021-03,21.44,12,Magallanes y de la Antártica Chilena
+2021-04,20.5,12,Magallanes y de la Antártica Chilena
+2021-05,17.48,12,Magallanes y de la Antártica Chilena
+2021-06,16.85,12,Magallanes y de la Antártica Chilena
+2021-07,16.04,12,Magallanes y de la Antártica Chilena
+2021-08,17.5,12,Magallanes y de la Antártica Chilena
+2021-09,17.84,12,Magallanes y de la Antártica Chilena
+2021-10,17.64,12,Magallanes y de la Antártica Chilena
+2021-11,19.21,12,Magallanes y de la Antártica Chilena
+2021-12,17.77,12,Magallanes y de la Antártica Chilena
+2022-01,17.23,12,Magallanes y de la Antártica Chilena
+2022-02,17.54,12,Magallanes y de la Antártica Chilena
+2022-03,18.31,12,Magallanes y de la Antártica Chilena
+2022-04,17.8,12,Magallanes y de la Antártica Chilena
+2022-05,16.3,12,Magallanes y de la Antártica Chilena
+2022-06,15.02,12,Magallanes y de la Antártica Chilena
+2022-07,15.5,12,Magallanes y de la Antártica Chilena
+2022-08,13.59,12,Magallanes y de la Antártica Chilena
+2022-09,12.59,12,Magallanes y de la Antártica Chilena
+2022-10,13.64,12,Magallanes y de la Antártica Chilena
+2022-11,15.73,12,Magallanes y de la Antártica Chilena
+2022-12,18.24,12,Magallanes y de la Antártica Chilena
+2023-01,17.87,12,Magallanes y de la Antártica Chilena
+2023-02,17.07,12,Magallanes y de la Antártica Chilena
+2023-03,16.57,12,Magallanes y de la Antártica Chilena
+2023-04,14.97,12,Magallanes y de la Antártica Chilena
+2023-05,13.41,12,Magallanes y de la Antártica Chilena
+2023-06,13.64,12,Magallanes y de la Antártica Chilena
+2023-07,14.64,12,Magallanes y de la Antártica Chilena
+2023-08,15.66,12,Magallanes y de la Antártica Chilena
+2023-09,17.74,12,Magallanes y de la Antártica Chilena
+2023-10,17.84,12,Magallanes y de la Antártica Chilena
+2023-11,16.73,12,Magallanes y de la Antártica Chilena
+2023-12,13.43,12,Magallanes y de la Antártica Chilena
+2024-01,12.49,12,Magallanes y de la Antártica Chilena
+2024-02,13.82,12,Magallanes y de la Antártica Chilena
+2024-03,16.52,12,Magallanes y de la Antártica Chilena
+2024-04,16.2,12,Magallanes y de la Antártica Chilena
+2024-05,15.36,12,Magallanes y de la Antártica Chilena
+2024-06,15.9,12,Magallanes y de la Antártica Chilena
+2024-07,16.37,12,Magallanes y de la Antártica Chilena
+2024-08,16.57,12,Magallanes y de la Antártica Chilena
+2024-09,16.26,12,Magallanes y de la Antártica Chilena
+2024-10,17.88,12,Magallanes y de la Antártica Chilena
+2024-11,18.24,12,Magallanes y de la Antártica Chilena
+2024-12,15.75,12,Magallanes y de la Antártica Chilena
+2025-01,14.56,12,Magallanes y de la Antártica Chilena
+2025-02,14.44,12,Magallanes y de la Antártica Chilena
+2025-03,15.22,12,Magallanes y de la Antártica Chilena
+2025-04,16.14,12,Magallanes y de la Antártica Chilena
+2025-05,16.26,12,Magallanes y de la Antártica Chilena
+2025-06,14.72,12,Magallanes y de la Antártica Chilena
+2025-07,14.87,12,Magallanes y de la Antártica Chilena
+2025-08,14.74,12,Magallanes y de la Antártica Chilena
+2025-09,16.24,12,Magallanes y de la Antártica Chilena
+2025-10,15.14,12,Magallanes y de la Antártica Chilena
+2025-11,16.36,12,Magallanes y de la Antártica Chilena
+2025-12,13.82,12,Magallanes y de la Antártica Chilena
+2026-01,15.21,12,Magallanes y de la Antártica Chilena
+2026-02,12.43,12,Magallanes y de la Antártica Chilena
+2026-03,12.29,12,Magallanes y de la Antártica Chilena
+2026-04,12.31,12,Magallanes y de la Antártica Chilena
+2026-05,12.57,12,Magallanes y de la Antártica Chilena
+2026-06,13.43,12,Magallanes y de la Antártica Chilena
+2026-07,13.11,12,Magallanes y de la Antártica Chilena
+2026-08,14.24,12,Magallanes y de la Antártica Chilena
+2026-09,16.9,12,Magallanes y de la Antártica Chilena
+2026-10,17.68,12,Magallanes y de la Antártica Chilena
+2010-03,25.25,13,Metropolitana de Santiago
+2010-04,24.85,13,Metropolitana de Santiago
+2010-05,24.91,13,Metropolitana de Santiago
+2010-06,25.07,13,Metropolitana de Santiago
+2010-07,24.45,13,Metropolitana de Santiago
+2010-08,24.62,13,Metropolitana de Santiago
+2010-09,25.58,13,Metropolitana de Santiago
+2010-10,25.27,13,Metropolitana de Santiago
+2010-11,24.48,13,Metropolitana de Santiago
+2010-12,24.48,13,Metropolitana de Santiago
+2011-01,25.3,13,Metropolitana de Santiago
+2011-02,26.05,13,Metropolitana de Santiago
+2011-03,24.92,13,Metropolitana de Santiago
+2011-04,24.36,13,Metropolitana de Santiago
+2011-05,22.78,13,Metropolitana de Santiago
+2011-06,22.81,13,Metropolitana de Santiago
+2011-07,22.48,13,Metropolitana de Santiago
+2011-08,23.69,13,Metropolitana de Santiago
+2011-09,23.69,13,Metropolitana de Santiago
+2011-10,22.93,13,Metropolitana de Santiago
+2011-11,22.55,13,Metropolitana de Santiago
+2011-12,22.47,13,Metropolitana de Santiago
+2012-01,23.36,13,Metropolitana de Santiago
+2012-02,23.63,13,Metropolitana de Santiago
+2012-03,23.46,13,Metropolitana de Santiago
+2012-04,23.39,13,Metropolitana de Santiago
+2012-05,23.35,13,Metropolitana de Santiago
+2012-06,23.34,13,Metropolitana de Santiago
+2012-07,22.23,13,Metropolitana de Santiago
+2012-08,22.64,13,Metropolitana de Santiago
+2012-09,22.27,13,Metropolitana de Santiago
+2012-10,22.24,13,Metropolitana de Santiago
+2012-11,21.75,13,Metropolitana de Santiago
+2012-12,22.16,13,Metropolitana de Santiago
+2013-01,22.76,13,Metropolitana de Santiago
+2013-02,22.83,13,Metropolitana de Santiago
+2013-03,22.34,13,Metropolitana de Santiago
+2013-04,22.24,13,Metropolitana de Santiago
+2013-05,22.43,13,Metropolitana de Santiago
+2013-06,22.57,13,Metropolitana de Santiago
+2013-07,22.92,13,Metropolitana de Santiago
+2013-08,22.52,13,Metropolitana de Santiago
+2013-09,22.12,13,Metropolitana de Santiago
+2013-10,20.82,13,Metropolitana de Santiago
+2013-11,20.45,13,Metropolitana de Santiago
+2013-12,20.54,13,Metropolitana de Santiago
+2014-01,21.6,13,Metropolitana de Santiago
+2014-02,22.35,13,Metropolitana de Santiago
+2014-03,21.89,13,Metropolitana de Santiago
+2014-04,21.26,13,Metropolitana de Santiago
+2014-05,20.85,13,Metropolitana de Santiago
+2014-06,21.39,13,Metropolitana de Santiago
+2014-07,20.48,13,Metropolitana de Santiago
+2014-08,20.34,13,Metropolitana de Santiago
+2014-09,18.98,13,Metropolitana de Santiago
+2014-10,19.31,13,Metropolitana de Santiago
+2014-11,20.64,13,Metropolitana de Santiago
+2014-12,21.36,13,Metropolitana de Santiago
+2015-01,22.37,13,Metropolitana de Santiago
+2015-02,21.91,13,Metropolitana de Santiago
+2015-03,22.41,13,Metropolitana de Santiago
+2015-04,22.07,13,Metropolitana de Santiago
+2015-05,22.15,13,Metropolitana de Santiago
+2015-06,21.73,13,Metropolitana de Santiago
+2015-07,21.89,13,Metropolitana de Santiago
+2015-08,21.69,13,Metropolitana de Santiago
+2015-09,22.11,13,Metropolitana de Santiago
+2015-10,22.19,13,Metropolitana de Santiago
+2015-11,22.69,13,Metropolitana de Santiago
+2015-12,22.39,13,Metropolitana de Santiago
+2016-01,23.66,13,Metropolitana de Santiago
+2016-02,24.15,13,Metropolitana de Santiago
+2016-03,24.23,13,Metropolitana de Santiago
+2016-04,23.69,13,Metropolitana de Santiago
+2016-05,22.02,13,Metropolitana de Santiago
+2016-06,21.59,13,Metropolitana de Santiago
+2016-07,21.41,13,Metropolitana de Santiago
+2016-08,22.05,13,Metropolitana de Santiago
+2016-09,22.28,13,Metropolitana de Santiago
+2016-10,21.39,13,Metropolitana de Santiago
+2016-11,21.26,13,Metropolitana de Santiago
+2016-12,21.02,13,Metropolitana de Santiago
+2017-01,22.34,13,Metropolitana de Santiago
+2017-02,22.48,13,Metropolitana de Santiago
+2017-03,23.12,13,Metropolitana de Santiago
+2017-04,21.89,13,Metropolitana de Santiago
+2017-05,21.38,13,Metropolitana de Santiago
+2017-06,21.43,13,Metropolitana de Santiago
+2017-07,20.43,13,Metropolitana de Santiago
+2017-08,19.85,13,Metropolitana de Santiago
+2017-09,19.46,13,Metropolitana de Santiago
+2017-10,18.84,13,Metropolitana de Santiago
+2017-11,18.43,13,Metropolitana de Santiago
+2017-12,18.78,13,Metropolitana de Santiago
+2018-01,19.19,13,Metropolitana de Santiago
+2018-02,19.89,13,Metropolitana de Santiago
+2018-03,18.98,13,Metropolitana de Santiago
+2018-04,19.46,13,Metropolitana de Santiago
+2018-05,19.46,13,Metropolitana de Santiago
+2018-06,20.57,13,Metropolitana de Santiago
+2018-07,20.72,13,Metropolitana de Santiago
+2018-08,20.72,13,Metropolitana de Santiago
+2018-09,20.95,13,Metropolitana de Santiago
+2018-10,20.64,13,Metropolitana de Santiago
+2018-11,19.64,13,Metropolitana de Santiago
+2018-12,18.86,13,Metropolitana de Santiago
+2019-01,19.06,13,Metropolitana de Santiago
+2019-02,20.14,13,Metropolitana de Santiago
+2019-03,20.36,13,Metropolitana de Santiago
+2019-04,19.36,13,Metropolitana de Santiago
+2019-05,18.06,13,Metropolitana de Santiago
+2019-06,17.53,13,Metropolitana de Santiago
+2019-07,18.12,13,Metropolitana de Santiago
+2019-08,18.2,13,Metropolitana de Santiago
+2019-09,18.19,13,Metropolitana de Santiago
+2019-10,19.09,13,Metropolitana de Santiago
+2019-11,19.23,13,Metropolitana de Santiago
+2019-12,19.27,13,Metropolitana de Santiago
+2020-01,17.76,13,Metropolitana de Santiago
+2020-02,18.39,13,Metropolitana de Santiago
+2020-03,19.06,13,Metropolitana de Santiago
+2020-04,20.21,13,Metropolitana de Santiago
+2020-05,20.11,13,Metropolitana de Santiago
+2020-06,20.5,13,Metropolitana de Santiago
+2020-07,19.65,13,Metropolitana de Santiago
+2020-08,20.63,13,Metropolitana de Santiago
+2020-09,20.71,13,Metropolitana de Santiago
+2020-10,21.68,13,Metropolitana de Santiago
+2020-11,22.05,13,Metropolitana de Santiago
+2020-12,22.13,13,Metropolitana de Santiago
+2021-01,21.68,13,Metropolitana de Santiago
+2021-02,21.76,13,Metropolitana de Santiago
+2021-03,21.86,13,Metropolitana de Santiago
+2021-04,21.44,13,Metropolitana de Santiago
+2021-05,20.74,13,Metropolitana de Santiago
+2021-06,20.25,13,Metropolitana de Santiago
+2021-07,20.38,13,Metropolitana de Santiago
+2021-08,20.73,13,Metropolitana de Santiago
+2021-09,21.27,13,Metropolitana de Santiago
+2021-10,20.57,13,Metropolitana de Santiago
+2021-11,19.93,13,Metropolitana de Santiago
+2021-12,18.93,13,Metropolitana de Santiago
+2022-01,19.07,13,Metropolitana de Santiago
+2022-02,18.93,13,Metropolitana de Santiago
+2022-03,19.28,13,Metropolitana de Santiago
+2022-04,18.59,13,Metropolitana de Santiago
+2022-05,18.61,13,Metropolitana de Santiago
+2022-06,19.29,13,Metropolitana de Santiago
+2022-07,19.02,13,Metropolitana de Santiago
+2022-08,19.54,13,Metropolitana de Santiago
+2022-09,19.67,13,Metropolitana de Santiago
+2022-10,20.27,13,Metropolitana de Santiago
+2022-11,19.26,13,Metropolitana de Santiago
+2022-12,18.81,13,Metropolitana de Santiago
+2023-01,18.56,13,Metropolitana de Santiago
+2023-02,18.98,13,Metropolitana de Santiago
+2023-03,19.3,13,Metropolitana de Santiago
+2023-04,19.56,13,Metropolitana de Santiago
+2023-05,19.01,13,Metropolitana de Santiago
+2023-06,18.59,13,Metropolitana de Santiago
+2023-07,18.42,13,Metropolitana de Santiago
+2023-08,18.65,13,Metropolitana de Santiago
+2023-09,18.55,13,Metropolitana de Santiago
+2023-10,17.82,13,Metropolitana de Santiago
+2023-11,17.59,13,Metropolitana de Santiago
+2023-12,17.09,13,Metropolitana de Santiago
+2024-01,17.31,13,Metropolitana de Santiago
+2024-02,18.51,13,Metropolitana de Santiago
+2024-03,18.87,13,Metropolitana de Santiago
+2024-04,19.11,13,Metropolitana de Santiago
+2024-05,18.79,13,Metropolitana de Santiago
+2024-06,18.75,13,Metropolitana de Santiago
+2024-07,18.46,13,Metropolitana de Santiago
+2024-08,18.07,13,Metropolitana de Santiago
+2024-09,17.59,13,Metropolitana de Santiago
+2024-10,18.14,13,Metropolitana de Santiago
+2024-11,17.9,13,Metropolitana de Santiago
+2024-12,19.01,13,Metropolitana de Santiago
+2025-01,18.34,13,Metropolitana de Santiago
+2025-02,19.02,13,Metropolitana de Santiago
+2025-03,17.92,13,Metropolitana de Santiago
+2025-04,18.32,13,Metropolitana de Santiago
+2025-05,17.75,13,Metropolitana de Santiago
+2025-06,17.49,13,Metropolitana de Santiago
+2025-07,18.05,13,Metropolitana de Santiago
+2025-08,17.68,13,Metropolitana de Santiago
+2025-09,18.18,13,Metropolitana de Santiago
+2025-10,16.89,13,Metropolitana de Santiago
+2025-11,17.36,13,Metropolitana de Santiago
+2025-12,17.95,13,Metropolitana de Santiago
+2026-01,18.3,13,Metropolitana de Santiago
+2026-02,17.95,13,Metropolitana de Santiago
+2026-03,16.95,13,Metropolitana de Santiago
+2026-04,16.98,13,Metropolitana de Santiago
+2026-05,17.37,13,Metropolitana de Santiago
+2026-06,17.17,13,Metropolitana de Santiago
+2026-07,17.11,13,Metropolitana de Santiago
+2026-08,16.69,13,Metropolitana de Santiago
+2026-09,16.81,13,Metropolitana de Santiago
+2026-10,16.51,13,Metropolitana de Santiago
+2010-03,25.73,14,Los Ríos
+2010-04,24.96,14,Los Ríos
+2010-05,25.92,14,Los Ríos
+2010-06,26.27,14,Los Ríos
+2010-07,27.99,14,Los Ríos
+2010-08,26.61,14,Los Ríos
+2010-09,27.59,14,Los Ríos
+2010-10,26.08,14,Los Ríos
+2010-11,27.04,14,Los Ríos
+2010-12,26.55,14,Los Ríos
+2011-01,28.14,14,Los Ríos
+2011-02,26.92,14,Los Ríos
+2011-03,26.35,14,Los Ríos
+2011-04,26.98,14,Los Ríos
+2011-05,29.72,14,Los Ríos
+2011-06,30.57,14,Los Ríos
+2011-07,29.26,14,Los Ríos
+2011-08,30.36,14,Los Ríos
+2011-09,29.62,14,Los Ríos
+2011-10,28.33,14,Los Ríos
+2011-11,28.92,14,Los Ríos
+2011-12,28.59,14,Los Ríos
+2012-01,30.13,14,Los Ríos
+2012-02,28.34,14,Los Ríos
+2012-03,27.83,14,Los Ríos
+2012-04,28.68,14,Los Ríos
+2012-05,27.67,14,Los Ríos
+2012-06,27.89,14,Los Ríos
+2012-07,26.13,14,Los Ríos
+2012-08,28.5,14,Los Ríos
+2012-09,28.11,14,Los Ríos
+2012-10,28.66,14,Los Ríos
+2012-11,27.3,14,Los Ríos
+2012-12,28.45,14,Los Ríos
+2013-01,28.01,14,Los Ríos
+2013-02,28.09,14,Los Ríos
+2013-03,27.0,14,Los Ríos
+2013-04,28.27,14,Los Ríos
+2013-05,28.65,14,Los Ríos
+2013-06,27.74,14,Los Ríos
+2013-07,25.86,14,Los Ríos
+2013-08,26.64,14,Los Ríos
+2013-09,27.06,14,Los Ríos
+2013-10,26.1,14,Los Ríos
+2013-11,25.9,14,Los Ríos
+2013-12,26.18,14,Los Ríos
+2014-01,26.58,14,Los Ríos
+2014-02,25.7,14,Los Ríos
+2014-03,26.68,14,Los Ríos
+2014-04,28.09,14,Los Ríos
+2014-05,27.9,14,Los Ríos
+2014-06,25.5,14,Los Ríos
+2014-07,22.57,14,Los Ríos
+2014-08,22.71,14,Los Ríos
+2014-09,23.91,14,Los Ríos
+2014-10,23.44,14,Los Ríos
+2014-11,25.39,14,Los Ríos
+2014-12,24.83,14,Los Ríos
+2015-01,24.3,14,Los Ríos
+2015-02,23.48,14,Los Ríos
+2015-03,24.16,14,Los Ríos
+2015-04,26.24,14,Los Ríos
+2015-05,26.57,14,Los Ríos
+2015-06,25.4,14,Los Ríos
+2015-07,24.48,14,Los Ríos
+2015-08,22.38,14,Los Ríos
+2015-09,22.63,14,Los Ríos
+2015-10,21.76,14,Los Ríos
+2015-11,21.28,14,Los Ríos
+2015-12,19.94,14,Los Ríos
+2016-01,20.84,14,Los Ríos
+2016-02,19.64,14,Los Ríos
+2016-03,19.87,14,Los Ríos
+2016-04,21.65,14,Los Ríos
+2016-05,22.98,14,Los Ríos
+2016-06,22.73,14,Los Ríos
+2016-07,24.11,14,Los Ríos
+2016-08,25.36,14,Los Ríos
+2016-09,26.57,14,Los Ríos
+2016-10,24.63,14,Los Ríos
+2016-11,24.76,14,Los Ríos
+2016-12,23.54,14,Los Ríos
+2017-01,26.03,14,Los Ríos
+2017-02,23.98,14,Los Ríos
+2017-03,25.26,14,Los Ríos
+2017-04,23.63,14,Los Ríos
+2017-05,24.68,14,Los Ríos
+2017-06,24.54,14,Los Ríos
+2017-07,25.64,14,Los Ríos
+2017-08,25.13,14,Los Ríos
+2017-09,26.47,14,Los Ríos
+2017-10,26.16,14,Los Ríos
+2017-11,26.8,14,Los Ríos
+2017-12,27.06,14,Los Ríos
+2018-01,27.48,14,Los Ríos
+2018-02,26.02,14,Los Ríos
+2018-03,26.43,14,Los Ríos
+2018-04,23.95,14,Los Ríos
+2018-05,25.27,14,Los Ríos
+2018-06,22.46,14,Los Ríos
+2018-07,22.47,14,Los Ríos
+2018-08,22.18,14,Los Ríos
+2018-09,23.33,14,Los Ríos
+2018-10,22.05,14,Los Ríos
+2018-11,22.03,14,Los Ríos
+2018-12,22.73,14,Los Ríos
+2019-01,23.9,14,Los Ríos
+2019-02,25.09,14,Los Ríos
+2019-03,23.33,14,Los Ríos
+2019-04,21.16,14,Los Ríos
+2019-05,19.09,14,Los Ríos
+2019-06,18.82,14,Los Ríos
+2019-07,20.06,14,Los Ríos
+2019-08,21.37,14,Los Ríos
+2019-09,22.93,14,Los Ríos
+2019-10,23.93,14,Los Ríos
+2019-11,24.48,14,Los Ríos
+2019-12,24.46,14,Los Ríos
+2020-01,22.66,14,Los Ríos
+2020-02,21.51,14,Los Ríos
+2020-03,22.03,14,Los Ríos
+2020-04,22.89,14,Los Ríos
+2020-05,22.67,14,Los Ríos
+2020-06,23.18,14,Los Ríos
+2020-07,21.43,14,Los Ríos
+2020-08,20.8,14,Los Ríos
+2020-09,21.74,14,Los Ríos
+2020-10,24.03,14,Los Ríos
+2020-11,24.89,14,Los Ríos
+2020-12,23.52,14,Los Ríos
+2021-01,23.8,14,Los Ríos
+2021-02,24.03,14,Los Ríos
+2021-03,25.0,14,Los Ríos
+2021-04,24.16,14,Los Ríos
+2021-05,24.82,14,Los Ríos
+2021-06,24.33,14,Los Ríos
+2021-07,23.26,14,Los Ríos
+2021-08,23.35,14,Los Ríos
+2021-09,23.02,14,Los Ríos
+2021-10,23.94,14,Los Ríos
+2021-11,22.71,14,Los Ríos
+2021-12,21.83,14,Los Ríos
+2022-01,20.52,14,Los Ríos
+2022-02,21.2,14,Los Ríos
+2022-03,22.34,14,Los Ríos
+2022-04,21.61,14,Los Ríos
+2022-05,20.85,14,Los Ríos
+2022-06,20.59,14,Los Ríos
+2022-07,20.52,14,Los Ríos
+2022-08,20.65,14,Los Ríos
+2022-09,21.15,14,Los Ríos
+2022-10,20.81,14,Los Ríos
+2022-11,20.68,14,Los Ríos
+2022-12,19.0,14,Los Ríos
+2023-01,20.71,14,Los Ríos
+2023-02,20.91,14,Los Ríos
+2023-03,21.03,14,Los Ríos
+2023-04,22.42,14,Los Ríos
+2023-05,23.44,14,Los Ríos
+2023-06,22.55,14,Los Ríos
+2023-07,20.67,14,Los Ríos
+2023-08,17.48,14,Los Ríos
+2023-09,18.39,14,Los Ríos
+2023-10,18.69,14,Los Ríos
+2023-11,19.61,14,Los Ríos
+2023-12,17.44,14,Los Ríos
+2024-01,17.89,14,Los Ríos
+2024-02,17.71,14,Los Ríos
+2024-03,17.34,14,Los Ríos
+2024-04,15.86,14,Los Ríos
+2024-05,16.61,14,Los Ríos
+2024-06,16.83,14,Los Ríos
+2024-07,17.68,14,Los Ríos
+2024-08,17.48,14,Los Ríos
+2024-09,16.81,14,Los Ríos
+2024-10,15.1,14,Los Ríos
+2024-11,14.45,14,Los Ríos
+2024-12,14.63,14,Los Ríos
+2025-01,15.72,14,Los Ríos
+2025-02,15.84,14,Los Ríos
+2025-03,16.76,14,Los Ríos
+2025-04,15.72,14,Los Ríos
+2025-05,17.5,14,Los Ríos
+2025-06,15.37,14,Los Ríos
+2025-07,15.03,14,Los Ríos
+2025-08,14.49,14,Los Ríos
+2025-09,15.44,14,Los Ríos
+2025-10,15.68,14,Los Ríos
+2025-11,16.23,14,Los Ríos
+2025-12,19.86,14,Los Ríos
+2026-01,21.72,14,Los Ríos
+2026-02,19.9,14,Los Ríos
+2026-03,19.02,14,Los Ríos
+2026-04,19.62,14,Los Ríos
+2026-05,19.93,14,Los Ríos
+2026-06,21.8,14,Los Ríos
+2026-07,20.82,14,Los Ríos
+2026-08,21.06,14,Los Ríos
+2026-09,18.64,14,Los Ríos
+2026-10,17.57,14,Los Ríos
+2010-03,23.43,15,Arica y Parinacota
+2010-04,23.31,15,Arica y Parinacota
+2010-05,20.69,15,Arica y Parinacota
+2010-06,21.71,15,Arica y Parinacota
+2010-07,20.2,15,Arica y Parinacota
+2010-08,21.08,15,Arica y Parinacota
+2010-09,20.34,15,Arica y Parinacota
+2010-10,22.41,15,Arica y Parinacota
+2010-11,24.02,15,Arica y Parinacota
+2010-12,23.41,15,Arica y Parinacota
+2011-01,24.07,15,Arica y Parinacota
+2011-02,22.99,15,Arica y Parinacota
+2011-03,22.79,15,Arica y Parinacota
+2011-04,21.92,15,Arica y Parinacota
+2011-05,21.29,15,Arica y Parinacota
+2011-06,22.53,15,Arica y Parinacota
+2011-07,24.16,15,Arica y Parinacota
+2011-08,25.18,15,Arica y Parinacota
+2011-09,24.96,15,Arica y Parinacota
+2011-10,25.39,15,Arica y Parinacota
+2011-11,25.36,15,Arica y Parinacota
+2011-12,25.86,15,Arica y Parinacota
+2012-01,26.64,15,Arica y Parinacota
+2012-02,26.47,15,Arica y Parinacota
+2012-03,25.4,15,Arica y Parinacota
+2012-04,23.1,15,Arica y Parinacota
+2012-05,23.79,15,Arica y Parinacota
+2012-06,24.0,15,Arica y Parinacota
+2012-07,24.34,15,Arica y Parinacota
+2012-08,23.78,15,Arica y Parinacota
+2012-09,24.62,15,Arica y Parinacota
+2012-10,24.9,15,Arica y Parinacota
+2012-11,26.75,15,Arica y Parinacota
+2012-12,24.93,15,Arica y Parinacota
+2013-01,25.92,15,Arica y Parinacota
+2013-02,25.55,15,Arica y Parinacota
+2013-03,26.3,15,Arica y Parinacota
+2013-04,23.9,15,Arica y Parinacota
+2013-05,22.11,15,Arica y Parinacota
+2013-06,20.01,15,Arica y Parinacota
+2013-07,20.81,15,Arica y Parinacota
+2013-08,17.72,15,Arica y Parinacota
+2013-09,19.24,15,Arica y Parinacota
+2013-10,20.87,15,Arica y Parinacota
+2013-11,21.5,15,Arica y Parinacota
+2013-12,21.41,15,Arica y Parinacota
+2014-01,19.52,15,Arica y Parinacota
+2014-02,20.84,15,Arica y Parinacota
+2014-03,22.5,15,Arica y Parinacota
+2014-04,22.39,15,Arica y Parinacota
+2014-05,23.08,15,Arica y Parinacota
+2014-06,22.54,15,Arica y Parinacota
+2014-07,23.58,15,Arica y Parinacota
+2014-08,24.28,15,Arica y Parinacota
+2014-09,25.26,15,Arica y Parinacota
+2014-10,24.21,15,Arica y Parinacota
+2014-11,24.73,15,Arica y Parinacota
+2014-12,26.51,15,Arica y Parinacota
+2015-01,26.58,15,Arica y Parinacota
+2015-02,26.87,15,Arica y Parinacota
+2015-03,25.55,15,Arica y Parinacota
+2015-04,24.49,15,Arica y Parinacota
+2015-05,24.5,15,Arica y Parinacota
+2015-06,22.78,15,Arica y Parinacota
+2015-07,22.86,15,Arica y Parinacota
+2015-08,20.21,15,Arica y Parinacota
+2015-09,21.37,15,Arica y Parinacota
+2015-10,22.47,15,Arica y Parinacota
+2015-11,23.98,15,Arica y Parinacota
+2015-12,20.78,15,Arica y Parinacota
+2016-01,19.26,15,Arica y Parinacota
+2016-02,19.4,15,Arica y Parinacota
+2016-03,20.83,15,Arica y Parinacota
+2016-04,21.9,15,Arica y Parinacota
+2016-05,19.49,15,Arica y Parinacota
+2016-06,18.96,15,Arica y Parinacota
+2016-07,18.99,15,Arica y Parinacota
+2016-08,21.29,15,Arica y Parinacota
+2016-09,19.55,15,Arica y Parinacota
+2016-10,20.93,15,Arica y Parinacota
+2016-11,20.17,15,Arica y Parinacota
+2016-12,22.58,15,Arica y Parinacota
+2017-01,21.77,15,Arica y Parinacota
+2017-02,24.33,15,Arica y Parinacota
+2017-03,23.82,15,Arica y Parinacota
+2017-04,25.06,15,Arica y Parinacota
+2017-05,21.44,15,Arica y Parinacota
+2017-06,22.85,15,Arica y Parinacota
+2017-07,22.55,15,Arica y Parinacota
+2017-08,22.28,15,Arica y Parinacota
+2017-09,22.67,15,Arica y Parinacota
+2017-10,22.5,15,Arica y Parinacota
+2017-11,22.02,15,Arica y Parinacota
+2017-12,22.91,15,Arica y Parinacota
+2018-01,23.9,15,Arica y Parinacota
+2018-02,24.51,15,Arica y Parinacota
+2018-03,23.31,15,Arica y Parinacota
+2018-04,22.28,15,Arica y Parinacota
+2018-05,21.09,15,Arica y Parinacota
+2018-06,20.89,15,Arica y Parinacota
+2018-07,19.37,15,Arica y Parinacota
+2018-08,21.88,15,Arica y Parinacota
+2018-09,20.27,15,Arica y Parinacota
+2018-10,21.15,15,Arica y Parinacota
+2018-11,20.87,15,Arica y Parinacota
+2018-12,21.41,15,Arica y Parinacota
+2019-01,21.95,15,Arica y Parinacota
+2019-02,22.67,15,Arica y Parinacota
+2019-03,23.3,15,Arica y Parinacota
+2019-04,20.0,15,Arica y Parinacota
+2019-05,20.88,15,Arica y Parinacota
+2019-06,19.86,15,Arica y Parinacota
+2019-07,17.14,15,Arica y Parinacota
+2019-08,16.55,15,Arica y Parinacota
+2019-09,17.83,15,Arica y Parinacota
+2019-10,20.05,15,Arica y Parinacota
+2019-11,17.13,15,Arica y Parinacota
+2019-12,14.84,15,Arica y Parinacota
+2020-01,16.2,15,Arica y Parinacota
+2020-02,19.67,15,Arica y Parinacota
+2020-03,23.56,15,Arica y Parinacota
+2020-04,24.41,15,Arica y Parinacota
+2020-05,23.46,15,Arica y Parinacota
+2020-06,23.57,15,Arica y Parinacota
+2020-07,22.55,15,Arica y Parinacota
+2020-08,25.72,15,Arica y Parinacota
+2020-09,26.17,15,Arica y Parinacota
+2020-10,28.14,15,Arica y Parinacota
+2020-11,27.32,15,Arica y Parinacota
+2020-12,26.44,15,Arica y Parinacota
+2021-01,22.51,15,Arica y Parinacota
+2021-02,21.18,15,Arica y Parinacota
+2021-03,19.97,15,Arica y Parinacota
+2021-04,20.98,15,Arica y Parinacota
+2021-05,20.82,15,Arica y Parinacota
+2021-06,20.81,15,Arica y Parinacota
+2021-07,21.68,15,Arica y Parinacota
+2021-08,20.5,15,Arica y Parinacota
+2021-09,20.41,15,Arica y Parinacota
+2021-10,21.5,15,Arica y Parinacota
+2021-11,22.37,15,Arica y Parinacota
+2021-12,22.04,15,Arica y Parinacota
+2022-01,22.35,15,Arica y Parinacota
+2022-02,21.77,15,Arica y Parinacota
+2022-03,20.44,15,Arica y Parinacota
+2022-04,20.35,15,Arica y Parinacota
+2022-05,19.36,15,Arica y Parinacota
+2022-06,18.75,15,Arica y Parinacota
+2022-07,18.14,15,Arica y Parinacota
+2022-08,17.04,15,Arica y Parinacota
+2022-09,17.35,15,Arica y Parinacota
+2022-10,14.34,15,Arica y Parinacota
+2022-11,14.55,15,Arica y Parinacota
+2022-12,15.47,15,Arica y Parinacota
+2023-01,16.6,15,Arica y Parinacota
+2023-02,15.82,15,Arica y Parinacota
+2023-03,15.4,15,Arica y Parinacota
+2023-04,16.28,15,Arica y Parinacota
+2023-05,14.78,15,Arica y Parinacota
+2023-06,14.61,15,Arica y Parinacota
+2023-07,13.53,15,Arica y Parinacota
+2023-08,13.22,15,Arica y Parinacota
+2023-09,13.38,15,Arica y Parinacota
+2023-10,12.03,15,Arica y Parinacota
+2023-11,14.47,15,Arica y Parinacota
+2023-12,12.94,15,Arica y Parinacota
+2024-01,15.02,15,Arica y Parinacota
+2024-02,13.2,15,Arica y Parinacota
+2024-03,15.33,15,Arica y Parinacota
+2024-04,13.97,15,Arica y Parinacota
+2024-05,17.8,15,Arica y Parinacota
+2024-06,17.84,15,Arica y Parinacota
+2024-07,15.44,15,Arica y Parinacota
+2024-08,14.36,15,Arica y Parinacota
+2024-09,13.08,15,Arica y Parinacota
+2024-10,14.16,15,Arica y Parinacota
+2024-11,12.91,15,Arica y Parinacota
+2024-12,12.99,15,Arica y Parinacota
+2025-01,15.08,15,Arica y Parinacota
+2025-02,14.82,15,Arica y Parinacota
+2025-03,16.28,15,Arica y Parinacota
+2025-04,17.82,15,Arica y Parinacota
+2025-05,17.51,15,Arica y Parinacota
+2025-06,19.24,15,Arica y Parinacota
+2025-07,18.51,15,Arica y Parinacota
+2025-08,20.79,15,Arica y Parinacota
+2025-09,18.65,15,Arica y Parinacota
+2025-10,17.04,15,Arica y Parinacota
+2025-11,15.78,15,Arica y Parinacota
+2025-12,16.95,15,Arica y Parinacota
+2026-01,18.98,15,Arica y Parinacota
+2026-02,18.8,15,Arica y Parinacota
+2026-03,18.24,15,Arica y Parinacota
+2026-04,18.18,15,Arica y Parinacota
+2026-05,18.76,15,Arica y Parinacota
+2026-06,19.61,15,Arica y Parinacota
+2026-07,17.59,15,Arica y Parinacota
+2026-08,15.59,15,Arica y Parinacota
+2026-09,14.46,15,Arica y Parinacota
+2026-10,13.8,15,Arica y Parinacota
+2010-03,31.39,16,Ñuble
+2010-04,31.3,16,Ñuble
+2010-05,29.98,16,Ñuble
+2010-06,29.52,16,Ñuble
+2010-07,30.02,16,Ñuble
+2010-08,31.38,16,Ñuble
+2010-09,31.73,16,Ñuble
+2010-10,27.24,16,Ñuble
+2010-11,27.3,16,Ñuble
+2010-12,25.73,16,Ñuble
+2011-01,27.35,16,Ñuble
+2011-02,28.04,16,Ñuble
+2011-03,30.62,16,Ñuble
+2011-04,31.98,16,Ñuble
+2011-05,30.88,16,Ñuble
+2011-06,31.17,16,Ñuble
+2011-07,30.33,16,Ñuble
+2011-08,31.84,16,Ñuble
+2011-09,29.97,16,Ñuble
+2011-10,31.2,16,Ñuble
+2011-11,29.73,16,Ñuble
+2011-12,30.49,16,Ñuble
+2012-01,30.72,16,Ñuble
+2012-02,31.2,16,Ñuble
+2012-03,30.89,16,Ñuble
+2012-04,32.33,16,Ñuble
+2012-05,31.3,16,Ñuble
+2012-06,27.43,16,Ñuble
+2012-07,26.05,16,Ñuble
+2012-08,27.62,16,Ñuble
+2012-09,29.61,16,Ñuble
+2012-10,27.45,16,Ñuble
+2012-11,27.81,16,Ñuble
+2012-12,25.1,16,Ñuble
+2013-01,25.1,16,Ñuble
+2013-02,24.43,16,Ñuble
+2013-03,25.46,16,Ñuble
+2013-04,25.76,16,Ñuble
+2013-05,26.3,16,Ñuble
+2013-06,26.96,16,Ñuble
+2013-07,27.01,16,Ñuble
+2013-08,25.97,16,Ñuble
+2013-09,24.93,16,Ñuble
+2013-10,26.19,16,Ñuble
+2013-11,27.75,16,Ñuble
+2013-12,28.87,16,Ñuble
+2014-01,27.06,16,Ñuble
+2014-02,27.81,16,Ñuble
+2014-03,26.91,16,Ñuble
+2014-04,27.63,16,Ñuble
+2014-05,27.92,16,Ñuble
+2014-06,26.74,16,Ñuble
+2014-07,26.0,16,Ñuble
+2014-08,24.2,16,Ñuble
+2014-09,25.67,16,Ñuble
+2014-10,25.82,16,Ñuble
+2014-11,25.37,16,Ñuble
+2014-12,26.8,16,Ñuble
+2015-01,25.85,16,Ñuble
+2015-02,27.31,16,Ñuble
+2015-03,27.08,16,Ñuble
+2015-04,26.81,16,Ñuble
+2015-05,24.52,16,Ñuble
+2015-06,26.09,16,Ñuble
+2015-07,28.33,16,Ñuble
+2015-08,29.79,16,Ñuble
+2015-09,30.35,16,Ñuble
+2015-10,31.09,16,Ñuble
+2015-11,28.89,16,Ñuble
+2015-12,29.44,16,Ñuble
+2016-01,29.49,16,Ñuble
+2016-02,30.88,16,Ñuble
+2016-03,27.43,16,Ñuble
+2016-04,26.95,16,Ñuble
+2016-05,24.54,16,Ñuble
+2016-06,25.23,16,Ñuble
+2016-07,23.83,16,Ñuble
+2016-08,22.33,16,Ñuble
+2016-09,22.52,16,Ñuble
+2016-10,25.06,16,Ñuble
+2016-11,26.82,16,Ñuble
+2016-12,25.88,16,Ñuble
+2017-01,22.8,16,Ñuble
+2017-02,22.08,16,Ñuble
+2017-03,23.9,16,Ñuble
+2017-04,24.64,16,Ñuble
+2017-05,25.0,16,Ñuble
+2017-06,24.17,16,Ñuble
+2017-07,26.23,16,Ñuble
+2017-08,28.34,16,Ñuble
+2017-09,30.36,16,Ñuble
+2017-10,28.54,16,Ñuble
+2017-11,26.91,16,Ñuble
+2017-12,26.25,16,Ñuble
+2018-01,25.63,16,Ñuble
+2018-02,24.59,16,Ñuble
+2018-03,25.64,16,Ñuble
+2018-04,25.9,16,Ñuble
+2018-05,27.52,16,Ñuble
+2018-06,26.2,16,Ñuble
+2018-07,27.18,16,Ñuble
+2018-08,26.68,16,Ñuble
+2018-09,27.36,16,Ñuble
+2018-10,25.77,16,Ñuble
+2018-11,25.29,16,Ñuble
+2018-12,24.43,16,Ñuble
+2019-01,25.73,16,Ñuble
+2019-02,25.52,16,Ñuble
+2019-03,26.63,16,Ñuble
+2019-04,26.92,16,Ñuble
+2019-05,27.36,16,Ñuble
+2019-06,24.64,16,Ñuble
+2019-07,21.83,16,Ñuble
+2019-08,19.28,16,Ñuble
+2019-09,20.13,16,Ñuble
+2019-10,20.54,16,Ñuble
+2019-11,20.37,16,Ñuble
+2019-12,20.7,16,Ñuble
+2020-01,20.92,16,Ñuble
+2020-02,23.15,16,Ñuble
+2020-03,26.02,16,Ñuble
+2020-04,26.2,16,Ñuble
+2020-05,27.04,16,Ñuble
+2020-06,25.06,16,Ñuble
+2020-07,26.3,16,Ñuble
+2020-08,28.18,16,Ñuble
+2020-09,28.84,16,Ñuble
+2020-10,30.02,16,Ñuble
+2020-11,29.33,16,Ñuble
+2020-12,29.42,16,Ñuble
+2021-01,28.64,16,Ñuble
+2021-02,28.1,16,Ñuble
+2021-03,27.43,16,Ñuble
+2021-04,27.78,16,Ñuble
+2021-05,27.92,16,Ñuble
+2021-06,27.85,16,Ñuble
+2021-07,27.95,16,Ñuble
+2021-08,26.9,16,Ñuble
+2021-09,26.99,16,Ñuble
+2021-10,27.28,16,Ñuble
+2021-11,25.51,16,Ñuble
+2021-12,24.77,16,Ñuble
+2022-01,24.39,16,Ñuble
+2022-02,25.32,16,Ñuble
+2022-03,25.17,16,Ñuble
+2022-04,25.21,16,Ñuble
+2022-05,26.11,16,Ñuble
+2022-06,25.24,16,Ñuble
+2022-07,23.11,16,Ñuble
+2022-08,23.72,16,Ñuble
+2022-09,24.62,16,Ñuble
+2022-10,24.28,16,Ñuble
+2022-11,23.29,16,Ñuble
+2022-12,21.92,16,Ñuble
+2023-01,24.01,16,Ñuble
+2023-02,24.98,16,Ñuble
+2023-03,26.49,16,Ñuble
+2023-04,24.2,16,Ñuble
+2023-05,23.39,16,Ñuble
+2023-06,22.05,16,Ñuble
+2023-07,22.66,16,Ñuble
+2023-08,20.11,16,Ñuble
+2023-09,21.47,16,Ñuble
+2023-10,21.45,16,Ñuble
+2023-11,25.13,16,Ñuble
+2023-12,24.27,16,Ñuble
+2024-01,23.71,16,Ñuble
+2024-02,21.52,16,Ñuble
+2024-03,22.13,16,Ñuble
+2024-04,22.97,16,Ñuble
+2024-05,22.53,16,Ñuble
+2024-06,21.49,16,Ñuble
+2024-07,21.55,16,Ñuble
+2024-08,22.25,16,Ñuble
+2024-09,23.03,16,Ñuble
+2024-10,22.53,16,Ñuble
+2024-11,20.88,16,Ñuble
+2024-12,19.82,16,Ñuble
+2025-01,18.73,16,Ñuble
+2025-02,20.43,16,Ñuble
+2025-03,20.73,16,Ñuble
+2025-04,21.89,16,Ñuble
+2025-05,21.9,16,Ñuble
+2025-06,22.43,16,Ñuble
+2025-07,21.66,16,Ñuble
+2025-08,21.88,16,Ñuble
+2025-09,20.76,16,Ñuble
+2025-10,20.48,16,Ñuble
+2025-11,19.12,16,Ñuble
+2025-12,18.88,16,Ñuble
+2026-01,19.46,16,Ñuble
+2026-02,20.37,16,Ñuble
+2026-03,21.46,16,Ñuble
+2026-04,23.42,16,Ñuble
+2026-05,22.24,16,Ñuble
+2026-06,21.39,16,Ñuble
+2026-07,18.99,16,Ñuble
+2026-08,18.26,16,Ñuble
+2026-09,18.78,16,Ñuble
+2026-10,18.86,16,Ñuble

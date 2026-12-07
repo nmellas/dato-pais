@@ -1,6 +1,6 @@
 # Validación de series (2026-12-06)
 
-424 series revisadas · 100 con alertas · 0 errores, 101 avisos, 9 info
+438 series revisadas · 101 con alertas · 0 errores, 102 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -75,6 +75,8 @@
   - AVISO: 1 saltos bruscos (ej. 12 2011→2012: 2.259e+06→7.995e+06)
 - **empleo-informal-cepal**
   - AVISO: 1 saltos bruscos (ej. _ 2016→2017: 39.49→29.22)
+- **ene-desocupacion-hombres-nacional**
+  - AVISO: 1 saltos bruscos (ej. _ 2020-04→2020-05: 8.339→11)
 - **energia-renovable-consumo-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
 - **enusc-victimizacion-violenta-comuna**

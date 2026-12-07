@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:38:06Z",
+ "generated": "2026-12-07T00:42:01Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -3843,6 +3843,141 @@
    "compare": "compare/empleo-vulnerable-bm.json"
   },
   {
+   "id": "ene-brecha-participacion-nacional",
+   "title": "Brecha de género en participación laboral (ENE, nacional)",
+   "description": "Diferencia entre la tasa de participación laboral de hombres y la de mujeres, total país.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "puntos porcentuales",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasas de participación por sexo, total nacional. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-brecha-participacion-nacional.json",
+    "csv": "series/ene-brecha-participacion-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Derivada: tasa de participación de hombres menos la de mujeres (puntos porcentuales)."
+  },
+  {
+   "id": "ene-brecha-participacion-regional",
+   "title": "Brecha de género en participación laboral (ENE, por región)",
+   "description": "Diferencia entre la tasa de participación laboral de hombres y la de mujeres, por región.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "puntos porcentuales",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasas de participación por sexo, por región. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-brecha-participacion-regional.json",
+    "csv": "series/ene-brecha-participacion-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Derivada: tasa de participación de hombres menos la de mujeres (puntos porcentuales).",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-desocupacion-hombres-nacional",
+   "title": "Tasa de desocupación, hombres (ENE, nacional)",
+   "description": "Tasa de desocupación de hombres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la fuerza de trabajo",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, total nacional, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-desocupacion-hombres-nacional.json",
+    "csv": "series/ene-desocupacion-hombres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-desocupacion-hombres-regional",
+   "title": "Tasa de desocupación, hombres (ENE, por región)",
+   "description": "Tasa de desocupación de hombres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la fuerza de trabajo",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-desocupacion-hombres-regional.json",
+    "csv": "series/ene-desocupacion-hombres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-desocupacion-mujeres-nacional",
+   "title": "Tasa de desocupación, mujeres (ENE, nacional)",
+   "description": "Tasa de desocupación de mujeres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la fuerza de trabajo",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, total nacional, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-desocupacion-mujeres-nacional.json",
+    "csv": "series/ene-desocupacion-mujeres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-desocupacion-mujeres-regional",
+   "title": "Tasa de desocupación, mujeres (ENE, por región)",
+   "description": "Tasa de desocupación de mujeres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la fuerza de trabajo",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-desocupacion-mujeres-regional.json",
+    "csv": "series/ene-desocupacion-mujeres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "ene-desocupacion-nacional",
    "title": "Tasa de desocupación (ENE, nacional)",
    "description": "Tasa de desocupación de la ENE: desocupados como porcentaje de la fuerza de trabajo. Total país, ambos sexos, trimestres móviles mensuales.",
@@ -3855,9 +3990,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-desocupacion-nacional.json",
     "csv": "series/ene-desocupacion-nacional.csv"
@@ -3877,9 +4012,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-desocupacion-regional.json",
     "csv": "series/ene-desocupacion-regional.csv"
@@ -3900,9 +4035,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), fuerza de trabajo, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), fuerza de trabajo, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-fuerza-trabajo-nacional.json",
     "csv": "series/ene-fuerza-trabajo-nacional.csv"
@@ -3922,12 +4057,102 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), fuerza de trabajo, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), fuerza de trabajo, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-fuerza-trabajo-regional.json",
     "csv": "series/ene-fuerza-trabajo-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-ocupacion-hombres-nacional",
+   "title": "Tasa de ocupación, hombres (ENE, nacional)",
+   "description": "Tasa de ocupación de hombres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación, total nacional, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupacion-hombres-nacional.json",
+    "csv": "series/ene-ocupacion-hombres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-ocupacion-hombres-regional",
+   "title": "Tasa de ocupación, hombres (ENE, por región)",
+   "description": "Tasa de ocupación de hombres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación, por región, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupacion-hombres-regional.json",
+    "csv": "series/ene-ocupacion-hombres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-ocupacion-mujeres-nacional",
+   "title": "Tasa de ocupación, mujeres (ENE, nacional)",
+   "description": "Tasa de ocupación de mujeres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación, total nacional, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupacion-mujeres-nacional.json",
+    "csv": "series/ene-ocupacion-mujeres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-ocupacion-mujeres-regional",
+   "title": "Tasa de ocupación, mujeres (ENE, por región)",
+   "description": "Tasa de ocupación de mujeres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación, por región, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupacion-mujeres-regional.json",
+    "csv": "series/ene-ocupacion-mujeres-regional.csv"
    },
    "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
    "region_code_system": "CUT-2"
@@ -3945,9 +4170,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-ocupados-nacional.json",
     "csv": "series/ene-ocupados-nacional.csv"
@@ -3967,12 +4192,102 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-ocupados-regional.json",
     "csv": "series/ene-ocupados-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-participacion-hombres-nacional",
+   "title": "Tasa de participación laboral, hombres (ENE, nacional)",
+   "description": "Tasa de participación laboral de hombres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, total nacional, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-participacion-hombres-nacional.json",
+    "csv": "series/ene-participacion-hombres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-participacion-hombres-regional",
+   "title": "Tasa de participación laboral, hombres (ENE, por región)",
+   "description": "Tasa de participación laboral de hombres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, por región, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-participacion-hombres-regional.json",
+    "csv": "series/ene-participacion-hombres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-participacion-mujeres-nacional",
+   "title": "Tasa de participación laboral, mujeres (ENE, nacional)",
+   "description": "Tasa de participación laboral de mujeres según la ENE, total país, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, total nacional, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-participacion-mujeres-nacional.json",
+    "csv": "series/ene-participacion-mujeres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas."
+  },
+  {
+   "id": "ene-participacion-mujeres-regional",
+   "title": "Tasa de participación laboral, mujeres (ENE, por región)",
+   "description": "Tasa de participación laboral de mujeres según la ENE, por región, trimestres móviles mensuales.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de la población en edad de trabajar",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, por región, mujeres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-participacion-mujeres-regional.json",
+    "csv": "series/ene-participacion-mujeres-regional.csv"
    },
    "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
    "region_code_system": "CUT-2"
@@ -3990,9 +4305,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-participacion-nacional.json",
     "csv": "series/ene-participacion-nacional.csv"
@@ -4012,9 +4327,9 @@
    "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
    "api_url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_reg_sex.xlsx",
    "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
-   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-06.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de participación laboral, por región, ambos sexos. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-07.",
    "last_observation": "2026-10",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/ene-participacion-regional.json",
     "csv": "series/ene-participacion-regional.csv"

@@ -54,7 +54,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         <h3 style="margin-top:36px">{isRegional ? `Por región, ${lastDate}` : isComunal ? `Por comuna, ${lastDate} (${table.length})` : 'Últimas observaciones'}</h3>
         <div class="tscroll"><table>
           <thead><tr>{isRegional && <th>Región</th>}{isComunal && <th>Comuna</th>}<th>Período</th><th class="n">Valor</th></tr></thead>
-          <tbody>{table.map((r) => <tr>{isRegional && <td>{r.region}</td>}{isComunal && <td>{r.comuna}</td>}<td>{r.date}</td><td class="n">{fmt(r.value)}</td></tr>)}</tbody>
+          <tbody>{table.map((r) => <tr>{isRegional && <td>{r.region}</td>}{isComunal && <td><a href={`${base}/comuna/${r.comuna_code}/`}>{r.comuna}</a></td>}<td>{r.date}</td><td class="n">{fmt(r.value)}</td></tr>)}</tbody>
         </table></div>
       </section>
 

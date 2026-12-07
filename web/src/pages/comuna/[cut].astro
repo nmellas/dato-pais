@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import { comunaProfiles, type Profile } from '../../lib/profiles';
+import { TOPICS } from '../../lib/catalog';
+import { humanize } from '../../lib/chartUtil';
+export function getStaticPaths() {
+  return [...comunaProfiles().values()].map((p) => ({ params: { cut: p.cut }, props: { p } }));
+}
+const { p } = Astro.props as { p: Profile };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const byTopic = new Map<string, typeof p.entries>();
+for (const e of [...p.entries].sort((a, b) => a.d.title.localeCompare(b.d.title, 'es'))) byTopic.set(e.d.topic, [...(byTopic.get(e.d.topic) ?? []), e]);
+const order = ['demografia', 'social', 'empleo', 'educacion', 'salud', 'vivienda', 'fiscal', 'comunal'];
+const rankOf = (t: string) => (order.indexOf(t) === -1 ? 99 : order.indexOf(t));
+const topics = [...byTopic.keys()].sort((a, b) => rankOf(a) - rankOf(b) || a.localeCompare(b));
+const pop = p.entries.find((e) => e.d.id === 'censo2024-poblacion-comuna') ?? p.entries.find((e) => e.d.id === 'ine-poblacion-proyectada-comuna');
+---
+<Base title={`${p.name}: ficha comunal`} description={`Indicadores de ${p.name} (${p.region}): ${p.entries.length} series oficiales con su posición entre las comunas de Chile.`}>
+  <article class="wrap page">
+    <a class="back" href={`${base}/comunas`}>← Mapa comunal</a>
+    <p class="eyebrow">Ficha comunal · {p.region} · CUT {p.cut}</p>
+    <h1>{p.name}</h1>
+    <p class="muted lede">{p.entries.length} indicadores oficiales{pop ? `, población ${pop.value.toLocaleString('es-CL')} (${pop.date})` : ''}. La posición compara con todas las comunas que tienen dato en el mismo período: el puesto 1 es el valor más alto, no necesariamente el mejor.</p>
+    {topics.map((t) => (
+      <section>
+        <h2>{TOPICS[t] ?? t}</h2>
+        <table class="prof">
+          <thead><tr><th>Indicador</th><th class="n">Valor</th><th>Período</th><th>Posición entre comunas</th></tr></thead>
+          <tbody>{byTopic.get(t)!.map((e) => { const h = humanize(e.value, e.d.unit); const pct = e.n > 1 ? (1 - (e.rank - 1) / (e.n - 1)) * 100 : 50; return (
+            <tr>
+              <td><a href={`${base}/datos/${e.d.id}/`}>{e.d.title}</a></td>
+              <td class="n">{h.num} <span class="u">{h.unit}</span></td>
+              <td class="small">{e.date}</td>
+              <td><span class="bar" title={`Mediana de las comunas: ${e.median.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`}><i style={`left:${pct.toFixed(1)}%`}></i></span><span class="small muted">{e.rank} de {e.n}</span></td>
+            </tr>); })}</tbody>
+        </table>
+      </section>
+    ))}
+    <p class="small muted">Datos de fuentes oficiales; cada indicador enlaza a su serie con fuente, cita y licencia. Para descargar varios indicadores de la comuna usa la <a href={`${base}/descargar`}>descarga combinada</a> (territorio: comunal).</p>
+  </article>
+</Base>
+<style>
+.page{padding-top:40px}.back{font-size:.85rem;text-decoration:none}.lede{max-width:70ch}
+.prof{width:100%;border-collapse:collapse;margin-bottom:28px}
+.prof th{text-align:left;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);border-bottom:1px solid var(--ink);padding:6px 8px}
+.prof td{padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.prof .n{text-align:right;white-space:nowrap;font-family:'IBM Plex Mono',monospace}
+.u{font-family:'IBM Plex Sans',sans-serif;font-size:.75rem;color:var(--ink-2)}
+.prof td:last-child{white-space:nowrap}
+.bar{display:inline-block;position:relative;width:110px;height:6px;background:linear-gradient(90deg,#e6e7e3,#c9cbc6);border-radius:3px;margin-right:8px;vertical-align:middle}
+.bar i{position:absolute;top:-3px;width:4px;height:12px;margin-left:-2px;background:var(--accent);border-radius:1px}
+@media (max-width:700px){.prof th:nth-child(3),.prof td:nth-child(3){display:none}.bar{width:60px}}
+</style>
