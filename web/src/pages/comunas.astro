@@ -33,6 +33,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
   import { feature } from 'topojson-client';
   import * as Plot from '@observablehq/plot';
   import { renderActions } from '../lib/mapActions';
+  import { openMapDialog } from '../lib/imageExport';
   import { GRAN_SANTIAGO } from '../lib/tags';
   import { toDate, yTickFor, humanize } from '../lib/chartUtil';
   const app = document.getElementById('app')!;
@@ -41,7 +42,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const serieSel = $<HTMLSelectElement>('serie'), regSel = $<HTMLSelectElement>('region'), dateSel = $<HTMLSelectElement>('date'), find = $<HTMLInputElement>('find'), tip = $('tip');
   type Row = { date: string; value: number | null; comuna_code: string; comuna: string; region_code: string };
-  let geo: any, rows: Row[] = [], meta: any, selected: string | null = null;
+  let geo: any, rows: Row[] = [], meta: any, selected: string | null = null, last: any = null;
   const fmt = (v: number | null | undefined) => (v == null ? '—' : v.toLocaleString('es-CL', { maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 1 }));
   const COLORS = ['#fde7a9', '#f8a65a', '#e4572e', '#a3226b', '#3b0f70'];
 
@@ -68,7 +69,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     const dates = [...new Set(rows.filter((r) => r.value != null).map((r) => r.date))].sort().reverse();
     dateSel.innerHTML = dates.map((d) => `<option>${d}</option>`).join('');
     $('title').textContent = meta.title; $('unit').textContent = meta.unit;
-    renderActions(document.getElementById('src')!, meta, base);
+    renderActions(document.getElementById('src')!, meta, base, () => openMapDialog(mapData, `${meta.id}-${dateSel.value}`));
     render();
   }
   function pick(cut: string) {
@@ -79,6 +80,15 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     const visible = !reg || (reg === 'gs' ? GRAN_SANTIAGO.has(cut) : f.properties.region === reg);
     if (!visible) regSel.value = GRAN_SANTIAGO.has(cut) ? 'gs' : f.properties.region;
     if (rows.length) render();
+  }
+  function mapData() {
+    const { feats, cur, W, H, reg, date, ranked, path } = last;
+    const zona = reg === 'gs' ? 'Gran Santiago' : reg ? regSel.selectedOptions[0].textContent!.replace('completa', '').trim() : 'Chile';
+    return {
+      title: meta.title, subtitle: `${zona} · ${date} · ${meta.unit}`, source: meta.source, unit: meta.unit, vbW: W, vbH: H, fmt: (v: number) => fmt(v),
+      items: feats.map((f: any) => ({ d: path(f), value: cur.get(f.properties.cut)?.value ?? null, name: f.properties.nombre })),
+      ranked: ranked.map((r: Row) => ({ name: r.comuna, value: r.value! })),
+    };
   }
   function render() {
     const date = dateSel.value, reg = regSel.value;
@@ -110,6 +120,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     const th = q.quantiles();
     $('legend').innerHTML = inView.length ? `<div class="qleg">${COLORS.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? '< ' + fmt(th[0]) : i === COLORS.length - 1 ? '≥ ' + fmt(th[i - 1]) : fmt(th[i - 1]) + '–' + fmt(th[i])}</span>`).join('')}</div><p class="small muted">Quintiles de las comunas visibles · ${meta.unit}</p>` : '';
     const ranked = feats.map((f: any) => cur.get(f.properties.cut)).filter((r: any) => r && r.value != null).sort((a: Row, b: Row) => b.value! - a.value!) as Row[];
+    last = { feats, cur, W, H, reg, date, ranked, path };
     const tr = (r: Row, i: number) => `<tr data-c="${r.comuna_code}"><td>${i}</td><td>${r.comuna}</td><td class="n">${fmt(r.value)}</td></tr>`;
     $('top').innerHTML = ranked.slice(0, 10).map((r, i) => tr(r, i + 1)).join('');
     $('bot').innerHTML = ranked.slice(-10).reverse().map((r, i) => tr(r, ranked.length - i)).join('');

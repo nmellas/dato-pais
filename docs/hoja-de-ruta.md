@@ -44,6 +44,9 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Arriendos: IPC del grupo Arriendo (índice y variación en 12 meses, desde 2024).
 - Doble eje: en cada serie nacional se puede agregar otra serie en el eje derecho (también por URL ?con=id).
 - MCP remoto en línea: https://mcp.datopais.cl/mcp (Cloudflare Worker en `mcp-worker/`, se publica solo al cambiar esa carpeta). Instrucciones en /api y en /llms.txt.
+- Descargar imagen (PNG) en mapas, series, comparador y dispersión: título, fuente y marca; en mapas se elige entre solo el mapa o el mapa con más altos y más bajos, y la paleta de colores.
+- SINIM ampliado: gasto municipal total, gasto por habitante, inversión y aporte a educación (12 series municipales por comuna, 2001-2025).
+- Zenodo: script `pipeline/zenodo.py` y flujo mensual «Archivar datos en Zenodo»; falta que el usuario cree el token (docs/tutorial-zenodo.md).
 - Comparación internacional por país: 28 países (12 de América Latina y 16 de la OCDE) en las series del Banco Mundial y del FMI, con selector de países en el gráfico (?paises=PER,MEX).
 
 ## Siguiente (en este orden)
@@ -54,7 +57,6 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 ### Datos
 5. ~~Ingresos ESI por región y sexo~~: descartado; el INE solo los publica en cuadros hasta 2017, y desde 2022 en PDF o microdatos.
 6. **Vivienda:** arriendos por región o comuna, si aparece una fuente pública (el IPC solo da el nacional).
-7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
 ### Interfaz

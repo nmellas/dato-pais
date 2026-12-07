@@ -31,6 +31,7 @@ const terr = {
     <div id="tbl"></div>
     <div class="acts">
       <button class="btn primary" id="dl" type="button">Descargar datos (CSV)</button>
+      <button class="btn" id="img" type="button">Descargar imagen</button>
       <button class="btn" id="share" type="button">Copiar enlace a esta comparación</button>
       <a id="src" href="#">Ver la serie completa →</a>
     </div>
@@ -55,6 +56,7 @@ window.__cmp = { series, terr, base };
 <script>
   import * as Plot from '@observablehq/plot';
   import { toDate, yTickFor } from '../lib/chartUtil';
+  import { chartImage, openChartDialog } from '../lib/imageExport';
   const { series, terr, base } = (window as any).__cmp;
   const COLORS = ['#3b6ff5', '#e4572e', '#2a9d8f', '#a855c7', '#f4a261', '#5b8fa8', '#c2185b', '#6d8f00'];
   const $ = (id: string) => document.getElementById(id) as any;
@@ -97,7 +99,7 @@ window.__cmp = { series, terr, base };
     const inR = (d: string) => { const y = String(d).slice(0, 4); return y >= y0 && y <= y1; };
     const rows = data.filter((r: any) => r.value != null && chosen.includes(r[key]) && inR(r.date)).map((r: any) => ({ ...r, d: toDate(r.date), k: nameOf(r[key]), i: chosen.indexOf(r[key]) }));
     current = { s, meta: cache[s.id].meta, rows, key, y0, y1 };
-    $('dl').disabled = !rows.length;
+    $('dl').disabled = !rows.length; $('img').disabled = !rows.length;
     $('unit').textContent = s.u;
     const el = $('chart'), width = el.clientWidth || 800;
     if (!rows.length) { el.innerHTML = '<p class="small muted">Sin datos para los territorios elegidos.</p>'; $('tbl').innerHTML = ''; return; }
@@ -146,6 +148,13 @@ window.__cmp = { series, terr, base };
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-comparacion-${s.id}-${y0}-${y1}.csv` });
     a.click(); URL.revokeObjectURL(a.href);
     $('dlinfo').textContent = `Listo: ${sorted.length} filas de ${chosen.length} territorios (${y0}-${y1}).`;
+  });
+  $('img').addEventListener('click', () => {
+    if (!current || !current.rows.length) return;
+    const { s, meta, y0, y1 } = current;
+    const one = new Set(current.rows.map((r: any) => r.date)).size === 1;
+    openChartDialog(() => chartImage($('chart'), { title: s.t, subtitle: `${s.u} · ${y0 === y1 ? y0 : y0 + '–' + y1}`, source: meta.source },
+      one ? undefined : chosen.map((c, i) => ({ color: COLORS[i], label: nameOf(c) }))), `datopais-comparacion-${s.id}-${y0}-${y1}`);
   });
   $('share').addEventListener('click', async () => { await navigator.clipboard.writeText(location.href); $('share').textContent = 'Enlace copiado ✓'; setTimeout(() => ($('share').textContent = 'Copiar enlace a esta comparación'), 1500); });
   let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });

@@ -1,0 +1,22 @@
+name: Archivar datos en Zenodo
+# Una versión nueva de la base de datos cada mes (DOI por versión + DOI general). Necesita el secret ZENODO_TOKEN.
+on:
+  schedule:
+    - cron: "0 13 2 * *"   # día 2 de cada mes, 13:00 UTC (después de la actualización diaria)
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  zenodo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar versión en Zenodo
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          if [ -z "$ZENODO_TOKEN" ]; then echo "Falta el secret ZENODO_TOKEN: se omite."; exit 0; fi
+          python pipeline/zenodo.py

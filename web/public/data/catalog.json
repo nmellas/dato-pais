@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:12:13Z",
+ "generated": "2026-12-07T10:54:10Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -8702,6 +8702,29 @@
    "notes": "Las cifras provienen de información tributaria autodeclarada y asignan cada empresa a la comuna de su domicilio o casa matriz (no a donde opera). Las celdas con reserva estadística ('*') se omiten. Año comercial 2005-2025; fecha de la última actualización según el SII: octubre 2026. Fórmula: ventas / trabajadores dependientes. Cambios bruscos en una comuna suelen reflejar traslados de casa matriz de grandes empresas."
   },
   {
+   "id": "sinim-aporte-municipal-educacion",
+   "title": "Aporte municipal a educación respecto del ingreso municipal",
+   "description": "Aporte municipal al sector educación respecto del ingreso total percibido de la municipalidad (IEDU022 del SINIM).",
+   "topic": "educacion",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "%",
+   "source": "Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE)",
+   "source_short": "SINIM",
+   "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
+   "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=3&subarea%5B%5D=35&variables%5B%5D=1260&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
+   "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
+   "citation": "SUBDERE (2026). Aporte municipal a educación respecto del ingreso municipal. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
+   "last_observation": "2025",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/sinim-aporte-municipal-educacion.json",
+    "csv": "series/sinim-aporte-municipal-educacion.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal."
+  },
+  {
    "id": "sinim-dependencia-fcm",
    "title": "Dependencia del Fondo Común Municipal sobre los ingresos propios",
    "description": "Dependencia del Fondo Común Municipal sobre los ingresos propios (IADM75 del SINIM). Mide cuánto de los ingresos propios de la municipalidad proviene del FCM.",
@@ -8714,9 +8737,9 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=191&variables%5B%5D=1272&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Dependencia del Fondo Común Municipal sobre los ingresos propios. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Dependencia del Fondo Común Municipal sobre los ingresos propios. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-dependencia-fcm.json",
     "csv": "series/sinim-dependencia-fcm.csv"
@@ -8737,15 +8760,38 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=3&subarea%5B%5D=36&variables%5B%5D=936&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Gasto municipal en educación. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Gasto municipal en educación. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-gasto-educacion-municipal.json",
     "csv": "series/sinim-gasto-educacion-municipal.csv"
    },
    "comuna_code_system": "CUT-5",
    "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal. La caída en muchas comunas desde 2018, y sobre todo en 2024-2025, refleja el traspaso de la educación pública municipal a los Servicios Locales de Educación Pública (Ley 21.040), no un recorte del gasto. Un valor 0 indica que el municipio ya no administra educación. El año 2025 tiene cobertura incompleta."
+  },
+  {
+   "id": "sinim-gasto-municipal-per-capita",
+   "title": "Gasto municipal por habitante",
+   "description": "Gasto total devengado de la municipalidad (IADM11 del SINIM) dividido por la población proyectada de la comuna.",
+   "topic": "fiscal",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "pesos nominales por habitante",
+   "source": "Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE)",
+   "source_short": "SINIM",
+   "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
+   "api_url": "https://datos.sinim.gov.cl/datos_municipales.php",
+   "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
+   "citation": "SUBDERE (2026). Gasto municipal total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
+   "last_observation": "2025",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/sinim-gasto-municipal-per-capita.json",
+    "csv": "series/sinim-gasto-municipal-per-capita.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Calculado en este sitio con la población proyectada del INE (ine-poblacion-proyectada-comuna); se omiten comunas con menos de 500 habitantes."
   },
   {
    "id": "sinim-gasto-salud-municipal",
@@ -8760,15 +8806,38 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=2&subarea%5B%5D=28&variables%5B%5D=1128&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Gasto municipal en salud. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Gasto municipal en salud. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-gasto-salud-municipal.json",
     "csv": "series/sinim-gasto-salud-municipal.csv"
    },
    "comuna_code_system": "CUT-5",
    "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal. El año más reciente puede tener cobertura incompleta (municipios que aún no informan)."
+  },
+  {
+   "id": "sinim-gastos-municipales",
+   "title": "Gasto municipal total",
+   "description": "Gasto total devengado de la municipalidad de la comuna (IADM11 del SINIM).",
+   "topic": "fiscal",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "miles de pesos nominales",
+   "source": "Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE)",
+   "source_short": "SINIM",
+   "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
+   "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=22&variables%5B%5D=1093&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
+   "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
+   "citation": "SUBDERE (2026). Gasto municipal total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
+   "last_observation": "2025",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/sinim-gastos-municipales.json",
+    "csv": "series/sinim-gastos-municipales.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal."
   },
   {
    "id": "sinim-ingresos-municipales-per-capita",
@@ -8783,9 +8852,9 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=21&variables%5B%5D=1092&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Ingresos municipales per cápita (disponibilidad presupuestaria por habitante). Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Ingresos municipales per cápita (disponibilidad presupuestaria por habitante). Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-ingresos-municipales-per-capita.json",
     "csv": "series/sinim-ingresos-municipales-per-capita.csv"
@@ -8806,9 +8875,9 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=21&variables%5B%5D=1110&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Ingresos municipales totales. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Ingresos municipales totales. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-ingresos-municipales.json",
     "csv": "series/sinim-ingresos-municipales.csv"
@@ -8829,9 +8898,9 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=21&variables%5B%5D=1262&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Ingresos propios permanentes per cápita (IPPP). Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Ingresos propios permanentes per cápita (IPPP). Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-ingresos-propios-permanentes-per-capita.json",
     "csv": "series/sinim-ingresos-propios-permanentes-per-capita.csv"
@@ -8852,12 +8921,35 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=191&variables%5B%5D=1087&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Participación del Fondo Común Municipal en el ingreso total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Participación del Fondo Común Municipal en el ingreso total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-participacion-fcm-ingreso-total.json",
     "csv": "series/sinim-participacion-fcm-ingreso-total.csv"
+   },
+   "comuna_code_system": "CUT-5",
+   "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal."
+  },
+  {
+   "id": "sinim-participacion-inversion-gasto-total",
+   "title": "Participación de la inversión en el gasto municipal total",
+   "description": "Participación de la inversión en el gasto total municipal (IADM14 del SINIM).",
+   "topic": "fiscal",
+   "geo_level": "comuna",
+   "frequency": "A",
+   "unit": "%",
+   "source": "Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE)",
+   "source_short": "SINIM",
+   "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
+   "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=170&variables%5B%5D=1095&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
+   "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
+   "citation": "SUBDERE (2026). Participación de la inversión en el gasto municipal total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
+   "last_observation": "2025",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/sinim-participacion-inversion-gasto-total.json",
+    "csv": "series/sinim-participacion-inversion-gasto-total.csv"
    },
    "comuna_code_system": "CUT-5",
    "notes": "Valores de cada año en pesos nominales (sin corrección monetaria) y declarados por los municipios; no son comparables en términos reales entre años sin deflactar. Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal."
@@ -8875,9 +8967,9 @@
    "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
    "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=191&variables%5B%5D=1086&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
    "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-   "citation": "SUBDERE (2026). Participación de los ingresos propios permanentes en el ingreso total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+   "citation": "SUBDERE (2026). Participación de los ingresos propios permanentes en el ingreso total. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
    "last_observation": "2025",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "files": {
     "json": "series/sinim-participacion-ipp-ingreso-total.json",
     "csv": "series/sinim-participacion-ipp-ingreso-total.csv"

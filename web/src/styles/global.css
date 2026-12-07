@@ -67,3 +67,19 @@ pre{max-width:100%;overflow-x:auto}
 .zoom-ctl{position:absolute;top:6px;right:6px;display:flex;flex-direction:column;gap:4px;z-index:4}
 .zoom-ctl button{width:32px;height:32px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:6px;font:600 1.05rem var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
 .zoom-ctl button:hover{border-color:var(--ink)}
+/* Diálogo de descarga de imagen */
+.imgdlg{border:0;padding:0;border-radius:6px;background:var(--card);color:var(--ink);width:min(980px,94vw);max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.imgdlg::backdrop{background:rgba(17,19,22,.55)}
+.imgdlg-in{display:flex;flex-direction:column;max-height:92vh}
+.imgdlg-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--rule)}
+.imgdlg-x{background:none;border:0;font-size:1.1rem;cursor:pointer;color:var(--ink-2)}
+.imgdlg-opts:not(:empty){padding:12px 18px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:10px;font-size:.88rem}
+.imgdlg-row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.imgdlg-lab{font:500 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);min-width:64px}
+.imgdlg-pals{display:flex;flex-wrap:wrap;gap:6px}
+.imgdlg-pals button{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid var(--rule);background:var(--paper);color:var(--ink-2);border-radius:4px;padding:4px 6px;font:inherit;font-size:.7rem;cursor:pointer}
+.imgdlg-pals button span{display:flex}.imgdlg-pals i{width:11px;height:12px}
+.imgdlg-pals button.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);color:var(--ink)}
+.imgdlg-prev{overflow:auto;padding:16px;background:var(--paper-2);flex:1;min-height:0;display:flex;justify-content:center;align-items:flex-start}
+.imgdlg-prev svg{max-width:100%;height:auto;max-height:62vh;width:auto;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.imgdlg-foot{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 18px;border-top:1px solid var(--rule)}

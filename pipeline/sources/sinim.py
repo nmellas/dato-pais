@@ -33,6 +33,12 @@ VARS = [
      "fiscal", "%", "Participación del Fondo Común Municipal en el ingreso total municipal (IADM03 del SINIM)."),
     ("sinim-participacion-ipp-ingreso-total", "Participación de los ingresos propios permanentes en el ingreso total", 1, 191, 1086,
      "fiscal", "%", "Participación de los Ingresos Propios Permanentes en el ingreso total municipal (IADM02 del SINIM)."),
+    ("sinim-gastos-municipales", "Gasto municipal total", 1, 22, 1093, "fiscal", "miles de pesos nominales",
+     "Gasto total devengado de la municipalidad de la comuna (IADM11 del SINIM)."),
+    ("sinim-participacion-inversion-gasto-total", "Participación de la inversión en el gasto municipal total", 1, 170, 1095,
+     "fiscal", "%", "Participación de la inversión en el gasto total municipal (IADM14 del SINIM)."),
+    ("sinim-aporte-municipal-educacion", "Aporte municipal a educación respecto del ingreso municipal", 3, 35, 1260,
+     "educacion", "%", "Aporte municipal al sector educación respecto del ingreso total percibido de la municipalidad (IEDU022 del SINIM)."),
     ("sinim-gasto-educacion-municipal", "Gasto municipal en educación", 3, 36, 936, "educacion",
      "miles de pesos nominales", "Gasto total devengado del área de educación municipal (IEDU025 del SINIM)."),
     ("sinim-gasto-salud-municipal", "Gasto municipal en salud", 2, 28, 1128, "salud",
@@ -91,5 +97,26 @@ def run():
                 c.citation("SUBDERE", f"{title}. {cite_t}", "datos.sinim.gov.cl"),
                 {"comuna_code_system": "CUT-5", "notes": NOTE + "Cobertura: 345 municipios (Antártica no aparece en el SINIM); algunas comunas no informan salud municipal."})
             L.save_comunal_dataset(meta, [L.comuna_row(k, y, v) for k, y, v in vals])
+            if var == 1093:
+                _per_capita(vals, cite_t)
         except Exception as e:
             c.record_error(NAME, f"{id_}: {e}")
+
+
+def _per_capita(gastos, cite_t):
+    """Gasto municipal por habitante: gasto total (M$) / población proyectada del INE, en pesos."""
+    import json, os
+    pp = os.path.join(c.SERIES_DIR, "ine-poblacion-proyectada-comuna.json")
+    if not os.path.exists(pp):
+        return
+    pop = {(r["comuna_code"], r["date"]): r["value"] for r in json.load(open(pp, encoding="utf-8"))["data"]}
+    rows = [L.comuna_row(k, y, round(v * 1000 / pop[(k, y)])) for k, y, v in gastos if pop.get((k, y), 0) >= 500]
+    title = "Gasto municipal por habitante"
+    meta = c.make_meta(
+        "sinim-gasto-municipal-per-capita", title,
+        "Gasto total devengado de la municipalidad (IADM11 del SINIM) dividido por la población proyectada de la comuna.",
+        "fiscal", "comuna", "A", "pesos nominales por habitante", AUTHOR, "SINIM", PAGE, PAGE, LICENSE,
+        c.citation("SUBDERE", f"Gasto municipal total. {cite_t}", "datos.sinim.gov.cl"),
+        {"comuna_code_system": "CUT-5", "notes": NOTE + "Calculado en este sitio con la población proyectada del INE "
+         "(ine-poblacion-proyectada-comuna); se omiten comunas con menos de 500 habitantes."})
+    L.save_comunal_dataset(meta, rows)

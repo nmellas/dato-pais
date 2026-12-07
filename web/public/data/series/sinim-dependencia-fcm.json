@@ -12,9 +12,9 @@
   "source_url": "https://datos.sinim.gov.cl/datos_municipales.php",
   "api_url": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1&subarea%5B%5D=191&variables%5B%5D=1272&periodos%5B%5D=26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2&regiones%5B%5D=T&municipios%5B%5D=T&corrmon=false",
   "license": "Datos públicos del SINIM (https://www.sinim.gov.cl/); el sitio declara Creative Commons Reconocimiento 2.0 Chile (http://creativecommons.org/licenses/by/2.0/cl/) en su pie de página",
-  "citation": "SUBDERE (2026). Dependencia del Fondo Común Municipal sobre los ingresos propios. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-06.",
+  "citation": "SUBDERE (2026). Dependencia del Fondo Común Municipal sobre los ingresos propios. Sistema Nacional de Información Municipal (SINIM), Datos Municipales. datos.sinim.gov.cl. Consultado el 2026-12-07.",
   "last_observation": "2025",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/sinim-dependencia-fcm.json",
    "csv": "series/sinim-dependencia-fcm.csv"

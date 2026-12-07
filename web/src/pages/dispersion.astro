@@ -29,6 +29,7 @@ const regNames = Object.fromEntries([...regionProfiles().values()].map((p) => [p
     <div id="chart" class="plot"></div>
     <div class="acts">
       <button class="btn primary" id="dl" type="button">Descargar datos (CSV)</button>
+      <button class="btn" id="img" type="button">Descargar imagen</button>
       <button class="btn" id="share" type="button">Copiar enlace</button>
     </div>
     <p class="small muted">Si una serie no tiene datos para el año elegido se usa el dato más cercano anterior, hasta 2 años antes (se indica en la tabla del archivo). Correlación no implica causalidad.</p>
@@ -51,6 +52,7 @@ window.__disp = { series, base, regNames };
   import * as Plot from '@observablehq/plot';
   import { regionColor } from '../lib/regionColors';
   import { yTickFor } from '../lib/chartUtil';
+  import { chartImage, openChartDialog } from '../lib/imageExport';
   const { series, base, regNames } = (window as any).__disp;
   const $ = (id: string) => document.getElementById(id) as any;
   const q = new URLSearchParams(location.search);
@@ -58,7 +60,7 @@ window.__disp = { series, base, regNames };
   const get = (s: any) => (cache[s.id] ??= fetch(`${base}/data/${s.j}`).then((r) => r.json()));
   const DEF = { comuna: ['censo2024-escolaridad-18mas-comuna', 'casen-pobreza-ingresos-comunal'], region: ['ene-desocupacion-regional', 'ene-informalidad-regional'] };
   let lvl: 'region' | 'comuna' = q.get('nivel') === 'region' ? 'region' : 'comuna';
-  let last: any[] = [];
+  let last: any[] = [], lastSrc = '';
   const yearOf = (d: string) => String(d).slice(0, 4);
   function fill(keepX?: string | null, keepY?: string | null) {
     const list = series.filter((s: any) => s.g === lvl);
@@ -117,8 +119,8 @@ window.__disp = { series, base, regNames };
       const rc = lvl === 'region' ? c : ry.region_code ?? rx.region_code;
       return { code: c, name: lvl === 'region' ? regNames[c] ?? ry.region ?? c : ry.comuna ?? rx.comuna ?? c, rc, region: regNames[rc] ?? '', x: rx.value, y: ry.value, dx: rx.date, dy: ry.date };
     }).filter((p) => (!reg || p.rc === reg) && (!lx || p.x > 0) && (!ly || p.y > 0));
-    last = pts;
-    $('dl').disabled = !pts.length;
+    last = pts; lastSrc = [...new Set([dx.meta?.source, dy.meta?.source].filter(Boolean))].join('; ');
+    $('dl').disabled = !pts.length; $('img').disabled = pts.length < 2;
     const el = $('chart'), width = el.clientWidth || 800;
     if (pts.length < 2) { el.innerHTML = '<p class="small muted">No hay suficientes territorios con datos de ambas series para ese año.</p>'; $('stat').textContent = ''; return; }
     const tx = (v: number) => (lx ? Math.log(v) : v), ty = (v: number) => (ly ? Math.log(v) : v);
@@ -153,6 +155,11 @@ window.__disp = { series, base, regNames };
     const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `datopais-dispersion-${$('sx').value}-${$('sy').value}-${$('yr').value}.csv` });
     a.click(); URL.revokeObjectURL(a.href);
+  });
+  $('img').addEventListener('click', () => {
+    const sx = $('sx').selectedOptions[0].text, sy = $('sy').selectedOptions[0].text;
+    openChartDialog(() => chartImage($('chart'), { title: `${sy} vs. ${sx}`, subtitle: $('stat').textContent, source: lastSrc || 'ver fichas en datopais.cl' }),
+      `datopais-dispersion-${$('sx').value}-${$('sy').value}-${$('yr').value}`);
   });
   $('share').addEventListener('click', async () => { await navigator.clipboard.writeText(location.href); $('share').textContent = 'Enlace copiado ✓'; setTimeout(() => ($('share').textContent = 'Copiar enlace'), 1500); });
   let t: any; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150); });

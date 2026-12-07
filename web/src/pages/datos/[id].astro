@@ -45,7 +45,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <span class="range small">Desde <select id="y0" aria-label="Año inicial"></select> hasta <select id="y1" aria-label="Año final"></select></span>
           {isRegional && <select id="reg" aria-label="Región"><option value="">Todas las regiones</option>{[...new Map(rows.map((r) => [r.region_code, r.region])).entries()].sort().map(([c, n]) => <option value={c}>{n}</option>)}</select>}
         </div>
-        <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit} data-compare={(d as any).compare ? `${base}/data/${(d as any).compare}` : ''}></div>
+        <div id="chart" class="plot" data-rows={JSON.stringify(isComunal ? rows.map((r) => ({ date: r.date, value: r.value })) : rows)} data-comunal={String(isComunal)} data-regional={String(isRegional)} data-proj={d.projection_from ?? ''} data-unit={d.unit} data-title={d.title} data-source={d.source} data-id={d.id} data-compare={(d as any).compare ? `${base}/data/${(d as any).compare}` : ''}></div>
         {!isRegional && !isComunal && <div class="dual" id="dual" data-catalog={`${base}/data/catalog.json`} data-self={d.id} data-title={d.title}>
           <label for="s2">Comparar con otra serie (eje derecho)</label>
           <div class="dualrow"><input id="s2" list="s2list" placeholder="Escribe y elige: dólar, cobre, Imacec…" autocomplete="off" /><button id="s2x" class="btn" type="button" hidden>Quitar</button></div>
@@ -77,6 +77,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <div class="dl">
             <a class="btn primary" href={`${base}/data/${d.files.csv}`} download>CSV</a>
             <a class="btn" href={`${base}/data/${d.files.json}`} download>JSON</a>
+            <button class="btn" type="button" id="dlimg">Imagen</button>
           </div>
           <p class="small muted">{rows.length.toLocaleString('es-CL')} observaciones · último dato {d.last_observation ?? lastDate}</p>
         </div>
@@ -116,6 +117,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
   import * as Plot from '@observablehq/plot';
   import { regionColor } from '../../lib/regionColors';
   import { toDate, yTickFor } from '../../lib/chartUtil';
+  import { chartImage, openChartDialog } from '../../lib/imageExport';
   const el = document.getElementById('chart')!;
   const yTick = yTickFor(el.dataset.unit);
   const all = JSON.parse(el.dataset.rows!) as { date: string; value: number | null; region?: string; region_code?: string }[];
@@ -203,8 +205,10 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
   if (dual && init.get('con')) loadList().then(() => { const m = natList.find((x) => x.id === init.get('con')); if (m) { s2in!.value = m.title; setS2(m.id); } });
   let s2map: { fwd: (v: number) => number; inv: (v: number) => number } | null = null;
   const niceStep = (raw: number) => { const p = 10 ** Math.floor(Math.log10(raw)), f = raw / p; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; };
+  let legend: { color: string; label: string; dash?: boolean }[] = [];
   function draw() {
     const sel = reg?.value;
+    legend = [];
     let [a, b] = [y0.value, y1.value]; if (a > b) [a, b] = [b, a];
     const data = all.filter((r) => r.value != null && String(r.date).slice(0, 4) >= a && String(r.date).slice(0, 4) <= b).map((r) => ({ ...r, d: toDate(r.date) }));
     if (!data.length) return;
@@ -230,6 +234,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
         marks.push(Plot.lineY(cd, { x: 'd', y: 'value', stroke: color, strokeWidth: dash ? 1.4 : 1.6, strokeDasharray: dash ? '4,3' : undefined }));
       });
       marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: 'var(--accent)', strokeWidth: 1.8 }));
+      if (act.length) legend = [{ color: '#1d4ed8', label: 'Chile' }, ...act.map(({ k, color, dash }) => ({ color, label: k, dash }))];
       if (s2) {
         const sd = s2.data.filter((r) => r.date.slice(0, 4) >= a && r.date.slice(0, 4) <= b);
         if (sd.length > 1) {
@@ -239,6 +244,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           const fwd = (v: number) => a1 + (v - a2) * k, inv = (v: number) => a2 + (v - a1) / (k || 1);
           s2map = { fwd, inv };
           marks.push(Plot.lineY(sd.map((r) => ({ d: toDate(r.date), y: fwd(r.value) })), { x: 'd', y: 'y', stroke: S2C, strokeWidth: 1.6 }));
+          legend = [{ color: '#1d4ed8', label: `${el.dataset.title} (eje izquierdo)` }, { color: S2C, label: `${s2.t}, ${s2.u} (eje derecho)` }];
           const step = niceStep((b2 - a2) / 5 || 1), ticks: number[] = [];
           for (let v = Math.ceil(a2 / step) * step; v <= b2 + 1e-9; v += step) ticks.push(fwd(v));
           const ty = yTickFor(s2.u);
@@ -255,6 +261,11 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
     el.replaceChildren(Plot.plot({ width, height: Math.min(420, Math.max(260, width * 0.55)), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, marginRight: s2 ? (/pesos/.test(s2.u) ? 84 : 60) : 20, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
   }
   draw(); reg?.addEventListener('change', draw);
+  document.getElementById('dlimg')?.addEventListener('click', () => {
+    let [a, b] = [y0.value, y1.value]; if (a > b) [a, b] = [b, a];
+    const sub = [el.dataset.unit, reg?.value ? reg.selectedOptions[0].textContent : regional ? 'Todas las regiones' : comunal ? 'Distribución entre comunas' : '', a === b ? a : `${a}–${b}`].filter(Boolean).join(' · ');
+    openChartDialog(() => chartImage(el, { title: el.dataset.title!, subtitle: sub, source: el.dataset.source! }, legend), `${el.dataset.id}-${a}-${b}`);
+  });
   for (const sel of [y0, y1]) sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('desde', y0.value); u.searchParams.set('hasta', y1.value); history.replaceState(null, '', u); draw(); });
   let t: number; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(draw, 150) as unknown as number; });
   document.querySelectorAll<HTMLButtonElement>('.copy').forEach((b) => b.addEventListener('click', async () => {

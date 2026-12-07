@@ -36,6 +36,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   import * as Plot from '@observablehq/plot';
   import { toDate, yTick } from '../lib/chartUtil';
   import { renderActions } from '../lib/mapActions';
+  import { openMapDialog } from '../lib/imageExport';
   import { regionColor } from '../lib/regionColors';
   const app = document.getElementById('app')!;
   const base = app.dataset.base!;
@@ -70,8 +71,19 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     yearIn.max = String(dates.length - 1); yearIn.value = String(dates.length - 1);
     document.getElementById('title')!.textContent = meta.title;
     document.getElementById('unit')!.textContent = meta.unit;
-    renderActions(document.getElementById('src')!, meta, base);
+    renderActions(document.getElementById('src')!, meta, base, () => openMapDialog(mapData, `${meta.id}-${dates[+yearIn.value]}`));
     render();
+  }
+  function mapData() {
+    const date = dates[+yearIn.value];
+    const cur = new Map(rows.filter((r) => r.date === date).map((r) => [r.region_code, r]));
+    const W = 260, H = 900, path = d3.geoPath(d3.geoTransverseMercator().rotate([71, 0]).fitSize([W, H], geo));
+    const ranked = [...cur.values()].filter((r) => r.value != null).sort((a, b) => b.value! - a.value!);
+    return {
+      title: meta.title, subtitle: `Chile por región · ${date} · ${meta.unit}`, source: meta.source, unit: meta.unit, vbW: W, vbH: H, fmt: (v: number) => fmt(v), topN: 8,
+      items: geo.features.map((f: any) => ({ d: path(f)!, value: cur.get(f.properties.cut)?.value ?? null, name: f.properties.nombre })),
+      ranked: ranked.map((r) => ({ name: r.region, value: r.value! })),
+    };
   }
   function render() {
     const date = dates[+yearIn.value]; yearOut.textContent = date ?? '';

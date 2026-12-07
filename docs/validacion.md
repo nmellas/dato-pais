@@ -1,6 +1,6 @@
 # Validación de series (2026-12-07)
 
-451 series revisadas · 103 con alertas · 0 errores, 104 avisos, 9 info
+461 series revisadas · 113 con alertas · 0 errores, 115 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -171,22 +171,43 @@
   - AVISO: 101 saltos bruscos (ej. 01101 2024→2025: 1.554e+04→3.096e+04)
 - **sii-ventas-por-trabajador-comuna**
   - AVISO: 77 saltos bruscos (ej. 01101 2024→2025: 3294→6468)
+- **sinim-aporte-educacion-comuna**
+  - AVISO: 79 saltos bruscos (ej. 03101 2006→2007: 5.61→1.17)
+  - AVISO: solo 248 comunas en 2025
 - **sinim-dependencia-fcm**
   - AVISO: 23 saltos bruscos (ej. 01101 2004→2005: 18.73→8.69)
+- **sinim-dependencia-fcm-comuna**
+  - AVISO: 23 saltos bruscos (ej. 01101 2004→2005: 18.73→8.69)
+- **sinim-disponibilidad-presupuestaria-per-capita-comuna**
+  - AVISO: 41 saltos bruscos (ej. 01405 2013→2014: 1.665e+05→6.426e+05)
 - **sinim-gasto-educacion-municipal**
   - AVISO: 64 saltos bruscos (ej. 01101 2023→2024: 4.991e+07→1.415e+06)
   - AVISO: solo 248 comunas en 2025
+- **sinim-gasto-municipal-per-capita-comuna**
+  - AVISO: 32 saltos bruscos (ej. 02203 2023→2024: 1.208e+06→1.821e+06)
 - **sinim-gasto-salud-municipal**
   - AVISO: 40 saltos bruscos (ej. 01401 2024→2025: 7.311e+06→4.733e+06)
   - AVISO: solo 316 comunas en 2025
+- **sinim-gastos-municipales-comuna**
+  - AVISO: 35 saltos bruscos (ej. 02203 2023→2024: 1.32e+07→2.009e+07)
 - **sinim-ingresos-municipales**
+  - AVISO: 44 saltos bruscos (ej. 02203 2022→2023: 1.25e+07→2.698e+07)
+- **sinim-ingresos-municipales-comuna**
   - AVISO: 44 saltos bruscos (ej. 02203 2022→2023: 1.25e+07→2.698e+07)
 - **sinim-ingresos-municipales-per-capita**
   - AVISO: 41 saltos bruscos (ej. 01405 2013→2014: 166.5→642.6)
+- **sinim-ingresos-propios-per-capita-comuna**
+  - AVISO: 73 saltos bruscos (ej. 02103 2018→2019: 1.494e+06→2.976e+06)
 - **sinim-ingresos-propios-permanentes-per-capita**
   - AVISO: 73 saltos bruscos (ej. 02103 2018→2019: 1494→2976)
+- **sinim-participacion-fcm-comuna**
+  - AVISO: 20 saltos bruscos (ej. 01101 2003→2004: 12.15→18.53)
 - **sinim-participacion-fcm-ingreso-total**
   - AVISO: 20 saltos bruscos (ej. 01101 2003→2004: 12.15→18.53)
+- **sinim-participacion-ingresos-propios-comuna**
+  - AVISO: 24 saltos bruscos (ej. 02201 2004→2005: 52.73→84.28)
+- **sinim-participacion-inversion-comuna**
+  - AVISO: 26 saltos bruscos (ej. 04101 2007→2008: 13.57→4.9)
 - **sinim-participacion-ipp-ingreso-total**
   - AVISO: 24 saltos bruscos (ej. 02201 2004→2005: 52.73→84.28)
 - **sp-afiliados-nacional**
