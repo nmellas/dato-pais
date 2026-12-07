@@ -125,7 +125,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
   const cmpBox = document.getElementById('cmp') as HTMLInputElement | null;
   if (el.dataset.compare) fetch(el.dataset.compare).then((r) => r.json()).then((j) => {
     cmp = j.series;
-    document.getElementById('cmpleg')!.innerHTML = '<span style="color:#1d4ed8">━ Chile</span> ' + Object.keys(cmp!).map((k, i) => `<span style="color:${CMP_COLORS[i]}">━ ${k}</span>`).join(' ');
+    document.getElementById('cmpleg')!.innerHTML = '<span style="color:var(--accent)">━ Chile</span> ' + Object.keys(cmp!).map((k, i) => `<span style="color:${CMP_COLORS[i]}">━ ${k}</span>`).join(' ');
     draw();
   }).catch(() => document.getElementById('cmpnote')?.remove());
   cmpBox?.addEventListener('change', () => draw());
@@ -135,32 +135,32 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
     const data = all.filter((r) => r.value != null && String(r.date).slice(0, 4) >= a && String(r.date).slice(0, 4) <= b).map((r) => ({ ...r, d: toDate(r.date) }));
     if (!data.length) return;
     const width = el.clientWidth || 700;
-    const marks: Plot.Markish[] = [Plot.ruleY([0], { stroke: '#d5d8d2' })];
+    const marks: Plot.Markish[] = [Plot.ruleY([0], { stroke: 'var(--rule)' })];
     if (proj && toDate(proj) < data.at(-1)!.d) marks.push(Plot.rectX([{ x1: toDate(proj), x2: data.at(-1)!.d }], { x1: 'x1', x2: 'x2', fill: '#e4572e', fillOpacity: 0.07 }));
     if (comunal) {
-      marks.push(Plot.boxY(data, { x: 'date', y: 'value', fill: '#1d4ed8', fillOpacity: 0.15, stroke: '#111316', r: 1.2 }));
+      marks.push(Plot.boxY(data, { x: 'date', y: 'value', fill: 'var(--accent)', fillOpacity: 0.15, stroke: 'var(--ink)', r: 1.2 }));
       const vs = data.map((r) => r.value as number).sort((a, b) => a - b);
       const med = vs[Math.floor(vs.length / 2)], log = vs[0] > 0 && vs.at(-1)! / med > 20;
       const ds = [...new Set(data.map((r) => r.date))], step = Math.ceil(ds.length / 10);
       el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: 60, x: { label: null, type: 'band', ticks: ds.filter((_, i) => i % step === 0) }, y: { label: log ? 'escala logarítmica' : null, grid: true, type: log ? 'log' : 'linear', tickFormat: yTick }, style: { background: 'transparent' }, marks: log ? [marks.at(-1)!] : marks.filter((m, i) => i === 0 || i === marks.length - 1) }));
       return;
     } else if (regional) {
-      marks.push(Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r) => (!sel ? regionColor(r.region_code) : '#dcdfd9'), strokeWidth: 1.3, strokeOpacity: sel ? 1 : 0.85 }));
+      marks.push(Plot.lineY(data, { x: 'd', y: 'value', z: 'region', stroke: (r) => (!sel ? regionColor(r.region_code) : 'var(--rule)'), strokeWidth: 1.3, strokeOpacity: sel ? 1 : 0.85 }));
       if (sel) marks.push(Plot.lineY(data.filter((r) => r.region_code === sel), { x: 'd', y: 'value', stroke: regionColor(sel), strokeWidth: 2.6 }));
       marks.push(Plot.tip(data, Plot.pointer({ x: 'd', y: 'value', title: (r) => `${r.region}\n${r.date}: ${r.value.toLocaleString('es-CL')}` })));
     } else {
-      marks.push(Plot.areaY(data, { x: 'd', y: 'value', fill: '#1d4ed8', fillOpacity: 0.06 }));
+      marks.push(Plot.areaY(data, { x: 'd', y: 'value', fill: 'var(--accent)', fillOpacity: 0.06 }));
       if (cmp && cmpBox?.checked) Object.entries(cmp).forEach(([k, rows], i) => {
         const cd = rows.filter((r) => r.date.slice(0, 4) >= a && r.date.slice(0, 4) <= b).map((r) => ({ ...r, d: toDate(r.date), k }));
         marks.push(Plot.lineY(cd, { x: 'd', y: 'value', stroke: CMP_COLORS[i], strokeWidth: 1.4, strokeDasharray: '4,3' }));
       });
-      marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: '#1d4ed8', strokeWidth: 1.8 }));
+      marks.push(Plot.lineY(data, { x: 'd', y: 'value', stroke: 'var(--accent)', strokeWidth: 1.8 }));
       marks.push(Plot.ruleX(data, Plot.pointerX({ x: 'd', stroke: '#e4572e', strokeOpacity: 0.5 })));
       const on = cmp && cmpBox?.checked;
       const extra = (date: string) => on ? Object.entries(cmp!).map(([k, rows]) => { const v = rows.find((x) => x.date === date)?.value; return v == null ? '' : `\n${k}: ${v.toLocaleString('es-CL', { maximumFractionDigits: 2 })}`; }).join('') : '';
       marks.push(Plot.tip(data, Plot.pointerX({ x: 'd', y: 'value', title: (r) => `${r.date}${on ? '\nChile' : ''}: ${r.value.toLocaleString('es-CL')}${extra(String(r.date))}` })));
     }
-    el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: '#111316' }, marks }));
+    el.replaceChildren(Plot.plot({ width, height: Math.min(420, width * 0.55), marginLeft: /pesos/.test(el.dataset.unit ?? '') ? 84 : 56, x: { label: null }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent', color: 'var(--ink-2)' }, marks }));
   }
   draw(); reg?.addEventListener('change', draw);
   for (const sel of [y0, y1]) sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('desde', y0.value); u.searchParams.set('hasta', y1.value); history.replaceState(null, '', u); draw(); });

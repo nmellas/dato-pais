@@ -29,6 +29,10 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 - Fichas regionales /region/{código} (16), enlazadas desde el mapa regional, las tablas y las fichas comunales.
 - Gráficos insertables: cada serie tiene «Insertar gráfico» (iframe a /datos/{id}/?embed=1, que muestra solo título, gráfico y fuente).
 
+- Comparador de territorios (/comparar): hasta 8 regiones o comunas en un mismo indicador.
+- Modo oscuro: sigue la preferencia del sistema y tiene un botón en el encabezado.
+- Informalidad laboral (ENE): tasa total, de hombres y de mujeres, y ocupados informales, nacional y por región.
+
 ## Siguiente (en este orden)
 
 ### Investigadores
@@ -36,16 +40,16 @@ Aprobado por el usuario el 2026-12-06. Ordenado por prioridad (investigadores pr
 4. **MCP remoto:** el mismo servidor en un Cloudflare Worker gratuito, para conectarlo sin descargar nada (`https://mcp.datopais.cl`).
 
 ### Datos
-5. **Mercado laboral regional por sexo:** ENE (INE) por región y sexo, informalidad e ingresos ESI. Usa `lib_ine`, como `ene.py`.
+5. **Ingresos ESI por región y sexo** (la ENE por sexo y la informalidad ya están).
 6. **Vivienda:** permisos de edificación por comuna (INE) y arriendos.
 7. **SINIM:** ingresos y gastos municipales per cápita por comuna (descarga desde datos.sinim.gov.cl).
 9. **DEIS y CEAD:** cuando lo permitan (ver memoria `project-estado-pendientes`).
 
 ### Interfaz
 10. **Fichas de comuna y región:** /comuna/{cut} con todos sus indicadores y la posición relativa de cada uno.
-11. **Comparador:** dos o más regiones o comunas lado a lado, y dos series con doble eje.
+11. **Doble eje:** dos series distintas en un mismo gráfico.
 12. **Dispersión entre comunas:** elegir dos series comunales y graficar una contra otra.
-14. **Modo oscuro** (variables CSS ya centralizadas en global.css) y revisión en el celular.
+14. Revisión en el celular.
 
 ### Difusión
 16. Cloudflare Web Analytics: requiere que el usuario lo active en su cuenta y entregue el token del script.

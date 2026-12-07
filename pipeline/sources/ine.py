@@ -231,6 +231,81 @@ def _ene_sexo(data, names, url, src):
         c.record_error(NAME, f"ENE brecha: {e}")
 
 
+# ---------------------------------------------------------------- Informalidad (ENE)
+P_INF = "mercado-laboral/informalidad-laboral"
+INF_FALLBACK = ("https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/"
+                "proyecciones_censo_2017/informalidad_tasas.xlsx")
+INF_NOTES = (ENE_NOTES + " Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin "
+             "cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades "
+             "económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales.")
+
+
+def _inf_parse(rows):
+    hdr = next(i for i, r in enumerate(rows) if r and str(r[0]).strip() == "Año")
+    head = [re.sub(r"\s+", " ", str(h or "")).strip() for h in rows[hdr]]
+    want = {"total": r"^Ambos sexos Tasa de ocupaci", "hombres": r"^Hombres Tasa de ocupaci",
+            "mujeres": r"^Mujeres Tasa de ocupaci", "ocupados": r"^Ambos sexos \(informales\)"}
+    cols = {}
+    for k, rx in want.items():
+        j = next((j for j, h in enumerate(head) if re.search(rx, h)), None)
+        if j is None:
+            raise RuntimeError(f"encabezado de informalidad no reconocido: {k}")
+        cols[k] = j + 1
+    out = {k: [] for k in cols}
+    for r in rows[hdr + 2:]:
+        if not r or not isinstance(r[0], (int, float)):
+            continue
+        d = _ene_end_month(r[0], r[1])
+        if not d:
+            continue
+        for k, j in cols.items():
+            v = xl.num(r[j]) if j < len(r) else None
+            if v is not None:
+                out[k].append((d, round(v, 3)))
+    return out
+
+
+def run_informalidad():
+    try:
+        url, _ = _discover(P_INF, "CUADROS", r"Series trimestrales \(vigentes\)", file_re="informalidad_tasas")
+    except Exception as e:
+        c.log(f"AVISO [ine] descubrimiento informalidad falló ({e}); uso URL estable")
+        url = INF_FALLBACK
+    data = ine.download(url)
+    names = xl.sheet_names(data)
+    nat = _inf_parse(xl.read_sheet(data, "AS"))
+    reg = {}
+    for iso, cut in ENE_REGIONS.items():
+        if iso in names:
+            reg[cut] = _inf_parse(xl.read_sheet(data, iso))
+        else:
+            c.record_error(NAME, f"informalidad: falta hoja {iso}")
+    src = _page_url(P_INF)
+    defs = {"total": ("informalidad", "Tasa de ocupación informal", "ambos sexos", "% de los ocupados"),
+            "hombres": ("informalidad-hombres", "Tasa de ocupación informal, hombres", "hombres", "% de los ocupados"),
+            "mujeres": ("informalidad-mujeres", "Tasa de ocupación informal, mujeres", "mujeres", "% de las ocupadas"),
+            "ocupados": ("ocupados-informales", "Personas ocupadas informales", "ambos sexos", "miles de personas")}
+    for key, (slug, title, who, unit) in defs.items():
+        try:
+            desc = f"{title} según la ENE ({who}): ocupados informales como porcentaje del total de ocupados." if key != "ocupados" \
+                else "Personas ocupadas en empleos informales según la ENE, en miles."
+            meta = _meta(f"ene-{slug}-nacional", f"{title} (ENE, nacional)", desc + " Total país, trimestres móviles.",
+                         "empleo", "pais", "M", unit, src, url,
+                         f"Encuesta Nacional de Empleo (ENE), {title.lower()}, total nacional",
+                         "Serie de informalidad laboral y tasa de ocupación informal, ine.gob.cl", INF_NOTES)
+            c.save_dataset(meta, [{"date": d, "value": v} for d, v in nat[key]])
+            rows = [{"date": d, "value": v, "region_code": cut, "region": c.REGIONS[cut]}
+                    for cut, ser in reg.items() for d, v in ser[key]]
+            meta = _meta(f"ene-{slug}-regional", f"{title} (ENE, por región)", desc + " Por región, trimestres móviles.",
+                         "empleo", "region", "M", unit, src, url,
+                         f"Encuesta Nacional de Empleo (ENE), {title.lower()}, por región",
+                         "Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl", INF_NOTES)
+            c.save_dataset(meta, rows)
+        except Exception as e:
+            c.record_error(NAME, f"informalidad {key}: {e}")
+
+
+
 # ---------------------------------------------------------------- IPC
 DIVISIONS = {1: ("alimentos-bebidas-no-alcoholicas", "Alimentos y bebidas no alcohólicas"),
              2: ("bebidas-alcoholicas-tabaco", "Bebidas alcohólicas y tabaco"),
@@ -451,7 +526,7 @@ def run_esi():
 
 
 def run():
-    for fn in (run_ene, run_ipc, run_ipi, run_rem, run_esi):
+    for fn in (run_ene, run_informalidad, run_ipc, run_ipi, run_rem, run_esi):
         try:
             fn()
         except Exception as e:

@@ -22,7 +22,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
   <meta property="og:image:width" content="2400" /><meta property="og:image:height" content="1254" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" type="application/rss+xml" title="Dato País" href={`${base}/feed.xml`} />
-  <script is:inline>if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');</script>
+  <script is:inline>if (new URLSearchParams(location.search).has('embed')) document.documentElement.classList.add('embed');try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -36,9 +36,11 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
         return <a href={base + href} aria-current={active ? 'page' : undefined}>{label}</a>;
       })}</nav>
       <button class="qs" type="button" data-open-search aria-label="Abrir buscador"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Buscar<kbd>⌘K</kbd></button>
+      <button class="qs theme" type="button" id="theme-btn" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro / oscuro"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     </div>
   </header>
   <main><slot /></main>
+  <script is:inline>document.getElementById('theme-btn')?.addEventListener('click',()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const n=dark?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}});</script>
   <dialog id="spot-dialog" class="spot-dialog" aria-label="Buscador"><Spotlight variant="modal" /></dialog>
   <footer class="foot">
     <div class="wrap">
@@ -60,6 +62,7 @@ const nav = [ ['/', 'Inicio'], ['/regiones', 'Regiones'], ['/comunas', 'Gran San
 .mark{width:10px;height:10px;background:var(--accent-2);display:inline-block}
 nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
 .qs{display:inline-flex;align-items:center;gap:7px;font:500 .82rem var(--sans);color:var(--ink-2);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:6px 8px 6px 10px;cursor:pointer;transition:.15s}
+.qs.theme{padding:6px 8px}
 .qs:hover{border-color:var(--ink);color:var(--ink)}
 .qs kbd{font:500 .68rem var(--mono);color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;padding:0 5px}
 .credit{font-size:.75rem;color:var(--ink-3)} .credit a{color:var(--ink-3)}

@@ -86,9 +86,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     const path = d3.geoPath(proj);
     svg.selectAll('path').data(geo.features, (f: any) => f.properties.cut).join('path')
       .attr('d', path as any)
-      .attr('fill', (f: any) => { const r = cur.get(f.properties.cut); return r?.value != null ? color(r.value, f.properties.cut) : '#e5e5e5'; })
+      .attr('fill', (f: any) => { const r = cur.get(f.properties.cut); return r?.value != null ? color(r.value, f.properties.cut) : 'var(--paper-2)'; })
       .attr('fill-opacity', (f: any) => (selected && f.properties.cut !== selected ? 0.35 : 1))
-      .attr('stroke', (f: any) => (f.properties.cut === selected ? '#111316' : '#fff'))
+      .attr('stroke', (f: any) => (f.properties.cut === selected ? 'var(--ink)' : 'var(--paper)'))
       .attr('stroke-width', (f: any) => (f.properties.cut === selected ? 2 : 0.7))
       .style('cursor', 'pointer')
       .on('mousemove', (ev: MouseEvent, f: any) => {
@@ -113,7 +113,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       style: { background: 'transparent', fontSize: '12px' },
       marks: [
         Plot.barX(ranked, { y: 'region', x: 'value', fill: (r) => color(r.value!, r.region_code), fillOpacity: (r) => (selected && r.region_code !== selected ? 0.35 : 1) }),
-        Plot.text(ranked, { y: 'region', x: 'value', text: (r) => fmt(r.value), dx: 4, textAnchor: 'start', fill: '#464b53', fontFamily: 'IBM Plex Mono' }),
+        Plot.text(ranked, { y: 'region', x: 'value', text: (r) => fmt(r.value), dx: 4, textAnchor: 'start', fill: 'var(--ink-2)', fontFamily: 'IBM Plex Mono' }),
         Plot.ruleX([0]),
       ],
     }));
@@ -126,7 +126,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     det.replaceChildren();
     const h = document.createElement('h3'); h.textContent = hist[0]?.region ?? ''; det.append(h);
     det.append(Plot.plot({ width: det.clientWidth || 520, height: 200, marginLeft: 56, x: { label: null, type: 'time' }, y: { label: null, grid: true, tickFormat: yTick }, style: { background: 'transparent' },
-      marks: [Plot.lineY(rows.filter((r) => r.value != null), { x: (r) => toDate(r.date), y: 'value', z: 'region', stroke: '#d5d8d2', strokeWidth: 0.8 }), Plot.lineY(hist, { x: (r) => toDate(r.date), y: 'value', stroke: regionColor(selected), strokeWidth: 2.4 }), Plot.dot(hist, { x: (r) => toDate(r.date), y: 'value', fill: regionColor(selected), r: 2.5 }), Plot.tip(hist, Plot.pointerX({ x: (r) => toDate(r.date), y: 'value', title: (r) => `${r.date}: ${r.value?.toLocaleString('es-CL')}` }))] }));
+      marks: [Plot.lineY(rows.filter((r) => r.value != null), { x: (r) => toDate(r.date), y: 'value', z: 'region', stroke: 'var(--rule)', strokeWidth: 0.8 }), Plot.lineY(hist, { x: (r) => toDate(r.date), y: 'value', stroke: regionColor(selected), strokeWidth: 2.4 }), Plot.dot(hist, { x: (r) => toDate(r.date), y: 'value', fill: regionColor(selected), r: 2.5 }), Plot.tip(hist, Plot.pointerX({ x: (r) => toDate(r.date), y: 'value', title: (r) => `${r.date}: ${r.value?.toLocaleString('es-CL')}` }))] }));
     const p = document.createElement('p'); p.className = 'small muted'; p.textContent = `Promedio simple entre regiones en ${date}: ${fmt(nat)} ${meta.unit}`; det.append(p);
     const fl = document.createElement('p'); fl.className = 'small'; fl.innerHTML = `<a href="${base}/region/${selected}/">Ficha completa de la región →</a>`; det.append(fl);
   }
@@ -143,7 +143,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 <style>
 .seg{display:inline-flex;border:1px solid var(--ink);border-radius:3px;overflow:hidden}
 .seg button{font:500 .8rem var(--sans);background:transparent;border:0;padding:.5em .8em;cursor:pointer;color:var(--ink)}
-.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .controls{display:flex;gap:20px;flex-wrap:wrap;align-items:end;margin:20px 0 28px;padding-bottom:20px;border-bottom:1px solid var(--ink)}
 .controls label{display:flex;flex-direction:column;gap:4px;font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .controls select{min-width:280px;font:400 .95rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}

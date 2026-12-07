@@ -1,0 +1,1764 @@
+﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral)
+# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas informales, por región. Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl. Consultado el 2026-12-07.
+# licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
+date,value,region_code,region
+2017-09,48.962,01,Tarapacá
+2017-10,52.708,01,Tarapacá
+2017-11,53.285,01,Tarapacá
+2017-12,56.032,01,Tarapacá
+2018-01,53.097,01,Tarapacá
+2018-02,53.139,01,Tarapacá
+2018-03,52.737,01,Tarapacá
+2018-04,54.862,01,Tarapacá
+2018-05,61.152,01,Tarapacá
+2018-06,58.99,01,Tarapacá
+2018-07,60.588,01,Tarapacá
+2018-08,59.698,01,Tarapacá
+2018-09,58.824,01,Tarapacá
+2018-10,57.344,01,Tarapacá
+2018-11,57.514,01,Tarapacá
+2018-12,59.503,01,Tarapacá
+2019-01,63.147,01,Tarapacá
+2019-02,56.879,01,Tarapacá
+2019-03,57.706,01,Tarapacá
+2019-04,54.991,01,Tarapacá
+2019-05,62.651,01,Tarapacá
+2019-06,59.339,01,Tarapacá
+2019-07,61.255,01,Tarapacá
+2019-08,58.123,01,Tarapacá
+2019-09,59.626,01,Tarapacá
+2019-10,58.844,01,Tarapacá
+2019-11,55.469,01,Tarapacá
+2019-12,53.146,01,Tarapacá
+2020-01,48.541,01,Tarapacá
+2020-02,51.956,01,Tarapacá
+2020-03,53.623,01,Tarapacá
+2020-04,48.68,01,Tarapacá
+2020-05,39.158,01,Tarapacá
+2020-06,33.781,01,Tarapacá
+2020-07,27.554,01,Tarapacá
+2020-08,28.692,01,Tarapacá
+2020-09,32.429,01,Tarapacá
+2020-10,40.609,01,Tarapacá
+2020-11,43.929,01,Tarapacá
+2020-12,48.655,01,Tarapacá
+2021-01,44.669,01,Tarapacá
+2021-02,43.233,01,Tarapacá
+2021-03,40.452,01,Tarapacá
+2021-04,41.687,01,Tarapacá
+2021-05,44.019,01,Tarapacá
+2021-06,47.367,01,Tarapacá
+2021-07,48.985,01,Tarapacá
+2021-08,53.879,01,Tarapacá
+2021-09,52.274,01,Tarapacá
+2021-10,56.037,01,Tarapacá
+2021-11,54.407,01,Tarapacá
+2021-12,58.726,01,Tarapacá
+2022-01,55.847,01,Tarapacá
+2022-02,63.493,01,Tarapacá
+2022-03,59.851,01,Tarapacá
+2022-04,64.556,01,Tarapacá
+2022-05,58.034,01,Tarapacá
+2022-06,57.924,01,Tarapacá
+2022-07,57.185,01,Tarapacá
+2022-08,60.04,01,Tarapacá
+2022-09,62.841,01,Tarapacá
+2022-10,68.667,01,Tarapacá
+2022-11,68.372,01,Tarapacá
+2022-12,70.307,01,Tarapacá
+2023-01,66.657,01,Tarapacá
+2023-02,64.431,01,Tarapacá
+2023-03,63.144,01,Tarapacá
+2023-04,63.445,01,Tarapacá
+2023-05,65.447,01,Tarapacá
+2023-06,62.48,01,Tarapacá
+2023-07,60.412,01,Tarapacá
+2023-08,60.678,01,Tarapacá
+2023-09,63.262,01,Tarapacá
+2023-10,65.751,01,Tarapacá
+2023-11,66.772,01,Tarapacá
+2023-12,68.377,01,Tarapacá
+2024-01,67.81,01,Tarapacá
+2024-02,63.698,01,Tarapacá
+2024-03,59.981,01,Tarapacá
+2024-04,59.837,01,Tarapacá
+2024-05,60.335,01,Tarapacá
+2024-06,58.981,01,Tarapacá
+2024-07,60.322,01,Tarapacá
+2024-08,62.314,01,Tarapacá
+2024-09,64.179,01,Tarapacá
+2024-10,62.004,01,Tarapacá
+2024-11,57.477,01,Tarapacá
+2024-12,55.787,01,Tarapacá
+2025-01,55.732,01,Tarapacá
+2025-02,51.13,01,Tarapacá
+2025-03,50.814,01,Tarapacá
+2025-04,52.772,01,Tarapacá
+2025-05,57.16,01,Tarapacá
+2025-06,57.114,01,Tarapacá
+2025-07,55.779,01,Tarapacá
+2025-08,55.561,01,Tarapacá
+2025-09,55.909,01,Tarapacá
+2025-10,54.736,01,Tarapacá
+2025-11,59.537,01,Tarapacá
+2025-12,62.028,01,Tarapacá
+2026-01,67.807,01,Tarapacá
+2026-02,63.247,01,Tarapacá
+2026-03,62.256,01,Tarapacá
+2026-04,56.187,01,Tarapacá
+2026-05,54.191,01,Tarapacá
+2026-06,56.87,01,Tarapacá
+2026-07,58.565,01,Tarapacá
+2026-08,59.127,01,Tarapacá
+2026-09,57.952,01,Tarapacá
+2026-10,58.234,01,Tarapacá
+2017-09,62.487,02,Antofagasta
+2017-10,63.476,02,Antofagasta
+2017-11,63.102,02,Antofagasta
+2017-12,64.999,02,Antofagasta
+2018-01,65.749,02,Antofagasta
+2018-02,63.383,02,Antofagasta
+2018-03,56.713,02,Antofagasta
+2018-04,63.87,02,Antofagasta
+2018-05,63.914,02,Antofagasta
+2018-06,69.098,02,Antofagasta
+2018-07,64.772,02,Antofagasta
+2018-08,70.712,02,Antofagasta
+2018-09,73.752,02,Antofagasta
+2018-10,70.777,02,Antofagasta
+2018-11,73.3,02,Antofagasta
+2018-12,72.236,02,Antofagasta
+2019-01,68.918,02,Antofagasta
+2019-02,57.224,02,Antofagasta
+2019-03,63.565,02,Antofagasta
+2019-04,67.91,02,Antofagasta
+2019-05,72.575,02,Antofagasta
+2019-06,70.457,02,Antofagasta
+2019-07,75.853,02,Antofagasta
+2019-08,83.503,02,Antofagasta
+2019-09,80.211,02,Antofagasta
+2019-10,76.062,02,Antofagasta
+2019-11,71.596,02,Antofagasta
+2019-12,74.263,02,Antofagasta
+2020-01,74.864,02,Antofagasta
+2020-02,75.933,02,Antofagasta
+2020-03,69.992,02,Antofagasta
+2020-04,58.875,02,Antofagasta
+2020-05,50.198,02,Antofagasta
+2020-06,55.082,02,Antofagasta
+2020-07,53.432,02,Antofagasta
+2020-08,45.87,02,Antofagasta
+2020-09,43.566,02,Antofagasta
+2020-10,53.126,02,Antofagasta
+2020-11,60.172,02,Antofagasta
+2020-12,61.058,02,Antofagasta
+2021-01,59.356,02,Antofagasta
+2021-02,60.584,02,Antofagasta
+2021-03,61.578,02,Antofagasta
+2021-04,66.358,02,Antofagasta
+2021-05,69.764,02,Antofagasta
+2021-06,75.08,02,Antofagasta
+2021-07,73.144,02,Antofagasta
+2021-08,71.17,02,Antofagasta
+2021-09,69.758,02,Antofagasta
+2021-10,72.193,02,Antofagasta
+2021-11,75.812,02,Antofagasta
+2021-12,79.537,02,Antofagasta
+2022-01,77.099,02,Antofagasta
+2022-02,77.256,02,Antofagasta
+2022-03,70.883,02,Antofagasta
+2022-04,71.833,02,Antofagasta
+2022-05,75.795,02,Antofagasta
+2022-06,78.077,02,Antofagasta
+2022-07,75.303,02,Antofagasta
+2022-08,77.269,02,Antofagasta
+2022-09,73.831,02,Antofagasta
+2022-10,72.677,02,Antofagasta
+2022-11,68.668,02,Antofagasta
+2022-12,69.475,02,Antofagasta
+2023-01,69.953,02,Antofagasta
+2023-02,69.064,02,Antofagasta
+2023-03,68.528,02,Antofagasta
+2023-04,67.956,02,Antofagasta
+2023-05,67.758,02,Antofagasta
+2023-06,72.623,02,Antofagasta
+2023-07,72.604,02,Antofagasta
+2023-08,70.474,02,Antofagasta
+2023-09,64.775,02,Antofagasta
+2023-10,64.314,02,Antofagasta
+2023-11,66.844,02,Antofagasta
+2023-12,66.66,02,Antofagasta
+2024-01,72.657,02,Antofagasta
+2024-02,68.425,02,Antofagasta
+2024-03,68.447,02,Antofagasta
+2024-04,68.01,02,Antofagasta
+2024-05,70.866,02,Antofagasta
+2024-06,71.941,02,Antofagasta
+2024-07,69.047,02,Antofagasta
+2024-08,71.103,02,Antofagasta
+2024-09,74.375,02,Antofagasta
+2024-10,75.848,02,Antofagasta
+2024-11,72.538,02,Antofagasta
+2024-12,66.612,02,Antofagasta
+2025-01,65.5,02,Antofagasta
+2025-02,67.043,02,Antofagasta
+2025-03,69.506,02,Antofagasta
+2025-04,67.064,02,Antofagasta
+2025-05,64.584,02,Antofagasta
+2025-06,62.925,02,Antofagasta
+2025-07,65.619,02,Antofagasta
+2025-08,63.908,02,Antofagasta
+2025-09,63.895,02,Antofagasta
+2025-10,67.399,02,Antofagasta
+2025-11,69.269,02,Antofagasta
+2025-12,73.335,02,Antofagasta
+2026-01,71.196,02,Antofagasta
+2026-02,71.344,02,Antofagasta
+2026-03,72.912,02,Antofagasta
+2026-04,74.645,02,Antofagasta
+2026-05,79.469,02,Antofagasta
+2026-06,81.886,02,Antofagasta
+2026-07,77.327,02,Antofagasta
+2026-08,75.515,02,Antofagasta
+2026-09,68.937,02,Antofagasta
+2026-10,67.922,02,Antofagasta
+2017-09,40.108,03,Atacama
+2017-10,42.523,03,Atacama
+2017-11,44.571,03,Atacama
+2017-12,42.829,03,Atacama
+2018-01,39.519,03,Atacama
+2018-02,38.104,03,Atacama
+2018-03,37.604,03,Atacama
+2018-04,36.341,03,Atacama
+2018-05,38.854,03,Atacama
+2018-06,39.894,03,Atacama
+2018-07,41.066,03,Atacama
+2018-08,38.935,03,Atacama
+2018-09,41.179,03,Atacama
+2018-10,43.686,03,Atacama
+2018-11,43.846,03,Atacama
+2018-12,42.857,03,Atacama
+2019-01,40.879,03,Atacama
+2019-02,40.543,03,Atacama
+2019-03,39.647,03,Atacama
+2019-04,42.663,03,Atacama
+2019-05,43.811,03,Atacama
+2019-06,45.95,03,Atacama
+2019-07,43.399,03,Atacama
+2019-08,39.962,03,Atacama
+2019-09,39.561,03,Atacama
+2019-10,38.198,03,Atacama
+2019-11,38.239,03,Atacama
+2019-12,38.222,03,Atacama
+2020-01,39.002,03,Atacama
+2020-02,37.679,03,Atacama
+2020-03,33.972,03,Atacama
+2020-04,29.805,03,Atacama
+2020-05,29.688,03,Atacama
+2020-06,27.563,03,Atacama
+2020-07,25.453,03,Atacama
+2020-08,21.17,03,Atacama
+2020-09,22.764,03,Atacama
+2020-10,25.862,03,Atacama
+2020-11,29.961,03,Atacama
+2020-12,33.561,03,Atacama
+2021-01,34.309,03,Atacama
+2021-02,33.269,03,Atacama
+2021-03,32.019,03,Atacama
+2021-04,31.85,03,Atacama
+2021-05,32.503,03,Atacama
+2021-06,31.333,03,Atacama
+2021-07,33.521,03,Atacama
+2021-08,33.947,03,Atacama
+2021-09,36.492,03,Atacama
+2021-10,35.571,03,Atacama
+2021-11,38.758,03,Atacama
+2021-12,37.781,03,Atacama
+2022-01,36.3,03,Atacama
+2022-02,34.583,03,Atacama
+2022-03,33.885,03,Atacama
+2022-04,34.458,03,Atacama
+2022-05,33.861,03,Atacama
+2022-06,32.862,03,Atacama
+2022-07,34.511,03,Atacama
+2022-08,35.99,03,Atacama
+2022-09,39.18,03,Atacama
+2022-10,40.722,03,Atacama
+2022-11,41.646,03,Atacama
+2022-12,40.502,03,Atacama
+2023-01,38.196,03,Atacama
+2023-02,39.574,03,Atacama
+2023-03,40.584,03,Atacama
+2023-04,41.557,03,Atacama
+2023-05,40.716,03,Atacama
+2023-06,42.465,03,Atacama
+2023-07,42.464,03,Atacama
+2023-08,40.959,03,Atacama
+2023-09,40.243,03,Atacama
+2023-10,39.915,03,Atacama
+2023-11,43.695,03,Atacama
+2023-12,41.598,03,Atacama
+2024-01,43.525,03,Atacama
+2024-02,42.362,03,Atacama
+2024-03,43.481,03,Atacama
+2024-04,43.785,03,Atacama
+2024-05,44.537,03,Atacama
+2024-06,44.084,03,Atacama
+2024-07,45.582,03,Atacama
+2024-08,46.872,03,Atacama
+2024-09,46.411,03,Atacama
+2024-10,45.634,03,Atacama
+2024-11,44.785,03,Atacama
+2024-12,44.151,03,Atacama
+2025-01,44.161,03,Atacama
+2025-02,42.371,03,Atacama
+2025-03,43.093,03,Atacama
+2025-04,43.732,03,Atacama
+2025-05,44.522,03,Atacama
+2025-06,43.913,03,Atacama
+2025-07,44.391,03,Atacama
+2025-08,44.347,03,Atacama
+2025-09,45.673,03,Atacama
+2025-10,44.364,03,Atacama
+2025-11,44.281,03,Atacama
+2025-12,43.562,03,Atacama
+2026-01,43.421,03,Atacama
+2026-02,41.416,03,Atacama
+2026-03,40.145,03,Atacama
+2026-04,38.846,03,Atacama
+2026-05,38.281,03,Atacama
+2026-06,41.907,03,Atacama
+2026-07,42.772,03,Atacama
+2026-08,42.72,03,Atacama
+2026-09,42.874,03,Atacama
+2026-10,45.011,03,Atacama
+2017-09,118.4,04,Coquimbo
+2017-10,119.464,04,Coquimbo
+2017-11,119.18,04,Coquimbo
+2017-12,123.72,04,Coquimbo
+2018-01,119.237,04,Coquimbo
+2018-02,121.049,04,Coquimbo
+2018-03,122.384,04,Coquimbo
+2018-04,118.379,04,Coquimbo
+2018-05,118.219,04,Coquimbo
+2018-06,118.738,04,Coquimbo
+2018-07,120.824,04,Coquimbo
+2018-08,123.909,04,Coquimbo
+2018-09,119.606,04,Coquimbo
+2018-10,121.248,04,Coquimbo
+2018-11,129.534,04,Coquimbo
+2018-12,132.957,04,Coquimbo
+2019-01,126.897,04,Coquimbo
+2019-02,122.41,04,Coquimbo
+2019-03,123.433,04,Coquimbo
+2019-04,134.269,04,Coquimbo
+2019-05,136.439,04,Coquimbo
+2019-06,132.078,04,Coquimbo
+2019-07,135.34,04,Coquimbo
+2019-08,137.476,04,Coquimbo
+2019-09,141.568,04,Coquimbo
+2019-10,136.458,04,Coquimbo
+2019-11,135.196,04,Coquimbo
+2019-12,128.636,04,Coquimbo
+2020-01,130.828,04,Coquimbo
+2020-02,125.106,04,Coquimbo
+2020-03,120.771,04,Coquimbo
+2020-04,103.841,04,Coquimbo
+2020-05,88.989,04,Coquimbo
+2020-06,88.669,04,Coquimbo
+2020-07,88.885,04,Coquimbo
+2020-08,88.446,04,Coquimbo
+2020-09,87.466,04,Coquimbo
+2020-10,98.977,04,Coquimbo
+2020-11,102.441,04,Coquimbo
+2020-12,108.437,04,Coquimbo
+2021-01,106.369,04,Coquimbo
+2021-02,106.865,04,Coquimbo
+2021-03,100.919,04,Coquimbo
+2021-04,96.386,04,Coquimbo
+2021-05,94.852,04,Coquimbo
+2021-06,93.95,04,Coquimbo
+2021-07,94.911,04,Coquimbo
+2021-08,90.347,04,Coquimbo
+2021-09,95.652,04,Coquimbo
+2021-10,97.213,04,Coquimbo
+2021-11,101.156,04,Coquimbo
+2021-12,99.092,04,Coquimbo
+2022-01,102.035,04,Coquimbo
+2022-02,104.993,04,Coquimbo
+2022-03,107.087,04,Coquimbo
+2022-04,102.804,04,Coquimbo
+2022-05,104.366,04,Coquimbo
+2022-06,108.774,04,Coquimbo
+2022-07,111.696,04,Coquimbo
+2022-08,116.933,04,Coquimbo
+2022-09,116.209,04,Coquimbo
+2022-10,120.587,04,Coquimbo
+2022-11,115.556,04,Coquimbo
+2022-12,119.483,04,Coquimbo
+2023-01,115.521,04,Coquimbo
+2023-02,118.572,04,Coquimbo
+2023-03,113.36,04,Coquimbo
+2023-04,120.955,04,Coquimbo
+2023-05,118.408,04,Coquimbo
+2023-06,119.45,04,Coquimbo
+2023-07,118.474,04,Coquimbo
+2023-08,118.234,04,Coquimbo
+2023-09,114.116,04,Coquimbo
+2023-10,114.648,04,Coquimbo
+2023-11,114.045,04,Coquimbo
+2023-12,119.591,04,Coquimbo
+2024-01,122.387,04,Coquimbo
+2024-02,125.61,04,Coquimbo
+2024-03,122.737,04,Coquimbo
+2024-04,123.144,04,Coquimbo
+2024-05,118.89,04,Coquimbo
+2024-06,120.517,04,Coquimbo
+2024-07,113.211,04,Coquimbo
+2024-08,121.498,04,Coquimbo
+2024-09,120.522,04,Coquimbo
+2024-10,122.669,04,Coquimbo
+2024-11,119.934,04,Coquimbo
+2024-12,116.413,04,Coquimbo
+2025-01,117.139,04,Coquimbo
+2025-02,113.041,04,Coquimbo
+2025-03,115.379,04,Coquimbo
+2025-04,109.186,04,Coquimbo
+2025-05,109.728,04,Coquimbo
+2025-06,112.349,04,Coquimbo
+2025-07,118.255,04,Coquimbo
+2025-08,119.648,04,Coquimbo
+2025-09,120.301,04,Coquimbo
+2025-10,119.163,04,Coquimbo
+2025-11,116.551,04,Coquimbo
+2025-12,114.066,04,Coquimbo
+2026-01,115.42,04,Coquimbo
+2026-02,117.05,04,Coquimbo
+2026-03,124.014,04,Coquimbo
+2026-04,128.258,04,Coquimbo
+2026-05,126.439,04,Coquimbo
+2026-06,119.672,04,Coquimbo
+2026-07,108.565,04,Coquimbo
+2026-08,109.896,04,Coquimbo
+2026-09,115.531,04,Coquimbo
+2026-10,127.443,04,Coquimbo
+2017-09,269.463,05,Valparaíso
+2017-10,273.476,05,Valparaíso
+2017-11,279.512,05,Valparaíso
+2017-12,271.884,05,Valparaíso
+2018-01,260.679,05,Valparaíso
+2018-02,250.945,05,Valparaíso
+2018-03,255.932,05,Valparaíso
+2018-04,252.281,05,Valparaíso
+2018-05,254.51,05,Valparaíso
+2018-06,246.228,05,Valparaíso
+2018-07,240.682,05,Valparaíso
+2018-08,243.501,05,Valparaíso
+2018-09,238.976,05,Valparaíso
+2018-10,257.465,05,Valparaíso
+2018-11,263.432,05,Valparaíso
+2018-12,270.332,05,Valparaíso
+2019-01,267.033,05,Valparaíso
+2019-02,264.747,05,Valparaíso
+2019-03,260.117,05,Valparaíso
+2019-04,256.519,05,Valparaíso
+2019-05,259.592,05,Valparaíso
+2019-06,266.616,05,Valparaíso
+2019-07,263.601,05,Valparaíso
+2019-08,260.726,05,Valparaíso
+2019-09,255.724,05,Valparaíso
+2019-10,259.857,05,Valparaíso
+2019-11,254.301,05,Valparaíso
+2019-12,251.282,05,Valparaíso
+2020-01,252.876,05,Valparaíso
+2020-02,263.407,05,Valparaíso
+2020-03,261.58,05,Valparaíso
+2020-04,224.794,05,Valparaíso
+2020-05,179.249,05,Valparaíso
+2020-06,158.33,05,Valparaíso
+2020-07,146.492,05,Valparaíso
+2020-08,143.288,05,Valparaíso
+2020-09,151.096,05,Valparaíso
+2020-10,184.898,05,Valparaíso
+2020-11,211.883,05,Valparaíso
+2020-12,220.941,05,Valparaíso
+2021-01,228.314,05,Valparaíso
+2021-02,232.125,05,Valparaíso
+2021-03,226.911,05,Valparaíso
+2021-04,209.274,05,Valparaíso
+2021-05,198.69,05,Valparaíso
+2021-06,203.244,05,Valparaíso
+2021-07,212.995,05,Valparaíso
+2021-08,226.885,05,Valparaíso
+2021-09,227.066,05,Valparaíso
+2021-10,242.003,05,Valparaíso
+2021-11,246.306,05,Valparaíso
+2021-12,255.714,05,Valparaíso
+2022-01,256.324,05,Valparaíso
+2022-02,253.866,05,Valparaíso
+2022-03,244.128,05,Valparaíso
+2022-04,249.181,05,Valparaíso
+2022-05,247.586,05,Valparaíso
+2022-06,256.084,05,Valparaíso
+2022-07,250.231,05,Valparaíso
+2022-08,257.636,05,Valparaíso
+2022-09,252.452,05,Valparaíso
+2022-10,259.101,05,Valparaíso
+2022-11,258.072,05,Valparaíso
+2022-12,262.247,05,Valparaíso
+2023-01,258.581,05,Valparaíso
+2023-02,254.215,05,Valparaíso
+2023-03,254.319,05,Valparaíso
+2023-04,250.467,05,Valparaíso
+2023-05,254.727,05,Valparaíso
+2023-06,261.307,05,Valparaíso
+2023-07,265.698,05,Valparaíso
+2023-08,274.767,05,Valparaíso
+2023-09,276.184,05,Valparaíso
+2023-10,279.948,05,Valparaíso
+2023-11,284.164,05,Valparaíso
+2023-12,287.609,05,Valparaíso
+2024-01,284.522,05,Valparaíso
+2024-02,284.391,05,Valparaíso
+2024-03,273.317,05,Valparaíso
+2024-04,279.436,05,Valparaíso
+2024-05,276.225,05,Valparaíso
+2024-06,271.675,05,Valparaíso
+2024-07,262.802,05,Valparaíso
+2024-08,258.29,05,Valparaíso
+2024-09,262.796,05,Valparaíso
+2024-10,261.062,05,Valparaíso
+2024-11,262.724,05,Valparaíso
+2024-12,266.444,05,Valparaíso
+2025-01,274.377,05,Valparaíso
+2025-02,275.473,05,Valparaíso
+2025-03,267.571,05,Valparaíso
+2025-04,271.044,05,Valparaíso
+2025-05,266.171,05,Valparaíso
+2025-06,268.39,05,Valparaíso
+2025-07,262.964,05,Valparaíso
+2025-08,264.279,05,Valparaíso
+2025-09,268.934,05,Valparaíso
+2025-10,272.525,05,Valparaíso
+2025-11,271.976,05,Valparaíso
+2025-12,273.515,05,Valparaíso
+2026-01,270.224,05,Valparaíso
+2026-02,263.108,05,Valparaíso
+2026-03,261.429,05,Valparaíso
+2026-04,265.057,05,Valparaíso
+2026-05,264.084,05,Valparaíso
+2026-06,267.492,05,Valparaíso
+2026-07,260.352,05,Valparaíso
+2026-08,264.639,05,Valparaíso
+2026-09,264.876,05,Valparaíso
+2026-10,261.226,05,Valparaíso
+2017-09,113.324,06,Libertador General Bernardo O'Higgins
+2017-10,113.672,06,Libertador General Bernardo O'Higgins
+2017-11,125.232,06,Libertador General Bernardo O'Higgins
+2017-12,130.207,06,Libertador General Bernardo O'Higgins
+2018-01,134.032,06,Libertador General Bernardo O'Higgins
+2018-02,130.59,06,Libertador General Bernardo O'Higgins
+2018-03,123.557,06,Libertador General Bernardo O'Higgins
+2018-04,122.123,06,Libertador General Bernardo O'Higgins
+2018-05,116.611,06,Libertador General Bernardo O'Higgins
+2018-06,114.876,06,Libertador General Bernardo O'Higgins
+2018-07,110.828,06,Libertador General Bernardo O'Higgins
+2018-08,113.803,06,Libertador General Bernardo O'Higgins
+2018-09,113.017,06,Libertador General Bernardo O'Higgins
+2018-10,115.68,06,Libertador General Bernardo O'Higgins
+2018-11,115.765,06,Libertador General Bernardo O'Higgins
+2018-12,125.43,06,Libertador General Bernardo O'Higgins
+2019-01,122.38,06,Libertador General Bernardo O'Higgins
+2019-02,120.662,06,Libertador General Bernardo O'Higgins
+2019-03,118.049,06,Libertador General Bernardo O'Higgins
+2019-04,114.429,06,Libertador General Bernardo O'Higgins
+2019-05,113.111,06,Libertador General Bernardo O'Higgins
+2019-06,110.156,06,Libertador General Bernardo O'Higgins
+2019-07,111.482,06,Libertador General Bernardo O'Higgins
+2019-08,115.289,06,Libertador General Bernardo O'Higgins
+2019-09,109.262,06,Libertador General Bernardo O'Higgins
+2019-10,111.087,06,Libertador General Bernardo O'Higgins
+2019-11,115.542,06,Libertador General Bernardo O'Higgins
+2019-12,126.985,06,Libertador General Bernardo O'Higgins
+2020-01,133.041,06,Libertador General Bernardo O'Higgins
+2020-02,134.785,06,Libertador General Bernardo O'Higgins
+2020-03,130.995,06,Libertador General Bernardo O'Higgins
+2020-04,109.25,06,Libertador General Bernardo O'Higgins
+2020-05,86.019,06,Libertador General Bernardo O'Higgins
+2020-06,72.615,06,Libertador General Bernardo O'Higgins
+2020-07,72.268,06,Libertador General Bernardo O'Higgins
+2020-08,75.803,06,Libertador General Bernardo O'Higgins
+2020-09,87.678,06,Libertador General Bernardo O'Higgins
+2020-10,104.426,06,Libertador General Bernardo O'Higgins
+2020-11,110.609,06,Libertador General Bernardo O'Higgins
+2020-12,107.754,06,Libertador General Bernardo O'Higgins
+2021-01,100.552,06,Libertador General Bernardo O'Higgins
+2021-02,100.423,06,Libertador General Bernardo O'Higgins
+2021-03,104.963,06,Libertador General Bernardo O'Higgins
+2021-04,100.304,06,Libertador General Bernardo O'Higgins
+2021-05,98.402,06,Libertador General Bernardo O'Higgins
+2021-06,87.678,06,Libertador General Bernardo O'Higgins
+2021-07,92.547,06,Libertador General Bernardo O'Higgins
+2021-08,95.299,06,Libertador General Bernardo O'Higgins
+2021-09,105.734,06,Libertador General Bernardo O'Higgins
+2021-10,111.544,06,Libertador General Bernardo O'Higgins
+2021-11,118.877,06,Libertador General Bernardo O'Higgins
+2021-12,124.943,06,Libertador General Bernardo O'Higgins
+2022-01,126.631,06,Libertador General Bernardo O'Higgins
+2022-02,130.05,06,Libertador General Bernardo O'Higgins
+2022-03,125.708,06,Libertador General Bernardo O'Higgins
+2022-04,124.511,06,Libertador General Bernardo O'Higgins
+2022-05,120.506,06,Libertador General Bernardo O'Higgins
+2022-06,116.862,06,Libertador General Bernardo O'Higgins
+2022-07,116.383,06,Libertador General Bernardo O'Higgins
+2022-08,119.782,06,Libertador General Bernardo O'Higgins
+2022-09,124.288,06,Libertador General Bernardo O'Higgins
+2022-10,122.91,06,Libertador General Bernardo O'Higgins
+2022-11,126.066,06,Libertador General Bernardo O'Higgins
+2022-12,120.725,06,Libertador General Bernardo O'Higgins
+2023-01,122.603,06,Libertador General Bernardo O'Higgins
+2023-02,116.222,06,Libertador General Bernardo O'Higgins
+2023-03,125.33,06,Libertador General Bernardo O'Higgins
+2023-04,120.644,06,Libertador General Bernardo O'Higgins
+2023-05,121.876,06,Libertador General Bernardo O'Higgins
+2023-06,116.759,06,Libertador General Bernardo O'Higgins
+2023-07,121.409,06,Libertador General Bernardo O'Higgins
+2023-08,125.706,06,Libertador General Bernardo O'Higgins
+2023-09,125.845,06,Libertador General Bernardo O'Higgins
+2023-10,127.247,06,Libertador General Bernardo O'Higgins
+2023-11,128.266,06,Libertador General Bernardo O'Higgins
+2023-12,129.48,06,Libertador General Bernardo O'Higgins
+2024-01,129.163,06,Libertador General Bernardo O'Higgins
+2024-02,125.857,06,Libertador General Bernardo O'Higgins
+2024-03,125.549,06,Libertador General Bernardo O'Higgins
+2024-04,128.815,06,Libertador General Bernardo O'Higgins
+2024-05,127.824,06,Libertador General Bernardo O'Higgins
+2024-06,126.11,06,Libertador General Bernardo O'Higgins
+2024-07,123.711,06,Libertador General Bernardo O'Higgins
+2024-08,130.764,06,Libertador General Bernardo O'Higgins
+2024-09,134.639,06,Libertador General Bernardo O'Higgins
+2024-10,135.97,06,Libertador General Bernardo O'Higgins
+2024-11,133.132,06,Libertador General Bernardo O'Higgins
+2024-12,134.044,06,Libertador General Bernardo O'Higgins
+2025-01,133.466,06,Libertador General Bernardo O'Higgins
+2025-02,132.162,06,Libertador General Bernardo O'Higgins
+2025-03,127.426,06,Libertador General Bernardo O'Higgins
+2025-04,122.247,06,Libertador General Bernardo O'Higgins
+2025-05,124.054,06,Libertador General Bernardo O'Higgins
+2025-06,126.018,06,Libertador General Bernardo O'Higgins
+2025-07,133.888,06,Libertador General Bernardo O'Higgins
+2025-08,132.704,06,Libertador General Bernardo O'Higgins
+2025-09,135.267,06,Libertador General Bernardo O'Higgins
+2025-10,130.775,06,Libertador General Bernardo O'Higgins
+2025-11,138.206,06,Libertador General Bernardo O'Higgins
+2025-12,138.359,06,Libertador General Bernardo O'Higgins
+2026-01,138.81,06,Libertador General Bernardo O'Higgins
+2026-02,135.584,06,Libertador General Bernardo O'Higgins
+2026-03,133.733,06,Libertador General Bernardo O'Higgins
+2026-04,136.787,06,Libertador General Bernardo O'Higgins
+2026-05,133.945,06,Libertador General Bernardo O'Higgins
+2026-06,134.076,06,Libertador General Bernardo O'Higgins
+2026-07,128.869,06,Libertador General Bernardo O'Higgins
+2026-08,127.876,06,Libertador General Bernardo O'Higgins
+2026-09,132.445,06,Libertador General Bernardo O'Higgins
+2026-10,138.915,06,Libertador General Bernardo O'Higgins
+2017-09,144.972,07,Maule
+2017-10,158.18,07,Maule
+2017-11,167.185,07,Maule
+2017-12,176.206,07,Maule
+2018-01,175.54,07,Maule
+2018-02,174.855,07,Maule
+2018-03,164.687,07,Maule
+2018-04,159.383,07,Maule
+2018-05,151.393,07,Maule
+2018-06,146.499,07,Maule
+2018-07,140.326,07,Maule
+2018-08,142.274,07,Maule
+2018-09,144.23,07,Maule
+2018-10,149.705,07,Maule
+2018-11,153.894,07,Maule
+2018-12,161.582,07,Maule
+2019-01,170.608,07,Maule
+2019-02,178.452,07,Maule
+2019-03,171.183,07,Maule
+2019-04,172.835,07,Maule
+2019-05,159.934,07,Maule
+2019-06,156.751,07,Maule
+2019-07,147.612,07,Maule
+2019-08,146.482,07,Maule
+2019-09,150.488,07,Maule
+2019-10,160.168,07,Maule
+2019-11,169.667,07,Maule
+2019-12,181.889,07,Maule
+2020-01,189.283,07,Maule
+2020-02,186.666,07,Maule
+2020-03,184.473,07,Maule
+2020-04,160.175,07,Maule
+2020-05,128.331,07,Maule
+2020-06,109.092,07,Maule
+2020-07,93.078,07,Maule
+2020-08,97.452,07,Maule
+2020-09,103.962,07,Maule
+2020-10,118.936,07,Maule
+2020-11,128.974,07,Maule
+2020-12,140.543,07,Maule
+2021-01,139.538,07,Maule
+2021-02,137.227,07,Maule
+2021-03,129.82,07,Maule
+2021-04,128.514,07,Maule
+2021-05,122.824,07,Maule
+2021-06,119.231,07,Maule
+2021-07,120.141,07,Maule
+2021-08,131.213,07,Maule
+2021-09,137.948,07,Maule
+2021-10,142.131,07,Maule
+2021-11,137.45,07,Maule
+2021-12,145.376,07,Maule
+2022-01,144.635,07,Maule
+2022-02,151.202,07,Maule
+2022-03,153.495,07,Maule
+2022-04,156.652,07,Maule
+2022-05,154.116,07,Maule
+2022-06,138.462,07,Maule
+2022-07,136.214,07,Maule
+2022-08,137.373,07,Maule
+2022-09,145.589,07,Maule
+2022-10,148.558,07,Maule
+2022-11,147.485,07,Maule
+2022-12,157.094,07,Maule
+2023-01,162.897,07,Maule
+2023-02,166.922,07,Maule
+2023-03,168.752,07,Maule
+2023-04,162.567,07,Maule
+2023-05,166.395,07,Maule
+2023-06,163.997,07,Maule
+2023-07,170.327,07,Maule
+2023-08,164.015,07,Maule
+2023-09,161.926,07,Maule
+2023-10,163.044,07,Maule
+2023-11,174.462,07,Maule
+2023-12,181.994,07,Maule
+2024-01,183.602,07,Maule
+2024-02,182.847,07,Maule
+2024-03,183.477,07,Maule
+2024-04,176.686,07,Maule
+2024-05,169.484,07,Maule
+2024-06,163.312,07,Maule
+2024-07,160.968,07,Maule
+2024-08,158.581,07,Maule
+2024-09,157.874,07,Maule
+2024-10,164.336,07,Maule
+2024-11,165.602,07,Maule
+2024-12,168.776,07,Maule
+2025-01,163.351,07,Maule
+2025-02,164.769,07,Maule
+2025-03,165.775,07,Maule
+2025-04,169.711,07,Maule
+2025-05,174.145,07,Maule
+2025-06,164.826,07,Maule
+2025-07,163.418,07,Maule
+2025-08,163.444,07,Maule
+2025-09,161.106,07,Maule
+2025-10,162.651,07,Maule
+2025-11,162.631,07,Maule
+2025-12,171.936,07,Maule
+2026-01,175.449,07,Maule
+2026-02,178.309,07,Maule
+2026-03,174.241,07,Maule
+2026-04,170.656,07,Maule
+2026-05,160.93,07,Maule
+2026-06,156.15,07,Maule
+2026-07,151.815,07,Maule
+2026-08,151.605,07,Maule
+2026-09,153.039,07,Maule
+2026-10,155.255,07,Maule
+2017-09,190.753,08,Biobío
+2017-10,191.969,08,Biobío
+2017-11,194.753,08,Biobío
+2017-12,188.128,08,Biobío
+2018-01,190.232,08,Biobío
+2018-02,198.796,08,Biobío
+2018-03,199.73,08,Biobío
+2018-04,198.07,08,Biobío
+2018-05,193.427,08,Biobío
+2018-06,192.735,08,Biobío
+2018-07,191.984,08,Biobío
+2018-08,186.371,08,Biobío
+2018-09,188.583,08,Biobío
+2018-10,192.151,08,Biobío
+2018-11,195.654,08,Biobío
+2018-12,189.616,08,Biobío
+2019-01,188.472,08,Biobío
+2019-02,179.815,08,Biobío
+2019-03,182.649,08,Biobío
+2019-04,181.033,08,Biobío
+2019-05,181.471,08,Biobío
+2019-06,174.772,08,Biobío
+2019-07,175.21,08,Biobío
+2019-08,176.685,08,Biobío
+2019-09,173.816,08,Biobío
+2019-10,185.977,08,Biobío
+2019-11,181.886,08,Biobío
+2019-12,192.671,08,Biobío
+2020-01,185.423,08,Biobío
+2020-02,185.495,08,Biobío
+2020-03,179.605,08,Biobío
+2020-04,137.657,08,Biobío
+2020-05,116.731,08,Biobío
+2020-06,112.066,08,Biobío
+2020-07,124.989,08,Biobío
+2020-08,124.773,08,Biobío
+2020-09,126.096,08,Biobío
+2020-10,132.778,08,Biobío
+2020-11,140.52,08,Biobío
+2020-12,143.807,08,Biobío
+2021-01,146.496,08,Biobío
+2021-02,148.579,08,Biobío
+2021-03,157.746,08,Biobío
+2021-04,153.539,08,Biobío
+2021-05,156.05,08,Biobío
+2021-06,156.459,08,Biobío
+2021-07,161.545,08,Biobío
+2021-08,162.98,08,Biobío
+2021-09,162.377,08,Biobío
+2021-10,168.29,08,Biobío
+2021-11,162.225,08,Biobío
+2021-12,163.671,08,Biobío
+2022-01,169.105,08,Biobío
+2022-02,170.164,08,Biobío
+2022-03,165.56,08,Biobío
+2022-04,160.972,08,Biobío
+2022-05,170.363,08,Biobío
+2022-06,169.542,08,Biobío
+2022-07,168.412,08,Biobío
+2022-08,165.464,08,Biobío
+2022-09,175.836,08,Biobío
+2022-10,181.906,08,Biobío
+2022-11,188.304,08,Biobío
+2022-12,189.383,08,Biobío
+2023-01,190.595,08,Biobío
+2023-02,185.892,08,Biobío
+2023-03,188.827,08,Biobío
+2023-04,190.303,08,Biobío
+2023-05,192.921,08,Biobío
+2023-06,184.432,08,Biobío
+2023-07,181.172,08,Biobío
+2023-08,178.536,08,Biobío
+2023-09,178.592,08,Biobío
+2023-10,177.351,08,Biobío
+2023-11,182.79,08,Biobío
+2023-12,187.487,08,Biobío
+2024-01,189.786,08,Biobío
+2024-02,192.571,08,Biobío
+2024-03,188.018,08,Biobío
+2024-04,186.875,08,Biobío
+2024-05,184.991,08,Biobío
+2024-06,188.937,08,Biobío
+2024-07,189.138,08,Biobío
+2024-08,179.726,08,Biobío
+2024-09,182.263,08,Biobío
+2024-10,179.039,08,Biobío
+2024-11,188.336,08,Biobío
+2024-12,188.184,08,Biobío
+2025-01,187.182,08,Biobío
+2025-02,186.68,08,Biobío
+2025-03,178.916,08,Biobío
+2025-04,182.862,08,Biobío
+2025-05,181.449,08,Biobío
+2025-06,179.871,08,Biobío
+2025-07,180.87,08,Biobío
+2025-08,183.955,08,Biobío
+2025-09,187.298,08,Biobío
+2025-10,191.24,08,Biobío
+2025-11,192.957,08,Biobío
+2025-12,196.353,08,Biobío
+2026-01,194.298,08,Biobío
+2026-02,192.523,08,Biobío
+2026-03,196.117,08,Biobío
+2026-04,200.001,08,Biobío
+2026-05,202.296,08,Biobío
+2026-06,201.997,08,Biobío
+2026-07,192.984,08,Biobío
+2026-08,196.037,08,Biobío
+2026-09,191.433,08,Biobío
+2026-10,200.221,08,Biobío
+2017-09,178.627,09,La Araucanía
+2017-10,175.306,09,La Araucanía
+2017-11,169.193,09,La Araucanía
+2017-12,170.161,09,La Araucanía
+2018-01,159.444,09,La Araucanía
+2018-02,167.506,09,La Araucanía
+2018-03,161.894,09,La Araucanía
+2018-04,170.618,09,La Araucanía
+2018-05,166.742,09,La Araucanía
+2018-06,169.235,09,La Araucanía
+2018-07,166.437,09,La Araucanía
+2018-08,163.054,09,La Araucanía
+2018-09,159.075,09,La Araucanía
+2018-10,164.457,09,La Araucanía
+2018-11,167.425,09,La Araucanía
+2018-12,165.563,09,La Araucanía
+2019-01,156.399,09,La Araucanía
+2019-02,157.434,09,La Araucanía
+2019-03,167.299,09,La Araucanía
+2019-04,172.492,09,La Araucanía
+2019-05,166.537,09,La Araucanía
+2019-06,155.559,09,La Araucanía
+2019-07,150.701,09,La Araucanía
+2019-08,148.303,09,La Araucanía
+2019-09,153.09,09,La Araucanía
+2019-10,160.124,09,La Araucanía
+2019-11,168.866,09,La Araucanía
+2019-12,168.748,09,La Araucanía
+2020-01,163.069,09,La Araucanía
+2020-02,165.011,09,La Araucanía
+2020-03,165.755,09,La Araucanía
+2020-04,139.044,09,La Araucanía
+2020-05,111.286,09,La Araucanía
+2020-06,95.694,09,La Araucanía
+2020-07,92.098,09,La Araucanía
+2020-08,91.639,09,La Araucanía
+2020-09,101.427,09,La Araucanía
+2020-10,106.96,09,La Araucanía
+2020-11,104.302,09,La Araucanía
+2020-12,100.361,09,La Araucanía
+2021-01,104.168,09,La Araucanía
+2021-02,108.79,09,La Araucanía
+2021-03,112.037,09,La Araucanía
+2021-04,107.975,09,La Araucanía
+2021-05,103.054,09,La Araucanía
+2021-06,97.182,09,La Araucanía
+2021-07,103.99,09,La Araucanía
+2021-08,107.346,09,La Araucanía
+2021-09,119.933,09,La Araucanía
+2021-10,126.656,09,La Araucanía
+2021-11,133.504,09,La Araucanía
+2021-12,135.441,09,La Araucanía
+2022-01,135.196,09,La Araucanía
+2022-02,140.444,09,La Araucanía
+2022-03,144.655,09,La Araucanía
+2022-04,150.78,09,La Araucanía
+2022-05,151.073,09,La Araucanía
+2022-06,140.662,09,La Araucanía
+2022-07,134.916,09,La Araucanía
+2022-08,140.752,09,La Araucanía
+2022-09,148.376,09,La Araucanía
+2022-10,155.618,09,La Araucanía
+2022-11,152.456,09,La Araucanía
+2022-12,154.094,09,La Araucanía
+2023-01,146.799,09,La Araucanía
+2023-02,147.75,09,La Araucanía
+2023-03,146.22,09,La Araucanía
+2023-04,155.179,09,La Araucanía
+2023-05,146.23,09,La Araucanía
+2023-06,147.132,09,La Araucanía
+2023-07,144.472,09,La Araucanía
+2023-08,147.436,09,La Araucanía
+2023-09,147.834,09,La Araucanía
+2023-10,149.275,09,La Araucanía
+2023-11,159.679,09,La Araucanía
+2023-12,162.579,09,La Araucanía
+2024-01,164.491,09,La Araucanía
+2024-02,160.041,09,La Araucanía
+2024-03,160.15,09,La Araucanía
+2024-04,164.762,09,La Araucanía
+2024-05,161.739,09,La Araucanía
+2024-06,158.241,09,La Araucanía
+2024-07,154.204,09,La Araucanía
+2024-08,154.437,09,La Araucanía
+2024-09,159.037,09,La Araucanía
+2024-10,161.577,09,La Araucanía
+2024-11,163.019,09,La Araucanía
+2024-12,162.43,09,La Araucanía
+2025-01,162.237,09,La Araucanía
+2025-02,161.197,09,La Araucanía
+2025-03,158.92,09,La Araucanía
+2025-04,149.403,09,La Araucanía
+2025-05,154.143,09,La Araucanía
+2025-06,155.004,09,La Araucanía
+2025-07,159.485,09,La Araucanía
+2025-08,158.999,09,La Araucanía
+2025-09,156.65,09,La Araucanía
+2025-10,153.164,09,La Araucanía
+2025-11,158.241,09,La Araucanía
+2025-12,159.046,09,La Araucanía
+2026-01,159.187,09,La Araucanía
+2026-02,159.695,09,La Araucanía
+2026-03,165.161,09,La Araucanía
+2026-04,168.997,09,La Araucanía
+2026-05,164.244,09,La Araucanía
+2026-06,155.725,09,La Araucanía
+2026-07,151.805,09,La Araucanía
+2026-08,142.602,09,La Araucanía
+2026-09,145.266,09,La Araucanía
+2026-10,153.251,09,La Araucanía
+2017-09,113.888,10,Los Lagos
+2017-10,116.784,10,Los Lagos
+2017-11,123.175,10,Los Lagos
+2017-12,122.756,10,Los Lagos
+2018-01,122.428,10,Los Lagos
+2018-02,117.872,10,Los Lagos
+2018-03,114.488,10,Los Lagos
+2018-04,116.744,10,Los Lagos
+2018-05,118.204,10,Los Lagos
+2018-06,123.034,10,Los Lagos
+2018-07,124.068,10,Los Lagos
+2018-08,119.704,10,Los Lagos
+2018-09,115.24,10,Los Lagos
+2018-10,115.658,10,Los Lagos
+2018-11,122.157,10,Los Lagos
+2018-12,129.194,10,Los Lagos
+2019-01,125.058,10,Los Lagos
+2019-02,122.536,10,Los Lagos
+2019-03,119.137,10,Los Lagos
+2019-04,118.335,10,Los Lagos
+2019-05,112.006,10,Los Lagos
+2019-06,114.523,10,Los Lagos
+2019-07,113.917,10,Los Lagos
+2019-08,117.11,10,Los Lagos
+2019-09,116.137,10,Los Lagos
+2019-10,116.117,10,Los Lagos
+2019-11,121.204,10,Los Lagos
+2019-12,122.55,10,Los Lagos
+2020-01,122.635,10,Los Lagos
+2020-02,114.282,10,Los Lagos
+2020-03,107.885,10,Los Lagos
+2020-04,89.761,10,Los Lagos
+2020-05,75.69,10,Los Lagos
+2020-06,72.326,10,Los Lagos
+2020-07,69.837,10,Los Lagos
+2020-08,71.888,10,Los Lagos
+2020-09,71.916,10,Los Lagos
+2020-10,77.305,10,Los Lagos
+2020-11,84.681,10,Los Lagos
+2020-12,86.366,10,Los Lagos
+2021-01,86.09,10,Los Lagos
+2021-02,81.699,10,Los Lagos
+2021-03,89.287,10,Los Lagos
+2021-04,88.08,10,Los Lagos
+2021-05,90.707,10,Los Lagos
+2021-06,80.846,10,Los Lagos
+2021-07,83.925,10,Los Lagos
+2021-08,84.576,10,Los Lagos
+2021-09,88.029,10,Los Lagos
+2021-10,89.269,10,Los Lagos
+2021-11,90.839,10,Los Lagos
+2021-12,91.088,10,Los Lagos
+2022-01,95.714,10,Los Lagos
+2022-02,97.43,10,Los Lagos
+2022-03,100.12,10,Los Lagos
+2022-04,96.851,10,Los Lagos
+2022-05,94.457,10,Los Lagos
+2022-06,90.704,10,Los Lagos
+2022-07,91.05,10,Los Lagos
+2022-08,94.715,10,Los Lagos
+2022-09,98.562,10,Los Lagos
+2022-10,98.316,10,Los Lagos
+2022-11,96.442,10,Los Lagos
+2022-12,98.326,10,Los Lagos
+2023-01,105.049,10,Los Lagos
+2023-02,101.363,10,Los Lagos
+2023-03,103.668,10,Los Lagos
+2023-04,98.543,10,Los Lagos
+2023-05,106.319,10,Los Lagos
+2023-06,101.937,10,Los Lagos
+2023-07,99.96,10,Los Lagos
+2023-08,97.655,10,Los Lagos
+2023-09,101.041,10,Los Lagos
+2023-10,105.769,10,Los Lagos
+2023-11,108.553,10,Los Lagos
+2023-12,112.582,10,Los Lagos
+2024-01,116.331,10,Los Lagos
+2024-02,115.697,10,Los Lagos
+2024-03,119.943,10,Los Lagos
+2024-04,121.0,10,Los Lagos
+2024-05,123.613,10,Los Lagos
+2024-06,119.342,10,Los Lagos
+2024-07,114.402,10,Los Lagos
+2024-08,117.268,10,Los Lagos
+2024-09,115.175,10,Los Lagos
+2024-10,114.742,10,Los Lagos
+2024-11,115.334,10,Los Lagos
+2024-12,114.821,10,Los Lagos
+2025-01,112.01,10,Los Lagos
+2025-02,112.01,10,Los Lagos
+2025-03,115.864,10,Los Lagos
+2025-04,115.507,10,Los Lagos
+2025-05,105.856,10,Los Lagos
+2025-06,92.757,10,Los Lagos
+2025-07,94.83,10,Los Lagos
+2025-08,101.503,10,Los Lagos
+2025-09,107.339,10,Los Lagos
+2025-10,106.291,10,Los Lagos
+2025-11,105.581,10,Los Lagos
+2025-12,110.273,10,Los Lagos
+2026-01,115.637,10,Los Lagos
+2026-02,117.042,10,Los Lagos
+2026-03,115.522,10,Los Lagos
+2026-04,112.023,10,Los Lagos
+2026-05,113.328,10,Los Lagos
+2026-06,112.198,10,Los Lagos
+2026-07,107.142,10,Los Lagos
+2026-08,103.405,10,Los Lagos
+2026-09,108.762,10,Los Lagos
+2026-10,114.254,10,Los Lagos
+2017-09,15.442,11,Aysén del General Carlos Ibáñez del Campo
+2017-10,16.254,11,Aysén del General Carlos Ibáñez del Campo
+2017-11,16.988,11,Aysén del General Carlos Ibáñez del Campo
+2017-12,17.589,11,Aysén del General Carlos Ibáñez del Campo
+2018-01,17.431,11,Aysén del General Carlos Ibáñez del Campo
+2018-02,16.745,11,Aysén del General Carlos Ibáñez del Campo
+2018-03,16.553,11,Aysén del General Carlos Ibáñez del Campo
+2018-04,17.013,11,Aysén del General Carlos Ibáñez del Campo
+2018-05,17.478,11,Aysén del General Carlos Ibáñez del Campo
+2018-06,16.785,11,Aysén del General Carlos Ibáñez del Campo
+2018-07,16.455,11,Aysén del General Carlos Ibáñez del Campo
+2018-08,17.155,11,Aysén del General Carlos Ibáñez del Campo
+2018-09,17.313,11,Aysén del General Carlos Ibáñez del Campo
+2018-10,16.569,11,Aysén del General Carlos Ibáñez del Campo
+2018-11,15.846,11,Aysén del General Carlos Ibáñez del Campo
+2018-12,17.392,11,Aysén del General Carlos Ibáñez del Campo
+2019-01,17.956,11,Aysén del General Carlos Ibáñez del Campo
+2019-02,17.359,11,Aysén del General Carlos Ibáñez del Campo
+2019-03,17.14,11,Aysén del General Carlos Ibáñez del Campo
+2019-04,17.34,11,Aysén del General Carlos Ibáñez del Campo
+2019-05,17.568,11,Aysén del General Carlos Ibáñez del Campo
+2019-06,18.209,11,Aysén del General Carlos Ibáñez del Campo
+2019-07,17.902,11,Aysén del General Carlos Ibáñez del Campo
+2019-08,17.585,11,Aysén del General Carlos Ibáñez del Campo
+2019-09,17.066,11,Aysén del General Carlos Ibáñez del Campo
+2019-10,16.919,11,Aysén del General Carlos Ibáñez del Campo
+2019-11,18.299,11,Aysén del General Carlos Ibáñez del Campo
+2019-12,18.787,11,Aysén del General Carlos Ibáñez del Campo
+2020-01,18.433,11,Aysén del General Carlos Ibáñez del Campo
+2020-02,17.718,11,Aysén del General Carlos Ibáñez del Campo
+2020-03,16.84,11,Aysén del General Carlos Ibáñez del Campo
+2020-04,16.78,11,Aysén del General Carlos Ibáñez del Campo
+2020-05,15.0,11,Aysén del General Carlos Ibáñez del Campo
+2020-06,13.728,11,Aysén del General Carlos Ibáñez del Campo
+2020-07,14.629,11,Aysén del General Carlos Ibáñez del Campo
+2020-08,15.965,11,Aysén del General Carlos Ibáñez del Campo
+2020-09,17.009,11,Aysén del General Carlos Ibáñez del Campo
+2020-10,15.91,11,Aysén del General Carlos Ibáñez del Campo
+2020-11,15.169,11,Aysén del General Carlos Ibáñez del Campo
+2020-12,15.48,11,Aysén del General Carlos Ibáñez del Campo
+2021-01,16.692,11,Aysén del General Carlos Ibáñez del Campo
+2021-02,16.589,11,Aysén del General Carlos Ibáñez del Campo
+2021-03,16.723,11,Aysén del General Carlos Ibáñez del Campo
+2021-04,16.522,11,Aysén del General Carlos Ibáñez del Campo
+2021-05,17.219,11,Aysén del General Carlos Ibáñez del Campo
+2021-06,16.51,11,Aysén del General Carlos Ibáñez del Campo
+2021-07,17.483,11,Aysén del General Carlos Ibáñez del Campo
+2021-08,18.156,11,Aysén del General Carlos Ibáñez del Campo
+2021-09,17.98,11,Aysén del General Carlos Ibáñez del Campo
+2021-10,17.221,11,Aysén del General Carlos Ibáñez del Campo
+2021-11,16.901,11,Aysén del General Carlos Ibáñez del Campo
+2021-12,17.88,11,Aysén del General Carlos Ibáñez del Campo
+2022-01,17.216,11,Aysén del General Carlos Ibáñez del Campo
+2022-02,16.402,11,Aysén del General Carlos Ibáñez del Campo
+2022-03,16.723,11,Aysén del General Carlos Ibáñez del Campo
+2022-04,17.721,11,Aysén del General Carlos Ibáñez del Campo
+2022-05,18.087,11,Aysén del General Carlos Ibáñez del Campo
+2022-06,17.607,11,Aysén del General Carlos Ibáñez del Campo
+2022-07,17.832,11,Aysén del General Carlos Ibáñez del Campo
+2022-08,18.704,11,Aysén del General Carlos Ibáñez del Campo
+2022-09,18.754,11,Aysén del General Carlos Ibáñez del Campo
+2022-10,17.832,11,Aysén del General Carlos Ibáñez del Campo
+2022-11,17.978,11,Aysén del General Carlos Ibáñez del Campo
+2022-12,18.788,11,Aysén del General Carlos Ibáñez del Campo
+2023-01,19.282,11,Aysén del General Carlos Ibáñez del Campo
+2023-02,17.889,11,Aysén del General Carlos Ibáñez del Campo
+2023-03,18.451,11,Aysén del General Carlos Ibáñez del Campo
+2023-04,18.471,11,Aysén del General Carlos Ibáñez del Campo
+2023-05,18.642,11,Aysén del General Carlos Ibáñez del Campo
+2023-06,17.26,11,Aysén del General Carlos Ibáñez del Campo
+2023-07,16.44,11,Aysén del General Carlos Ibáñez del Campo
+2023-08,17.331,11,Aysén del General Carlos Ibáñez del Campo
+2023-09,17.431,11,Aysén del General Carlos Ibáñez del Campo
+2023-10,18.579,11,Aysén del General Carlos Ibáñez del Campo
+2023-11,18.674,11,Aysén del General Carlos Ibáñez del Campo
+2023-12,19.7,11,Aysén del General Carlos Ibáñez del Campo
+2024-01,19.494,11,Aysén del General Carlos Ibáñez del Campo
+2024-02,18.944,11,Aysén del General Carlos Ibáñez del Campo
+2024-03,18.032,11,Aysén del General Carlos Ibáñez del Campo
+2024-04,17.451,11,Aysén del General Carlos Ibáñez del Campo
+2024-05,18.358,11,Aysén del General Carlos Ibáñez del Campo
+2024-06,17.777,11,Aysén del General Carlos Ibáñez del Campo
+2024-07,17.241,11,Aysén del General Carlos Ibáñez del Campo
+2024-08,16.844,11,Aysén del General Carlos Ibáñez del Campo
+2024-09,17.36,11,Aysén del General Carlos Ibáñez del Campo
+2024-10,18.065,11,Aysén del General Carlos Ibáñez del Campo
+2024-11,18.49,11,Aysén del General Carlos Ibáñez del Campo
+2024-12,19.117,11,Aysén del General Carlos Ibáñez del Campo
+2025-01,19.315,11,Aysén del General Carlos Ibáñez del Campo
+2025-02,19.209,11,Aysén del General Carlos Ibáñez del Campo
+2025-03,18.802,11,Aysén del General Carlos Ibáñez del Campo
+2025-04,18.354,11,Aysén del General Carlos Ibáñez del Campo
+2025-05,18.084,11,Aysén del General Carlos Ibáñez del Campo
+2025-06,17.535,11,Aysén del General Carlos Ibáñez del Campo
+2025-07,16.241,11,Aysén del General Carlos Ibáñez del Campo
+2025-08,16.272,11,Aysén del General Carlos Ibáñez del Campo
+2025-09,16.989,11,Aysén del General Carlos Ibáñez del Campo
+2025-10,17.449,11,Aysén del General Carlos Ibáñez del Campo
+2025-11,17.748,11,Aysén del General Carlos Ibáñez del Campo
+2025-12,17.418,11,Aysén del General Carlos Ibáñez del Campo
+2026-01,17.341,11,Aysén del General Carlos Ibáñez del Campo
+2026-02,15.958,11,Aysén del General Carlos Ibáñez del Campo
+2026-03,17.583,11,Aysén del General Carlos Ibáñez del Campo
+2026-04,18.16,11,Aysén del General Carlos Ibáñez del Campo
+2026-05,17.956,11,Aysén del General Carlos Ibáñez del Campo
+2026-06,15.277,11,Aysén del General Carlos Ibáñez del Campo
+2026-07,15.215,11,Aysén del General Carlos Ibáñez del Campo
+2026-08,15.718,11,Aysén del General Carlos Ibáñez del Campo
+2026-09,15.603,11,Aysén del General Carlos Ibáñez del Campo
+2026-10,16.84,11,Aysén del General Carlos Ibáñez del Campo
+2017-09,15.054,12,Magallanes y de la Antártica Chilena
+2017-10,16.274,12,Magallanes y de la Antártica Chilena
+2017-11,16.437,12,Magallanes y de la Antártica Chilena
+2017-12,19.213,12,Magallanes y de la Antártica Chilena
+2018-01,19.782,12,Magallanes y de la Antártica Chilena
+2018-02,19.604,12,Magallanes y de la Antártica Chilena
+2018-03,18.538,12,Magallanes y de la Antártica Chilena
+2018-04,18.525,12,Magallanes y de la Antártica Chilena
+2018-05,19.773,12,Magallanes y de la Antártica Chilena
+2018-06,19.139,12,Magallanes y de la Antártica Chilena
+2018-07,17.721,12,Magallanes y de la Antártica Chilena
+2018-08,16.756,12,Magallanes y de la Antártica Chilena
+2018-09,17.95,12,Magallanes y de la Antártica Chilena
+2018-10,18.827,12,Magallanes y de la Antártica Chilena
+2018-11,19.496,12,Magallanes y de la Antártica Chilena
+2018-12,17.927,12,Magallanes y de la Antártica Chilena
+2019-01,17.997,12,Magallanes y de la Antártica Chilena
+2019-02,17.826,12,Magallanes y de la Antártica Chilena
+2019-03,18.822,12,Magallanes y de la Antártica Chilena
+2019-04,18.262,12,Magallanes y de la Antártica Chilena
+2019-05,18.546,12,Magallanes y de la Antártica Chilena
+2019-06,17.494,12,Magallanes y de la Antártica Chilena
+2019-07,16.315,12,Magallanes y de la Antártica Chilena
+2019-08,15.857,12,Magallanes y de la Antártica Chilena
+2019-09,15.115,12,Magallanes y de la Antártica Chilena
+2019-10,15.387,12,Magallanes y de la Antártica Chilena
+2019-11,16.094,12,Magallanes y de la Antártica Chilena
+2019-12,17.964,12,Magallanes y de la Antártica Chilena
+2020-01,18.169,12,Magallanes y de la Antártica Chilena
+2020-02,16.787,12,Magallanes y de la Antártica Chilena
+2020-03,15.943,12,Magallanes y de la Antártica Chilena
+2020-04,13.435,12,Magallanes y de la Antártica Chilena
+2020-05,10.979,12,Magallanes y de la Antártica Chilena
+2020-06,9.857,12,Magallanes y de la Antártica Chilena
+2020-07,10.742,12,Magallanes y de la Antártica Chilena
+2020-08,11.917,12,Magallanes y de la Antártica Chilena
+2020-09,11.327,12,Magallanes y de la Antártica Chilena
+2020-10,11.505,12,Magallanes y de la Antártica Chilena
+2020-11,13.003,12,Magallanes y de la Antártica Chilena
+2020-12,13.756,12,Magallanes y de la Antártica Chilena
+2021-01,15.411,12,Magallanes y de la Antártica Chilena
+2021-02,16.267,12,Magallanes y de la Antártica Chilena
+2021-03,17.743,12,Magallanes y de la Antártica Chilena
+2021-04,17.013,12,Magallanes y de la Antártica Chilena
+2021-05,16.074,12,Magallanes y de la Antártica Chilena
+2021-06,15.597,12,Magallanes y de la Antártica Chilena
+2021-07,14.531,12,Magallanes y de la Antártica Chilena
+2021-08,15.52,12,Magallanes y de la Antártica Chilena
+2021-09,15.111,12,Magallanes y de la Antártica Chilena
+2021-10,16.517,12,Magallanes y de la Antártica Chilena
+2021-11,16.432,12,Magallanes y de la Antártica Chilena
+2021-12,17.961,12,Magallanes y de la Antártica Chilena
+2022-01,18.677,12,Magallanes y de la Antártica Chilena
+2022-02,19.309,12,Magallanes y de la Antártica Chilena
+2022-03,19.117,12,Magallanes y de la Antártica Chilena
+2022-04,19.866,12,Magallanes y de la Antártica Chilena
+2022-05,18.386,12,Magallanes y de la Antártica Chilena
+2022-06,18.226,12,Magallanes y de la Antártica Chilena
+2022-07,17.604,12,Magallanes y de la Antártica Chilena
+2022-08,18.077,12,Magallanes y de la Antártica Chilena
+2022-09,17.619,12,Magallanes y de la Antártica Chilena
+2022-10,20.004,12,Magallanes y de la Antártica Chilena
+2022-11,18.472,12,Magallanes y de la Antártica Chilena
+2022-12,19.188,12,Magallanes y de la Antártica Chilena
+2023-01,17.711,12,Magallanes y de la Antártica Chilena
+2023-02,18.837,12,Magallanes y de la Antártica Chilena
+2023-03,18.544,12,Magallanes y de la Antártica Chilena
+2023-04,17.774,12,Magallanes y de la Antártica Chilena
+2023-05,17.512,12,Magallanes y de la Antártica Chilena
+2023-06,18.61,12,Magallanes y de la Antártica Chilena
+2023-07,17.994,12,Magallanes y de la Antártica Chilena
+2023-08,18.105,12,Magallanes y de la Antártica Chilena
+2023-09,17.3,12,Magallanes y de la Antártica Chilena
+2023-10,17.678,12,Magallanes y de la Antártica Chilena
+2023-11,18.553,12,Magallanes y de la Antártica Chilena
+2023-12,19.391,12,Magallanes y de la Antártica Chilena
+2024-01,20.346,12,Magallanes y de la Antártica Chilena
+2024-02,19.21,12,Magallanes y de la Antártica Chilena
+2024-03,17.798,12,Magallanes y de la Antártica Chilena
+2024-04,17.894,12,Magallanes y de la Antártica Chilena
+2024-05,17.629,12,Magallanes y de la Antártica Chilena
+2024-06,18.429,12,Magallanes y de la Antártica Chilena
+2024-07,18.521,12,Magallanes y de la Antártica Chilena
+2024-08,20.962,12,Magallanes y de la Antártica Chilena
+2024-09,21.97,12,Magallanes y de la Antártica Chilena
+2024-10,22.944,12,Magallanes y de la Antártica Chilena
+2024-11,22.532,12,Magallanes y de la Antártica Chilena
+2024-12,20.695,12,Magallanes y de la Antártica Chilena
+2025-01,20.063,12,Magallanes y de la Antártica Chilena
+2025-02,17.605,12,Magallanes y de la Antártica Chilena
+2025-03,19.963,12,Magallanes y de la Antártica Chilena
+2025-04,19.75,12,Magallanes y de la Antártica Chilena
+2025-05,21.099,12,Magallanes y de la Antártica Chilena
+2025-06,19.239,12,Magallanes y de la Antártica Chilena
+2025-07,19.168,12,Magallanes y de la Antártica Chilena
+2025-08,18.498,12,Magallanes y de la Antártica Chilena
+2025-09,19.223,12,Magallanes y de la Antártica Chilena
+2025-10,20.093,12,Magallanes y de la Antártica Chilena
+2025-11,20.084,12,Magallanes y de la Antártica Chilena
+2025-12,20.707,12,Magallanes y de la Antártica Chilena
+2026-01,19.765,12,Magallanes y de la Antártica Chilena
+2026-02,19.797,12,Magallanes y de la Antártica Chilena
+2026-03,21.371,12,Magallanes y de la Antártica Chilena
+2026-04,21.796,12,Magallanes y de la Antártica Chilena
+2026-05,22.248,12,Magallanes y de la Antártica Chilena
+2026-06,21.118,12,Magallanes y de la Antártica Chilena
+2026-07,21.018,12,Magallanes y de la Antártica Chilena
+2026-08,20.67,12,Magallanes y de la Antártica Chilena
+2026-09,19.923,12,Magallanes y de la Antártica Chilena
+2026-10,18.514,12,Magallanes y de la Antártica Chilena
+2017-09,965.45,13,Metropolitana de Santiago
+2017-10,977.486,13,Metropolitana de Santiago
+2017-11,1018.419,13,Metropolitana de Santiago
+2017-12,1033.308,13,Metropolitana de Santiago
+2018-01,1014.335,13,Metropolitana de Santiago
+2018-02,995.191,13,Metropolitana de Santiago
+2018-03,994.511,13,Metropolitana de Santiago
+2018-04,983.922,13,Metropolitana de Santiago
+2018-05,971.027,13,Metropolitana de Santiago
+2018-06,951.873,13,Metropolitana de Santiago
+2018-07,941.895,13,Metropolitana de Santiago
+2018-08,936.811,13,Metropolitana de Santiago
+2018-09,950.85,13,Metropolitana de Santiago
+2018-10,995.608,13,Metropolitana de Santiago
+2018-11,1035.439,13,Metropolitana de Santiago
+2018-12,1017.421,13,Metropolitana de Santiago
+2019-01,995.988,13,Metropolitana de Santiago
+2019-02,958.61,13,Metropolitana de Santiago
+2019-03,950.572,13,Metropolitana de Santiago
+2019-04,968.945,13,Metropolitana de Santiago
+2019-05,982.454,13,Metropolitana de Santiago
+2019-06,1013.335,13,Metropolitana de Santiago
+2019-07,1018.095,13,Metropolitana de Santiago
+2019-08,1025.546,13,Metropolitana de Santiago
+2019-09,1040.514,13,Metropolitana de Santiago
+2019-10,1049.189,13,Metropolitana de Santiago
+2019-11,1097.33,13,Metropolitana de Santiago
+2019-12,1096.797,13,Metropolitana de Santiago
+2020-01,1089.269,13,Metropolitana de Santiago
+2020-02,1068.064,13,Metropolitana de Santiago
+2020-03,1059.217,13,Metropolitana de Santiago
+2020-04,888.743,13,Metropolitana de Santiago
+2020-05,705.525,13,Metropolitana de Santiago
+2020-06,638.749,13,Metropolitana de Santiago
+2020-07,635.681,13,Metropolitana de Santiago
+2020-08,678.003,13,Metropolitana de Santiago
+2020-09,741.978,13,Metropolitana de Santiago
+2020-10,814.075,13,Metropolitana de Santiago
+2020-11,915.175,13,Metropolitana de Santiago
+2020-12,932.139,13,Metropolitana de Santiago
+2021-01,964.694,13,Metropolitana de Santiago
+2021-02,924.436,13,Metropolitana de Santiago
+2021-03,928.091,13,Metropolitana de Santiago
+2021-04,912.598,13,Metropolitana de Santiago
+2021-05,906.149,13,Metropolitana de Santiago
+2021-06,916.461,13,Metropolitana de Santiago
+2021-07,984.546,13,Metropolitana de Santiago
+2021-08,997.566,13,Metropolitana de Santiago
+2021-09,1028.57,13,Metropolitana de Santiago
+2021-10,1030.398,13,Metropolitana de Santiago
+2021-11,1056.299,13,Metropolitana de Santiago
+2021-12,1060.376,13,Metropolitana de Santiago
+2022-01,1036.639,13,Metropolitana de Santiago
+2022-02,1012.589,13,Metropolitana de Santiago
+2022-03,990.302,13,Metropolitana de Santiago
+2022-04,986.108,13,Metropolitana de Santiago
+2022-05,1014.564,13,Metropolitana de Santiago
+2022-06,1006.767,13,Metropolitana de Santiago
+2022-07,980.869,13,Metropolitana de Santiago
+2022-08,950.747,13,Metropolitana de Santiago
+2022-09,947.973,13,Metropolitana de Santiago
+2022-10,973.979,13,Metropolitana de Santiago
+2022-11,947.42,13,Metropolitana de Santiago
+2022-12,954.75,13,Metropolitana de Santiago
+2023-01,964.921,13,Metropolitana de Santiago
+2023-02,986.057,13,Metropolitana de Santiago
+2023-03,983.452,13,Metropolitana de Santiago
+2023-04,974.61,13,Metropolitana de Santiago
+2023-05,973.086,13,Metropolitana de Santiago
+2023-06,971.642,13,Metropolitana de Santiago
+2023-07,937.672,13,Metropolitana de Santiago
+2023-08,920.933,13,Metropolitana de Santiago
+2023-09,922.43,13,Metropolitana de Santiago
+2023-10,952.745,13,Metropolitana de Santiago
+2023-11,968.737,13,Metropolitana de Santiago
+2023-12,969.041,13,Metropolitana de Santiago
+2024-01,964.589,13,Metropolitana de Santiago
+2024-02,970.125,13,Metropolitana de Santiago
+2024-03,978.925,13,Metropolitana de Santiago
+2024-04,995.306,13,Metropolitana de Santiago
+2024-05,1012.118,13,Metropolitana de Santiago
+2024-06,995.838,13,Metropolitana de Santiago
+2024-07,956.524,13,Metropolitana de Santiago
+2024-08,938.029,13,Metropolitana de Santiago
+2024-09,970.721,13,Metropolitana de Santiago
+2024-10,964.982,13,Metropolitana de Santiago
+2024-11,956.61,13,Metropolitana de Santiago
+2024-12,920.765,13,Metropolitana de Santiago
+2025-01,938.65,13,Metropolitana de Santiago
+2025-02,932.63,13,Metropolitana de Santiago
+2025-03,913.524,13,Metropolitana de Santiago
+2025-04,920.077,13,Metropolitana de Santiago
+2025-05,929.51,13,Metropolitana de Santiago
+2025-06,950.522,13,Metropolitana de Santiago
+2025-07,947.475,13,Metropolitana de Santiago
+2025-08,944.935,13,Metropolitana de Santiago
+2025-09,952.74,13,Metropolitana de Santiago
+2025-10,955.513,13,Metropolitana de Santiago
+2025-11,975.284,13,Metropolitana de Santiago
+2025-12,993.934,13,Metropolitana de Santiago
+2026-01,986.39,13,Metropolitana de Santiago
+2026-02,972.509,13,Metropolitana de Santiago
+2026-03,944.452,13,Metropolitana de Santiago
+2026-04,957.126,13,Metropolitana de Santiago
+2026-05,981.078,13,Metropolitana de Santiago
+2026-06,992.449,13,Metropolitana de Santiago
+2026-07,978.509,13,Metropolitana de Santiago
+2026-08,967.14,13,Metropolitana de Santiago
+2026-09,967.549,13,Metropolitana de Santiago
+2026-10,998.121,13,Metropolitana de Santiago
+2017-09,69.541,14,Los Ríos
+2017-10,69.403,14,Los Ríos
+2017-11,66.332,14,Los Ríos
+2017-12,65.678,14,Los Ríos
+2018-01,67.404,14,Los Ríos
+2018-02,68.144,14,Los Ríos
+2018-03,71.412,14,Los Ríos
+2018-04,73.274,14,Los Ríos
+2018-05,71.93,14,Los Ríos
+2018-06,71.599,14,Los Ríos
+2018-07,70.128,14,Los Ríos
+2018-08,69.015,14,Los Ríos
+2018-09,66.537,14,Los Ríos
+2018-10,64.806,14,Los Ríos
+2018-11,67.87,14,Los Ríos
+2018-12,69.304,14,Los Ríos
+2019-01,71.662,14,Los Ríos
+2019-02,70.722,14,Los Ríos
+2019-03,72.072,14,Los Ríos
+2019-04,67.589,14,Los Ríos
+2019-05,67.15,14,Los Ríos
+2019-06,66.967,14,Los Ríos
+2019-07,67.351,14,Los Ríos
+2019-08,67.38,14,Los Ríos
+2019-09,65.101,14,Los Ríos
+2019-10,66.587,14,Los Ríos
+2019-11,68.392,14,Los Ríos
+2019-12,70.121,14,Los Ríos
+2020-01,70.07,14,Los Ríos
+2020-02,69.075,14,Los Ríos
+2020-03,65.18,14,Los Ríos
+2020-04,56.995,14,Los Ríos
+2020-05,46.517,14,Los Ríos
+2020-06,44.228,14,Los Ríos
+2020-07,44.635,14,Los Ríos
+2020-08,47.636,14,Los Ríos
+2020-09,50.775,14,Los Ríos
+2020-10,54.189,14,Los Ríos
+2020-11,54.815,14,Los Ríos
+2020-12,54.378,14,Los Ríos
+2021-01,53.77,14,Los Ríos
+2021-02,54.275,14,Los Ríos
+2021-03,56.164,14,Los Ríos
+2021-04,54.413,14,Los Ríos
+2021-05,51.027,14,Los Ríos
+2021-06,50.245,14,Los Ríos
+2021-07,51.148,14,Los Ríos
+2021-08,51.286,14,Los Ríos
+2021-09,49.069,14,Los Ríos
+2021-10,52.617,14,Los Ríos
+2021-11,60.32,14,Los Ríos
+2021-12,60.622,14,Los Ríos
+2022-01,62.494,14,Los Ríos
+2022-02,58.78,14,Los Ríos
+2022-03,60.361,14,Los Ríos
+2022-04,60.054,14,Los Ríos
+2022-05,57.346,14,Los Ríos
+2022-06,57.413,14,Los Ríos
+2022-07,58.267,14,Los Ríos
+2022-08,56.523,14,Los Ríos
+2022-09,57.322,14,Los Ríos
+2022-10,56.086,14,Los Ríos
+2022-11,56.018,14,Los Ríos
+2022-12,57.507,14,Los Ríos
+2023-01,59.743,14,Los Ríos
+2023-02,66.028,14,Los Ríos
+2023-03,62.49,14,Los Ríos
+2023-04,62.751,14,Los Ríos
+2023-05,59.702,14,Los Ríos
+2023-06,58.657,14,Los Ríos
+2023-07,59.852,14,Los Ríos
+2023-08,59.732,14,Los Ríos
+2023-09,62.672,14,Los Ríos
+2023-10,58.942,14,Los Ríos
+2023-11,57.519,14,Los Ríos
+2023-12,54.719,14,Los Ríos
+2024-01,58.727,14,Los Ríos
+2024-02,61.54,14,Los Ríos
+2024-03,63.975,14,Los Ríos
+2024-04,59.811,14,Los Ríos
+2024-05,57.852,14,Los Ríos
+2024-06,56.463,14,Los Ríos
+2024-07,56.834,14,Los Ríos
+2024-08,56.215,14,Los Ríos
+2024-09,59.862,14,Los Ríos
+2024-10,61.94,14,Los Ríos
+2024-11,65.442,14,Los Ríos
+2024-12,64.098,14,Los Ríos
+2025-01,62.88,14,Los Ríos
+2025-02,62.253,14,Los Ríos
+2025-03,62.875,14,Los Ríos
+2025-04,61.507,14,Los Ríos
+2025-05,61.182,14,Los Ríos
+2025-06,60.877,14,Los Ríos
+2025-07,60.109,14,Los Ríos
+2025-08,58.643,14,Los Ríos
+2025-09,56.895,14,Los Ríos
+2025-10,56.6,14,Los Ríos
+2025-11,58.015,14,Los Ríos
+2025-12,58.46,14,Los Ríos
+2026-01,60.81,14,Los Ríos
+2026-02,60.359,14,Los Ríos
+2026-03,61.115,14,Los Ríos
+2026-04,62.858,14,Los Ríos
+2026-05,63.663,14,Los Ríos
+2026-06,61.052,14,Los Ríos
+2026-07,59.567,14,Los Ríos
+2026-08,57.61,14,Los Ríos
+2026-09,60.767,14,Los Ríos
+2026-10,59.207,14,Los Ríos
+2017-09,39.338,15,Arica y Parinacota
+2017-10,38.343,15,Arica y Parinacota
+2017-11,38.349,15,Arica y Parinacota
+2017-12,39.203,15,Arica y Parinacota
+2018-01,37.532,15,Arica y Parinacota
+2018-02,36.649,15,Arica y Parinacota
+2018-03,34.222,15,Arica y Parinacota
+2018-04,34.941,15,Arica y Parinacota
+2018-05,36.029,15,Arica y Parinacota
+2018-06,38.088,15,Arica y Parinacota
+2018-07,37.681,15,Arica y Parinacota
+2018-08,36.36,15,Arica y Parinacota
+2018-09,36.18,15,Arica y Parinacota
+2018-10,36.846,15,Arica y Parinacota
+2018-11,38.726,15,Arica y Parinacota
+2018-12,38.501,15,Arica y Parinacota
+2019-01,37.763,15,Arica y Parinacota
+2019-02,36.409,15,Arica y Parinacota
+2019-03,35.074,15,Arica y Parinacota
+2019-04,35.814,15,Arica y Parinacota
+2019-05,35.927,15,Arica y Parinacota
+2019-06,39.16,15,Arica y Parinacota
+2019-07,37.645,15,Arica y Parinacota
+2019-08,37.644,15,Arica y Parinacota
+2019-09,39.434,15,Arica y Parinacota
+2019-10,41.001,15,Arica y Parinacota
+2019-11,42.048,15,Arica y Parinacota
+2019-12,39.31,15,Arica y Parinacota
+2020-01,40.434,15,Arica y Parinacota
+2020-02,36.663,15,Arica y Parinacota
+2020-03,34.82,15,Arica y Parinacota
+2020-04,26.745,15,Arica y Parinacota
+2020-05,22.898,15,Arica y Parinacota
+2020-06,21.478,15,Arica y Parinacota
+2020-07,25.483,15,Arica y Parinacota
+2020-08,25.687,15,Arica y Parinacota
+2020-09,26.799,15,Arica y Parinacota
+2020-10,30.633,15,Arica y Parinacota
+2020-11,32.037,15,Arica y Parinacota
+2020-12,33.753,15,Arica y Parinacota
+2021-01,32.563,15,Arica y Parinacota
+2021-02,33.221,15,Arica y Parinacota
+2021-03,30.974,15,Arica y Parinacota
+2021-04,30.249,15,Arica y Parinacota
+2021-05,30.654,15,Arica y Parinacota
+2021-06,33.497,15,Arica y Parinacota
+2021-07,34.672,15,Arica y Parinacota
+2021-08,36.904,15,Arica y Parinacota
+2021-09,35.573,15,Arica y Parinacota
+2021-10,34.541,15,Arica y Parinacota
+2021-11,33.579,15,Arica y Parinacota
+2021-12,33.316,15,Arica y Parinacota
+2022-01,33.186,15,Arica y Parinacota
+2022-02,32.566,15,Arica y Parinacota
+2022-03,33.177,15,Arica y Parinacota
+2022-04,33.97,15,Arica y Parinacota
+2022-05,34.369,15,Arica y Parinacota
+2022-06,36.026,15,Arica y Parinacota
+2022-07,38.714,15,Arica y Parinacota
+2022-08,39.993,15,Arica y Parinacota
+2022-09,41.086,15,Arica y Parinacota
+2022-10,40.447,15,Arica y Parinacota
+2022-11,39.925,15,Arica y Parinacota
+2022-12,38.628,15,Arica y Parinacota
+2023-01,36.586,15,Arica y Parinacota
+2023-02,34.74,15,Arica y Parinacota
+2023-03,36.379,15,Arica y Parinacota
+2023-04,37.776,15,Arica y Parinacota
+2023-05,42.755,15,Arica y Parinacota
+2023-06,41.466,15,Arica y Parinacota
+2023-07,42.468,15,Arica y Parinacota
+2023-08,40.945,15,Arica y Parinacota
+2023-09,42.679,15,Arica y Parinacota
+2023-10,43.055,15,Arica y Parinacota
+2023-11,41.918,15,Arica y Parinacota
+2023-12,39.327,15,Arica y Parinacota
+2024-01,39.309,15,Arica y Parinacota
+2024-02,38.27,15,Arica y Parinacota
+2024-03,38.001,15,Arica y Parinacota
+2024-04,37.489,15,Arica y Parinacota
+2024-05,36.628,15,Arica y Parinacota
+2024-06,35.491,15,Arica y Parinacota
+2024-07,34.618,15,Arica y Parinacota
+2024-08,34.513,15,Arica y Parinacota
+2024-09,36.347,15,Arica y Parinacota
+2024-10,34.676,15,Arica y Parinacota
+2024-11,35.006,15,Arica y Parinacota
+2024-12,33.678,15,Arica y Parinacota
+2025-01,34.141,15,Arica y Parinacota
+2025-02,35.007,15,Arica y Parinacota
+2025-03,35.78,15,Arica y Parinacota
+2025-04,36.537,15,Arica y Parinacota
+2025-05,38.49,15,Arica y Parinacota
+2025-06,39.976,15,Arica y Parinacota
+2025-07,40.249,15,Arica y Parinacota
+2025-08,38.539,15,Arica y Parinacota
+2025-09,39.124,15,Arica y Parinacota
+2025-10,37.168,15,Arica y Parinacota
+2025-11,37.199,15,Arica y Parinacota
+2025-12,36.588,15,Arica y Parinacota
+2026-01,38.719,15,Arica y Parinacota
+2026-02,38.096,15,Arica y Parinacota
+2026-03,37.993,15,Arica y Parinacota
+2026-04,39.879,15,Arica y Parinacota
+2026-05,40.707,15,Arica y Parinacota
+2026-06,39.893,15,Arica y Parinacota
+2026-07,37.383,15,Arica y Parinacota
+2026-08,37.294,15,Arica y Parinacota
+2026-09,37.212,15,Arica y Parinacota
+2026-10,36.545,15,Arica y Parinacota
+2017-09,71.978,16,Ñuble
+2017-10,71.534,16,Ñuble
+2017-11,72.492,16,Ñuble
+2017-12,75.531,16,Ñuble
+2018-01,80.661,16,Ñuble
+2018-02,84.999,16,Ñuble
+2018-03,82.412,16,Ñuble
+2018-04,78.363,16,Ñuble
+2018-05,78.797,16,Ñuble
+2018-06,77.55,16,Ñuble
+2018-07,75.07,16,Ñuble
+2018-08,72.53,16,Ñuble
+2018-09,74.414,16,Ñuble
+2018-10,84.441,16,Ñuble
+2018-11,85.258,16,Ñuble
+2018-12,83.965,16,Ñuble
+2019-01,82.046,16,Ñuble
+2019-02,83.755,16,Ñuble
+2019-03,82.518,16,Ñuble
+2019-04,74.566,16,Ñuble
+2019-05,70.337,16,Ñuble
+2019-06,69.241,16,Ñuble
+2019-07,69.043,16,Ñuble
+2019-08,72.153,16,Ñuble
+2019-09,72.741,16,Ñuble
+2019-10,77.111,16,Ñuble
+2019-11,76.89,16,Ñuble
+2019-12,81.948,16,Ñuble
+2020-01,80.911,16,Ñuble
+2020-02,81.97,16,Ñuble
+2020-03,79.807,16,Ñuble
+2020-04,61.947,16,Ñuble
+2020-05,48.203,16,Ñuble
+2020-06,43.966,16,Ñuble
+2020-07,52.428,16,Ñuble
+2020-08,51.921,16,Ñuble
+2020-09,53.662,16,Ñuble
+2020-10,56.086,16,Ñuble
+2020-11,64.608,16,Ñuble
+2020-12,64.321,16,Ñuble
+2021-01,66.659,16,Ñuble
+2021-02,63.589,16,Ñuble
+2021-03,69.102,16,Ñuble
+2021-04,68.795,16,Ñuble
+2021-05,66.443,16,Ñuble
+2021-06,63.117,16,Ñuble
+2021-07,63.25,16,Ñuble
+2021-08,63.533,16,Ñuble
+2021-09,65.807,16,Ñuble
+2021-10,69.466,16,Ñuble
+2021-11,71.715,16,Ñuble
+2021-12,72.596,16,Ñuble
+2022-01,75.471,16,Ñuble
+2022-02,75.794,16,Ñuble
+2022-03,73.832,16,Ñuble
+2022-04,70.282,16,Ñuble
+2022-05,68.88,16,Ñuble
+2022-06,69.94,16,Ñuble
+2022-07,68.312,16,Ñuble
+2022-08,70.391,16,Ñuble
+2022-09,73.323,16,Ñuble
+2022-10,76.35,16,Ñuble
+2022-11,80.149,16,Ñuble
+2022-12,83.069,16,Ñuble
+2023-01,81.878,16,Ñuble
+2023-02,78.876,16,Ñuble
+2023-03,80.01,16,Ñuble
+2023-04,80.982,16,Ñuble
+2023-05,81.474,16,Ñuble
+2023-06,75.1,16,Ñuble
+2023-07,74.367,16,Ñuble
+2023-08,70.71,16,Ñuble
+2023-09,70.782,16,Ñuble
+2023-10,69.687,16,Ñuble
+2023-11,75.107,16,Ñuble
+2023-12,79.144,16,Ñuble
+2024-01,78.173,16,Ñuble
+2024-02,79.271,16,Ñuble
+2024-03,79.291,16,Ñuble
+2024-04,81.265,16,Ñuble
+2024-05,77.997,16,Ñuble
+2024-06,72.238,16,Ñuble
+2024-07,67.62,16,Ñuble
+2024-08,67.685,16,Ñuble
+2024-09,70.987,16,Ñuble
+2024-10,76.661,16,Ñuble
+2024-11,76.672,16,Ñuble
+2024-12,77.928,16,Ñuble
+2025-01,77.156,16,Ñuble
+2025-02,75.58,16,Ñuble
+2025-03,75.825,16,Ñuble
+2025-04,78.388,16,Ñuble
+2025-05,77.669,16,Ñuble
+2025-06,71.882,16,Ñuble
+2025-07,66.663,16,Ñuble
+2025-08,68.971,16,Ñuble
+2025-09,71.01,16,Ñuble
+2025-10,70.264,16,Ñuble
+2025-11,70.73,16,Ñuble
+2025-12,71.203,16,Ñuble
+2026-01,71.22,16,Ñuble
+2026-02,71.637,16,Ñuble
+2026-03,70.62,16,Ñuble
+2026-04,74.721,16,Ñuble
+2026-05,77.649,16,Ñuble
+2026-06,80.041,16,Ñuble
+2026-07,75.283,16,Ñuble
+2026-08,69.124,16,Ñuble
+2026-09,69.276,16,Ñuble
+2026-10,74.269,16,Ñuble

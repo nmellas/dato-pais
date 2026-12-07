@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:42:01Z",
+ "generated": "2026-12-07T02:20:41Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -4068,6 +4068,141 @@
    "region_code_system": "CUT-2"
   },
   {
+   "id": "ene-informalidad-hombres-nacional",
+   "title": "Tasa de ocupación informal, hombres (ENE, nacional)",
+   "description": "Tasa de ocupación informal, hombres según la ENE (hombres): ocupados informales como porcentaje del total de ocupados. Total país, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de los ocupados",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, hombres, total nacional. Serie de informalidad laboral y tasa de ocupación informal, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-hombres-nacional.json",
+    "csv": "series/ene-informalidad-hombres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales."
+  },
+  {
+   "id": "ene-informalidad-hombres-regional",
+   "title": "Tasa de ocupación informal, hombres (ENE, por región)",
+   "description": "Tasa de ocupación informal, hombres según la ENE (hombres): ocupados informales como porcentaje del total de ocupados. Por región, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de los ocupados",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, hombres, por región. Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-hombres-regional.json",
+    "csv": "series/ene-informalidad-hombres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-informalidad-mujeres-nacional",
+   "title": "Tasa de ocupación informal, mujeres (ENE, nacional)",
+   "description": "Tasa de ocupación informal, mujeres según la ENE (mujeres): ocupados informales como porcentaje del total de ocupados. Total país, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de las ocupadas",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, mujeres, total nacional. Serie de informalidad laboral y tasa de ocupación informal, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-mujeres-nacional.json",
+    "csv": "series/ene-informalidad-mujeres-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales."
+  },
+  {
+   "id": "ene-informalidad-mujeres-regional",
+   "title": "Tasa de ocupación informal, mujeres (ENE, por región)",
+   "description": "Tasa de ocupación informal, mujeres según la ENE (mujeres): ocupados informales como porcentaje del total de ocupados. Por región, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de las ocupadas",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, mujeres, por región. Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-mujeres-regional.json",
+    "csv": "series/ene-informalidad-mujeres-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-informalidad-nacional",
+   "title": "Tasa de ocupación informal (ENE, nacional)",
+   "description": "Tasa de ocupación informal según la ENE (ambos sexos): ocupados informales como porcentaje del total de ocupados. Total país, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "% de los ocupados",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, total nacional. Serie de informalidad laboral y tasa de ocupación informal, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-nacional.json",
+    "csv": "series/ene-informalidad-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales."
+  },
+  {
+   "id": "ene-informalidad-regional",
+   "title": "Tasa de ocupación informal (ENE, por región)",
+   "description": "Tasa de ocupación informal según la ENE (ambos sexos): ocupados informales como porcentaje del total de ocupados. Por región, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "% de los ocupados",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de ocupación informal, por región. Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-informalidad-regional.json",
+    "csv": "series/ene-informalidad-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales.",
+   "region_code_system": "CUT-2"
+  },
+  {
    "id": "ene-ocupacion-hombres-nacional",
    "title": "Tasa de ocupación, hombres (ENE, nacional)",
    "description": "Tasa de ocupación de hombres según la ENE, total país, trimestres móviles mensuales.",
@@ -4155,6 +4290,51 @@
     "csv": "series/ene-ocupacion-mujeres-regional.csv"
    },
    "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "ene-ocupados-informales-nacional",
+   "title": "Personas ocupadas informales (ENE, nacional)",
+   "description": "Personas ocupadas en empleos informales según la ENE, en miles. Total país, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "pais",
+   "frequency": "M",
+   "unit": "miles de personas",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas informales, total nacional. Serie de informalidad laboral y tasa de ocupación informal, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupados-informales-nacional.json",
+    "csv": "series/ene-ocupados-informales-nacional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales."
+  },
+  {
+   "id": "ene-ocupados-informales-regional",
+   "title": "Personas ocupadas informales (ENE, por región)",
+   "description": "Personas ocupadas en empleos informales según la ENE, en miles. Por región, trimestres móviles.",
+   "topic": "empleo",
+   "geo_level": "region",
+   "frequency": "M",
+   "unit": "miles de personas",
+   "source": "Instituto Nacional de Estadísticas",
+   "source_short": "INE",
+   "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/informalidad-laboral",
+   "api_url": "https://www.ine.gob.cl/docs/default-source/informalidad-y-condiciones-laborales/cuadros-estadisticos/proyecciones_censo_2017/informalidad_tasas.xlsx",
+   "license": "CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.",
+   "citation": "Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas informales, por región. Serie de informalidad laboral y tasa de ocupación informal por región, ine.gob.cl. Consultado el 2026-12-07.",
+   "last_observation": "2026-10",
+   "updated": "2026-12-07",
+   "files": {
+    "json": "series/ene-ocupados-informales-regional.json",
+    "csv": "series/ene-ocupados-informales-regional.csv"
+   },
+   "notes": "Trimestres móviles mensuales: la fecha 'AAAA-MM' es el mes en que termina el trimestre móvil (p. ej. '2025-10' = agosto-octubre 2025). Es una media de tres meses consecutivos, por lo que las observaciones sucesivas se solapan. Estimaciones muestrales con error: las regionales pueden ser poco fiables (el INE las califica con notas a/b en la planilla; aquí no se descartan). Las cifras entre febrero-abril 2024 y enero-marzo 2025 fueron actualizadas en julio de 2025 (revisión anual). Serie con proyecciones de población base Censo 2017; el INE recalibra los factores de expansión con cada actualización, por lo que cifras anteriores pueden ser revisadas. Ocupación informal según la definición del INE (17.ª CIET de la OIT): asalariados sin cotización de salud y pensión por su trabajo, y trabajadores independientes o familiares de unidades económicas sin registro en el SII o sin contabilidad. Tasa = ocupados informales / ocupados totales.",
    "region_code_system": "CUT-2"
   },
   {

@@ -16,7 +16,7 @@
 .spot-item{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;color:var(--ink);text-decoration:none;opacity:0;animation:itemIn .28s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:var(--d);transition:background .12s}
 @keyframes itemIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .spot-item.on{background:var(--c);color:#fff}
-.spot-ic{flex:none;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,white);color:var(--c);transition:transform .25s cubic-bezier(.3,1.6,.6,1),background .15s}
+.spot-ic{flex:none;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,var(--card));color:var(--c);transition:transform .25s cubic-bezier(.3,1.6,.6,1),background .15s}
 .spot-item.on .spot-ic{background:rgba(255,255,255,.22);color:#fff;transform:scale(1.08) rotate(-4deg)}
 .spot-tx{display:flex;flex-direction:column;min-width:0;flex:1}
 .spot-t{font-weight:500;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -37,11 +37,11 @@
 .spot-mut{color:var(--ink-3);font-size:.8rem;margin:4px 0}
 .spot-acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .spot-btn{font:500 .82rem var(--sans);padding:7px 13px;border-radius:8px;border:1px solid var(--ring);background:rgba(255,255,255,.7);color:var(--ink);text-decoration:none;transition:.15s}
-.spot-btn:hover{border-color:var(--ink)} .spot-btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)} .spot-btn.pri:hover{background:var(--accent);border-color:var(--accent)}
+.spot-btn:hover{border-color:var(--ink)} .spot-btn.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)} .spot-btn.pri:hover{background:var(--accent);border-color:var(--accent)}
 .spot-pv-empty,.spot-empty{color:var(--ink-3);text-align:center;padding:28px 12px} .spot-pv-empty svg,.spot-empty svg{opacity:.5}
 .spot-sugg{display:flex;flex-wrap:wrap;gap:6px;padding:4px 10px 10px}
 .spot-sugg button{font:500 .82rem var(--sans);border:1px solid var(--ring);background:rgba(255,255,255,.75);border-radius:20px;padding:6px 12px;cursor:pointer;color:var(--ink);opacity:0;animation:itemIn .3s ease forwards;animation-delay:var(--d);transition:background .15s,transform .15s}
-.spot-sugg button:hover{background:var(--ink);color:#fff;transform:translateY(-1px)}
+.spot-sugg button:hover{background:var(--ink);color:var(--paper);transform:translateY(-1px)}
 .spot-foot{grid-column:1/-1;display:flex;gap:18px;padding:9px 16px;border-top:1px solid var(--ring);font-size:.72rem;color:var(--ink-3);background:rgba(244,245,242,.6)}
 .spot-foot kbd{padding:1px 5px;margin-right:2px}
 /* Diálogo global (⌘K) */

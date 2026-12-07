@@ -91,8 +91,8 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
     const path = d3.geoPath(proj);
     svg.selectAll('path').data(feats, (f: any) => f.properties.cut).join('path')
       .attr('d', path as any)
-      .attr('fill', (f: any) => { const v = cur.get(f.properties.cut)?.value; return v != null ? q(v) : '#e5e5e5'; })
-      .attr('stroke', (f: any) => (f.properties.cut === selected ? '#111316' : '#fff'))
+      .attr('fill', (f: any) => { const v = cur.get(f.properties.cut)?.value; return v != null ? q(v) : 'var(--paper-2)'; })
+      .attr('stroke', (f: any) => (f.properties.cut === selected ? 'var(--ink)' : 'var(--paper)'))
       .attr('stroke-width', (f: any) => (f.properties.cut === selected ? 2.2 : reg ? 0.6 : 0.2))
       .style('cursor', 'pointer')
       .on('mousemove', (ev: MouseEvent, f: any) => {
@@ -128,7 +128,7 @@ const REG: [string, string][] = [['15','Arica y Parinacota'],['01','Tarapacá'],
 #serie{min-width:300px}
 .layout{display:grid;grid-template-columns:minmax(280px,1fr) minmax(0,1fr);gap:48px}
 .mapcol{position:relative} #map{width:100%;height:auto;max-height:86vh;display:block}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:6px 9px;font-size:.8rem;border-radius:3px;white-space:nowrap;z-index:5}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);padding:6px 9px;font-size:.8rem;border-radius:3px;white-space:nowrap;z-index:5}
 :global(.qleg){display:flex;flex-wrap:wrap;gap:10px;font:400 .75rem var(--mono);margin-top:12px}
 :global(.qleg i){display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-2px}
 .card{border-top:2px solid var(--ink);padding-top:12px;margin:16px 0 24px;min-height:90px}

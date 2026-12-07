@@ -48,7 +48,7 @@ window.__cmp = { series, terr, base };
   import * as Plot from '@observablehq/plot';
   import { toDate, yTickFor } from '../lib/chartUtil';
   const { series, terr, base } = (window as any).__cmp;
-  const COLORS = ['#1d4ed8', '#e4572e', '#2a9d8f', '#9c27b0', '#f4a261', '#264653', '#c2185b', '#6d8f00'];
+  const COLORS = ['#3b6ff5', '#e4572e', '#2a9d8f', '#a855c7', '#f4a261', '#5b8fa8', '#c2185b', '#6d8f00'];
   const $ = (id: string) => document.getElementById(id) as any;
   const q = new URLSearchParams(location.search);
   let lvl: 'region' | 'comuna' = q.get('nivel') === 'comuna' ? 'comuna' : 'region';
