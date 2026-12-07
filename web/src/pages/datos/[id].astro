@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Subscribe from '../../components/Subscribe.astro';
 import { loadCatalog, loadSeries, fmt, FREQ, GEO, TOPICS, type Dataset } from '../../lib/catalog';
 export function getStaticPaths() {
   return loadCatalog().datasets.map((d) => ({ params: { id: d.id }, props: { d } }));
@@ -86,6 +87,7 @@ const stata = `import delimited "${csvUrl}", varnames(4) clear`;
           <details><summary class="small">BibTeX</summary><pre>{bibtex}</pre><button class="btn copy" data-copy={bibtex}>Copiar BibTeX</button></details>
           <p class="small muted">Cita siempre la fuente original. Este sitio solo reúne y visualiza los datos.</p>
         </div>
+        <div class="box"><Subscribe compact /></div>
       </aside>
     </div>
   </article>

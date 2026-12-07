@@ -1,0 +1,19 @@
+---
+// Suscripción por correo a los datos nuevos (RSS → correo vía follow.it). Los correos los gestiona follow.it, no este sitio.
+const ACTION = 'https://api.follow.it/subscription-form/ZTZTb0Y3VWlRaTNwbGRhOG1qRW8vZ0xhNnYyQWFDZlNRK1hwa3VuV2VJbURET3dWUjJqUGtiMnlhYXlEOVE1UjFhWVE3elJzVGRLdzdCbWZUTWhCcHliU1owYjRyb1hZYWtjVnM4R3BqM2hDQ3ZVbVMycmk2c0JCRjJ2ZnFSbjJ8eTc5WVJsQW9lK0JHdmI5djVrcnBISkpTVEkxNU5zLzcvaktIYUU3QkQ0bz0=/8';
+const { compact = false } = Astro.props as { compact?: boolean };
+---
+<form class:list={['subscribe', { compact }]} action={ACTION} method="post" target="_blank">
+  <label for="sub-email" class="small"><b>Datos nuevos en tu correo</b>{!compact && ' · resumen de las series actualizadas'}</label>
+  <div class="sub-row">
+    <input id="sub-email" type="email" name="email" placeholder="tu@correo.cl" required autocomplete="email" />
+    <button class="btn primary" type="submit">Suscribirme</button>
+  </div>
+  <p class="small muted">Los correos se gestionan con follow.it y solo se usan para enviar las alertas. Puedes darte de baja en cada correo. También hay <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/feed.xml`}>RSS</a>.</p>
+</form>
+<style>
+.subscribe{display:grid;gap:6px;margin:18px 0}
+.sub-row{display:flex;gap:8px}
+.sub-row input{flex:1;min-width:0;font:inherit;padding:8px 10px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:inherit}
+.compact p{font-size:.78rem}
+</style>

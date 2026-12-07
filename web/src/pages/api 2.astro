@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadCatalog } from '../lib/catalog';
+const { datasets } = loadCatalog();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const root = (Astro.site?.href ?? 'https://datopais.cl/').replace(/\/$/, '') + base;
+const mcpCfg = `{
+  "mcpServers": {
+    "datopais": { "command": "python3", "args": ["/ruta/a/datopais_mcp.py"] }
+  }
+}`;
+const py = `import json, urllib.request
+import pandas as pd
+
+def serie(i):
+    url = f"${root}/data/series/{i}.json"
+    data = json.load(urllib.request.urlopen(url))["data"]
+    return pd.DataFrame(data).set_index("date")["value"].rename(i)
+
+ids = ["bcch-imacec", "ipc-general-variacion-12m", "ene-desocupacion-nacional"]
+panel = pd.concat([serie(i) for i in ids], axis=1).sort_index()  # fechas alineadas`;
+const r = `library(jsonlite)
+cat <- fromJSON("${root}/data/catalog.json")$datasets
+s <- fromJSON("${root}/data/series/bcch-imacec.json")$data
+head(s)`;
+---
+<Base title="API y acceso para IA" description="Acceso programático a todas las series de Dato País: JSON y CSV estáticos, sin clave, con servidor MCP para asistentes de IA.">
+  <article class="wrap prose">
+    <p class="eyebrow">Para investigadores</p>
+    <h1>API y acceso para IA</h1>
+    <p class="lede muted">Las {datasets.length} series están publicadas como archivos estáticos JSON y CSV con URL estable. No hay clave, registro ni límite de consultas. Cada archivo trae la fuente, la cita y la licencia.</p>
+
+    <h2>Endpoints</h2>
+    <table>
+      <thead><tr><th>Recurso</th><th>URL</th></tr></thead>
+      <tbody>
+        <tr><td>Catálogo con metadatos</td><td><code class="url">{root}/data/catalog.json</code></td></tr>
+        <tr><td>Serie en JSON</td><td><code class="url">{root}/data/series/&#123;id&#125;.json</code></td></tr>
+        <tr><td>Serie en CSV</td><td><code class="url">{root}/data/series/&#123;id&#125;.csv</code></td></tr>
+        <tr><td>Índice para IA (llms.txt)</td><td><a href={`${base}/llms.txt`}><code class="url">{root}/llms.txt</code></a></td></tr>
+      </tbody>
+    </table>
+    <p>El <code>id</code> de cada serie aparece en su página y en el catálogo. Formato de una serie JSON:</p>
+    <pre>{`{ "meta": { "id", "title", "unit", "frequency", "source", "citation", "license", ... },
+  "data": [ { "date": "2026-10", "value": 8.4, "region_code": "13", "region": "Metropolitana" }, ... ] }`}</pre>
+    <ul>
+      <li><strong>Fechas:</strong> diaria <code>AAAA-MM-DD</code>, mensual <code>AAAA-MM</code>, trimestral <code>AAAA-Qn</code>, anual <code>AAAA</code>.</li>
+      <li><strong>Territorio:</strong> <code>region_code</code> de 01 a 16; <code>comuna_code</code> es el código CUT de 5 dígitos. Léelos como texto para no perder el cero inicial.</li>
+      <li><strong>CSV:</strong> las 3 primeras líneas son comentarios (<code>#</code>) con fuente, cita y licencia. Usa <code>skiprows=3</code> en pandas o <code>skip = 3</code> en R.</li>
+      <li><strong>Actualización:</strong> todos los días a las 10:00 UTC para las fuentes con API. El campo <code>updated</code> indica la fecha de extracción.</li>
+    </ul>
+
+    <h2>Ejemplos</h2>
+    <p>Varias series en un panel con fechas alineadas (Python):</p>
+    <pre>{py}</pre>
+    <p>R:</p>
+    <pre>{r}</pre>
+    <p>Sin programar, la <a href={`${base}/descargar`}>descarga combinada</a> arma un CSV con varias series, alineadas y con transformaciones.</p>
+
+    <h2>Conecta tu IA</h2>
+    <p>En vez de ir plataforma por plataforma (BDE, INE, Banco Mundial...), tu asistente puede consultar todas las series de una vez.</p>
+    <h3>Opción 1: servidor MCP (Claude Desktop, Claude Code y otros clientes MCP)</h3>
+    <ol>
+      <li>Descarga <a href={`${base}/mcp/datopais_mcp.py`} download><code>datopais_mcp.py</code></a>. Usa solo Python 3 estándar, sin instalar nada.</li>
+      <li>Agrégalo a la configuración de servidores MCP de tu cliente:
+        <pre>{mcpCfg}</pre>
+        En Claude Code también puedes ejecutar: <code>claude mcp add datopais -- python3 /ruta/a/datopais_mcp.py</code>
+      </li>
+      <li>Pídele cosas como: «compara la desocupación de Biobío y Valparaíso desde 2018» o «arma una tabla con el Imacec y la TPM de 2025».</li>
+    </ol>
+    <p>Herramientas que expone: <code>buscar_series</code>, <code>describir_serie</code> y <code>obtener_serie</code> (con filtros de fecha, región y comuna). Cada respuesta incluye la cita y la licencia de la fuente.</p>
+    <h3>Opción 2: cualquier IA con acceso web</h3>
+    <p>Dale la dirección <code>{root}/llms.txt</code>: es un índice en texto plano con todas las series, sus URL y las instrucciones de lectura.</p>
+
+    <h2>Condiciones</h2>
+    <p>Los datos conservan la licencia de su fuente (ver <a href={`${base}/fuentes`}>Fuentes y método</a>). Cita siempre la fuente original. El código y el diseño de este sitio no son de libre uso.</p>
+  </article>
+</Base>
