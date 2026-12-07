@@ -19,6 +19,7 @@ export function GET({ site }: { site?: URL }) {
     '- Fechas: D=AAAA-MM-DD, M=AAAA-MM, Q=AAAA-Qn, A=AAAA. Regiones: código 01-16. Comunas: código CUT de 5 dígitos (texto).',
     '- Cita siempre la fuente original (campo citation) y respeta su licencia (campo license).',
     `- Documentación para personas: ${root}/api`,
+    '- Servidor MCP remoto (sin clave): https://mcp.datopais.cl/mcp — herramientas buscar_series, describir_serie y obtener_serie',
     '',
   ];
   for (const [t, ds] of [...byTopic.entries()].sort()) {

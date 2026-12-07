@@ -62,16 +62,25 @@ head(s)`;
 
     <h2>Conecta tu IA</h2>
     <p>En vez de ir plataforma por plataforma (BDE, INE, Banco Mundial...), tu asistente puede consultar todas las series de una vez.</p>
-    <h3>Opción 1: servidor MCP (Claude Desktop, Claude Code y otros clientes MCP)</h3>
-    <ol>
-      <li>Descarga <a href={`${base}/mcp/datopais_mcp.py`} download><code>datopais_mcp.py</code></a>. Usa solo Python 3 estándar, sin instalar nada.</li>
-      <li>Agrégalo a la configuración de servidores MCP de tu cliente:
-        <pre>{mcpCfg}</pre>
-        En Claude Code también puedes ejecutar: <code>claude mcp add datopais -- python3 /ruta/a/datopais_mcp.py</code>
-      </li>
-      <li>Pídele cosas como: «compara la desocupación de Biobío y Valparaíso desde 2018» o «arma una tabla con el Imacec y la TPM de 2025».</li>
-    </ol>
-    <p>Herramientas que expone: <code>buscar_series</code>, <code>describir_serie</code> y <code>obtener_serie</code> (con filtros de fecha, región y comuna). Cada respuesta incluye la cita y la licencia de la fuente.</p>
+    <h3>Opción 1 (recomendada): conector remoto, sin instalar nada</h3>
+    <p>Dirección del servidor MCP: <code class="url">https://mcp.datopais.cl/mcp</code> <button class="btn copy small" type="button" data-copy="https://mcp.datopais.cl/mcp">Copiar</button></p>
+    <ul>
+      <li><b>Claude (web, escritorio o app):</b> Configuración → Conectores → <i>Agregar conector personalizado</i>. Nombre: Dato País. URL: la de arriba.</li>
+      <li><b>Claude Code:</b> <code>claude mcp add --transport http datopais https://mcp.datopais.cl/mcp</code></li>
+      <li><b>ChatGPT y otros clientes compatibles con MCP:</b> agrega un conector o servidor MCP remoto con esa URL (transporte HTTP, sin autenticación).</li>
+    </ul>
+    <p>Luego pídele cosas como: «compara la desocupación de Biobío y Valparaíso desde 2018», «¿cuánta gente vive en Chile según el INE?» o «arma una tabla con el Imacec y la TPM de 2025».</p>
+    <p>Herramientas que expone: <code>buscar_series</code>, <code>describir_serie</code> y <code>obtener_serie</code> (con filtros de fecha, región y comuna). Cada respuesta incluye la cita, la licencia y el enlace a la ficha. El servidor solo lee los archivos públicos de este sitio: no pide clave ni guarda datos de quien lo usa.</p>
+    <details>
+      <summary>Opción local: el mismo servidor en tu computador (Python)</summary>
+      <ol>
+        <li>Descarga <a href={`${base}/mcp/datopais_mcp.py`} download><code>datopais_mcp.py</code></a>. Usa solo Python 3 estándar, sin instalar nada.</li>
+        <li>Agrégalo a la configuración de servidores MCP de tu cliente:
+          <pre>{mcpCfg}</pre>
+          En Claude Code también puedes ejecutar: <code>claude mcp add datopais -- python3 /ruta/a/datopais_mcp.py</code>
+        </li>
+      </ol>
+    </details>
     <h3>Opción 2: cualquier IA con acceso web</h3>
     <p>Dale la dirección <code>{root}/llms.txt</code>: es un índice en texto plano con todas las series, sus URL y las instrucciones de lectura.</p>
 
@@ -79,3 +88,8 @@ head(s)`;
     <p>Los datos conservan la licencia de su fuente (ver <a href={`${base}/acerca`}>Acerca de</a>). Cita siempre la fuente original. El código y el diseño de este sitio no son de libre uso.</p>
   </article>
 </Base>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy').forEach((b) => b.addEventListener('click', async () => {
+    await navigator.clipboard.writeText(b.dataset.copy!); const o = b.textContent; b.textContent = 'Copiado ✓'; setTimeout(() => (b.textContent = o), 1400);
+  }));
+</script>
