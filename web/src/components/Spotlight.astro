@@ -99,7 +99,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       else if (ev.key === 'Enter' && n) { const e = hits[sel].e; location.href = (ev.metaKey || ev.ctrlKey) && e.map ? e.map : e.u; }
       else if (ev.key === 'Escape') { if (modal) (root.closest('dialog') as HTMLDialogElement)?.close(); else { input.blur(); close(); } }
     });
-    if (!modal) document.addEventListener('click', (ev) => { if (!root.contains(ev.target as Node)) close(); });
+    // composedPath: el clic en una sugerencia redibuja la lista y su botón deja de estar en el DOM; igual cuenta como clic dentro
+    if (!modal) document.addEventListener('click', (ev) => { if (!ev.composedPath().includes(root)) close(); });
     loadIndex(base); // precarga
   }
   document.querySelectorAll<HTMLElement>('.spot').forEach(setup);

@@ -63,6 +63,7 @@ const nav = en ? navEn : navEs;
     </div>}
   </footer>
   <script>import '../lib/autocomplete';</script>
+  <script is:inline>(()=>{const mac=/mac|iphone|ipad/i.test(navigator.userAgentData?.platform||navigator.platform||navigator.userAgent);if(mac)return;document.querySelectorAll('kbd').forEach(k=>{if(k.textContent.includes('⌘'))k.textContent=k.textContent.replace('⌘K','Ctrl K').replace('⌘','Ctrl')})})();</script>
 </body>
 </html>
 <style>
