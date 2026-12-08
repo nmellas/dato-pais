@@ -16,7 +16,6 @@ export function GET() {
     ['Mapa regional', '/regiones', 'map', '16 regiones, ranking y evolución', 'mapa regiones regional territorio comparar regiones coropletico'],
     ['Gran Santiago, comuna por comuna', '/comunas', 'map', 'Mapa comunal (Gran Santiago y resto de Chile)', 'mapa comunas comunal santiago gran santiago municipios barrios'],
     ['Ficha de tu comuna', '/comuna/', 'map', 'Todos los indicadores de cada comuna y su posición en el país', 'ficha comunal mi comuna fichas comunas indicadores comunales perfil comunal'],
-    ['Artículos: Chile en datos', '/articulos', 'book', 'Rankings con contexto: pobreza, desempleo, regiones, municipios, envejecimiento', 'articulos chile en datos rankings top comunas mas pobres desempleo regiones ricas envejecidas municipios brecha'],
     ['Catálogo de datos', '/datos', 'list', 'Todas las series con filtros', 'catalogo lista todas las series descargar datasets bases de datos'],
     ['Acerca de', '/acerca', 'book', 'Qué es Dato País, origen de los datos, licencias y método', 'acerca de quienes somos contacto fuentes metodologia licencias citar como citar origen'],
   ];

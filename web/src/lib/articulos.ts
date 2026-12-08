@@ -1,6 +1,10 @@
 // Artículos de divulgación: rankings con contexto, calculados al compilar desde las series del sitio.
 // Las cifras se recalculan solas cuando se actualizan los datos; los textos usan esas mismas cifras.
 // Fotos: Wikimedia Commons (licencia libre), enlazadas con autor y licencia.
+// SECCIÓN DESACTIVADA (2026-12-07): para reactivarla, poner ARTICULOS_ACTIVOS = true y renombrar
+// src/pages/_articulos → src/pages/articulos (Astro no publica carpetas que empiezan con «_»).
+export const ARTICULOS_ACTIVOS = false;
+
 import { loadCatalog, loadSeries, type Dataset } from './catalog';
 
 export interface Foto { src: string; page: string; author: string; lic: string; place: string; alt: string }

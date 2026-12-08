@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Spark from '../components/Spark.astro';
 import Spotlight from '../components/Spotlight.astro';
 import { loadCatalog, loadSeries, fmt, TOPICS, GEO } from '../lib/catalog';
-import { articulos } from '../lib/articulos';
+import { articulos, ARTICULOS_ACTIVOS } from '../lib/articulos';
 const { datasets, generated } = loadCatalog();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pick = (ids: string[]) => ids.map((id) => datasets.find((d) => d.id === id)).filter(Boolean) as typeof datasets;
@@ -17,7 +17,7 @@ const tiles = national.slice(0, 8).map((d) => {
 });
 const counts = Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[d.topic] = (a[d.topic] ?? 0) + 1), a), {})).sort((a, b) => b[1] - a[1]);
 const levels = Object.entries(datasets.reduce<Record<string, number>>((a, d) => ((a[d.geo_level] = (a[d.geo_level] ?? 0) + 1), a), {}));
-const arts = articulos();
+const arts = ARTICULOS_ACTIVOS ? articulos() : [];
 const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
 ---
 <Base title="Inicio">
@@ -36,7 +36,7 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
     </div>
   </section>
 
-  <section class="wrap board arts">
+  {arts.length > 0 && <section class="wrap board arts">
     <div class="board-head"><h2>Chile en datos</h2><span class="arts-nav"><button type="button" class="arr" data-d="-1" aria-label="Anteriores">←</button><button type="button" class="arr" data-d="1" aria-label="Siguientes">→</button><a href={`${base}/articulos`}>Todos los artículos</a></span></div>
     <div class="acar" id="acar">
       {arts.map((a) => (
@@ -48,7 +48,7 @@ const sources = [...new Set(datasets.map((d) => d.source_short ?? d.source))];
         </a>
       ))}
     </div>
-  </section>
+  </section>}
 
   <section class="wrap board">
     <div class="board-head"><h2>Últimos datos</h2><a href={`${base}/datos`}>Catálogo completo</a></div>
