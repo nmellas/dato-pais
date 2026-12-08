@@ -12,9 +12,9 @@
   "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sci&menuN1=pensypape&menuN2=penspag",
   "api_url": "https://www.spensiones.cl/apps/loadEstadisticas/siSP.php?id=%2Finf_estadistica%2Fafipen%2Fmensual%2F2026%2F10%2Fm59.xls&menu=sci&menuN1=pensypape&menuN2=penspag&orden=450&ext=.xls",
   "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
-  "citation": "Superintendencia de Pensiones (2026). Total de pensiones pagadas, total país. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "citation": "Superintendencia de Pensiones (2026). Total de pensiones pagadas, total país. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-07.",
   "last_observation": "2026-10",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/sp-pensiones-pagadas-numero-nacional.json",
    "csv": "series/sp-pensiones-pagadas-numero-nacional.csv"

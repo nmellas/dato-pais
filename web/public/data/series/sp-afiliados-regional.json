@@ -12,9 +12,9 @@
   "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sest&menuN1=sistpens&menuN2=afil",
   "api_url": "https://www.spensiones.cl/inf_estadistica/series_afp/afiliados/afiliados_region.xls",
   "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
-  "citation": "Superintendencia de Pensiones (2026). Afiliados por región, series AFP. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-06.",
+  "citation": "Superintendencia de Pensiones (2026). Afiliados por región, series AFP. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-07.",
   "last_observation": "2025",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/sp-afiliados-regional.json",
    "csv": "series/sp-afiliados-regional.csv"

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06",
+ "generado": "2026-12-07",
  "fuentes": {
   "INE": "https://www.ine.gob.cl/inicio/agendaestadistica",
   "Banco Central": "https://www.bcentral.cl/calendario-estadistico"
@@ -13,15 +13,6 @@
    "url": "https://www.bcentral.cl/calendario-estadistico",
    "estimada": true,
    "serie": "bcch-imacec"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:00",
-   "titulo": "Índice de Precios al Consumidor (IPC), período noviembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": "ipc-general-variacion-12m"
   },
   {
    "fecha": "2026-12-10",

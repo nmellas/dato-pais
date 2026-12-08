@@ -1,5 +1,5 @@
 ﻿# fuente: Ministerio de Minería de Chile (https://datos.gob.cl/dataset/produccion-de-cobre-por-region-historico)
-# cita: Ministerio de Minería de Chile (2020). Producción de cobre por región (Histórico). Datos abiertos, datos.gob.cl. Ministerio de Minería, datos.gob.cl/dataset/produccion-de-cobre-por-region-historico. Consultado el 2026-12-06.
+# cita: Ministerio de Minería de Chile (2020). Producción de cobre por región (Histórico). Datos abiertos, datos.gob.cl. Ministerio de Minería, datos.gob.cl/dataset/produccion-de-cobre-por-region-historico. Consultado el 2026-12-07.
 # licencia: Open Data Commons Open Database License (ODbL 1.0), según datos.gob.cl: se permite reutilizar con atribución; las bases derivadas deben compartirse bajo la misma licencia (https://opendatacommons.org/licenses/odbl/1-0/).
 date,value,region_code,region
 2010,229.713,01,Tarapacá

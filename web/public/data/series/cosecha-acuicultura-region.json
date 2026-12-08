@@ -12,9 +12,9 @@
   "source_url": "https://datos.gob.cl/dataset/desembarques-historicos",
   "api_url": "https://datos.gob.cl/dataset/c452874d-0fc6-43f5-b0cb-c4c463a2eb9c/resource/a28f5929-4748-4a96-aa00-5cc0658c363d/download/bd_desembarque.csv",
   "license": "Creative Commons Attribution (según datos.gob.cl)",
-  "citation": "Servicio Nacional de Pesca y Acuicultura (SERNAPESCA) (2026). Desembarques Históricos. Datos abiertos, datos.gob.cl. SERNAPESCA, datos.gob.cl/dataset/desembarques-historicos. Consultado el 2026-12-06.",
+  "citation": "Servicio Nacional de Pesca y Acuicultura (SERNAPESCA) (2026). Desembarques Históricos. Datos abiertos, datos.gob.cl. SERNAPESCA, datos.gob.cl/dataset/desembarques-historicos. Consultado el 2026-12-07.",
   "last_observation": "2023",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "files": {
    "json": "series/cosecha-acuicultura-region.json",
    "csv": "series/cosecha-acuicultura-region.csv"
