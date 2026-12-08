@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://censo2024.ine.gob.cl/estadisticas/)
-# cita: Instituto Nacional de Estadísticas (INE) (2025). Censo de Población y Vivienda 2024, resultados por comuna (planillas D1, D2, D4, D6, V1, V3, P1, P2, P7). INE, https://censo2024.ine.gob.cl/estadisticas/. Consultado el 2026-12-07.
+# cita: Instituto Nacional de Estadísticas (INE) (2025). Censo de Población y Vivienda 2024, resultados por comuna (planillas D1, D2, D4, D6, V1, V3, P1, P2, P7). INE, https://censo2024.ine.gob.cl/estadisticas/. Consultado el 2026-12-08.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value,comuna_code,comuna,region_code
 2024,137764.0,01101,Iquique,01

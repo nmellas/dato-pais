@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion)
-# cita: Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-07.
+# cita: Instituto Nacional de Estadísticas (INE) (2026). Estimaciones y proyecciones de población 2002-2050, base Censo 2024, nivel regional. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estimaciones-y-proyecciones-de-poblacion. Consultado el 2026-12-08.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value,region_code,region
 2002,247906,01,Tarapacá

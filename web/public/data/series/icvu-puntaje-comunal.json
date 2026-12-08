@@ -12,9 +12,9 @@
   "source_url": "https://estudiosurbanos.uc.cl/",
   "api_url": "https://estudiosurbanos.uc.cl/wp-content/uploads/2026/07/DOCUMENTO-ICVU-2025-1.pdf",
   "license": "Informes públicos del Instituto de Estudios Urbanos y Territoriales UC; sin licencia explícita: citar la fuente",
-  "citation": "Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-07.",
+  "citation": "Orellana, A. (ed.), Instituto de Estudios Urbanos y Territoriales UC y Cámara Chilena de la Construcción (2026). Índice de Calidad de Vida Urbana (ICVU), varias ediciones. https://estudiosurbanos.uc.cl/. Consultado el 2026-12-08.",
   "last_observation": "2021",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "files": {
    "json": "series/icvu-puntaje-comunal.json",
    "csv": "series/icvu-puntaje-comunal.csv"

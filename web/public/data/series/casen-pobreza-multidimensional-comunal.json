@@ -12,9 +12,9 @@
   "source_url": "https://observatorio.ministeriodesarrollosocial.gob.cl/pobreza-comunal",
   "api_url": "https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/pobreza-comunal/2015/PLANILLA_Estimaciones_comunales_tasa_pobreza_por_ingresos_multidimensional_2015.xlsx",
   "license": "Datos públicos del Observatorio Social del MDSF (https://observatorio.ministeriodesarrollosocial.gob.cl/); sin licencia explícita: citar la fuente",
-  "citation": "Ministerio de Desarrollo Social y Familia (2026). Pobreza multidimensional comunal, estimaciones SAE de la Encuesta CASEN. Observatorio Social, https://observatorio.ministeriodesarrollosocial.gob.cl/pobreza-comunal. Consultado el 2026-12-07.",
+  "citation": "Ministerio de Desarrollo Social y Familia (2026). Pobreza multidimensional comunal, estimaciones SAE de la Encuesta CASEN. Observatorio Social, https://observatorio.ministeriodesarrollosocial.gob.cl/pobreza-comunal. Consultado el 2026-12-08.",
   "last_observation": "2024",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "files": {
    "json": "series/casen-pobreza-multidimensional-comunal.json",
    "csv": "series/casen-pobreza-multidimensional-comunal.csv"

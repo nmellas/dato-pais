@@ -12,9 +12,9 @@
   "source_url": "https://datos.gob.cl/dataset/capacidad-instalada",
   "api_url": "https://datos.gob.cl/dataset/b850bca4-b6c8-4a58-a15a-676324a1da37/resource/379f068d-5539-47c0-bc36-2b8ba522a77f/download/capacidad-instalada-de-gx.csv",
   "license": "Creative Commons Attribution (según datos.gob.cl)",
-  "citation": "Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-07.",
+  "citation": "Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-08.",
   "last_observation": "2026",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "files": {
    "json": "series/capacidad-ernc-region.json",
    "csv": "series/capacidad-ernc-region.csv"

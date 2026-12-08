@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/EG.ELC.FOSL.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EG.ELC.FOSL.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Electricity production from oil, gas and coal sources (% of total), Chile. World Development Indicators, indicador EG.ELC.FOSL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-07.",
+  "citation": "World Bank (2026). Electricity production from oil, gas and coal sources (% of total), Chile. World Development Indicators, indicador EG.ELC.FOSL.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-08.",
   "last_observation": "2025",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "files": {
    "json": "series/electricidad-fosil-bm.json",
    "csv": "series/electricidad-fosil-bm.csv"
