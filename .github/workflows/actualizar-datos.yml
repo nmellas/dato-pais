@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "actualizador-datos"
           git config user.email "actions@users.noreply.github.com"
-          git add web/public/data
+          git add web/public/data pipeline/manual/esi_agregados.csv
           git diff --cached --quiet || git commit -m "datos: actualización automática $(date -u +%F)"
           # Si alguien subió cambios mientras corría el pipeline, se integra; si chocan, se parte de la última
           # versión de main y se regenera todo con el código actual (así nunca se pisan cambios ajenos).
@@ -40,7 +40,7 @@ jobs:
             git reset --hard origin/main
             python pipeline/run.py
             python pipeline/validate.py
-            git add web/public/data
+            git add web/public/data pipeline/manual/esi_agregados.csv
             git diff --cached --quiet || git commit -m "datos: actualización automática $(date -u +%F)"
           fi
           git push

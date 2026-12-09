@@ -172,6 +172,9 @@ emisiones-gei-total-bm	Emisiones totales de gases de efecto invernadero del paí
 empleo-informal-cepal	Qué parte del empleo es informal. Comparable en América Latina (CEPAL).
 empleo-poblacion-bm	Qué parte de la población de 15 años o más tiene empleo. Comparable entre países (Banco Mundial).
 empleo-vulnerable-bm	Trabajadores por cuenta propia y familiares no remunerados; empleo con menos protección. Comparable entre países (Banco Mundial).
+encla-contratos-indefinidos	Qué parte de los trabajadores de empresas formales tiene contrato indefinido; indicador de estabilidad laboral.
+encla-empresas-trabajo-domingo	Qué parte de las empresas formales hace trabajar a su personal en día domingo.
+encla-trabajadores-domingo	Qué parte de los trabajadores de empresas formales trabaja en día domingo.
 ene-brecha-participacion-nacional	Diferencia en puntos entre la participación laboral de hombres y mujeres; mide la desigualdad de género en el trabajo.
 ene-brecha-participacion-regional	Diferencia en puntos entre la participación laboral de hombres y mujeres en cada región; mide la desigualdad de género en el trabajo.
 ene-desocupacion-hombres-nacional	Porcentaje de los hombres de la fuerza de trabajo que busca empleo y no lo encuentra; es el principal termómetro del mercado laboral.
@@ -204,8 +207,14 @@ ene-participacion-nacional	Porcentaje de las personas en edad de trabajar que tr
 ene-participacion-regional	Porcentaje de las personas en edad de trabajar que trabaja o busca trabajo en cada región; refleja cuánta gente está en el mercado laboral.
 energia-renovable-consumo-bm	Qué parte de la energía consumida es renovable. Comparable entre países (Banco Mundial).
 enusc-victimizacion-violenta-comuna	Porcentaje de hogares que sufrió un delito violento en el año, estimado por comuna.
-esi-ingreso-medio-nacional	Ingreso mensual promedio del trabajo principal de los ocupados (2010-2021).
-esi-ingreso-medio-regional	Ingreso mensual promedio del trabajo principal en cada región (2010-2021); muestra brechas salariales regionales.
+esi-brecha-genero-nacional	Cuánto menos ganan en promedio las mujeres que los hombres, como porcentaje del ingreso de los hombres.
+esi-brecha-genero-regional	Brecha de ingresos entre hombres y mujeres ocupados en cada región, en % del ingreso de los hombres.
+esi-ingreso-mediano-nacional	El sueldo que divide a los ocupados en dos mitades iguales; refleja mejor el ingreso típico que el promedio.
+esi-ingreso-mediano-regional	Ingreso laboral típico (mediana) de los ocupados en cada región; menos sensible a sueldos muy altos.
+esi-ingreso-medio-hombres	Ingreso laboral promedio de los hombres ocupados; compárelo con el de las mujeres para ver la brecha.
+esi-ingreso-medio-mujeres	Ingreso laboral promedio de las mujeres ocupadas; compárelo con el de los hombres para ver la brecha.
+esi-ingreso-medio-nacional	Cuánto gana en promedio al mes una persona ocupada en su trabajo principal; los sueldos altos lo empujan hacia arriba.
+esi-ingreso-medio-regional	Ingreso laboral promedio de los ocupados en cada región, según la encuesta oficial de ingresos del INE.
 esperanza-vida-bm	Años que se espera viva una persona al nacer. Comparable entre países (Banco Mundial).
 esperanza-vida-hombres-bm	Esperanza de vida al nacer de los hombres. Comparable entre países (Banco Mundial).
 esperanza-vida-hombres-region	Esperanza de vida al nacer de los hombres, por región.

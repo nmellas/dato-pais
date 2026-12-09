@@ -1,16 +1,20 @@
-﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/encuesta-suplementaria-de-ingresos)
-# cita: Instituto Nacional de Estadísticas (2026). Encuesta Suplementaria de Ingresos (ESI), ingreso medio mensual nacional 2010-2021. Cuadros estadísticos ESI, ine.gob.cl. Consultado el 2026-12-08.
+﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/encuesta-suplementaria-de-ingresos)
+# cita: Instituto Nacional de Estadísticas (INE) (2026). Encuesta Suplementaria de Ingresos (ESI), microdatos. https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/encuesta-suplementaria-de-ingresos. Consultado el 2026-12-09.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value
-2010,380807.9
-2011,413191.9
-2012,465903.5
-2013,488393.6
-2014,498781.5
-2015,535311.2
-2016,546208.6
-2017,581086.4
-2018,606399.2
-2019,620528.4
+2010,380808.0
+2011,413192.0
+2012,465903.0
+2013,488394.0
+2014,498781.0
+2015,535311.0
+2016,546209.0
+2017,581086.0
+2018,606399.0
+2019,620528.0
 2020,635134.0
-2021,681039.4
+2021,681039.0
+2022,757752.0
+2023,826535.0
+2024,897019.0
+2025,962945.0

@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "id": "encla-trabajadores-domingo",
+  "title": "Trabajadores que laboran en día domingo (ENCLA)",
+  "description": "Porcentaje de los trabajadores que laboran en día domingo. Universo: empresas formales de 5 o más trabajadores contratados directamente, reguladas por el Código del Trabajo; la Encla se levanta cada 2 a 5 años (1998-2023; la de 2023 en conjunto con el INE). ",
+  "topic": "empleo",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "% de trabajadores",
+  "source": "Dirección del Trabajo",
+  "source_short": "DT (Encla)",
+  "source_url": "https://dt.gob.cl/portal/1629/w3-propertyvalue-188830.html",
+  "api_url": "https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf",
+  "license": "Publicación pública de la Dirección del Trabajo; sin licencia explícita: citar la fuente",
+  "citation": "Dirección del Trabajo (2026). Informe de Resultados Encla 2023, Décima Encuesta Laboral. https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf. Consultado el 2026-12-09.",
+  "last_observation": "2023",
+  "updated": "2026-12-09",
+  "files": {
+   "json": "series/encla-trabajadores-domingo.json",
+   "csv": "series/encla-trabajadores-domingo.csv"
+  },
+  "notes": "Las cifras de 2019 y 2023 se refieren a noviembre de 2018 y de 2022; las de 2008-2014, al momento de la encuesta. Valores transcritos del Informe de Resultados Encla 2023 (Empleadores, cuestionario autoaplicado). Olas no equiespaciadas: 1999, 2002, 2004, 2006, 2008, 2011, 2014, 2019 y 2023."
+ },
+ "data": [
+  {
+   "date": "2008",
+   "value": 15.1
+  },
+  {
+   "date": "2011",
+   "value": 24.7
+  },
+  {
+   "date": "2014",
+   "value": 17.6
+  },
+  {
+   "date": "2019",
+   "value": 20.2
+  },
+  {
+   "date": "2023",
+   "value": 16.2
+  }
+ ]
+}

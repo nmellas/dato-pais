@@ -1,0 +1,23 @@
+# ENCLA (Encuesta Laboral, Dirección del Trabajo): indicadores con serie histórica publicados en el Informe de
+# Resultados Encla 2023 (https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf), transcritos a mano y
+# contrastados con el texto del informe. Al publicarse una Encla nueva, agregar su fila.
+indicador,year,value
+contratos_indefinidos,1999,82.8
+contratos_indefinidos,2002,79.5
+contratos_indefinidos,2004,77.1
+contratos_indefinidos,2006,70.0
+contratos_indefinidos,2008,72.2
+contratos_indefinidos,2011,75.5
+contratos_indefinidos,2014,74.8
+contratos_indefinidos,2019,65.7
+contratos_indefinidos,2023,76.6
+empresas_domingo,2008,23.0
+empresas_domingo,2011,21.4
+empresas_domingo,2014,30.4
+empresas_domingo,2019,23.6
+empresas_domingo,2023,26.5
+trabajadores_domingo,2008,15.1
+trabajadores_domingo,2011,24.7
+trabajadores_domingo,2014,17.6
+trabajadores_domingo,2019,20.2
+trabajadores_domingo,2023,16.2

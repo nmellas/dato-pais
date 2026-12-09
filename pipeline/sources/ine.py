@@ -553,7 +553,8 @@ def run_esi():
 
 
 def run():
-    for fn in (run_ene, run_informalidad, run_ipc, run_ipi, run_rem, run_esi):
+    # run_esi (cuadros 2010-2021) quedó reemplazado por sources/esi.py, que calcula 2010-hoy desde los microdatos
+    for fn in (run_ene, run_informalidad, run_ipc, run_ipi, run_rem):
         try:
             fn()
         except Exception as e:
