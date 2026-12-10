@@ -1,5 +1,5 @@
 ﻿# fuente: Ministerio de Educación de Chile, Centro de Estudios (Datos Abiertos) (https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/)
-# cita: Ministerio de Educación de Chile, Centro de Estudios (Datos Abiertos) (2026). Resumen de matrícula por establecimiento educacional, años 2010-2026. Datos Abiertos Mineduc, https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/. Consultado el 2026-12-08.
+# cita: Ministerio de Educación de Chile, Centro de Estudios (Datos Abiertos) (2026). Resumen de matrícula por establecimiento educacional, años 2010-2026. Datos Abiertos Mineduc, https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/. Consultado el 2026-12-10.
 # licencia: Datos Abiertos del Mineduc (https://datosabiertos.mineduc.cl/); publicados bajo la licencia Creative Commons Atribución (CC BY) según el portal, verificar en la página del conjunto de datos
 date,value,comuna_code,comuna,region_code
 2010,135,01101,Iquique,01

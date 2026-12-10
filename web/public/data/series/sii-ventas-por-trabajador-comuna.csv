@@ -1,5 +1,5 @@
 ﻿# fuente: Servicio de Impuestos Internos (https://www.sii.cl/sobre_el_sii/estadisticas_de_empresas.html)
-# cita: Servicio de Impuestos Internos (2026). Estadísticas de Empresas por comuna (PUB_COMU), años comerciales 2005-2025. Servicio de Impuestos Internos, https://www.sii.cl/sobre_el_sii/estadisticas_de_empresas.html. Consultado el 2026-12-08.
+# cita: Servicio de Impuestos Internos (2026). Estadísticas de Empresas por comuna (PUB_COMU), años comerciales 2005-2025. Servicio de Impuestos Internos, https://www.sii.cl/sobre_el_sii/estadisticas_de_empresas.html. Consultado el 2026-12-10.
 # licencia: Información pública del SII (https://www.sii.cl/sobre_el_sii/estadisticas_de_empresas.html); sin licencia explícita: citar la fuente
 date,value,comuna_code,comuna,region_code
 2005,1817.35,01101,Iquique,01

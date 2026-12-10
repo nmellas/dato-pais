@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/SH.DYN.MORT?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SH.DYN.MORT?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Mortality rate, under-5 (per 1,000 live births), Chile. World Development Indicators, indicador SH.DYN.MORT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-08.",
+  "citation": "World Bank (2026). Mortality rate, under-5 (per 1,000 live births), Chile. World Development Indicators, indicador SH.DYN.MORT, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-10.",
   "last_observation": "2024",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/mortalidad-menores-5-bm.json",
    "csv": "series/mortalidad-menores-5-bm.csv"

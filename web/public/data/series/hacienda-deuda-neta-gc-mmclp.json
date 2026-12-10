@@ -12,9 +12,9 @@
   "source_url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/estadisticas",
   "api_url": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/oficina-de-la-deuda-publica/estadisticas/evolucion-de-la-deuda-excel",
   "license": "Información pública del Ministerio de Hacienda (https://www.hacienda.cl); citar la fuente",
-  "citation": "Ministerio de Hacienda (2026). Evolución de la deuda del Gobierno Central, Oficina de la Deuda Pública. Estadísticas de deuda pública, hacienda.cl. Consultado el 2026-12-08.",
+  "citation": "Ministerio de Hacienda (2026). Evolución de la deuda del Gobierno Central, Oficina de la Deuda Pública. Estadísticas de deuda pública, hacienda.cl. Consultado el 2026-12-10.",
   "last_observation": "2024",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/hacienda-deuda-neta-gc-mmclp.json",
    "csv": "series/hacienda-deuda-neta-gc-mmclp.csv"

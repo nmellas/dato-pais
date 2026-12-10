@@ -12,9 +12,9 @@
   "source_url": "https://www.dipres.gob.cl/598/w4-propertyvalue-15494.html",
   "api_url": "https://www.dipres.gob.cl/598/articles-45401_doc_xls_GCT1.xlsx?ts=1779999167",
   "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
-  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, gastos totales, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-08.",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones del Gobierno Central, gastos totales, anual. Estadísticas de las Finanzas Públicas, dipres.gob.cl. Consultado el 2026-12-10.",
   "last_observation": "2025",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/dipres-gc-gastos-totales-mmclp.json",
    "csv": "series/dipres-gc-gastos-totales-mmclp.csv"

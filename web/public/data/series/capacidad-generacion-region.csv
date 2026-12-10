@@ -1,5 +1,5 @@
 ﻿# fuente: Comisión Nacional de Energía (https://datos.gob.cl/dataset/capacidad-instalada)
-# cita: Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-08.
+# cita: Comisión Nacional de Energía (2026). Capacidad Instalada. Datos abiertos, datos.gob.cl. CNE, datos.gob.cl/dataset/capacidad-instalada. Consultado el 2026-12-10.
 # licencia: Creative Commons Attribution (según datos.gob.cl)
 date,value,region_code,region
 2026,493.625,01,Tarapacá

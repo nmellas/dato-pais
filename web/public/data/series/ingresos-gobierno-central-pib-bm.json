@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/GC.REV.XGRT.GD.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.REV.XGRT.GD.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Revenue, excluding grants (% of GDP), Chile. World Development Indicators, indicador GC.REV.XGRT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-08.",
+  "citation": "World Bank (2026). Revenue, excluding grants (% of GDP), Chile. World Development Indicators, indicador GC.REV.XGRT.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-10.",
   "last_observation": "2024",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/ingresos-gobierno-central-pib-bm.json",
    "csv": "series/ingresos-gobierno-central-pib-bm.csv"

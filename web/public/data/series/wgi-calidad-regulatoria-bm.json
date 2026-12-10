@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/GOV_WGI_RQ.EST?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_RQ.EST?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Regulatory Quality - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RQ.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-08.",
+  "citation": "World Bank (2026). Regulatory Quality - Governance estimate (approx. -2.5 to +2.5), Chile. World Development Indicators, indicador GOV_WGI_RQ.EST, última actualización 2026-09-25. World Bank Group. Consultado el 2026-12-10.",
   "last_observation": "2025",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/wgi-calidad-regulatoria-bm.json",
    "csv": "series/wgi-calidad-regulatoria-bm.csv"

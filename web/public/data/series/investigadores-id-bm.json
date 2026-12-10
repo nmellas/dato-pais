@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Researchers in R&D (per million people), Chile. World Development Indicators, indicador SP.POP.SCIE.RD.P6, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-08.",
+  "citation": "World Bank (2026). Researchers in R&D (per million people), Chile. World Development Indicators, indicador SP.POP.SCIE.RD.P6, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-10.",
   "last_observation": "2022",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/investigadores-id-bm.json",
    "csv": "series/investigadores-id-bm.csv"

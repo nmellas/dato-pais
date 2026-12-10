@@ -12,9 +12,9 @@
   "source_url": "https://www.dipres.gob.cl/598/w3-propertyvalue-25270.html",
   "api_url": "https://www.dipres.gob.cl/598/articles-429191_version_Excel.xlsx",
   "license": "Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente",
-  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones Trimestrales del Gobierno Central, ingresos totales. Estadísticas de las Finanzas Públicas, Estadísticas Trimestrales, dipres.gob.cl. Consultado el 2026-12-08.",
+  "citation": "Dirección de Presupuestos (2026). Estado de Operaciones Trimestrales del Gobierno Central, ingresos totales. Estadísticas de las Finanzas Públicas, Estadísticas Trimestrales, dipres.gob.cl. Consultado el 2026-12-10.",
   "last_observation": "2026-Q2",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "files": {
    "json": "series/dipres-gc-ingresos-totales-trimestral.json",
    "csv": "series/dipres-gc-ingresos-totales-trimestral.csv"

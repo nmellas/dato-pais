@@ -1,19 +1,10 @@
 {
- "generado": "2026-12-08",
+ "generado": "2026-12-10",
  "fuentes": {
   "INE": "https://www.ine.gob.cl/inicio/agendaestadistica",
   "Banco Central": "https://www.bcentral.cl/calendario-estadistico"
  },
  "publicaciones": [
-  {
-   "fecha": "2026-12-01",
-   "hora": "08:30",
-   "titulo": "Imacec, período octubre 2026",
-   "fuente": "Banco Central",
-   "url": "https://www.bcentral.cl/calendario-estadistico",
-   "estimada": true,
-   "serie": "bcch-imacec"
-  },
   {
    "fecha": "2026-12-10",
    "hora": "09:00",
