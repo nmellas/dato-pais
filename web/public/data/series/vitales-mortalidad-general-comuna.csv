@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (INE) (https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales)
-# cita: Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-10.
+# cita: Instituto Nacional de Estadísticas (INE) (2026). Anuarios de estadísticas vitales 2010-2023. INE, https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/estadisticas-vitales. Consultado el 2026-12-11.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value,comuna_code,comuna,region_code
 2010,5.51,01101,Iquique,01

@@ -12,9 +12,9 @@
   "source_url": "https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/",
   "api_url": "https://datosabiertos.mineduc.cl/wp-content/uploads/…(Resumen matrícula EE, .rar por año)",
   "license": "Datos Abiertos del Mineduc (https://datosabiertos.mineduc.cl/); publicados bajo la licencia Creative Commons Atribución (CC BY) según el portal, verificar en la página del conjunto de datos",
-  "citation": "Ministerio de Educación de Chile, Centro de Estudios (Datos Abiertos) (2026). Resumen de matrícula por establecimiento educacional, años 2010-2026. Datos Abiertos Mineduc, https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/. Consultado el 2026-12-10.",
+  "citation": "Ministerio de Educación de Chile, Centro de Estudios (Datos Abiertos) (2026). Resumen de matrícula por establecimiento educacional, años 2010-2026. Datos Abiertos Mineduc, https://datosabiertos.mineduc.cl/resumen-de-matricula-por-establecimiento-educacional/. Consultado el 2026-12-11.",
   "last_observation": "2026",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "files": {
    "json": "series/mineduc-pct-matricula-publica-comuna.json",
    "csv": "series/mineduc-pct-matricula-publica-comuna.csv"

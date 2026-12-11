@@ -1,19 +1,10 @@
 {
- "generado": "2026-12-10",
+ "generado": "2026-12-11",
  "fuentes": {
   "INE": "https://www.ine.gob.cl/inicio/agendaestadistica",
   "Banco Central": "https://www.bcentral.cl/calendario-estadistico"
  },
  "publicaciones": [
-  {
-   "fecha": "2026-12-10",
-   "hora": "09:00",
-   "titulo": "Índice de Costos de Transporte (ICT), período noviembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
   {
    "fecha": "2026-12-15",
    "hora": "09:00",

@@ -12,9 +12,9 @@
   "source_url": "https://dt.gob.cl/portal/1629/w3-propertyvalue-188830.html",
   "api_url": "https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf",
   "license": "Publicación pública de la Dirección del Trabajo; sin licencia explícita: citar la fuente",
-  "citation": "Dirección del Trabajo (2026). Informe de Resultados Encla 2023, Décima Encuesta Laboral. https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf. Consultado el 2026-12-10.",
+  "citation": "Dirección del Trabajo (2026). Informe de Resultados Encla 2023, Décima Encuesta Laboral. https://www.dt.gob.cl/portal/1629/articles-127353_recurso_1.pdf. Consultado el 2026-12-11.",
   "last_observation": "2023",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "files": {
    "json": "series/encla-contratos-indefinidos.json",
    "csv": "series/encla-contratos-indefinidos.csv"
