@@ -1,0 +1,132 @@
+﻿# fuente: Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (https://www.fiscaliadechile.cl/persecucion-penal/estadisticas)
+# cita: Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.
+# licencia: Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente
+date,value,region_code,region
+2018,3.7,01,Tarapacá
+2019,6.5,01,Tarapacá
+2020,5.2,01,Tarapacá
+2021,13.5,01,Tarapacá
+2022,12.9,01,Tarapacá
+2023,10.7,01,Tarapacá
+2024,7.9,01,Tarapacá
+2025,3.7,01,Tarapacá
+2018,5.0,02,Antofagasta
+2019,4.6,02,Antofagasta
+2020,7.4,02,Antofagasta
+2021,4.5,02,Antofagasta
+2022,9.6,02,Antofagasta
+2023,8.3,02,Antofagasta
+2024,7.0,02,Antofagasta
+2025,5.4,02,Antofagasta
+2018,5.2,03,Atacama
+2019,3.2,03,Atacama
+2020,2.9,03,Atacama
+2021,4.4,03,Atacama
+2022,8.5,03,Atacama
+2023,7.8,03,Atacama
+2024,8.1,03,Atacama
+2025,6.9,03,Atacama
+2018,3.8,04,Coquimbo
+2019,4.3,04,Coquimbo
+2020,4.9,04,Coquimbo
+2021,3.7,04,Coquimbo
+2022,8.0,04,Coquimbo
+2023,6.0,04,Coquimbo
+2024,5.3,04,Coquimbo
+2025,3.8,04,Coquimbo
+2018,4.1,05,Valparaíso
+2019,4.2,05,Valparaíso
+2020,5.6,05,Valparaíso
+2021,3.4,05,Valparaíso
+2022,7.0,05,Valparaíso
+2023,6.8,05,Valparaíso
+2024,6.7,05,Valparaíso
+2025,5.4,05,Valparaíso
+2018,4.1,06,Libertador General Bernardo O'Higgins
+2019,3.5,06,Libertador General Bernardo O'Higgins
+2020,5.1,06,Libertador General Bernardo O'Higgins
+2021,4.6,06,Libertador General Bernardo O'Higgins
+2022,4.4,06,Libertador General Bernardo O'Higgins
+2023,4.7,06,Libertador General Bernardo O'Higgins
+2024,5.5,06,Libertador General Bernardo O'Higgins
+2025,4.1,06,Libertador General Bernardo O'Higgins
+2018,3.3,07,Maule
+2019,3.6,07,Maule
+2020,4.2,07,Maule
+2021,3.8,07,Maule
+2022,4.5,07,Maule
+2023,4.7,07,Maule
+2024,3.5,07,Maule
+2025,4.3,07,Maule
+2018,3.5,08,Biobío
+2019,4.2,08,Biobío
+2020,5.0,08,Biobío
+2021,4.8,08,Biobío
+2022,7.5,08,Biobío
+2023,6.7,08,Biobío
+2024,6.6,08,Biobío
+2025,5.7,08,Biobío
+2018,4.4,09,La Araucanía
+2019,4.4,09,La Araucanía
+2020,3.6,09,La Araucanía
+2021,3.2,09,La Araucanía
+2022,4.8,09,La Araucanía
+2023,4.1,09,La Araucanía
+2024,4.3,09,La Araucanía
+2025,3.4,09,La Araucanía
+2018,3.6,10,Los Lagos
+2019,4.4,10,Los Lagos
+2020,3.7,10,Los Lagos
+2021,3.8,10,Los Lagos
+2022,5.0,10,Los Lagos
+2023,4.5,10,Los Lagos
+2024,3.1,10,Los Lagos
+2025,4.5,10,Los Lagos
+2018,8.5,11,Aysén del General Carlos Ibáñez del Campo
+2019,8.4,11,Aysén del General Carlos Ibáñez del Campo
+2020,6.5,11,Aysén del General Carlos Ibáñez del Campo
+2021,3.7,11,Aysén del General Carlos Ibáñez del Campo
+2022,2.8,11,Aysén del General Carlos Ibáñez del Campo
+2023,4.6,11,Aysén del General Carlos Ibáñez del Campo
+2024,9.2,11,Aysén del General Carlos Ibáñez del Campo
+2025,8.3,11,Aysén del General Carlos Ibáñez del Campo
+2018,2.3,12,Magallanes y de la Antártica Chilena
+2019,3.4,12,Magallanes y de la Antártica Chilena
+2020,1.1,12,Magallanes y de la Antártica Chilena
+2021,2.8,12,Magallanes y de la Antártica Chilena
+2022,2.2,12,Magallanes y de la Antártica Chilena
+2023,4.9,12,Magallanes y de la Antártica Chilena
+2024,2.7,12,Magallanes y de la Antártica Chilena
+2025,4.3,12,Magallanes y de la Antártica Chilena
+2018,5.3,13,Metropolitana de Santiago
+2019,5.7,13,Metropolitana de Santiago
+2020,7.1,13,Metropolitana de Santiago
+2021,4.9,13,Metropolitana de Santiago
+2022,6.7,13,Metropolitana de Santiago
+2023,6.7,13,Metropolitana de Santiago
+2024,6.6,13,Metropolitana de Santiago
+2025,6.2,13,Metropolitana de Santiago
+2018,3.7,14,Los Ríos
+2019,5.2,14,Los Ríos
+2020,4.4,14,Los Ríos
+2021,4.2,14,Los Ríos
+2022,7.6,14,Los Ríos
+2023,4.4,14,Los Ríos
+2024,5.8,14,Los Ríos
+2025,4.8,14,Los Ríos
+2018,5.8,15,Arica y Parinacota
+2019,5.7,15,Arica y Parinacota
+2020,6.7,15,Arica y Parinacota
+2021,8.6,15,Arica y Parinacota
+2022,17.5,15,Arica y Parinacota
+2023,12.3,15,Arica y Parinacota
+2024,9.9,15,Arica y Parinacota
+2025,10.6,15,Arica y Parinacota
+2018,2.4,16,Ñuble
+2019,2.4,16,Ñuble
+2020,2.7,16,Ñuble
+2021,3.7,16,Ñuble
+2022,4.4,16,Ñuble
+2023,2.7,16,Ñuble
+2024,3.8,16,Ñuble
+2025,2.9,16,Ñuble

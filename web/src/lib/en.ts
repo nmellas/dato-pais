@@ -10,7 +10,7 @@ export const TOPICS: Record<string, string> = {
   empleo: 'Labor', macro: 'Macroeconomy', regional: 'Regional economy', fiscal: 'Public finance', demografia: 'Demography',
   externo: 'External sector', educacion: 'Education', finanzas: 'Finance', precios: 'Prices', vivienda: 'Housing',
   salud: 'Health', desigualdad: 'Inequality and poverty', pensiones: 'Pensions', energia: 'Energy',
-  medioambiente: 'Environment', gobernanza: 'Governance', empresas: 'Firms', social: 'Social',
+  medioambiente: 'Environment', gobernanza: 'Governance', seguridad: 'Crime and safety', empresas: 'Firms', social: 'Social',
 };
 export const SRC_EN: Record<string, string> = {
   INE: 'National Statistics Institute (INE)', BCCh: 'Central Bank of Chile (BCCh)', 'Banco Mundial': 'World Bank', FMI: 'IMF', CEPAL: 'ECLAC (CEPALSTAT)',

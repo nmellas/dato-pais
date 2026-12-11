@@ -30,7 +30,7 @@ export const TOPICS: Record<string, string> = {
   macro: 'Actividad', precios: 'Precios', empleo: 'Empleo', externo: 'Sector externo',
   fiscal: 'Fiscal', regional: 'Actividad regional', social: 'Pobreza y desigualdad',
   salud: 'Salud', educacion: 'Educación', demografia: 'Demografía', energia: 'Energía', medioambiente: 'Medio ambiente',
-  empresas: 'Empresas', finanzas: 'Finanzas y crédito', gobernanza: 'Gobernanza', vivienda: 'Vivienda e infraestructura',
+  empresas: 'Empresas', finanzas: 'Finanzas y crédito', gobernanza: 'Gobernanza', seguridad: 'Seguridad y delitos', vivienda: 'Vivienda e infraestructura',
   pensiones: 'Pensiones', comunal: 'Comunal',
 };
 export const FREQ: Record<string, string> = { A: 'Anual', Q: 'Trimestral', M: 'Mensual', D: 'Diaria' };

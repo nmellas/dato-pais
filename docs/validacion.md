@@ -1,6 +1,6 @@
-# Validación de series (2026-12-09)
+# Validación de series (2026-12-11)
 
-466 series revisadas · 107 con alertas · 0 errores, 110 avisos, 9 info
+472 series revisadas · 109 con alertas · 0 errores, 112 avisos, 9 info
 
 - **areas-protegidas-bm**
   - AVISO: 3 saltos bruscos (ej. _ 2015→2016: 6.8→13.6)
@@ -95,6 +95,8 @@
   - AVISO: 1 saltos bruscos (ej. _ 2020→2021: 2.678e+07→4.843e+07)
 - **hacienda-deuda-neta-gc-pib**
   - AVISO: porcentaje negativo (mín -19.3)
+- **homicidios-tasa-ajustada**
+  - AVISO: 1 saltos bruscos (ej. _ 1973→1974: 11.01→4.54)
 - **icvu-nivel-comunal**
   - AVISO: solo 99 comunas en 2025
 - **icvu-puntaje-comunal**
@@ -140,6 +142,8 @@
   - AVISO: 4 saltos bruscos (ej. _ 2015→2016: 5.569e+04→1.359e+05)
 - **mortalidad-suicidio-bm**
   - AVISO: serie detenida: último dato 2021 (5 años)
+- **muertes-intencion-indeterminada-tasa**
+  - AVISO: 1 saltos bruscos (ej. _ 1973→1974: 55.34→38.36)
 - **mujeres-parlamento-bm**
   - AVISO: 3 saltos bruscos (ej. _ 1997→1998: 7.5→10.83)
 - **nivel-educacional-3_4-region**

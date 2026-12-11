@@ -52,6 +52,7 @@ const PREF: Record<string, string> = {
   inflacion: 'ipc-general-variacion-12m', ipc: 'ipc-general-variacion-12m', 'deuda publica': 'dipres-deuda-bruta-gc-pib', 'deuda fiscal': 'dipres-deuda-bruta-gc-pib',
   desempleo: 'ene-desocupacion-nacional', desocupacion: 'ene-desocupacion-nacional', 'salarios reales': 'ir-real-variacion-12m', sueldos: 'ir-real-variacion-12m',
   pib: 'bcch-pib-real-desest', imacec: 'bcch-imacec', dolar: 'dolar-observado', uf: 'bcch-uf', tpm: 'bcch-tpm', cobre: 'bcch-precio-cobre', pobreza: 'casen-pobreza-ingresos-comunal',
+  homicidios: 'homicidios-consumados-tasa-nacional', homicidio: 'homicidios-consumados-tasa-nacional', 'tasa homicidios': 'homicidios-consumados-tasa-nacional', crimen: 'homicidios-consumados-tasa-nacional', criminalidad: 'homicidios-consumados-tasa-nacional', delincuencia: 'homicidios-consumados-tasa-nacional', asesinatos: 'homicidios-consumados-tasa-nacional',
 };
 // Palabras que solo indican el nivel territorial («por región», «comunal»): no cuentan como tema
 const LEVEL = new Set(['region', 'regiones', 'regional', 'comuna', 'comunas', 'comunal', 'municipio', 'municipal']);

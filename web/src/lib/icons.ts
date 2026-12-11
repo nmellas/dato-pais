@@ -14,6 +14,7 @@ const P: Record<string, string> = {
   empresas: 'M4 21V7l6-3v17M10 21V9l10 3v9M7 9v.01M7 13v.01M7 17v.01M14 14v.01M17 14v.01M14 18v.01M17 18v.01M2 21h20',
   finanzas: 'M3 7h18v10H3zM12 12m-2.5 0a2.5 2.5 0 105 0 2.5 2.5 0 10-5 0M6 10v.01M18 14v.01',
   gobernanza: 'M12 3l8 4v5c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V7l8-4zM9 12l2 2 4-4',
+  seguridad: 'M12 3l9 16H3L12 3zM12 10v4M12 17v.01',
   vivienda: 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5',
   pensiones: 'M8.6 6.6a2 2 0 100-4 2 2 0 000 4zM9.4 8.2c1.4 1.5 1.9 3.3 1.7 5.6M11.1 13.8l-1.6 7.2M11.1 13.8l1.6 7.2M9.8 9.8L6.6 12.6M5.4 21v-8.2c0-1.2 2.2-1.2 2.2 0M10.4 10.2l3.1 2.9M17.6 6.6a2 2 0 100-4 2 2 0 000 4zM17.6 8.6v5.4M17.6 14l-1.4 7M17.6 14l1.4 7M17.6 10.2l-3.6 3M17.6 10.2l2.4 3',
   comunal: 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z',
@@ -29,7 +30,7 @@ const P: Record<string, string> = {
 const C: Record<string, string> = {
   macro: '#1d4ed8', precios: '#e4572e', empleo: '#0b7a75', externo: '#2e86ab', fiscal: '#6a4c93', social: '#d1495b',
   salud: '#ef476f', educacion: '#f2a541', demografia: '#8e44ad', energia: '#e9b310', medioambiente: '#3bb273', empresas: '#2f4858',
-  finanzas: '#c08b2c', gobernanza: '#5c6bc0', vivienda: '#9c6644', pensiones: '#17a398', comunal: '#b5179e', regional: '#0f5c63',
+  finanzas: '#c08b2c', gobernanza: '#5c6bc0', seguridad: '#8d3b3b', vivienda: '#9c6644', pensiones: '#17a398', comunal: '#b5179e', regional: '#0f5c63',
   region: '#0f5c63', comuna: '#b5179e', home: '#111316', map: '#0f5c63', list: '#464b53', book: '#464b53', search: '#464b53',
 };
 export const icon = (k: string, size = 18) =>

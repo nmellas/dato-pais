@@ -40,6 +40,6 @@ def run():
                            "Hogares víctimas de delitos violentos, % (ENUSC, áreas pequeñas) por comuna",
                            "Porcentaje de hogares de la comuna en que algún miembro fue víctima de un delito violento en los últimos "
                            "12 meses, según la definición de delitos violentos de la ENUSC, estimado por el INE.",
-                           "social", "comuna", "A", "% de los hogares", AUTHOR, "INE", PAGE, url, LICENSE, cite,
+                           "seguridad", "comuna", "A", "% de los hogares", AUTHOR, "INE", PAGE, url, LICENSE, cite,
                            {"notes": NOTE})
         L.save_comunal_dataset(meta, rows)

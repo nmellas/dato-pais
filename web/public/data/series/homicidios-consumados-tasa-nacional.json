@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "id": "homicidios-consumados-tasa-nacional",
+  "title": "Tasa de víctimas de homicidios consumados (Fiscalía)",
+  "description": "Víctimas de homicidios consumados por cada 100 mil habitantes, total país. Cifra oficial.",
+  "topic": "seguridad",
+  "geo_level": "pais",
+  "frequency": "A",
+  "unit": "por 100 mil habitantes",
+  "source": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos",
+  "source_short": "Fiscalía",
+  "source_url": "https://www.fiscaliadechile.cl/persecucion-penal/estadisticas",
+  "api_url": "https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf",
+  "license": "Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente",
+  "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.",
+  "last_observation": "2025",
+  "updated": "2026-12-11",
+  "files": {
+   "json": "series/homicidios-consumados-tasa-nacional.json",
+   "csv": "series/homicidios-consumados-tasa-nacional.csv"
+  },
+  "notes": "Cifra oficial de homicidios consumados (Observatorio de Homicidios: Fiscalía, policías, Servicio Médico Legal y Subsecretaría de Prevención del Delito), que concilia las fuentes. Transcrita de las tablas 1 y 2 del informe 2025. La tasa nacional 2018-2024 usa la proyección de población INE base 2024; las tasas regionales, la proyección anterior (el informe anuncia ajustarlas). Incluye homicidios, femicidios y parricidios consumados."
+ },
+ "data": [
+  {
+   "date": "2018",
+   "value": 4.5
+  },
+  {
+   "date": "2019",
+   "value": 4.9
+  },
+  {
+   "date": "2020",
+   "value": 5.8
+  },
+  {
+   "date": "2021",
+   "value": 4.7
+  },
+  {
+   "date": "2022",
+   "value": 6.8
+  },
+  {
+   "date": "2023",
+   "value": 6.3
+  },
+  {
+   "date": "2024",
+   "value": 6.1
+  },
+  {
+   "date": "2025",
+   "value": 5.4
+  }
+ ]
+}

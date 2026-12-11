@@ -245,6 +245,11 @@ hacienda-deuda-bruta-gc-pib	Deuda total del Gobierno Central como % del PIB al c
 hacienda-deuda-neta-gc-mmclp	Deuda del Gobierno Central menos sus activos financieros, en pesos.
 hacienda-deuda-neta-gc-musd	Deuda del Gobierno Central menos sus activos financieros, en dólares.
 hacienda-deuda-neta-gc-pib	Deuda neta de activos como % del PIB; negativa significa que el Estado tiene más ahorros que deudas.
+homicidios-consumados-tasa-nacional	Cifra oficial de víctimas de homicidio por cada 100 mil habitantes, que concilia Fiscalía, policías y SML.
+homicidios-consumados-tasa-regional	Víctimas de homicidio por cada 100 mil habitantes en cada región, según el Observatorio de Homicidios.
+homicidios-consumados-victimas-regional	Número de personas asesinadas cada año en cada región, según la cifra oficial de la Fiscalía.
+homicidios-tasa-ajustada	Serie larga de homicidios corregida por muertes de causa no determinada, para comparar décadas sin el quiebre de 2000.
+homicidios-tasa-oms	Homicidios por cada 100 mil habitantes según los certificados de defunción; serie larga desde 1968, útil para ver tendencias.
 icl-indice	Evolución de lo que cuesta a las empresas cada hora de trabajo (sueldos y otros costos).
 icl-variacion-12m	Cuánto subió en un año el costo por hora de trabajo para las empresas.
 icvu-nivel-comunal	Nivel de calidad de vida urbana de la comuna, de 1 (bajo) a 4 (alto), según el ICVU de la UC y la CChC.
@@ -320,6 +325,7 @@ mortalidad-infantil-bm	Muertes de menores de un año por cada mil nacidos vivos.
 mortalidad-materna-bm	Muertes de mujeres por causas del embarazo o parto por cada 100 mil nacidos vivos. Comparable entre países (Banco Mundial).
 mortalidad-menores-5-bm	Muertes de menores de 5 años por cada mil nacidos vivos. Comparable entre países (Banco Mundial).
 mortalidad-suicidio-bm	Muertes por suicidio por cada 100 mil habitantes; indicador de salud mental. Comparable entre países (Banco Mundial).
+muertes-intencion-indeterminada-tasa	Muertes violentas sin determinar si fueron accidente, suicidio u homicidio; explica el salto de la serie en 2000.
 mujeres-parlamento-bm	Qué parte de los escaños del Congreso ocupan mujeres. Comparable entre países (Banco Mundial).
 natalidad-bm	Nacimientos por cada mil habitantes. Comparable entre países (Banco Mundial).
 nivel-educacional-0t2-region	Adultos de 25 a 64 años que solo llegaron a básica, por región.

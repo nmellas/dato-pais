@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:18:47Z",
+ "generated": "2026-12-11T15:09:51Z",
  "datasets": [
   {
    "id": "acceso-electricidad-bm",
@@ -4621,7 +4621,7 @@
    "id": "enusc-victimizacion-violenta-comuna",
    "title": "Hogares víctimas de delitos violentos, % (ENUSC, áreas pequeñas) por comuna",
    "description": "Porcentaje de hogares de la comuna en que algún miembro fue víctima de un delito violento en los últimos 12 meses, según la definición de delitos violentos de la ENUSC, estimado por el INE.",
-   "topic": "social",
+   "topic": "seguridad",
    "geo_level": "comuna",
    "frequency": "A",
    "unit": "% de los hogares",
@@ -5486,6 +5486,118 @@
     "csv": "series/hacienda-deuda-neta-gc-pib.csv"
    },
    "notes": "Stock de deuda del Gobierno Central al cierre de cada año (Oficina de la Deuda Pública). La planilla agrega al final una fila con un corte intermedio más reciente (fecha completa, p. ej. 30-09-2025) que no se incluye para no mezclar cierres anuales con cortes parciales; la serie trimestral actualizada está en los datasets dipres-deuda-bruta-gc-*. 'Deuda neta' es deuda bruta menos activos financieros del Tesoro según la definición de Hacienda. El % del PIB viene redondeado a 2 decimales en fracción (precisión de 1 punto porcentual), por lo que es poco preciso; para el ratio exacto usar la serie de DIPRES."
+  },
+  {
+   "id": "homicidios-consumados-tasa-nacional",
+   "title": "Tasa de víctimas de homicidios consumados (Fiscalía)",
+   "description": "Víctimas de homicidios consumados por cada 100 mil habitantes, total país. Cifra oficial.",
+   "topic": "seguridad",
+   "geo_level": "pais",
+   "frequency": "A",
+   "unit": "por 100 mil habitantes",
+   "source": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos",
+   "source_short": "Fiscalía",
+   "source_url": "https://www.fiscaliadechile.cl/persecucion-penal/estadisticas",
+   "api_url": "https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf",
+   "license": "Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente",
+   "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.",
+   "last_observation": "2025",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/homicidios-consumados-tasa-nacional.json",
+    "csv": "series/homicidios-consumados-tasa-nacional.csv"
+   },
+   "notes": "Cifra oficial de homicidios consumados (Observatorio de Homicidios: Fiscalía, policías, Servicio Médico Legal y Subsecretaría de Prevención del Delito), que concilia las fuentes. Transcrita de las tablas 1 y 2 del informe 2025. La tasa nacional 2018-2024 usa la proyección de población INE base 2024; las tasas regionales, la proyección anterior (el informe anuncia ajustarlas). Incluye homicidios, femicidios y parricidios consumados."
+  },
+  {
+   "id": "homicidios-consumados-tasa-regional",
+   "title": "Tasa de víctimas de homicidios consumados por región (Fiscalía)",
+   "description": "Víctimas de homicidios consumados por cada 100 mil habitantes en cada región. Cifra oficial.",
+   "topic": "seguridad",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "por 100 mil habitantes",
+   "source": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos",
+   "source_short": "Fiscalía",
+   "source_url": "https://www.fiscaliadechile.cl/persecucion-penal/estadisticas",
+   "api_url": "https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf",
+   "license": "Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente",
+   "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.",
+   "last_observation": "2025",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/homicidios-consumados-tasa-regional.json",
+    "csv": "series/homicidios-consumados-tasa-regional.csv"
+   },
+   "notes": "Cifra oficial de homicidios consumados (Observatorio de Homicidios: Fiscalía, policías, Servicio Médico Legal y Subsecretaría de Prevención del Delito), que concilia las fuentes. Transcrita de las tablas 1 y 2 del informe 2025. La tasa nacional 2018-2024 usa la proyección de población INE base 2024; las tasas regionales, la proyección anterior (el informe anuncia ajustarlas). Incluye homicidios, femicidios y parricidios consumados.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "homicidios-consumados-victimas-regional",
+   "title": "Víctimas de homicidios consumados por región (Fiscalía)",
+   "description": "Número de víctimas de homicidios consumados en cada región. Cifra oficial.",
+   "topic": "seguridad",
+   "geo_level": "region",
+   "frequency": "A",
+   "unit": "víctimas",
+   "source": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos",
+   "source_short": "Fiscalía",
+   "source_url": "https://www.fiscaliadechile.cl/persecucion-penal/estadisticas",
+   "api_url": "https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf",
+   "license": "Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente",
+   "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.",
+   "last_observation": "2025",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/homicidios-consumados-victimas-regional.json",
+    "csv": "series/homicidios-consumados-victimas-regional.csv"
+   },
+   "notes": "Cifra oficial de homicidios consumados (Observatorio de Homicidios: Fiscalía, policías, Servicio Médico Legal y Subsecretaría de Prevención del Delito), que concilia las fuentes. Transcrita de las tablas 1 y 2 del informe 2025. La tasa nacional 2018-2024 usa la proyección de población INE base 2024; las tasas regionales, la proyección anterior (el informe anuncia ajustarlas). Incluye homicidios, femicidios y parricidios consumados.",
+   "region_code_system": "CUT-2"
+  },
+  {
+   "id": "homicidios-tasa-ajustada",
+   "title": "Tasa de homicidios ajustada por muertes de intención no determinada (estimación Dato País)",
+   "description": "Tasa de homicidios por 100 mil habitantes que reparte las muertes de intención no determinada entre homicidios, suicidios y accidentes según el peso de cada uno ese año. Serie comparable desde 1968.",
+   "topic": "seguridad",
+   "geo_level": "pais",
+   "frequency": "A",
+   "unit": "por 100 mil habitantes",
+   "source": "Organización Mundial de la Salud (OMS), con datos de defunciones de Chile",
+   "source_short": "OMS",
+   "source_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "api_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "license": "WHO Mortality Database: uso no comercial citando la fuente (términos de la OMS)",
+   "citation": "Organización Mundial de la Salud (2026). WHO Mortality Database, archivos de datos brutos. https://www.who.int/data/data-collection-tools/who-mortality-database. Consultado el 2026-12-11.",
+   "last_observation": "2023",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/homicidios-tasa-ajustada.json",
+    "csv": "series/homicidios-tasa-ajustada.csv"
+   },
+   "notes": "Estimación de Dato País con datos de la OMS: homicidios + indeterminadas × homicidios / (homicidios + suicidios + accidentes). Es la redistribución proporcional usada por la OMS (Global Health Estimates) y el IHME. Supone que las muertes no determinadas se reparten como las de intención conocida, lo que probablemente subestima los homicidios. Desde 2002 casi no hay muertes no determinadas y la serie coincide con la bruta. Códigos: CIE-8 A148 (1968-1979, incluye intervención legal), CIE-9 B55/E960-E969 (1980-1996) y CIE-10 X85-Y09 (1997 en adelante). Se omite 1955-1967 (CIE-7) porque no separa la intención no determinada y sus cifras saltan entre años. Las cifras de 1973 incluyen muertes asociadas al golpe de Estado registradas como agresión. Las estadísticas vitales registran menos homicidios que la Fiscalía en los años en que ambas existen (2018: 472 muertes por agresión frente a 845 víctimas de homicidio consumado; 2022: 807 frente a 1.330), porque parte de las muertes violentas en investigación queda codificada con otras causas. Sirven para ver la tendencia de largo plazo, no el nivel exacto; para 2018 en adelante, usar la serie de la Fiscalía. "
+  },
+  {
+   "id": "homicidios-tasa-oms",
+   "title": "Tasa de homicidios según estadísticas vitales (OMS)",
+   "description": "Muertes por agresión (homicidios) por cada 100 mil habitantes, según los certificados de defunción que Chile reporta a la Organización Mundial de la Salud.",
+   "topic": "seguridad",
+   "geo_level": "pais",
+   "frequency": "A",
+   "unit": "por 100 mil habitantes",
+   "source": "Organización Mundial de la Salud (OMS), con datos de defunciones de Chile",
+   "source_short": "OMS",
+   "source_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "api_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "license": "WHO Mortality Database: uso no comercial citando la fuente (términos de la OMS)",
+   "citation": "Organización Mundial de la Salud (2026). WHO Mortality Database, archivos de datos brutos. https://www.who.int/data/data-collection-tools/who-mortality-database. Consultado el 2026-12-11.",
+   "last_observation": "2023",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/homicidios-tasa-oms.json",
+    "csv": "series/homicidios-tasa-oms.csv"
+   },
+   "notes": "Códigos: CIE-8 A148 (1968-1979, incluye intervención legal), CIE-9 B55/E960-E969 (1980-1996) y CIE-10 X85-Y09 (1997 en adelante). Se omite 1955-1967 (CIE-7) porque no separa la intención no determinada y sus cifras saltan entre años. Las cifras de 1973 incluyen muertes asociadas al golpe de Estado registradas como agresión. Antes de 2000 miles de muertes violentas se clasificaban como de intención no determinada, lo que produce un quiebre en 2000: para comparar entre décadas usar la tasa ajustada. Las estadísticas vitales registran menos homicidios que la Fiscalía en los años en que ambas existen (2018: 472 muertes por agresión frente a 845 víctimas de homicidio consumado; 2022: 807 frente a 1.330), porque parte de las muertes violentas en investigación queda codificada con otras causas. Sirven para ver la tendencia de largo plazo, no el nivel exacto; para 2018 en adelante, usar la serie de la Fiscalía. "
   },
   {
    "id": "icl-indice",
@@ -7164,6 +7276,28 @@
     "csv": "series/mortalidad-suicidio-bm.csv"
    },
    "compare": "compare/mortalidad-suicidio-bm.json"
+  },
+  {
+   "id": "muertes-intencion-indeterminada-tasa",
+   "title": "Muertes de intención no determinada (OMS)",
+   "description": "Muertes por causas externas sin determinar si fueron accidentales, suicidios u homicidios, por 100 mil habitantes. Muestra el cambio de criterio de codificación que afecta a la serie de homicidios.",
+   "topic": "seguridad",
+   "geo_level": "pais",
+   "frequency": "A",
+   "unit": "por 100 mil habitantes",
+   "source": "Organización Mundial de la Salud (OMS), con datos de defunciones de Chile",
+   "source_short": "OMS",
+   "source_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "api_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+   "license": "WHO Mortality Database: uso no comercial citando la fuente (términos de la OMS)",
+   "citation": "Organización Mundial de la Salud (2026). WHO Mortality Database, archivos de datos brutos. https://www.who.int/data/data-collection-tools/who-mortality-database. Consultado el 2026-12-11.",
+   "last_observation": "2023",
+   "updated": "2026-12-11",
+   "files": {
+    "json": "series/muertes-intencion-indeterminada-tasa.json",
+    "csv": "series/muertes-intencion-indeterminada-tasa.csv"
+   },
+   "notes": "CIE-8 A149, CIE-9 B560 (E980-E989), CIE-10 Y10-Y34. Chile dejó de usar esta categoría en 2000-2001. Códigos: CIE-8 A148 (1968-1979, incluye intervención legal), CIE-9 B55/E960-E969 (1980-1996) y CIE-10 X85-Y09 (1997 en adelante). Se omite 1955-1967 (CIE-7) porque no separa la intención no determinada y sus cifras saltan entre años. Las cifras de 1973 incluyen muertes asociadas al golpe de Estado registradas como agresión. "
   },
   {
    "id": "mujeres-parlamento-bm",
