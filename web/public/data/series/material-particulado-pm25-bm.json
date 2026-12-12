@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). PM2.5 air pollution, mean annual exposure (micrograms per cubic meter), Chile. World Development Indicators, indicador EN.ATM.PM25.MC.M3, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-11.",
+  "citation": "World Bank (2026). PM2.5 air pollution, mean annual exposure (micrograms per cubic meter), Chile. World Development Indicators, indicador EN.ATM.PM25.MC.M3, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-12.",
   "last_observation": "2023",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "files": {
    "json": "series/material-particulado-pm25-bm.json",
    "csv": "series/material-particulado-pm25-bm.csv"

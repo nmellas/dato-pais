@@ -12,9 +12,9 @@
   "source_url": "https://www.fiscaliadechile.cl/persecucion-penal/estadisticas",
   "api_url": "https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf",
   "license": "Publicación pública de la Fiscalía de Chile; sin licencia explícita: citar la fuente",
-  "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-11.",
+  "citation": "Fiscalía de Chile, Centro para la Prevención de Homicidios y Delitos Violentos (2026). Informe de víctimas de homicidios consumados 2025 (Observatorio de Homicidios). https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf. Consultado el 2026-12-12.",
   "last_observation": "2025",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "files": {
    "json": "series/homicidios-consumados-tasa-regional.json",
    "csv": "series/homicidios-consumados-tasa-regional.csv"

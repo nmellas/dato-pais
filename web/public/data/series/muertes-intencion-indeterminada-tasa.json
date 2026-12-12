@@ -12,9 +12,9 @@
   "source_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
   "api_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
   "license": "WHO Mortality Database: uso no comercial citando la fuente (términos de la OMS)",
-  "citation": "Organización Mundial de la Salud (2026). WHO Mortality Database, archivos de datos brutos. https://www.who.int/data/data-collection-tools/who-mortality-database. Consultado el 2026-12-11.",
+  "citation": "Organización Mundial de la Salud (2026). WHO Mortality Database, archivos de datos brutos. https://www.who.int/data/data-collection-tools/who-mortality-database. Consultado el 2026-12-12.",
   "last_observation": "2023",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "files": {
    "json": "series/muertes-intencion-indeterminada-tasa.json",
    "csv": "series/muertes-intencion-indeterminada-tasa.csv"
