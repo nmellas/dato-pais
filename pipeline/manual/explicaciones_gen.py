@@ -150,6 +150,7 @@ E = {
 'encla-contratos-indefinidos': 'Qué parte de los trabajadores de empresas formales tiene contrato indefinido; indicador de estabilidad laboral.',
 'encla-empresas-trabajo-domingo': 'Qué parte de las empresas formales hace trabajar a su personal en día domingo.',
 'encla-trabajadores-domingo': 'Qué parte de los trabajadores de empresas formales trabaja en día domingo.',
+'homicidios-tasa-serie-larga': 'La mejor serie para comparar la violencia homicida entre décadas: corrige los cambios en cómo se codificaban las muertes y empalma con la cifra oficial reciente.',
 'homicidios-tasa-oms': 'Homicidios por cada 100 mil habitantes según los certificados de defunción; serie larga desde 1968, útil para ver tendencias.',
 'homicidios-tasa-ajustada': 'Serie larga de homicidios corregida por muertes de causa no determinada, para comparar décadas sin el quiebre de 2000.',
 'muertes-intencion-indeterminada-tasa': 'Muertes violentas sin determinar si fueron accidente, suicidio u homicidio; explica el salto de la serie en 2000.',

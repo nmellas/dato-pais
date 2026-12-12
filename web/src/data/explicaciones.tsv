@@ -250,6 +250,7 @@ homicidios-consumados-tasa-regional	Víctimas de homicidio por cada 100 mil habi
 homicidios-consumados-victimas-regional	Número de personas asesinadas cada año en cada región, según la cifra oficial de la Fiscalía.
 homicidios-tasa-ajustada	Serie larga de homicidios corregida por muertes de causa no determinada, para comparar décadas sin el quiebre de 2000.
 homicidios-tasa-oms	Homicidios por cada 100 mil habitantes según los certificados de defunción; serie larga desde 1968, útil para ver tendencias.
+homicidios-tasa-serie-larga	La mejor serie para comparar la violencia homicida entre décadas: corrige los cambios en cómo se codificaban las muertes y empalma con la cifra oficial reciente.
 icl-indice	Evolución de lo que cuesta a las empresas cada hora de trabajo (sueldos y otros costos).
 icl-variacion-12m	Cuánto subió en un año el costo por hora de trabajo para las empresas.
 icvu-nivel-comunal	Nivel de calidad de vida urbana de la comuna, de 1 (bajo) a 4 (alto), según el ICVU de la UC y la CChC.

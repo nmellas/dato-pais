@@ -81,6 +81,10 @@ def run():
 
     fis = _rows(FISC)
     nat = [{"date": r["year"], "value": float(r["tasa"])} for r in fis if r["region"] == "Total nacional"]
+    try:
+        _empalme(_rows(OMS), pop, nat, who_cite)
+    except Exception as e:
+        c.record_error(NAME, f"homicidios-tasa-serie-larga: {e}")
     reg_t, reg_v = [], []
     for r in fis:
         code = R.region_code(r["region"])
@@ -112,3 +116,57 @@ def run():
             c.save_dataset(meta, rows)
         except Exception as e:
             c.record_error(NAME, f"{id_}: {e}")
+
+
+PRE, POST, CUT = (1997, 1998, 1999), (2002, 2003, 2004), 2016
+
+
+def _empalme(oms, pop, nat, who_cite):
+    """Serie larga 1968-hoy con dos correcciones metodológicas:
+    a) Reclasificación de 2000-2001: calibra qué parte de las muertes de intención no determinada eran homicidios con el
+       propio quiebre. Entre 1997-99 y 2002-04 las indeterminadas cayeron en dU y los homicidios subieron en dH; las
+       indeterminadas resultan m veces más probables de ser homicidio que una muerte externa de intención conocida.
+       H* = H + m · H/(H+S+A) · U.
+    b) Desde 2017 las estadísticas vitales registran cada vez menos homicidios (parte queda con otras causas mientras se
+       investigan), mientras policías, Fiscalía y UNODC muestran un alza: se usa la estadística vital hasta 2016, la cifra
+       oficial de la Fiscalía desde 2018 y 2017 se interpola."""
+    R_ = {int(r["year"]): {k: int(v) for k, v in r.items() if k != "year"} for r in oms}
+    share = lambda r: r["homicidio"] / (r["homicidio"] + r["suicidio"] + r["accidentes"])
+    avg = lambda ys, k: sum(R_[y][k] for y in ys) / len(ys)
+    dH = avg(POST, "homicidio") - avg(PRE, "homicidio")
+    dU = avg(PRE, "indeterminada") - avg(POST, "indeterminada")
+    m = (dH / dU) / (sum(share(R_[y]) for y in PRE) / len(PRE))
+    out = {}
+    for y, r in sorted(R_.items()):
+        if y > CUT or not pop.get(str(y)):
+            continue
+        out[y] = round((r["homicidio"] + m * share(r) * r["indeterminada"]) / pop[str(y)] * 1e5, 2)
+    fis = {int(r["date"]): r["value"] for r in nat}
+    out[CUT + 1] = round((out[CUT] + fis[CUT + 2]) / 2, 2)
+    out.update(fis)
+    rows = [{"date": str(y), "value": v} for y, v in sorted(out.items())]
+    notes = (f"Estimación de Dato País. 1968-{CUT}: muertes por agresión de las estadísticas vitales (OMS) más una parte de "
+             f"las muertes de intención no determinada. Esa parte se calibra con el cambio de codificación de 2000-2001: entre "
+             f"1997-99 y 2002-04 las muertes indeterminadas bajaron en {dU:,.0f} al año y los homicidios subieron en {dH:,.0f}, "
+             f"lo que implica que una muerte indeterminada era {m:.2f} veces más probable de ser homicidio que una muerte externa "
+             f"de intención conocida. Fórmula: homicidios + {m:.2f} × indeterminadas × homicidios / (homicidios + suicidios + "
+             f"accidentes). Con eso la serie no salta en 2000. {CUT + 1}: promedio de {CUT} y {CUT + 2} (UNODC registra 4,2). "
+             f"{CUT + 2} en adelante: cifra oficial de la Fiscalía (Observatorio de Homicidios). Desde 2017 las estadísticas "
+             f"vitales dejan de servir: registran cada vez menos homicidios (2018: 472 frente a 845 de la Fiscalía) mientras "
+             f"todas las demás fuentes suben. Límites: supone que la composición de las muertes indeterminadas fue estable; en "
+             f"los años 70 y 80, con miles de indeterminadas al año, la corrección pesa mucho y el nivel es incierto (la "
+             f"redistribución proporcional estándar, serie homicidios-tasa-ajustada, da un piso más bajo). CIE-8 (1968-1979) "
+             f"incluye muertes por intervención legal; 1973 incluye muertes asociadas al golpe de Estado. Poblaciones: Banco "
+             f"Mundial hasta {CUT}, INE desde {CUT + 2}.")
+    meta = c.make_meta("homicidios-tasa-serie-larga",
+                       "Tasa de homicidios 1968-hoy, serie larga corregida (estimación Dato País)",
+                       "Homicidios por cada 100 mil habitantes desde 1968, corregida por los cambios de codificación de las "
+                       "estadísticas vitales y empalmada con la cifra oficial de la Fiscalía desde 2018. Es la serie para "
+                       "comparar décadas.",
+                       "seguridad", "pais", "A", "por 100 mil habitantes",
+                       "Dato País con datos de la OMS (estadísticas vitales de Chile) y la Fiscalía de Chile", "Dato País",
+                       WHO_PAGE, WHO_PAGE, "Datos derivados: citar a Dato País y a las fuentes (OMS y Fiscalía de Chile)",
+                       c.citation("Dato País", "Tasa de homicidios 1968-hoy, serie larga corregida, con datos de la OMS y la "
+                                  "Fiscalía de Chile", "https://datopais.cl/datos/homicidios-tasa-serie-larga/"),
+                       {"notes": notes, "parametro_m": round(m, 4)})
+    c.save_dataset(meta, rows)
