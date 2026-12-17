@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GNS.ICTR.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Gross savings (% of GDP), Chile. World Development Indicators, indicador NY.GNS.ICTR.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Gross savings (% of GDP), Chile. World Development Indicators, indicador NY.GNS.ICTR.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/ahorro-bruto-pib-bm.json",
    "csv": "series/ahorro-bruto-pib-bm.csv"
@@ -24,67 +24,67 @@
  "data": [
   {
    "date": "1975",
-   "value": 9.81485083656659
+   "value": 9.81485083730598
   },
   {
    "date": "1976",
-   "value": 15.9254935102652
+   "value": 15.925493512529
   },
   {
    "date": "1977",
-   "value": 12.6173240630936
+   "value": 12.6173240633825
   },
   {
    "date": "1978",
-   "value": 14.0644597597675
+   "value": 14.0644597598017
   },
   {
    "date": "1979",
-   "value": 14.0901881655882
+   "value": 14.0901881651713
   },
   {
    "date": "1980",
-   "value": 15.645012028529
+   "value": 15.6450120308896
   },
   {
    "date": "1981",
-   "value": 9.64265562608715
+   "value": 9.64265562343181
   },
   {
    "date": "1982",
-   "value": 2.92244597240621
+   "value": 2.92244596969445
   },
   {
    "date": "1983",
-   "value": 7.10965709177104
+   "value": 7.10965709367237
   },
   {
    "date": "1984",
-   "value": 8.44229747143688
+   "value": 8.44229747372281
   },
   {
    "date": "1985",
-   "value": 10.3348110690643
+   "value": 10.3348110677388
   },
   {
    "date": "1986",
-   "value": 13.5107811453806
+   "value": 13.5107811451269
   },
   {
    "date": "1987",
-   "value": 19.1512186220786
+   "value": 19.1512186225551
   },
   {
    "date": "1988",
-   "value": 23.2152038793943
+   "value": 23.2152038794743
   },
   {
    "date": "1989",
-   "value": 24.2894795957918
+   "value": 24.2894795958152
   },
   {
    "date": "1990",
-   "value": 24.3290776390403
+   "value": 24.3290776383077
   },
   {
    "date": "1991",

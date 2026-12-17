@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.PCAP.CD?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). GDP per capita (current US$), Chile. World Development Indicators, indicador NY.GDP.PCAP.CD, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). GDP per capita (current US$), Chile. World Development Indicators, indicador NY.GDP.PCAP.CD, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/pib-per-capita-usd-bm.json",
    "csv": "series/pib-per-capita-usd-bm.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 516.487539077836
+   "value": 516.487539076241
   },
   {
    "date": "1961",
-   "value": 594.436306222113
+   "value": 594.436306227149
   },
   {
    "date": "1962",
-   "value": 678.584336588862
+   "value": 678.584336594339
   },
   {
    "date": "1963",
-   "value": 657.719196593697
+   "value": 657.719196596303
   },
   {
    "date": "1964",
-   "value": 685.970202891974
+   "value": 685.970202900249
   },
   {
    "date": "1965",
-   "value": 686.123541995524
+   "value": 686.123541984963
   },
   {
    "date": "1966",
-   "value": 790.361773771396
+   "value": 790.361773773087
   },
   {
    "date": "1967",
-   "value": 764.265128656993
+   "value": 764.265128661077
   },
   {
    "date": "1968",
-   "value": 765.847401648627
+   "value": 765.847401649464
   },
   {
    "date": "1969",
-   "value": 873.581889905917
+   "value": 873.581889900091
   },
   {
    "date": "1970",
-   "value": 940.648345061287
+   "value": 940.648345062061
   },
   {
    "date": "1971",
-   "value": 1098.91469956231
+   "value": 1098.91469958676
   },
   {
    "date": "1972",
-   "value": 1185.04994801594
+   "value": 1185.04994799336
   },
   {
    "date": "1973",
-   "value": 1666.99542750899
+   "value": 1666.99542752133
   },
   {
    "date": "1974",
-   "value": 1578.5836760852
+   "value": 1578.58367608684
   },
   {
    "date": "1975",
-   "value": 732.054406775965
+   "value": 732.054406781967
   },
   {
    "date": "1976",
-   "value": 970.957314866348
+   "value": 970.957314892492
   },
   {
    "date": "1977",
-   "value": 1296.86854720323
+   "value": 1296.86854720751
   },
   {
    "date": "1978",
-   "value": 1465.45605636916
+   "value": 1465.45605636975
   },
   {
    "date": "1979",
-   "value": 1962.08185606537
+   "value": 1962.08185605585
   },
   {
    "date": "1980",
-   "value": 2570.84311890682
+   "value": 2570.84311897877
   },
   {
    "date": "1981",
-   "value": 3012.3447816477
+   "value": 3012.34478155917
   },
   {
    "date": "1982",
-   "value": 1663.28043251256
+   "value": 1663.2804324661
   },
   {
    "date": "1983",
-   "value": 1715.40345654344
+   "value": 1715.40345657855
   },
   {
    "date": "1984",
-   "value": 1636.22476246476
+   "value": 1636.22476250561
   },
   {
    "date": "1985",
-   "value": 1446.80604557863
+   "value": 1446.80604555724
   },
   {
    "date": "1986",
-   "value": 1524.97809458987
+   "value": 1524.97809458539
   },
   {
    "date": "1987",
-   "value": 1767.41389670161
+   "value": 1767.41389671203
   },
   {
    "date": "1988",
-   "value": 2013.53987790886
+   "value": 2013.53987791096
   },
   {
    "date": "1989",
-   "value": 2277.84764297202
+   "value": 2277.84764297272
   },
   {
    "date": "1990",
-   "value": 2487.76829657299
+   "value": 2487.76829661346
   },
   {
    "date": "1991",

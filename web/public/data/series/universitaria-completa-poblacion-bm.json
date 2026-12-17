@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/SE.TER.CUAT.BA.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.TER.CUAT.BA.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.TER.CUAT.BA.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
-  "last_observation": "2024",
-  "updated": "2026-12-16",
+  "citation": "World Bank (2026). Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.TER.CUAT.BA.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
+  "last_observation": "2025",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/universitaria-completa-poblacion-bm.json",
    "csv": "series/universitaria-completa-poblacion-bm.csv"
@@ -23,7 +23,7 @@
  "data": [
   {
    "date": "2010",
-   "value": 12.951148798926
+   "value": 11.561936378479
   },
   {
    "date": "2011",
@@ -31,7 +31,7 @@
   },
   {
    "date": "2012",
-   "value": 14.042525992784
+   "value": 12.8232202529907
   },
   {
    "date": "2013",
@@ -39,7 +39,7 @@
   },
   {
    "date": "2014",
-   "value": 15.2283789799715
+   "value": 13.4830589294434
   },
   {
    "date": "2015",
@@ -47,7 +47,7 @@
   },
   {
    "date": "2016",
-   "value": 15.7262938444243
+   "value": 13.8344087600708
   },
   {
    "date": "2017",
@@ -55,31 +55,35 @@
   },
   {
    "date": "2018",
-   "value": 17.8410684297064
+   "value": 17.8410682678223
   },
   {
    "date": "2019",
-   "value": 18.5991363585684
+   "value": 18.5991363525391
   },
   {
    "date": "2020",
-   "value": 19.1731123093964
+   "value": 19.1731128692627
   },
   {
    "date": "2021",
-   "value": 19.6066035468373
+   "value": 19.6066036224365
   },
   {
    "date": "2022",
-   "value": 20.2839308500317
+   "value": 20.2839317321777
   },
   {
    "date": "2023",
-   "value": 21.5449905281817
+   "value": 21.5449905395508
   },
   {
    "date": "2024",
-   "value": 22.2672369170038
+   "value": 22.2672367095947
+  },
+  {
+   "date": "2025",
+   "value": 23.4334850311279
   }
  ]
 }

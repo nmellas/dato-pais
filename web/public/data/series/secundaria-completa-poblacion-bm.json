@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/SE.SEC.CUAT.UP.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/SE.SEC.CUAT.UP.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.SEC.CUAT.UP.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative), Chile. World Development Indicators, indicador SE.SEC.CUAT.UP.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2024",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/secundaria-completa-poblacion-bm.json",
    "csv": "series/secundaria-completa-poblacion-bm.csv"
@@ -23,11 +23,11 @@
  "data": [
   {
    "date": "2000",
-   "value": 43.9
+   "value": 44.4000015258789
   },
   {
    "date": "2003",
-   "value": 45.9
+   "value": 46.2000007629395
   },
   {
    "date": "2004",
@@ -35,7 +35,7 @@
   },
   {
    "date": "2006",
-   "value": 47.2
+   "value": 47.4000015258789
   },
   {
    "date": "2007",
@@ -47,7 +47,7 @@
   },
   {
    "date": "2009",
-   "value": 52.3
+   "value": 52.4000015258789
   },
   {
    "date": "2010",
@@ -59,7 +59,7 @@
   },
   {
    "date": "2012",
-   "value": 57.9416809165017
+   "value": 55.2871170043945
   },
   {
    "date": "2013",
@@ -67,7 +67,7 @@
   },
   {
    "date": "2014",
-   "value": 60.3100448821158
+   "value": 57.6265716552734
   },
   {
    "date": "2015",
@@ -75,7 +75,7 @@
   },
   {
    "date": "2016",
-   "value": 62.4565158145167
+   "value": 58.7138252258301
   },
   {
    "date": "2017",
@@ -83,31 +83,19 @@
   },
   {
    "date": "2018",
-   "value": 65.7721194585188
-  },
-  {
-   "date": "2019",
-   "value": 66.8381594272598
+   "value": 61.8307189941406
   },
   {
    "date": "2020",
-   "value": 65.3
-  },
-  {
-   "date": "2021",
-   "value": 66.9972330056142
+   "value": 65.8000030517578
   },
   {
    "date": "2022",
-   "value": 66.6
-  },
-  {
-   "date": "2023",
-   "value": 68.4254952608668
+   "value": 66.9000015258789
   },
   {
    "date": "2024",
-   "value": 69.8416178051439
+   "value": 70.4192962646484
   }
  ]
 }

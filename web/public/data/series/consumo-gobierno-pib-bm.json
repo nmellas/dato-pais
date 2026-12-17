@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NE.CON.GOVT.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.CON.GOVT.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). General government final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.GOVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). General government final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.GOVT.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/consumo-gobierno-pib-bm.json",
    "csv": "series/consumo-gobierno-pib-bm.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 10.1146016895521
+   "value": 10.1146016895834
   },
   {
    "date": "1961",
-   "value": 10.2864269214559
+   "value": 10.2864269213687
   },
   {
    "date": "1962",
-   "value": 10.8534895170964
+   "value": 10.8534895170088
   },
   {
    "date": "1963",
-   "value": 9.43679293917388
+   "value": 9.4367929391365
   },
   {
    "date": "1964",
-   "value": 9.38332486221785
+   "value": 9.38332486210466
   },
   {
    "date": "1965",
-   "value": 10.5862959153536
+   "value": 10.5862959155165
   },
   {
    "date": "1966",
-   "value": 11.0832318362616
+   "value": 11.0832318362379
   },
   {
    "date": "1967",
-   "value": 11.0427642594757
+   "value": 11.0427642594167
   },
   {
    "date": "1968",
-   "value": 10.9453467271762
+   "value": 10.9453467271643
   },
   {
    "date": "1969",
-   "value": 10.9933698714913
+   "value": 10.9933698715646
   },
   {
    "date": "1970",
-   "value": 12.6290298385293
+   "value": 12.6290298385189
   },
   {
    "date": "1971",
-   "value": 15.0914873240779
+   "value": 15.091487323742
   },
   {
    "date": "1972",
-   "value": 15.7830002828936
+   "value": 15.7830002831943
   },
   {
    "date": "1973",
-   "value": 12.8386679778726
+   "value": 12.8386679777776
   },
   {
    "date": "1974",
-   "value": 15.3897098140475
+   "value": 15.3897098140315
   },
   {
    "date": "1975",
-   "value": 15.3025376505533
+   "value": 15.3025376504278
   },
   {
    "date": "1976",
-   "value": 13.7352387934816
+   "value": 13.7352387931118
   },
   {
    "date": "1977",
-   "value": 14.2601959217171
+   "value": 14.26019592167
   },
   {
    "date": "1978",
-   "value": 14.0940589903923
+   "value": 14.0940589903867
   },
   {
    "date": "1979",
-   "value": 14.0112111007142
+   "value": 14.0112111007822
   },
   {
    "date": "1980",
-   "value": 12.2166773916254
+   "value": 12.2166773912835
   },
   {
    "date": "1981",
-   "value": 12.7356829021064
+   "value": 12.7356829024807
   },
   {
    "date": "1982",
-   "value": 15.6340361276741
+   "value": 15.6340361281108
   },
   {
    "date": "1983",
-   "value": 14.1636348416364
+   "value": 14.1636348413465
   },
   {
    "date": "1984",
-   "value": 13.2669344065851
+   "value": 13.2669344062539
   },
   {
    "date": "1985",
-   "value": 12.0805421228048
+   "value": 12.0805421229834
   },
   {
    "date": "1986",
-   "value": 12.3838586339209
+   "value": 12.3838586339572
   },
   {
    "date": "1987",
-   "value": 10.7112167712405
+   "value": 10.7112167711774
   },
   {
    "date": "1988",
-   "value": 10.3118731676958
+   "value": 10.3118731676851
   },
   {
    "date": "1989",
-   "value": 10.0320275581749
+   "value": 10.0320275581718
   },
   {
    "date": "1990",
-   "value": 9.66986420713209
+   "value": 9.66986420697477
   },
   {
    "date": "1991",

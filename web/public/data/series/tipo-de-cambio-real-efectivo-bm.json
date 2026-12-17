@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/PX.REX.REER?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/PX.REX.REER?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Real effective exchange rate index (2010 = 100), Chile. World Development Indicators, indicador PX.REX.REER, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Real effective exchange rate index (2010 = 100), Chile. World Development Indicators, indicador PX.REX.REER, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/tipo-de-cambio-real-efectivo-bm.json",
    "csv": "series/tipo-de-cambio-real-efectivo-bm.csv"
@@ -23,187 +23,187 @@
  "data": [
   {
    "date": "1980",
-   "value": 163.959551967858
+   "value": 163.949477928653
   },
   {
    "date": "1981",
-   "value": 194.367754114073
+   "value": 194.356180671508
   },
   {
    "date": "1982",
-   "value": 175.295661011015
+   "value": 175.285042114538
   },
   {
    "date": "1983",
-   "value": 143.562725980123
+   "value": 143.554200897985
   },
   {
    "date": "1984",
-   "value": 142.39148535591
+   "value": 142.3830224375
   },
   {
    "date": "1985",
-   "value": 120.477800453177
+   "value": 120.470712642532
   },
   {
    "date": "1986",
-   "value": 101.410399814149
+   "value": 101.4043396201
   },
   {
    "date": "1987",
-   "value": 93.136229744531
+   "value": 93.130825215988
   },
   {
    "date": "1988",
-   "value": 87.48399027647
+   "value": 87.4789621818582
   },
   {
    "date": "1989",
-   "value": 89.8715808535664
+   "value": 89.8663338188856
   },
   {
    "date": "1990",
-   "value": 86.1957105841281
+   "value": 86.1906485639786
   },
   {
    "date": "1991",
-   "value": 88.2687817519607
+   "value": 88.263594982522
   },
   {
    "date": "1992",
-   "value": 93.2839836120731
+   "value": 93.2785577352768
   },
   {
    "date": "1993",
-   "value": 95.1180588790585
+   "value": 95.1126885087166
   },
   {
    "date": "1994",
-   "value": 98.4385456135115
+   "value": 98.4330064845297
   },
   {
    "date": "1995",
-   "value": 104.383106323688
+   "value": 104.377173762838
   },
   {
    "date": "1996",
-   "value": 106.918761859323
+   "value": 106.918725642317
   },
   {
    "date": "1997",
-   "value": 114.74863127551
+   "value": 114.748593498871
   },
   {
    "date": "1998",
-   "value": 112.706960682915
+   "value": 112.707018715549
   },
   {
    "date": "1999",
-   "value": 107.342875191121
+   "value": 107.342778029499
   },
   {
    "date": "2000",
-   "value": 106.483023557155
+   "value": 106.483304385909
   },
   {
    "date": "2001",
-   "value": 95.9238009609789
+   "value": 95.9238456367828
   },
   {
    "date": "2002",
-   "value": 91.654425736652
+   "value": 91.6545716010363
   },
   {
    "date": "2003",
-   "value": 86.2074316885334
+   "value": 86.2076466211776
   },
   {
    "date": "2004",
-   "value": 91.0318568106385
+   "value": 91.0301823666373
   },
   {
    "date": "2005",
-   "value": 96.3172084828974
+   "value": 96.3157865705164
   },
   {
    "date": "2006",
-   "value": 100.133252861801
+   "value": 100.132115429035
   },
   {
    "date": "2007",
-   "value": 97.5084058115047
+   "value": 97.5069650302583
   },
   {
    "date": "2008",
-   "value": 98.2630967966285
+   "value": 98.261773645924
   },
   {
    "date": "2009",
-   "value": 95.1363544321351
+   "value": 95.1354347965781
   },
   {
    "date": "2010",
-   "value": 100
+   "value": 99.9999999999999
   },
   {
    "date": "2011",
-   "value": 100.703990808644
+   "value": 100.704694044159
   },
   {
    "date": "2012",
-   "value": 102.890588703552
+   "value": 102.891502399002
   },
   {
    "date": "2013",
-   "value": 101.353276422917
+   "value": 101.369847038554
   },
   {
    "date": "2014",
-   "value": 91.8721011206972
+   "value": 91.8870461890683
   },
   {
    "date": "2015",
-   "value": 90.9854179026281
+   "value": 91.0001724925935
   },
   {
    "date": "2016",
-   "value": 92.6201676283826
+   "value": 92.635020403632
   },
   {
    "date": "2017",
-   "value": 95.7670112671482
+   "value": 95.782380002676
   },
   {
    "date": "2018",
-   "value": 97.0386947345187
+   "value": 97.0542009303217
   },
   {
    "date": "2019",
-   "value": 92.1400976281101
+   "value": 92.1549325870492
   },
   {
    "date": "2020",
-   "value": 84.6580956191166
+   "value": 84.6717934643424
   },
   {
    "date": "2021",
-   "value": 87.5300029281697
+   "value": 87.54419203531
   },
   {
    "date": "2022",
-   "value": 84.4065733735881
+   "value": 84.419709421681
   },
   {
    "date": "2023",
-   "value": 91.8379677099935
+   "value": 91.8513183749311
   },
   {
    "date": "2024",
-   "value": 84.0800545787235
+   "value": 84.090533408708
   },
   {
    "date": "2025",
-   "value": 84.5565760209984
+   "value": 84.5697175242182
   }
  ]
 }

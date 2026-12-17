@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Research and development expenditure (% of GDP), Chile. World Development Indicators, indicador GB.XPD.RSDV.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Research and development expenditure (% of GDP), Chile. World Development Indicators, indicador GB.XPD.RSDV.GD.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2022",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/gasto-id-pib-bm.json",
    "csv": "series/gasto-id-pib-bm.csv"
@@ -48,7 +48,7 @@
   },
   {
    "date": "2013",
-   "value": 0.39031
+   "value": 0.3903
   },
   {
    "date": "2014",
@@ -72,19 +72,19 @@
   },
   {
    "date": "2019",
-   "value": 0.34243
+   "value": 0.3424
   },
   {
    "date": "2020",
-   "value": 0.33525
+   "value": 0.33517
   },
   {
    "date": "2021",
-   "value": 0.36063
+   "value": 0.36042
   },
   {
    "date": "2022",
-   "value": 0.39205
+   "value": 0.39221
   }
  ]
 }

@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/GC.XPN.TOTL.GD.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/GC.XPN.TOTL.GD.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Expense (% of GDP), Chile. World Development Indicators, indicador GC.XPN.TOTL.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Expense (% of GDP), Chile. World Development Indicators, indicador GC.XPN.TOTL.GD.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2023",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/gasto-gobierno-central-pib-bm.json",
    "csv": "series/gasto-gobierno-central-pib-bm.csv"
@@ -25,79 +25,79 @@
  "data": [
   {
    "date": "1972",
-   "value": 31.8448459789964
+   "value": 31.8448459796033
   },
   {
    "date": "1973",
-   "value": 25.9126676776096
+   "value": 25.9126676774179
   },
   {
    "date": "1974",
-   "value": 23.4956410236158
+   "value": 23.4956410235913
   },
   {
    "date": "1975",
-   "value": 27.0326830601169
+   "value": 27.0326830598953
   },
   {
    "date": "1976",
-   "value": 25.2156040705981
+   "value": 25.2156040699192
   },
   {
    "date": "1977",
-   "value": 26.6254808945812
+   "value": 26.6254808944932
   },
   {
    "date": "1978",
-   "value": 26.3320411036236
+   "value": 26.3320411036132
   },
   {
    "date": "1979",
-   "value": 23.6525965818596
+   "value": 23.6525965819743
   },
   {
    "date": "1980",
-   "value": 23.7589617793258
+   "value": 23.7589617786609
   },
   {
    "date": "1981",
-   "value": 24.9673373962757
+   "value": 24.9673373970094
   },
   {
    "date": "1982",
-   "value": 30.4467834585012
+   "value": 30.4467834593517
   },
   {
    "date": "1983",
-   "value": 28.6911024663033
+   "value": 28.6911024657161
   },
   {
    "date": "1984",
-   "value": 29.2660041188668
+   "value": 29.2660041181361
   },
   {
    "date": "1985",
-   "value": 25.4285852757308
+   "value": 25.4285852761067
   },
   {
    "date": "1986",
-   "value": 23.6614513053869
+   "value": 23.6614513054563
   },
   {
    "date": "1987",
-   "value": 20.7590817242419
+   "value": 20.7590817241195
   },
   {
    "date": "1988",
-   "value": 19.1532963800615
+   "value": 19.1532963800415
   },
   {
    "date": "1989",
-   "value": 17.6122706252634
+   "value": 17.612270625258
   },
   {
    "date": "1990",
-   "value": 16.6743057220946
+   "value": 16.6743057218233
   },
   {
    "date": "1991",

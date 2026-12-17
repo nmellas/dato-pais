@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NV.IND.MANF.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Manufacturing, value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.MANF.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Manufacturing, value added (% of GDP), Chile. World Development Indicators, indicador NV.IND.MANF.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/valor-agregado-manufactura-pib-bm.json",
    "csv": "series/valor-agregado-manufactura-pib-bm.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 21.2818749424747
+   "value": 21.2818749425404
   },
   {
    "date": "1961",
-   "value": 21.63205469916
+   "value": 21.6320546989767
   },
   {
    "date": "1962",
-   "value": 23.0722999071028
+   "value": 23.0722999069165
   },
   {
    "date": "1963",
-   "value": 23.2011444846612
+   "value": 23.2011444845693
   },
   {
    "date": "1964",
-   "value": 23.8589527374777
+   "value": 23.8589527371899
   },
   {
    "date": "1965",
-   "value": 23.4863366391566
+   "value": 23.4863366395181
   },
   {
    "date": "1966",
-   "value": 22.478194194208
+   "value": 22.4781941941599
   },
   {
    "date": "1967",
-   "value": 23.3041402729775
+   "value": 23.304140272853
   },
   {
    "date": "1968",
-   "value": 25.1050042490067
+   "value": 25.1050042489793
   },
   {
    "date": "1969",
-   "value": 24.7693053698202
+   "value": 24.7693053699854
   },
   {
    "date": "1970",
-   "value": 25.1497066534874
+   "value": 25.1497066534667
   },
   {
    "date": "1971",
-   "value": 24.1599286789198
+   "value": 24.1599286783821
   },
   {
    "date": "1972",
-   "value": 22.9422518756575
+   "value": 22.9422518760947
   },
   {
    "date": "1973",
-   "value": 26.4415992366263
+   "value": 26.4415992364306
   },
   {
    "date": "1974",
-   "value": 28.8837341680971
+   "value": 28.883734168067
   },
   {
    "date": "1975",
-   "value": 19.7819958212422
+   "value": 19.78199582108
   },
   {
    "date": "1976",
-   "value": 22.8541620367401
+   "value": 22.8541620361247
   },
   {
    "date": "1977",
-   "value": 21.2764959581182
+   "value": 21.2764959580479
   },
   {
    "date": "1978",
-   "value": 21.8732193774258
+   "value": 21.8732193774171
   },
   {
    "date": "1979",
-   "value": 20.8172948220576
+   "value": 20.8172948221586
   },
   {
    "date": "1980",
-   "value": 21.0333982348864
+   "value": 21.0333982342978
   },
   {
    "date": "1981",
-   "value": 21.6206079074978
+   "value": 21.6206079081332
   },
   {
    "date": "1982",
-   "value": 19.2321132869539
+   "value": 19.2321132874911
   },
   {
    "date": "1983",
-   "value": 20.5984487176148
+   "value": 20.5984487171932
   },
   {
    "date": "1984",
-   "value": 22.6100930962975
+   "value": 22.610093095733
   },
   {
    "date": "1985",
-   "value": 21.6819533608593
+   "value": 21.6819533611798
   },
   {
    "date": "1986",
-   "value": 17.5878556158177
+   "value": 17.5878556158693
   },
   {
    "date": "1987",
-   "value": 17.233464900641
+   "value": 17.2334649005394
   },
   {
    "date": "1988",
-   "value": 17.9673475242562
+   "value": 17.9673475242375
   },
   {
    "date": "1989",
-   "value": 17.9361095139455
+   "value": 17.93610951394
   },
   {
    "date": "1990",
-   "value": 18.3510106606134
+   "value": 18.3510106603148
   },
   {
    "date": "1991",

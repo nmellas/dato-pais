@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.CON.PRVT.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Households and NPISHs final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.PRVT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Households and NPISHs final consumption expenditure (% of GDP), Chile. World Development Indicators, indicador NE.CON.PRVT.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/consumo-hogares-pib-bm.json",
    "csv": "series/consumo-hogares-pib-bm.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 76.7062783785776
+   "value": 76.7062783788144
   },
   {
    "date": "1961",
-   "value": 76.5473157794092
+   "value": 76.5473157787608
   },
   {
    "date": "1962",
-   "value": 76.0781247808228
+   "value": 76.0781247802087
   },
   {
    "date": "1963",
-   "value": 76.5025939512318
+   "value": 76.5025939509288
   },
   {
    "date": "1964",
-   "value": 75.9202969185667
+   "value": 75.9202969176509
   },
   {
    "date": "1965",
-   "value": 72.6331644730797
+   "value": 72.6331644741977
   },
   {
    "date": "1966",
-   "value": 70.3603164995034
+   "value": 70.3603164993528
   },
   {
    "date": "1967",
-   "value": 70.4826476318467
+   "value": 70.4826476314701
   },
   {
    "date": "1968",
-   "value": 70.8441999480973
+   "value": 70.84419994802
   },
   {
    "date": "1969",
-   "value": 70.5987891126498
+   "value": 70.5987891131207
   },
   {
    "date": "1970",
-   "value": 69.2259032586463
+   "value": 69.2259032585893
   },
   {
    "date": "1971",
-   "value": 70.4645764331167
+   "value": 70.4645764315484
   },
   {
    "date": "1972",
-   "value": 73.84848681727
+   "value": 73.8484868186772
   },
   {
    "date": "1973",
-   "value": 78.8648267235819
+   "value": 78.8648267229982
   },
   {
    "date": "1974",
-   "value": 61.015247614557
+   "value": 61.0152476144935
   },
   {
    "date": "1975",
-   "value": 71.3983009657885
+   "value": 71.3983009652031
   },
   {
    "date": "1976",
-   "value": 67.6985061362259
+   "value": 67.6985061344031
   },
   {
    "date": "1977",
-   "value": 71.2370638533684
+   "value": 71.2370638531329
   },
   {
    "date": "1978",
-   "value": 69.4473093494604
+   "value": 69.4473093494328
   },
   {
    "date": "1979",
-   "value": 69.3349561947536
+   "value": 69.3349561950901
   },
   {
    "date": "1980",
-   "value": 69.3772704960006
+   "value": 69.3772704940591
   },
   {
    "date": "1981",
-   "value": 73.7686552640267
+   "value": 73.7686552661945
   },
   {
    "date": "1982",
-   "value": 74.4805019826114
+   "value": 74.480501984692
   },
   {
    "date": "1983",
-   "value": 70.7237572615896
+   "value": 70.723757260142
   },
   {
    "date": "1984",
-   "value": 68.6643928361215
+   "value": 68.6643928344071
   },
   {
    "date": "1985",
-   "value": 66.7756622775152
+   "value": 66.7756622785023
   },
   {
    "date": "1986",
-   "value": 64.449968340885
+   "value": 64.449968341074
   },
   {
    "date": "1987",
-   "value": 63.0003671291179
+   "value": 63.0003671287466
   },
   {
    "date": "1988",
-   "value": 59.6064211644356
+   "value": 59.6064211643735
   },
   {
    "date": "1989",
-   "value": 59.8025392215547
+   "value": 59.8025392215362
   },
   {
    "date": "1990",
-   "value": 61.3250326487165
+   "value": 61.3250326477188
   },
   {
    "date": "1991",

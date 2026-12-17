@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Individuals using the Internet (% of population), Chile. World Development Indicators, indicador IT.NET.USER.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Individuals using the Internet (% of population), Chile. World Development Indicators, indicador IT.NET.USER.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2024",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/usuarios-internet-bm.json",
    "csv": "series/usuarios-internet-bm.csv"
@@ -28,35 +28,35 @@
   },
   {
    "date": "1992",
-   "value": 0.0365
+   "value": 0.0365489382
   },
   {
    "date": "1993",
-   "value": 0.0718
+   "value": 0.0717831443
   },
   {
    "date": "1994",
-   "value": 0.141
+   "value": 0.1410845067
   },
   {
    "date": "1995",
-   "value": 0.347
+   "value": 0.3469807814
   },
   {
    "date": "1996",
-   "value": 0.683
+   "value": 0.6834756102
   },
   {
    "date": "1997",
-   "value": 1.06
+   "value": 1.057092496
   },
   {
    "date": "1998",
-   "value": 1.66
+   "value": 1.6623220218
   },
   {
    "date": "1999",
-   "value": 4.1
+   "value": 4.1034192972
   },
   {
    "date": "2000",
@@ -72,11 +72,11 @@
   },
   {
    "date": "2003",
-   "value": 25.4737788864723
+   "value": 25.4737788865
   },
   {
    "date": "2004",
-   "value": 28.1779101232438
+   "value": 28.1779101232
   },
   {
    "date": "2005",
@@ -84,7 +84,7 @@
   },
   {
    "date": "2006",
-   "value": 34.4977511736017
+   "value": 34.4977511736
   },
   {
    "date": "2007",
@@ -104,7 +104,7 @@
   },
   {
    "date": "2011",
-   "value": 52.2496072877744
+   "value": 52.2496072878
   },
   {
    "date": "2012",
@@ -120,15 +120,15 @@
   },
   {
    "date": "2015",
-   "value": 76.6295919508796
+   "value": 76.6295919509
   },
   {
    "date": "2016",
-   "value": 83.5585860244169
+   "value": 83.5585860244
   },
   {
    "date": "2017",
-   "value": 82.3274869338464
+   "value": 82.3274869338
   },
   {
    "date": "2018",

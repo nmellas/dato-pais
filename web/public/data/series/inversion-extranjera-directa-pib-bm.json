@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Foreign direct investment, net inflows (% of GDP), Chile. World Development Indicators, indicador BX.KLT.DINV.WD.GD.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Foreign direct investment, net inflows (% of GDP), Chile. World Development Indicators, indicador BX.KLT.DINV.WD.GD.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/inversion-extranjera-directa-pib-bm.json",
    "csv": "series/inversion-extranjera-directa-pib-bm.csv"
@@ -24,87 +24,87 @@
  "data": [
   {
    "date": "1970",
-   "value": 0.133138875850402
+   "value": 0.133138875850292
   },
   {
    "date": "1971",
-   "value": -0.172457561500421
+   "value": -0.172457561496583
   },
   {
    "date": "1972",
-   "value": -0.00912295128212038
+   "value": -0.00912295128229421
   },
   {
    "date": "1973",
-   "value": -0.0278465294862536
+   "value": -0.0278465294860475
   },
   {
    "date": "1974",
-   "value": 0.013928826885466
+   "value": 0.0139288268854516
   },
   {
    "date": "1975",
-   "value": 0.640027707107087
+   "value": 0.64002770710184
   },
   {
    "date": "1976",
-   "value": -0.00950256081245577
+   "value": -0.00950256081219991
   },
   {
    "date": "1977",
-   "value": 0.147133921210878
+   "value": 0.147133921210391
   },
   {
    "date": "1978",
-   "value": 1.1054722151693
+   "value": 1.10547221516886
   },
   {
    "date": "1979",
-   "value": 1.09665017908399
+   "value": 1.09665017908931
   },
   {
    "date": "1980",
-   "value": 0.719918641257922
+   "value": 0.719918641237776
   },
   {
    "date": "1981",
-   "value": 1.08867678271885
+   "value": 1.08867678275084
   },
   {
    "date": "1982",
-   "value": 2.03447660923205
+   "value": 2.03447660928889
   },
   {
    "date": "1983",
-   "value": 0.654397007350464
+   "value": 0.65439700733707
   },
   {
    "date": "1984",
-   "value": 0.390496027028549
+   "value": 0.3904960270188
   },
   {
    "date": "1985",
-   "value": 0.804636788479208
+   "value": 0.804636788491103
   },
   {
    "date": "1986",
-   "value": 1.6434159267914
+   "value": 1.64341592679622
   },
   {
    "date": "1987",
-   "value": 3.93930874874498
+   "value": 3.93930874872176
   },
   {
    "date": "1988",
-   "value": 3.69782322143286
+   "value": 3.69782322142901
   },
   {
    "date": "1989",
-   "value": 4.26386915339627
+   "value": 4.26386915339496
   },
   {
    "date": "1990",
-   "value": 1.97794818425857
+   "value": 1.97794818422639
   },
   {
    "date": "1991",

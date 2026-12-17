@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.GDI.FTOT.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Gross fixed capital formation (% of GDP), Chile. World Development Indicators, indicador NE.GDI.FTOT.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Gross fixed capital formation (% of GDP), Chile. World Development Indicators, indicador NE.GDI.FTOT.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/inversion-fija-pib-bm.json",
    "csv": "series/inversion-fija-pib-bm.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 14.448274487813
+   "value": 14.4482744878576
   },
   {
    "date": "1961",
-   "value": 14.9561986156364
+   "value": 14.9561986155097
   },
   {
    "date": "1962",
-   "value": 15.1146380937603
+   "value": 15.1146380936383
   },
   {
    "date": "1963",
-   "value": 16.20668141166
+   "value": 16.2066814115958
   },
   {
    "date": "1964",
-   "value": 15.5036771538963
+   "value": 15.5036771537093
   },
   {
    "date": "1965",
-   "value": 15.0459514567887
+   "value": 15.0459514570203
   },
   {
    "date": "1966",
-   "value": 14.5265879203969
+   "value": 14.5265879203658
   },
   {
    "date": "1967",
-   "value": 14.6101075754027
+   "value": 14.6101075753246
   },
   {
    "date": "1968",
-   "value": 15.1828516367907
+   "value": 15.1828516367741
   },
   {
    "date": "1969",
-   "value": 14.7168687769674
+   "value": 14.7168687770655
   },
   {
    "date": "1970",
-   "value": 15.5025123857926
+   "value": 15.5025123857798
   },
   {
    "date": "1971",
-   "value": 15.1353260942503
+   "value": 15.1353260939134
   },
   {
    "date": "1972",
-   "value": 13.4516363223472
+   "value": 13.4516363226035
   },
   {
    "date": "1973",
-   "value": 13.1291972448822
+   "value": 13.129197244785
   },
   {
    "date": "1974",
-   "value": 17.5469149304371
+   "value": 17.5469149304189
   },
   {
    "date": "1975",
-   "value": 18.1269924346038
+   "value": 18.1269924344552
   },
   {
    "date": "1976",
-   "value": 13.8080178169897
+   "value": 13.8080178166179
   },
   {
    "date": "1977",
-   "value": 13.8964874460239
+   "value": 13.8964874459779
   },
   {
    "date": "1978",
-   "value": 15.4216507792657
+   "value": 15.4216507792595
   },
   {
    "date": "1979",
-   "value": 15.5303822025514
+   "value": 15.5303822026267
   },
   {
    "date": "1980",
-   "value": 17.396437088639
+   "value": 17.3964370881522
   },
   {
    "date": "1981",
-   "value": 19.4076479620061
+   "value": 19.4076479625765
   },
   {
    "date": "1982",
-   "value": 14.5925358783494
+   "value": 14.5925358787571
   },
   {
    "date": "1983",
-   "value": 13.3097548769588
+   "value": 13.3097548766864
   },
   {
    "date": "1984",
-   "value": 15.3860767019267
+   "value": 15.3860767015426
   },
   {
    "date": "1985",
-   "value": 16.5072700573698
+   "value": 16.5072700576138
   },
   {
    "date": "1986",
-   "value": 16.8549246484864
+   "value": 16.8549246485358
   },
   {
    "date": "1987",
-   "value": 19.2210351862357
+   "value": 19.2210351861224
   },
   {
    "date": "1988",
-   "value": 20.5783100985407
+   "value": 20.5783100985193
   },
   {
    "date": "1989",
-   "value": 24.0921618210257
+   "value": 24.0921618210183
   },
   {
    "date": "1990",
-   "value": 23.7709729412989
+   "value": 23.7709729409122
   },
   {
    "date": "1991",

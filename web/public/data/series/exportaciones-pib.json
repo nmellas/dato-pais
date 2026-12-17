@@ -12,9 +12,9 @@
   "source_url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=CL",
   "api_url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.EXP.GNFS.ZS?format=json&per_page=200",
   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-  "citation": "World Bank (2026). Exports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.EXP.GNFS.ZS, última actualización 2026-11-11. World Bank Group. Consultado el 2026-12-16.",
+  "citation": "World Bank (2026). Exports of goods and services (% of GDP), Chile. World Development Indicators, indicador NE.EXP.GNFS.ZS, última actualización 2026-12-16. World Bank Group. Consultado el 2026-12-17.",
   "last_observation": "2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "files": {
    "json": "series/exportaciones-pib.json",
    "csv": "series/exportaciones-pib.csv"
@@ -24,127 +24,127 @@
  "data": [
   {
    "date": "1960",
-   "value": 12.7427185864127
+   "value": 12.742718586452
   },
   {
    "date": "1961",
-   "value": 11.1295189323154
+   "value": 11.1295189322211
   },
   {
    "date": "1962",
-   "value": 11.0860645266395
+   "value": 11.08606452655
   },
   {
    "date": "1963",
-   "value": 12.0580300116494
+   "value": 12.0580300116017
   },
   {
    "date": "1964",
-   "value": 12.0441503024268
+   "value": 12.0441503022815
   },
   {
    "date": "1965",
-   "value": 13.1158083669341
+   "value": 13.115808367136
   },
   {
    "date": "1966",
-   "value": 14.1540048756479
+   "value": 14.1540048756177
   },
   {
    "date": "1967",
-   "value": 13.8754979421584
+   "value": 13.8754979420843
   },
   {
    "date": "1968",
-   "value": 13.5209343390996
+   "value": 13.5209343390848
   },
   {
    "date": "1969",
-   "value": 15.8956424620006
+   "value": 15.8956424621067
   },
   {
    "date": "1970",
-   "value": 14.1746033324124
+   "value": 14.1746033324008
   },
   {
    "date": "1971",
-   "value": 10.716133229753
+   "value": 10.7161332295145
   },
   {
    "date": "1972",
-   "value": 9.38247125248678
+   "value": 9.38247125266557
   },
   {
    "date": "1973",
-   "value": 12.9847521804698
+   "value": 12.9847521803737
   },
   {
    "date": "1974",
-   "value": 19.0915586902565
+   "value": 19.0915586902366
   },
   {
    "date": "1975",
-   "value": 23.5245398375081
+   "value": 23.5245398373153
   },
   {
    "date": "1976",
-   "value": 23.521081168837
+   "value": 23.5210811682037
   },
   {
    "date": "1977",
-   "value": 19.30299696202
+   "value": 19.3029969619562
   },
   {
    "date": "1978",
-   "value": 19.3577462434404
+   "value": 19.3577462434327
   },
   {
    "date": "1979",
-   "value": 21.6869463205334
+   "value": 21.6869463206386
   },
   {
    "date": "1980",
-   "value": 21.2684484447529
+   "value": 21.2684484441577
   },
   {
    "date": "1981",
-   "value": 15.2466633451147
+   "value": 15.2466633455628
   },
   {
    "date": "1982",
-   "value": 18.4422561478579
+   "value": 18.442256148373
   },
   {
    "date": "1983",
-   "value": 23.1190708543507
+   "value": 23.1190708538775
   },
   {
    "date": "1984",
-   "value": 22.4552872653066
+   "value": 22.4552872647459
   },
   {
    "date": "1985",
-   "value": 25.9350262014508
+   "value": 25.9350262018342
   },
   {
    "date": "1986",
-   "value": 26.8922386904566
+   "value": 26.8922386905355
   },
   {
    "date": "1987",
-   "value": 27.899127374623
+   "value": 27.8991273744586
   },
   {
    "date": "1988",
-   "value": 32.3093535908079
+   "value": 32.3093535907742
   },
   {
    "date": "1989",
-   "value": 33.5152629480169
+   "value": 33.5152629480065
   },
   {
    "date": "1990",
-   "value": 32.2119449244153
+   "value": 32.2119449238912
   },
   {
    "date": "1991",
