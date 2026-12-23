@@ -1,5 +1,5 @@
 ﻿# fuente: Banco Central de Chile (https://si3.bcentral.cl/siete)
-# cita: Banco Central de Chile (2026). Cuentas Nacionales Regionales, Exportaciones de bienes por región (BCCh, volumen encadenado, trimestral). Base de Datos Estadísticos (BDE), si3.bcentral.cl. Consultado el 2026-12-22.
+# cita: Banco Central de Chile (2026). Cuentas Nacionales Regionales, Exportaciones de bienes por región (BCCh, volumen encadenado, trimestral). Base de Datos Estadísticos (BDE), si3.bcentral.cl. Consultado el 2026-12-23.
 # licencia: Información propiedad del Banco Central de Chile. Sus términos permiten consultar, reproducir, difundir, publicar o adaptar la información de la BDE mencionando que es propiedad del Banco; cualquier adaptación es propiedad y responsabilidad exclusiva de Dato País (https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/terminos_condiciones.html).
 date,value,region_code,region
 2013-Q1,403.0,01,Tarapacá
@@ -54,8 +54,9 @@ date,value,region_code,region
 2025-Q2,671.0,01,Tarapacá
 2025-Q3,723.0,01,Tarapacá
 2025-Q4,696.0,01,Tarapacá
-2026-Q1,641.0,01,Tarapacá
-2026-Q2,677.0,01,Tarapacá
+2026-Q1,639.0,01,Tarapacá
+2026-Q2,662.0,01,Tarapacá
+2026-Q3,647.0,01,Tarapacá
 2013-Q1,3340.0,02,Antofagasta
 2013-Q2,3980.0,02,Antofagasta
 2013-Q3,3564.0,02,Antofagasta
@@ -108,8 +109,9 @@ date,value,region_code,region
 2025-Q2,4001.0,02,Antofagasta
 2025-Q3,3621.0,02,Antofagasta
 2025-Q4,3998.0,02,Antofagasta
-2026-Q1,3525.0,02,Antofagasta
-2026-Q2,3668.0,02,Antofagasta
+2026-Q1,3498.0,02,Antofagasta
+2026-Q2,3654.0,02,Antofagasta
+2026-Q3,3370.0,02,Antofagasta
 2013-Q1,630.0,03,Atacama
 2013-Q2,678.0,03,Atacama
 2013-Q3,697.0,03,Atacama
@@ -162,8 +164,9 @@ date,value,region_code,region
 2025-Q2,984.0,03,Atacama
 2025-Q3,969.0,03,Atacama
 2025-Q4,1306.0,03,Atacama
-2026-Q1,1070.0,03,Atacama
+2026-Q1,1080.0,03,Atacama
 2026-Q2,1057.0,03,Atacama
+2026-Q3,897.0,03,Atacama
 2013-Q1,706.0,04,Coquimbo
 2013-Q2,728.0,04,Coquimbo
 2013-Q3,737.0,04,Coquimbo
@@ -216,8 +219,9 @@ date,value,region_code,region
 2025-Q2,558.0,04,Coquimbo
 2025-Q3,501.0,04,Coquimbo
 2025-Q4,558.0,04,Coquimbo
-2026-Q1,514.0,04,Coquimbo
-2026-Q2,556.0,04,Coquimbo
+2026-Q1,518.0,04,Coquimbo
+2026-Q2,561.0,04,Coquimbo
+2026-Q3,547.0,04,Coquimbo
 2013-Q1,597.0,05,Valparaíso
 2013-Q2,632.0,05,Valparaíso
 2013-Q3,530.0,05,Valparaíso
@@ -270,8 +274,9 @@ date,value,region_code,region
 2025-Q2,547.0,05,Valparaíso
 2025-Q3,581.0,05,Valparaíso
 2025-Q4,705.0,05,Valparaíso
-2026-Q1,633.0,05,Valparaíso
-2026-Q2,678.0,05,Valparaíso
+2026-Q1,636.0,05,Valparaíso
+2026-Q2,682.0,05,Valparaíso
+2026-Q3,621.0,05,Valparaíso
 2013-Q1,919.0,06,Libertador General Bernardo O'Higgins
 2013-Q2,1182.0,06,Libertador General Bernardo O'Higgins
 2013-Q3,889.0,06,Libertador General Bernardo O'Higgins
@@ -324,8 +329,9 @@ date,value,region_code,region
 2025-Q2,933.0,06,Libertador General Bernardo O'Higgins
 2025-Q3,746.0,06,Libertador General Bernardo O'Higgins
 2025-Q4,1037.0,06,Libertador General Bernardo O'Higgins
-2026-Q1,1106.0,06,Libertador General Bernardo O'Higgins
-2026-Q2,756.0,06,Libertador General Bernardo O'Higgins
+2026-Q1,1107.0,06,Libertador General Bernardo O'Higgins
+2026-Q2,761.0,06,Libertador General Bernardo O'Higgins
+2026-Q3,695.0,06,Libertador General Bernardo O'Higgins
 2013-Q1,465.0,07,Maule
 2013-Q2,562.0,07,Maule
 2013-Q3,468.0,07,Maule
@@ -378,8 +384,9 @@ date,value,region_code,region
 2025-Q2,630.0,07,Maule
 2025-Q3,645.0,07,Maule
 2025-Q4,960.0,07,Maule
-2026-Q1,940.0,07,Maule
+2026-Q1,942.0,07,Maule
 2026-Q2,656.0,07,Maule
+2026-Q3,740.0,07,Maule
 2013-Q1,749.0,08,Biobío
 2013-Q2,629.0,08,Biobío
 2013-Q3,672.0,08,Biobío
@@ -432,8 +439,9 @@ date,value,region_code,region
 2025-Q2,851.0,08,Biobío
 2025-Q3,805.0,08,Biobío
 2025-Q4,806.0,08,Biobío
-2026-Q1,809.0,08,Biobío
-2026-Q2,751.0,08,Biobío
+2026-Q1,816.0,08,Biobío
+2026-Q2,753.0,08,Biobío
+2026-Q3,839.0,08,Biobío
 2013-Q1,117.0,09,La Araucanía
 2013-Q2,126.0,09,La Araucanía
 2013-Q3,128.0,09,La Araucanía
@@ -486,8 +494,9 @@ date,value,region_code,region
 2025-Q2,153.0,09,La Araucanía
 2025-Q3,181.0,09,La Araucanía
 2025-Q4,181.0,09,La Araucanía
-2026-Q1,151.0,09,La Araucanía
-2026-Q2,139.0,09,La Araucanía
+2026-Q1,162.0,09,La Araucanía
+2026-Q2,142.0,09,La Araucanía
+2026-Q3,151.0,09,La Araucanía
 2013-Q1,938.0,10,Los Lagos
 2013-Q2,750.0,10,Los Lagos
 2013-Q3,663.0,10,Los Lagos
@@ -540,8 +549,9 @@ date,value,region_code,region
 2025-Q2,919.0,10,Los Lagos
 2025-Q3,1046.0,10,Los Lagos
 2025-Q4,1303.0,10,Los Lagos
-2026-Q1,1209.0,10,Los Lagos
-2026-Q2,953.0,10,Los Lagos
+2026-Q1,1210.0,10,Los Lagos
+2026-Q2,952.0,10,Los Lagos
+2026-Q3,1083.0,10,Los Lagos
 2013-Q1,64.0,11,Aysén del General Carlos Ibáñez del Campo
 2013-Q2,67.0,11,Aysén del General Carlos Ibáñez del Campo
 2013-Q3,69.0,11,Aysén del General Carlos Ibáñez del Campo
@@ -596,6 +606,7 @@ date,value,region_code,region
 2025-Q4,111.0,11,Aysén del General Carlos Ibáñez del Campo
 2026-Q1,75.0,11,Aysén del General Carlos Ibáñez del Campo
 2026-Q2,64.0,11,Aysén del General Carlos Ibáñez del Campo
+2026-Q3,92.0,11,Aysén del General Carlos Ibáñez del Campo
 2013-Q1,72.0,12,Magallanes y de la Antártica Chilena
 2013-Q2,74.0,12,Magallanes y de la Antártica Chilena
 2013-Q3,137.0,12,Magallanes y de la Antártica Chilena
@@ -648,8 +659,9 @@ date,value,region_code,region
 2025-Q2,189.0,12,Magallanes y de la Antártica Chilena
 2025-Q3,176.0,12,Magallanes y de la Antártica Chilena
 2025-Q4,157.0,12,Magallanes y de la Antártica Chilena
-2026-Q1,207.0,12,Magallanes y de la Antártica Chilena
-2026-Q2,201.0,12,Magallanes y de la Antártica Chilena
+2026-Q1,206.0,12,Magallanes y de la Antártica Chilena
+2026-Q2,200.0,12,Magallanes y de la Antártica Chilena
+2026-Q3,250.0,12,Magallanes y de la Antártica Chilena
 2013-Q1,1201.0,13,Metropolitana de Santiago
 2013-Q2,1453.0,13,Metropolitana de Santiago
 2013-Q3,1323.0,13,Metropolitana de Santiago
@@ -702,8 +714,9 @@ date,value,region_code,region
 2025-Q2,1213.0,13,Metropolitana de Santiago
 2025-Q3,1318.0,13,Metropolitana de Santiago
 2025-Q4,1373.0,13,Metropolitana de Santiago
-2026-Q1,1246.0,13,Metropolitana de Santiago
-2026-Q2,1219.0,13,Metropolitana de Santiago
+2026-Q1,1243.0,13,Metropolitana de Santiago
+2026-Q2,1217.0,13,Metropolitana de Santiago
+2026-Q3,1388.0,13,Metropolitana de Santiago
 2013-Q1,113.0,14,Los Ríos
 2013-Q2,96.0,14,Los Ríos
 2013-Q3,75.0,14,Los Ríos
@@ -756,8 +769,9 @@ date,value,region_code,region
 2025-Q2,100.0,14,Los Ríos
 2025-Q3,98.0,14,Los Ríos
 2025-Q4,126.0,14,Los Ríos
-2026-Q1,142.0,14,Los Ríos
-2026-Q2,112.0,14,Los Ríos
+2026-Q1,137.0,14,Los Ríos
+2026-Q2,111.0,14,Los Ríos
+2026-Q3,125.0,14,Los Ríos
 2013-Q1,26.0,15,Arica y Parinacota
 2013-Q2,48.0,15,Arica y Parinacota
 2013-Q3,26.0,15,Arica y Parinacota
@@ -812,6 +826,7 @@ date,value,region_code,region
 2025-Q4,43.0,15,Arica y Parinacota
 2026-Q1,44.0,15,Arica y Parinacota
 2026-Q2,44.0,15,Arica y Parinacota
+2026-Q3,44.0,15,Arica y Parinacota
 2013-Q1,253.0,16,Ñuble
 2013-Q2,263.0,16,Ñuble
 2013-Q3,291.0,16,Ñuble
@@ -864,5 +879,6 @@ date,value,region_code,region
 2025-Q2,251.0,16,Ñuble
 2025-Q3,265.0,16,Ñuble
 2025-Q4,310.0,16,Ñuble
-2026-Q1,361.0,16,Ñuble
-2026-Q2,322.0,16,Ñuble
+2026-Q1,351.0,16,Ñuble
+2026-Q2,319.0,16,Ñuble
+2026-Q3,345.0,16,Ñuble
