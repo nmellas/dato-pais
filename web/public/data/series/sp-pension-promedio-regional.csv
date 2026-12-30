@@ -1,5 +1,5 @@
 ﻿# fuente: Superintendencia de Pensiones (https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sci&menuN1=pensypape&menuN2=penspag)
-# cita: Superintendencia de Pensiones (2026). Monto promedio de pensiones pagadas, por región. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-29.
+# cita: Superintendencia de Pensiones (2026). Monto promedio de pensiones pagadas, por región. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-30.
 # licencia: Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente
 date,value,region_code,region
 2018-01,5.38,01,Tarapacá
@@ -108,6 +108,7 @@ date,value,region_code,region
 2026-08,4.18,01,Tarapacá
 2026-09,4.18,01,Tarapacá
 2026-10,4.16,01,Tarapacá
+2026-11,4.15,01,Tarapacá
 2018-01,6.7,02,Antofagasta
 2018-02,6.76,02,Antofagasta
 2018-03,6.74,02,Antofagasta
@@ -214,6 +215,7 @@ date,value,region_code,region
 2026-08,5.26,02,Antofagasta
 2026-09,5.25,02,Antofagasta
 2026-10,5.24,02,Antofagasta
+2026-11,5.21,02,Antofagasta
 2018-01,5.3,03,Atacama
 2018-02,5.33,03,Atacama
 2018-03,5.35,03,Atacama
@@ -320,6 +322,7 @@ date,value,region_code,region
 2026-08,4.21,03,Atacama
 2026-09,4.22,03,Atacama
 2026-10,4.18,03,Atacama
+2026-11,4.16,03,Atacama
 2018-01,5.1,04,Coquimbo
 2018-02,5.12,04,Coquimbo
 2018-03,5.12,04,Coquimbo
@@ -426,6 +429,7 @@ date,value,region_code,region
 2026-08,3.87,04,Coquimbo
 2026-09,3.88,04,Coquimbo
 2026-10,3.85,04,Coquimbo
+2026-11,3.84,04,Coquimbo
 2018-01,5.3,05,Valparaíso
 2018-02,5.33,05,Valparaíso
 2018-03,5.31,05,Valparaíso
@@ -532,6 +536,7 @@ date,value,region_code,region
 2026-08,3.96,05,Valparaíso
 2026-09,3.96,05,Valparaíso
 2026-10,3.94,05,Valparaíso
+2026-11,3.92,05,Valparaíso
 2018-01,4.55,06,Libertador General Bernardo O'Higgins
 2018-02,4.56,06,Libertador General Bernardo O'Higgins
 2018-03,4.55,06,Libertador General Bernardo O'Higgins
@@ -638,6 +643,7 @@ date,value,region_code,region
 2026-08,3.26,06,Libertador General Bernardo O'Higgins
 2026-09,3.27,06,Libertador General Bernardo O'Higgins
 2026-10,3.24,06,Libertador General Bernardo O'Higgins
+2026-11,3.24,06,Libertador General Bernardo O'Higgins
 2018-01,4.41,07,Maule
 2018-02,4.41,07,Maule
 2018-03,4.4,07,Maule
@@ -744,6 +750,7 @@ date,value,region_code,region
 2026-08,3.17,07,Maule
 2026-09,3.18,07,Maule
 2026-10,3.15,07,Maule
+2026-11,3.15,07,Maule
 2018-01,4.92,08,Biobío
 2018-02,4.92,08,Biobío
 2018-03,4.91,08,Biobío
@@ -850,6 +857,7 @@ date,value,region_code,region
 2026-08,3.93,08,Biobío
 2026-09,3.92,08,Biobío
 2026-10,3.9,08,Biobío
+2026-11,3.89,08,Biobío
 2018-01,4.38,09,La Araucanía
 2018-02,4.42,09,La Araucanía
 2018-03,4.41,09,La Araucanía
@@ -956,6 +964,7 @@ date,value,region_code,region
 2026-08,3.11,09,La Araucanía
 2026-09,3.11,09,La Araucanía
 2026-10,3.08,09,La Araucanía
+2026-11,3.08,09,La Araucanía
 2018-01,4.32,10,Los Lagos
 2018-02,4.33,10,Los Lagos
 2018-03,4.3,10,Los Lagos
@@ -1062,6 +1071,7 @@ date,value,region_code,region
 2026-08,3.25,10,Los Lagos
 2026-09,3.26,10,Los Lagos
 2026-10,3.24,10,Los Lagos
+2026-11,3.24,10,Los Lagos
 2018-01,3.88,11,Aysén del General Carlos Ibáñez del Campo
 2018-02,3.87,11,Aysén del General Carlos Ibáñez del Campo
 2018-03,3.83,11,Aysén del General Carlos Ibáñez del Campo
@@ -1168,6 +1178,7 @@ date,value,region_code,region
 2026-08,3.3,11,Aysén del General Carlos Ibáñez del Campo
 2026-09,3.33,11,Aysén del General Carlos Ibáñez del Campo
 2026-10,3.34,11,Aysén del General Carlos Ibáñez del Campo
+2026-11,3.33,11,Aysén del General Carlos Ibáñez del Campo
 2018-01,5.89,12,Magallanes y de la Antártica Chilena
 2018-02,5.92,12,Magallanes y de la Antártica Chilena
 2018-03,5.91,12,Magallanes y de la Antártica Chilena
@@ -1274,6 +1285,7 @@ date,value,region_code,region
 2026-08,4.47,12,Magallanes y de la Antártica Chilena
 2026-09,4.46,12,Magallanes y de la Antártica Chilena
 2026-10,4.44,12,Magallanes y de la Antártica Chilena
+2026-11,4.42,12,Magallanes y de la Antártica Chilena
 2018-01,7.47,13,Metropolitana de Santiago
 2018-02,7.5,13,Metropolitana de Santiago
 2018-03,7.53,13,Metropolitana de Santiago
@@ -1380,6 +1392,7 @@ date,value,region_code,region
 2026-08,5.97,13,Metropolitana de Santiago
 2026-09,5.97,13,Metropolitana de Santiago
 2026-10,5.94,13,Metropolitana de Santiago
+2026-11,5.93,13,Metropolitana de Santiago
 2018-01,4.7,14,Los Ríos
 2018-02,4.69,14,Los Ríos
 2018-03,4.66,14,Los Ríos
@@ -1486,6 +1499,7 @@ date,value,region_code,region
 2026-08,3.28,14,Los Ríos
 2026-09,3.29,14,Los Ríos
 2026-10,3.27,14,Los Ríos
+2026-11,3.26,14,Los Ríos
 2018-01,4.42,15,Arica y Parinacota
 2018-02,4.44,15,Arica y Parinacota
 2018-03,4.43,15,Arica y Parinacota
@@ -1592,6 +1606,7 @@ date,value,region_code,region
 2026-08,3.96,15,Arica y Parinacota
 2026-09,3.97,15,Arica y Parinacota
 2026-10,3.96,15,Arica y Parinacota
+2026-11,3.94,15,Arica y Parinacota
 2018-09,4.49,16,Ñuble
 2018-10,4.49,16,Ñuble
 2018-11,4.46,16,Ñuble
@@ -1690,3 +1705,4 @@ date,value,region_code,region
 2026-08,3.2,16,Ñuble
 2026-09,3.2,16,Ñuble
 2026-10,3.18,16,Ñuble
+2026-11,3.18,16,Ñuble

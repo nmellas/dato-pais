@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion)
-# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-29.
+# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), tasa de desocupación, por región, hombres. Series de trimestres móviles, indicadores principales de empleo por sexo y región, ine.gob.cl. Consultado el 2026-12-30.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value,region_code,region
 2010-03,6.194914817900119,01,Tarapacá
@@ -202,6 +202,7 @@ date,value,region_code,region
 2026-08,7.495998989032131,01,Tarapacá
 2026-09,7.173737735045746,01,Tarapacá
 2026-10,6.328910896901096,01,Tarapacá
+2026-11,6.3464036288934125,01,Tarapacá
 2010-03,6.753809936831866,02,Antofagasta
 2010-04,4.471004763383621,02,Antofagasta
 2010-05,6.308642578246872,02,Antofagasta
@@ -402,6 +403,7 @@ date,value,region_code,region
 2026-08,5.488770164925806,02,Antofagasta
 2026-09,6.146365384329986,02,Antofagasta
 2026-10,6.094996799905934,02,Antofagasta
+2026-11,6.017705011956931,02,Antofagasta
 2010-03,8.473948013019825,03,Atacama
 2010-04,6.740845070029307,03,Atacama
 2010-05,7.460922245156714,03,Atacama
@@ -602,6 +604,7 @@ date,value,region_code,region
 2026-08,8.549937401703637,03,Atacama
 2026-09,8.743304620571724,03,Atacama
 2026-10,9.116171890788936,03,Atacama
+2026-11,8.676894998252509,03,Atacama
 2010-03,9.342354434954125,04,Coquimbo
 2010-04,7.940808145580598,04,Coquimbo
 2010-05,8.466468074519168,04,Coquimbo
@@ -802,6 +805,7 @@ date,value,region_code,region
 2026-08,8.997114108338504,04,Coquimbo
 2026-09,9.00464570601151,04,Coquimbo
 2026-10,8.607230406619115,04,Coquimbo
+2026-11,7.328384687078225,04,Coquimbo
 2010-03,9.823536678573436,05,Valparaíso
 2010-04,8.919653122124103,05,Valparaíso
 2010-05,9.106012447307196,05,Valparaíso
@@ -1002,6 +1006,7 @@ date,value,region_code,region
 2026-08,9.281283924694062,05,Valparaíso
 2026-09,8.396476482989216,05,Valparaíso
 2026-10,8.31694344063439,05,Valparaíso
+2026-11,9.153863852969476,05,Valparaíso
 2010-03,4.5168239204289184,06,Libertador General Bernardo O'Higgins
 2010-04,4.025903245071043,06,Libertador General Bernardo O'Higgins
 2010-05,4.958135866921774,06,Libertador General Bernardo O'Higgins
@@ -1202,6 +1207,7 @@ date,value,region_code,region
 2026-08,9.084641830808776,06,Libertador General Bernardo O'Higgins
 2026-09,9.955280162063005,06,Libertador General Bernardo O'Higgins
 2026-10,10.736522392653567,06,Libertador General Bernardo O'Higgins
+2026-11,9.322888397220382,06,Libertador General Bernardo O'Higgins
 2010-03,5.822229244865676,07,Maule
 2010-04,5.978363772631748,07,Maule
 2010-05,6.449489370864263,07,Maule
@@ -1402,6 +1408,7 @@ date,value,region_code,region
 2026-08,8.530888155151866,07,Maule
 2026-09,8.216048261440406,07,Maule
 2026-10,9.188921418383648,07,Maule
+2026-11,8.926566406704758,07,Maule
 2010-03,8.594425549342867,08,Biobío
 2010-04,8.931194783514318,08,Biobío
 2010-05,9.173078857682121,08,Biobío
@@ -1602,6 +1609,7 @@ date,value,region_code,region
 2026-08,10.339818705921097,08,Biobío
 2026-09,10.079180887222233,08,Biobío
 2026-10,10.54011450999833,08,Biobío
+2026-11,10.884551884777355,08,Biobío
 2010-03,6.540332187750404,09,La Araucanía
 2010-04,6.450888835502264,09,La Araucanía
 2010-05,6.492996450145553,09,La Araucanía
@@ -1802,6 +1810,7 @@ date,value,region_code,region
 2026-08,9.842872412438037,09,La Araucanía
 2026-09,8.799574853611357,09,La Araucanía
 2026-10,8.857067611974164,09,La Araucanía
+2026-11,9.521571347322773,09,La Araucanía
 2010-03,7.254603404411015,10,Los Lagos
 2010-04,7.500112195267089,10,Los Lagos
 2010-05,8.466125600923812,10,Los Lagos
@@ -2002,6 +2011,7 @@ date,value,region_code,region
 2026-08,7.700254478920689,10,Los Lagos
 2026-09,7.413983789674701,10,Los Lagos
 2026-10,7.383485727289016,10,Los Lagos
+2026-11,6.537679172804911,10,Los Lagos
 2010-03,2.7367706589155207,11,Aysén del General Carlos Ibáñez del Campo
 2010-04,2.6016572098133715,11,Aysén del General Carlos Ibáñez del Campo
 2010-05,3.0316050677796835,11,Aysén del General Carlos Ibáñez del Campo
@@ -2202,6 +2212,7 @@ date,value,region_code,region
 2026-08,4.0444465505626495,11,Aysén del General Carlos Ibáñez del Campo
 2026-09,3.2670724995224316,11,Aysén del General Carlos Ibáñez del Campo
 2026-10,3.5775367233703226,11,Aysén del General Carlos Ibáñez del Campo
+2026-11,2.7305273924649405,11,Aysén del General Carlos Ibáñez del Campo
 2010-03,5.18160061865751,12,Magallanes y de la Antártica Chilena
 2010-04,6.125125333430714,12,Magallanes y de la Antártica Chilena
 2010-05,6.389730560093053,12,Magallanes y de la Antártica Chilena
@@ -2402,6 +2413,7 @@ date,value,region_code,region
 2026-08,6.127083386495551,12,Magallanes y de la Antártica Chilena
 2026-09,6.504134431485664,12,Magallanes y de la Antártica Chilena
 2026-10,6.980302388872878,12,Magallanes y de la Antártica Chilena
+2026-11,6.530635495202039,12,Magallanes y de la Antártica Chilena
 2010-03,8.776980445743872,13,Metropolitana de Santiago
 2010-04,8.134753608080397,13,Metropolitana de Santiago
 2010-05,7.775756960366817,13,Metropolitana de Santiago
@@ -2602,6 +2614,7 @@ date,value,region_code,region
 2026-08,9.413656035827014,13,Metropolitana de Santiago
 2026-09,10.116043862493672,13,Metropolitana de Santiago
 2026-10,10.2736513759511,13,Metropolitana de Santiago
+2026-11,9.969289570199896,13,Metropolitana de Santiago
 2010-03,8.35897397851626,14,Los Ríos
 2010-04,5.922135467101036,14,Los Ríos
 2010-05,6.647649005197421,14,Los Ríos
@@ -2802,6 +2815,7 @@ date,value,region_code,region
 2026-08,9.903157014429034,14,Los Ríos
 2026-09,9.697543421681791,14,Los Ríos
 2026-10,9.711922942496468,14,Los Ríos
+2026-11,9.116057163051321,14,Los Ríos
 2010-03,6.967265073053771,15,Arica y Parinacota
 2010-04,7.289348179470825,15,Arica y Parinacota
 2010-05,7.294915187662232,15,Arica y Parinacota
@@ -3002,6 +3016,7 @@ date,value,region_code,region
 2026-08,10.226031628681554,15,Arica y Parinacota
 2026-09,8.08985350006306,15,Arica y Parinacota
 2026-10,6.278575409059588,15,Arica y Parinacota
+2026-11,6.40965711177172,15,Arica y Parinacota
 2010-03,7.061555407956215,16,Ñuble
 2010-04,10.77245734067552,16,Ñuble
 2010-05,12.185466505527355,16,Ñuble
@@ -3202,3 +3217,4 @@ date,value,region_code,region
 2026-08,10.453181508679608,16,Ñuble
 2026-09,11.025474995435292,16,Ñuble
 2026-10,10.695830498413276,16,Ñuble
+2026-11,9.473539706469209,16,Ñuble

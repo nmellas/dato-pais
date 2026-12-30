@@ -10,11 +10,11 @@
   "source": "Superintendencia de Pensiones",
   "source_short": "SP",
   "source_url": "https://www.spensiones.cl/apps/centroEstadisticas/paginaCuadrosCCEE.php?menu=sci&menuN1=pensypape&menuN2=penspag",
-  "api_url": "https://www.spensiones.cl/apps/loadEstadisticas/siSP.php?id=%2Finf_estadistica%2Fafipen%2Fmensual%2F2026%2F10%2Fm59.xls&menu=sci&menuN1=pensypape&menuN2=penspag&orden=450&ext=.xls",
+  "api_url": "https://www.spensiones.cl/apps/loadEstadisticas/siSP.php?id=%2Finf_estadistica%2Fafipen%2Fmensual%2F2026%2F11%2Fm59.xls&menu=sci&menuN1=pensypape&menuN2=penspag&orden=450&ext=.xls",
   "license": "Información pública de la Superintendencia de Pensiones (https://www.spensiones.cl); citar la fuente",
-  "citation": "Superintendencia de Pensiones (2026). Monto promedio de pensiones pagadas, por región. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-29.",
-  "last_observation": "2026-10",
-  "updated": "2026-12-29",
+  "citation": "Superintendencia de Pensiones (2026). Monto promedio de pensiones pagadas, por región. Centro de Estadísticas, spensiones.cl. Consultado el 2026-12-30.",
+  "last_observation": "2026-11",
+  "updated": "2026-12-30",
   "files": {
    "json": "series/sp-pension-promedio-regional.json",
    "csv": "series/sp-pension-promedio-regional.csv"
@@ -660,6 +660,12 @@
    "region": "Tarapacá"
   },
   {
+   "date": "2026-11",
+   "value": 4.15,
+   "region_code": "01",
+   "region": "Tarapacá"
+  },
+  {
    "date": "2018-01",
    "value": 6.7,
    "region_code": "02",
@@ -1292,6 +1298,12 @@
   {
    "date": "2026-10",
    "value": 5.24,
+   "region_code": "02",
+   "region": "Antofagasta"
+  },
+  {
+   "date": "2026-11",
+   "value": 5.21,
    "region_code": "02",
    "region": "Antofagasta"
   },
@@ -1932,6 +1944,12 @@
    "region": "Atacama"
   },
   {
+   "date": "2026-11",
+   "value": 4.16,
+   "region_code": "03",
+   "region": "Atacama"
+  },
+  {
    "date": "2018-01",
    "value": 5.1,
    "region_code": "04",
@@ -2564,6 +2582,12 @@
   {
    "date": "2026-10",
    "value": 3.85,
+   "region_code": "04",
+   "region": "Coquimbo"
+  },
+  {
+   "date": "2026-11",
+   "value": 3.84,
    "region_code": "04",
    "region": "Coquimbo"
   },
@@ -3204,6 +3228,12 @@
    "region": "Valparaíso"
   },
   {
+   "date": "2026-11",
+   "value": 3.92,
+   "region_code": "05",
+   "region": "Valparaíso"
+  },
+  {
    "date": "2018-01",
    "value": 4.55,
    "region_code": "06",
@@ -3835,6 +3865,12 @@
   },
   {
    "date": "2026-10",
+   "value": 3.24,
+   "region_code": "06",
+   "region": "Libertador General Bernardo O'Higgins"
+  },
+  {
+   "date": "2026-11",
    "value": 3.24,
    "region_code": "06",
    "region": "Libertador General Bernardo O'Higgins"
@@ -4476,6 +4512,12 @@
    "region": "Maule"
   },
   {
+   "date": "2026-11",
+   "value": 3.15,
+   "region_code": "07",
+   "region": "Maule"
+  },
+  {
    "date": "2018-01",
    "value": 4.92,
    "region_code": "08",
@@ -5112,6 +5154,12 @@
    "region": "Biobío"
   },
   {
+   "date": "2026-11",
+   "value": 3.89,
+   "region_code": "08",
+   "region": "Biobío"
+  },
+  {
    "date": "2018-01",
    "value": 4.38,
    "region_code": "09",
@@ -5743,6 +5791,12 @@
   },
   {
    "date": "2026-10",
+   "value": 3.08,
+   "region_code": "09",
+   "region": "La Araucanía"
+  },
+  {
+   "date": "2026-11",
    "value": 3.08,
    "region_code": "09",
    "region": "La Araucanía"
@@ -6384,6 +6438,12 @@
    "region": "Los Lagos"
   },
   {
+   "date": "2026-11",
+   "value": 3.24,
+   "region_code": "10",
+   "region": "Los Lagos"
+  },
+  {
    "date": "2018-01",
    "value": 3.88,
    "region_code": "11",
@@ -7016,6 +7076,12 @@
   {
    "date": "2026-10",
    "value": 3.34,
+   "region_code": "11",
+   "region": "Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+   "date": "2026-11",
+   "value": 3.33,
    "region_code": "11",
    "region": "Aysén del General Carlos Ibáñez del Campo"
   },
@@ -7656,6 +7722,12 @@
    "region": "Magallanes y de la Antártica Chilena"
   },
   {
+   "date": "2026-11",
+   "value": 4.42,
+   "region_code": "12",
+   "region": "Magallanes y de la Antártica Chilena"
+  },
+  {
    "date": "2018-01",
    "value": 7.47,
    "region_code": "13",
@@ -8288,6 +8360,12 @@
   {
    "date": "2026-10",
    "value": 5.94,
+   "region_code": "13",
+   "region": "Metropolitana de Santiago"
+  },
+  {
+   "date": "2026-11",
+   "value": 5.93,
    "region_code": "13",
    "region": "Metropolitana de Santiago"
   },
@@ -8928,6 +9006,12 @@
    "region": "Los Ríos"
   },
   {
+   "date": "2026-11",
+   "value": 3.26,
+   "region_code": "14",
+   "region": "Los Ríos"
+  },
+  {
    "date": "2018-01",
    "value": 4.42,
    "region_code": "15",
@@ -9564,6 +9648,12 @@
    "region": "Arica y Parinacota"
   },
   {
+   "date": "2026-11",
+   "value": 3.94,
+   "region_code": "15",
+   "region": "Arica y Parinacota"
+  },
+  {
    "date": "2018-09",
    "value": 4.49,
    "region_code": "16",
@@ -10147,6 +10237,12 @@
   },
   {
    "date": "2026-10",
+   "value": 3.18,
+   "region_code": "16",
+   "region": "Ñuble"
+  },
+  {
+   "date": "2026-11",
    "value": 3.18,
    "region_code": "16",
    "region": "Ñuble"

@@ -1,28 +1,10 @@
 {
- "generado": "2026-12-29",
+ "generado": "2026-12-30",
  "fuentes": {
   "INE": "https://www.ine.gob.cl/inicio/agendaestadistica",
   "Banco Central": "https://www.bcentral.cl/calendario-estadistico"
  },
  "publicaciones": [
-  {
-   "fecha": "2026-12-30",
-   "hora": "09:00",
-   "titulo": "Empleo Nacional, período septiembre – noviembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": "ene-desocupacion-nacional"
-  },
-  {
-   "fecha": "2026-12-31",
-   "hora": "09:00",
-   "titulo": "Molienda de Trigo, período noviembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
   {
    "fecha": "2026-12-31",
    "hora": "09:00",
@@ -45,6 +27,15 @@
    "fecha": "2026-12-31",
    "hora": "09:00",
    "titulo": "Índices de Ventas de Servicios (IVS), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "titulo": "Molienda de Trigo, período noviembre 2026",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -80,6 +71,15 @@
   {
    "fecha": "2027-01-04",
    "hora": "09:00",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período noviembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "09:00",
    "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período noviembre 2026",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
@@ -90,15 +90,6 @@
    "fecha": "2027-01-04",
    "hora": "09:00",
    "titulo": "Transporte y Comunicaciones, período noviembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-01-04",
-   "hora": "09:00",
-   "titulo": "Encuesta de Producción de Huevos (EPH), período noviembre 2026",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -161,7 +152,34 @@
   {
    "fecha": "2027-01-29",
    "hora": "09:00",
+   "titulo": "Índice de Actividad del Comercio (IAC), período diciembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-01-29",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período diciembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-01-29",
+   "hora": "09:00",
    "titulo": "Índices de Ventas de Servicios (IVS), período diciembre 2026",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-01-29",
+   "hora": "09:00",
+   "titulo": "Permisos de Edificación Autorizada, período diciembre 2026",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -180,33 +198,6 @@
    "fecha": "2027-01-29",
    "hora": "09:00",
    "titulo": "Molienda de Trigo, período diciembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-01-29",
-   "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período diciembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-01-29",
-   "hora": "09:00",
-   "titulo": "Índice de Actividad del Comercio (IAC), período diciembre 2026",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-01-29",
-   "hora": "09:00",
-   "titulo": "Permisos de Edificación Autorizada, período diciembre 2026",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -323,7 +314,7 @@
   {
    "fecha": "2027-03-01",
    "hora": "09:00",
-   "titulo": "Encuesta de Producción de Huevos (EPH), período enero 2027",
+   "titulo": "Transporte y Comunicaciones, período enero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -332,7 +323,7 @@
   {
    "fecha": "2027-03-01",
    "hora": "09:00",
-   "titulo": "Transporte y Comunicaciones, período enero 2027",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período enero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -350,7 +341,7 @@
   {
    "fecha": "2027-03-05",
    "hora": "09:00",
-   "titulo": "Índices de Remuneraciones y Costos Laborales (IR-ICL), período enero 2027",
+   "titulo": "Índice de Valor Unitario de Bienes Importados (IVUBIM), período enero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -359,7 +350,7 @@
   {
    "fecha": "2027-03-05",
    "hora": "09:00",
-   "titulo": "Índice de Valor Unitario de Bienes Importados (IVUBIM), período enero 2027",
+   "titulo": "Índices de Remuneraciones y Costos Laborales (IR-ICL), período enero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -431,16 +422,7 @@
   {
    "fecha": "2027-03-31",
    "hora": "09:00",
-   "titulo": "Índices de Ventas de Servicios (IVS), período febrero 2027",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-03-31",
-   "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período febrero 2027",
+   "titulo": "Molienda de Trigo, período febrero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -458,7 +440,16 @@
   {
    "fecha": "2027-03-31",
    "hora": "09:00",
-   "titulo": "Molienda de Trigo, período febrero 2027",
+   "titulo": "Índices de Ventas de Servicios (IVS), período febrero 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-03-31",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período febrero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -476,7 +467,7 @@
   {
    "fecha": "2027-04-01",
    "hora": "09:00",
-   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período febrero 2027",
+   "titulo": "Transporte y Comunicaciones, período febrero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -494,7 +485,7 @@
   {
    "fecha": "2027-04-01",
    "hora": "09:00",
-   "titulo": "Transporte y Comunicaciones, período febrero 2027",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período febrero 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -584,7 +575,7 @@
   {
    "fecha": "2027-04-30",
    "hora": "09:00",
-   "titulo": "Índice de Actividad del Comercio (IAC), período marzo 2027",
+   "titulo": "Molienda de Trigo, período marzo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -602,7 +593,7 @@
   {
    "fecha": "2027-04-30",
    "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período marzo 2027",
+   "titulo": "Índice de Actividad del Comercio (IAC), período marzo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -611,7 +602,7 @@
   {
    "fecha": "2027-04-30",
    "hora": "09:00",
-   "titulo": "Molienda de Trigo, período marzo 2027",
+   "titulo": "Índice de Producción Industrial (IPI), período marzo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -737,7 +728,7 @@
   {
    "fecha": "2027-05-31",
    "hora": "09:00",
-   "titulo": "Molienda de Trigo, período abril 2027",
+   "titulo": "Índice de Producción Industrial (IPI), período abril 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -755,7 +746,7 @@
   {
    "fecha": "2027-05-31",
    "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período abril 2027",
+   "titulo": "Molienda de Trigo, período abril 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -800,7 +791,7 @@
   {
    "fecha": "2027-06-01",
    "hora": "09:00",
-   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período abril 2027",
+   "titulo": "Transporte y Comunicaciones, período abril 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -809,7 +800,7 @@
   {
    "fecha": "2027-06-01",
    "hora": "09:00",
-   "titulo": "Transporte y Comunicaciones, período abril 2027",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período abril 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -881,7 +872,7 @@
   {
    "fecha": "2027-06-25",
    "hora": "09:00",
-   "titulo": "Encuesta de Criaderos de Aves (ECA), período enero – marzo 2027",
+   "titulo": "Encuesta de la Industria Láctea Menor (EILM), período enero – marzo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -890,20 +881,11 @@
   {
    "fecha": "2027-06-25",
    "hora": "09:00",
-   "titulo": "Encuesta de la Industria Láctea Menor (EILM), período enero – marzo 2027",
+   "titulo": "Encuesta de Criaderos de Aves (ECA), período enero – marzo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
    "serie": null
-  },
-  {
-   "fecha": "2027-06-30",
-   "hora": "09:00",
-   "titulo": "Empleo Nacional, período marzo – mayo 2027",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": "ene-desocupacion-nacional"
   },
   {
    "fecha": "2027-06-30",
@@ -926,16 +908,16 @@
   {
    "fecha": "2027-06-30",
    "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período mayo 2027",
+   "titulo": "Empleo Nacional, período marzo – mayo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
-   "serie": null
+   "serie": "ene-desocupacion-nacional"
   },
   {
    "fecha": "2027-06-30",
    "hora": "09:00",
-   "titulo": "Índice de Actividad del Comercio (IAC), período mayo 2027",
+   "titulo": "Índice de Producción Industrial (IPI), período mayo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -951,9 +933,9 @@
    "serie": null
   },
   {
-   "fecha": "2027-07-01",
+   "fecha": "2027-06-30",
    "hora": "09:00",
-   "titulo": "Encuesta de Producción de Huevos (EPH), período mayo 2027",
+   "titulo": "Índice de Actividad del Comercio (IAC), período mayo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -972,6 +954,15 @@
    "fecha": "2027-07-01",
    "hora": "09:00",
    "titulo": "Transporte y Comunicaciones, período mayo 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-07-01",
+   "hora": "09:00",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período mayo 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1070,11 +1061,11 @@
   {
    "fecha": "2027-07-30",
    "hora": "09:00",
-   "titulo": "Empleo Nacional, período abril – junio 2027",
+   "titulo": "Índice de Producción Industrial (IPI), período junio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
-   "serie": "ene-desocupacion-nacional"
+   "serie": null
   },
   {
    "fecha": "2027-07-30",
@@ -1088,11 +1079,11 @@
   {
    "fecha": "2027-07-30",
    "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período junio 2027",
+   "titulo": "Empleo Nacional, período abril – junio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
-   "serie": null
+   "serie": "ene-desocupacion-nacional"
   },
   {
    "fecha": "2027-07-30",
@@ -1232,6 +1223,15 @@
   {
    "fecha": "2027-08-31",
    "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período julio 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-08-31",
+   "hora": "09:00",
    "titulo": "Índices de Ventas de Servicios (IVS), período julio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
@@ -1241,16 +1241,7 @@
   {
    "fecha": "2027-08-31",
    "hora": "09:00",
-   "titulo": "Permisos de Edificación Autorizada, período julio 2027",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-08-31",
-   "hora": "09:00",
-   "titulo": "Índice de Producción Industrial (IPI), período julio 2027",
+   "titulo": "Índice de Actividad del Comercio (IAC), período julio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1268,16 +1259,7 @@
   {
    "fecha": "2027-08-31",
    "hora": "09:00",
-   "titulo": "Índice de Actividad del Comercio (IAC), período julio 2027",
-   "fuente": "INE",
-   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
-   "estimada": false,
-   "serie": null
-  },
-  {
-   "fecha": "2027-09-01",
-   "hora": "09:00",
-   "titulo": "Empleo Población Extranjera, período mayo – julio 2027",
+   "titulo": "Permisos de Edificación Autorizada, período julio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1295,7 +1277,7 @@
   {
    "fecha": "2027-09-01",
    "hora": "09:00",
-   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período julio 2027",
+   "titulo": "Empleo Población Extranjera, período mayo – julio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1305,6 +1287,15 @@
    "fecha": "2027-09-01",
    "hora": "09:00",
    "titulo": "Transporte y Comunicaciones, período julio 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-09-01",
+   "hora": "09:00",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período julio 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1394,7 +1385,7 @@
   {
    "fecha": "2027-09-24",
    "hora": "09:00",
-   "titulo": "Índices de Precios de Productor (IPP), período agosto 2027",
+   "titulo": "Encuesta de Criaderos de Cerdos (ECC), período primer semestre 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1403,7 +1394,7 @@
   {
    "fecha": "2027-09-24",
    "hora": "09:00",
-   "titulo": "Encuesta de Criaderos de Cerdos (ECC), período primer semestre 2027",
+   "titulo": "Índices de Precios de Productor (IPP), período agosto 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,
@@ -1439,6 +1430,15 @@
   {
    "fecha": "2027-09-30",
    "hora": "09:00",
+   "titulo": "Índices de Ventas de Servicios (IVS), período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-09-30",
+   "hora": "09:00",
    "titulo": "Molienda de Trigo, período agosto 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
@@ -1455,9 +1455,504 @@
    "serie": null
   },
   {
-   "fecha": "2027-09-30",
+   "fecha": "2027-10-01",
    "hora": "09:00",
-   "titulo": "Índices de Ventas de Servicios (IVS), período agosto 2027",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-01",
+   "hora": "09:00",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-01",
+   "hora": "09:00",
+   "titulo": "Transporte y Comunicaciones, período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-01",
+   "hora": "09:00",
+   "titulo": "Empleo Población Extranjera, período junio – agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-05",
+   "hora": "09:00",
+   "titulo": "Índice de Valor Unitario de Bienes Importados (IVUBIM), período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-07",
+   "hora": "09:00",
+   "titulo": "Índices de Remuneraciones y Costos Laborales (IR-ICL), período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-08",
+   "hora": "08:00",
+   "titulo": "Índice de Precios al Consumidor (IPC), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ipc-general-variacion-12m"
+  },
+  {
+   "fecha": "2027-10-13",
+   "hora": "09:00",
+   "titulo": "Índice de Costos del Transporte (ICT), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-14",
+   "hora": "09:00",
+   "titulo": "Índices de Inventarios, período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-15",
+   "hora": "09:00",
+   "titulo": "Estadísticas Vitales Coyunturales, período julio 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "vitales-nacimientos-comuna"
+  },
+  {
+   "fecha": "2027-10-22",
+   "hora": "09:00",
+   "titulo": "Índices de Precios de Productor (IPP), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Permisos de Edificación Autorizada, período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Molienda de Trigo, período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Empleo Nacional, período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ene-desocupacion-nacional"
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Índices de Ventas de Servicios (IVS), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "hora": "09:00",
+   "titulo": "Índice de Actividad del Comercio (IAC), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-02",
+   "hora": "09:00",
+   "titulo": "Transporte y Comunicaciones, período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-02",
+   "hora": "09:00",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-03",
+   "hora": "09:00",
+   "titulo": "Ferias y Mataderos, período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-03",
+   "hora": "09:00",
+   "titulo": "Empleo Población Extranjera, período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-03",
+   "hora": "09:00",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-04",
+   "hora": "09:00",
+   "titulo": "Informalidad Laboral, período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-05",
+   "hora": "09:00",
+   "titulo": "Índice de Valor Unitario de Bienes Importados (IVUBIM), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-05",
+   "hora": "09:00",
+   "titulo": "Índices de Remuneraciones y Costos Laborales (IR-ICL), período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-08",
+   "hora": "08:00",
+   "titulo": "Índice de Precios al Consumidor (IPC), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ipc-general-variacion-12m"
+  },
+  {
+   "fecha": "2027-11-10",
+   "hora": "09:00",
+   "titulo": "Índice de Costos del Transporte (ICT), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-15",
+   "hora": "09:00",
+   "titulo": "Estadísticas Vitales Coyunturales, período agosto 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "vitales-nacimientos-comuna"
+  },
+  {
+   "fecha": "2027-11-15",
+   "hora": "09:00",
+   "titulo": "Índices de Inventarios, período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-24",
+   "hora": "09:00",
+   "titulo": "Índices de Precios de Productor (IPP), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Empleo Nacional, período agosto – octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ene-desocupacion-nacional"
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Índice de Actividad del Comercio (IAC), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Permisos de Edificación Autorizada, período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Índices de Ventas de Servicios (IVS), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-11-30",
+   "hora": "09:00",
+   "titulo": "Molienda de Trigo, período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-01",
+   "hora": "09:00",
+   "titulo": "Transporte y Comunicaciones, período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-01",
+   "hora": "09:00",
+   "titulo": "Encuesta Mensual de Alojamiento Turístico (EMAT), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-01",
+   "hora": "09:00",
+   "titulo": "Encuesta de Producción de Huevos (EPH), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-02",
+   "hora": "09:00",
+   "titulo": "Empleo Población Extranjera, período agosto – octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-06",
+   "hora": "09:00",
+   "titulo": "Índice de Valor Unitario de Bienes Importados (IVUBIM), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-06",
+   "hora": "09:00",
+   "titulo": "Índices de Remuneraciones y Costos Laborales (IR-ICL), período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-07",
+   "hora": "08:00",
+   "titulo": "Índice de Precios al Consumidor (IPC), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ipc-general-variacion-12m"
+  },
+  {
+   "fecha": "2027-12-10",
+   "hora": "09:00",
+   "titulo": "Índice de Costos del Transporte (ICT), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-14",
+   "hora": "09:00",
+   "titulo": "Índices de Inventarios, período octubre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-15",
+   "hora": "09:00",
+   "titulo": "Flujos Laborales con RR.AA., período junio 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-15",
+   "hora": "09:00",
+   "titulo": "Estadísticas Vitales Coyunturales, período septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "vitales-nacimientos-comuna"
+  },
+  {
+   "fecha": "2027-12-23",
+   "hora": "09:00",
+   "titulo": "Encuesta de la Industria Láctea Menor (EILM), período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-23",
+   "hora": "09:00",
+   "titulo": "Encuesta de Criaderos de Aves (ECA), período julio – septiembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-23",
+   "hora": "09:00",
+   "titulo": "Índices de Precios de Productor (IPP), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-30",
+   "hora": "09:00",
+   "titulo": "Empleo Nacional, período septiembre – noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": "ene-desocupacion-nacional"
+  },
+  {
+   "fecha": "2027-12-31",
+   "hora": "09:00",
+   "titulo": "Índice de Actividad del Comercio (IAC), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-31",
+   "hora": "09:00",
+   "titulo": "Permisos de Edificación Autorizada, período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-31",
+   "hora": "09:00",
+   "titulo": "Índices de Ventas de Servicios (IVS), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-31",
+   "hora": "09:00",
+   "titulo": "Índice de Producción Industrial (IPI), período noviembre 2027",
+   "fuente": "INE",
+   "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
+   "estimada": false,
+   "serie": null
+  },
+  {
+   "fecha": "2027-12-31",
+   "hora": "09:00",
+   "titulo": "Molienda de Trigo, período noviembre 2027",
    "fuente": "INE",
    "url": "https://www.ine.gob.cl/inicio/agendaestadistica",
    "estimada": false,

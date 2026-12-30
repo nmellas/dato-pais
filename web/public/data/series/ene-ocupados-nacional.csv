@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion)
-# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-29.
+# cita: Instituto Nacional de Estadísticas (2026). Encuesta Nacional de Empleo (ENE), personas ocupadas, total nacional, ambos sexos. Series de trimestres móviles, indicadores principales de empleo, ine.gob.cl. Consultado el 2026-12-30.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value
 2010-03,7156.211576215972
@@ -202,3 +202,4 @@ date,value
 2026-08,9273.745113484458
 2026-09,9274.742068736054
 2026-10,9350.996538459873
+2026-11,9434.054385601587
