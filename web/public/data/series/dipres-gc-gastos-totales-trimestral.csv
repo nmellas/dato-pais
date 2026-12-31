@@ -1,5 +1,5 @@
 ﻿# fuente: Dirección de Presupuestos, Ministerio de Hacienda (https://www.dipres.gob.cl/598/w3-propertyvalue-25270.html)
-# cita: Dirección de Presupuestos (2026). Estado de Operaciones Trimestrales del Gobierno Central, gastos totales. Estadísticas de las Finanzas Públicas, Estadísticas Trimestrales, dipres.gob.cl. Consultado el 2026-12-30.
+# cita: Dirección de Presupuestos (2026). Estado de Operaciones Trimestrales del Gobierno Central, gastos totales. Estadísticas de las Finanzas Públicas, Estadísticas Trimestrales, dipres.gob.cl. Consultado el 2026-12-31.
 # licencia: Información pública de DIPRES (https://www.dipres.gob.cl); citar la fuente
 date,value
 2017-Q1,9698378.310274
@@ -35,8 +35,9 @@ date,value
 2024-Q3,18970824.387875002
 2024-Q4,20064995.886482995
 2025-Q1,20227132.978736002
-2025-Q2,20429395.508914012
-2025-Q3,20501210.554429997
+2025-Q2,20429395.50891401
+2025-Q3,20501210.55443
 2025-Q4,21784011.802667
-2026-Q1,20911836.332369998
-2026-Q2,21527182.238552008
+2026-Q1,20911860.165911
+2026-Q2,21527205.90993001
+2026-Q3,21626162.81476101

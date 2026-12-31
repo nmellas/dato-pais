@@ -1,5 +1,5 @@
 ﻿# fuente: Instituto Nacional de Estadísticas (https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/indice-de-produccion-industrial)
-# cita: Instituto Nacional de Estadísticas (2026). Índice de Producción Industrial (IPI), base promedio 2018=100. Índice de Producción Industrial, cuadros estadísticos, ine.gob.cl. Consultado el 2026-12-30.
+# cita: Instituto Nacional de Estadísticas (2026). Índice de Producción Industrial (IPI), base promedio 2018=100. Índice de Producción Industrial, cuadros estadísticos, ine.gob.cl. Consultado el 2026-12-31.
 # licencia: CC BY-SA 4.0 (licencia de datos abiertos del INE: https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos ; https://creativecommons.org/licenses/by-sa/4.0/deed.es). Si Dato País transformó los datos (ver notas), la serie derivada se distribuye bajo la misma licencia. Dato País no está afiliado al INE ni cuenta con su respaldo.
 date,value
 2009-01,84.6369498147301
@@ -195,16 +195,16 @@ date,value
 2024-11,103.438924030264
 2024-12,112.326630930746
 2025-01,102.53081388027
-2025-02,93.698421340859
+2025-02,93.6984213408589
 2025-03,106.662709558089
-2025-04,101.476603993727
+2025-04,101.476603993728
 2025-05,103.537208043896
-2025-06,98.7707824296778
-2025-07,101.215265987845
+2025-06,98.7707824296777
+2025-07,101.215265987846
 2025-08,99.366735223704
-2025-09,97.8192749224464
+2025-09,97.8192749224463
 2025-10,104.771053295854
-2025-11,102.732928345762
+2025-11,102.783979675526
 2025-12,110.096569652545
 2026-01,100.918910165945
 2026-02,92.4229308857001
@@ -212,7 +212,8 @@ date,value
 2026-04,96.7163238713447
 2026-05,95.7644988963663
 2026-06,100.121925939353
-2026-07,96.0845527581009
-2026-08,93.7630161316961
-2026-09,95.1526426151195
-2026-10,101.3414449181
+2026-07,96.0845527581008
+2026-08,93.763016131696
+2026-09,95.1526426151194
+2026-10,101.256638407775
+2026-11,100.647940979945
